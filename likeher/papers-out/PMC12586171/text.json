@@ -1,0 +1,281 @@
+{
+  "title": "Evening home pulse pressure predicted cardiovascular events and mortality in older adults with hypertension: findings based on the STEP trial",
+  "authors": [
+    "Ji Y, Peng X, Chen S, Song Q, Bai J, Cai J."
+  ],
+  "journal": "Hypertension Research",
+  "year": "2025",
+  "ids": {
+    "pmcid": "PMC12586171",
+    "pmid": "40858751",
+    "doi": "10.1038/s41440-025-02349-y"
+  },
+  "license": "cc by",
+  "abstract": "AbstractHypertension is a key predictor of cardiovascular disease (CVD) and mortality. Home blood pressure monitoring (HBPM) is a cost-effective way to assess CVD risk, though existing research mainly focuses on morning systolic (SBP) and diastolic (DBP) blood pressure measurements. This study aimed to evaluate whether evening pulse pressure (PP) measured at home could better predict CVD risk and mortality in Chinese older adults with hypertension. Data from the STEP trial, a multicenter, randomized controlled trial, were analyzed. Morning and evening home BP was measured twice a day at least once a week from enrollment to 12 months of follow-up, based on which PP was calculated and categorized into tertiles. The primary outcome was a composite of cardiovascular events and all-cause mortality. Among 7703 participants included in this analysis, 284 composite events occurred during a median follow-up of 3.43 years. Compared to the first tertile evening PP group, the third tertile evening PP group exhibited a 60% (HR = 1.60; 95% CI: 1.12–2.29) higher risk of primary outcome in the final adjusted model. A 26% increased risk was observed with each tertile increment (HR = 1.26; 95% CI: 1.05–1.50, P trend = 0.0112). For each 10 mmHg increase in evening PP, the risk of outcome events increased by approximately 33%. Higher evening home PP significantly predicts an increased risk of composite events (NRI: 0.16, 95% CI: 0.02–0.29), unlike morning SBP, PP, or evening SBP. Efforts to monitor evening home PP may be an effective strategy to improve BP control and prevent CVD and mortality. Trial Registration: STEP ClinicalTrials.gov number, NCT03015311. Keywords: Pulse Pressure, Home Blood Pressure Monitoring, Hypertension, Cardiovascular disease, Risk Prediction",
+  "sections": [
+    {
+      "name": "Abstract",
+      "sentences": [
+        "Hypertension is a key predictor of cardiovascular disease (CVD) and mortality.",
+        "Home blood pressure monitoring (HBPM) is a cost-effective way to assess CVD risk, though existing research mainly focuses on morning systolic (SBP) and diastolic (DBP) blood pressure measurements.",
+        "This study aimed to evaluate whether evening pulse pressure (PP) measured at home could better predict CVD risk and mortality in Chinese older adults with hypertension.",
+        "Data from the STEP trial, a multicenter, randomized controlled trial, were analyzed.",
+        "Morning and evening home BP was measured twice a day at least once a week from enrollment to 12 months of follow-up, based on which PP was calculated and categorized into tertiles.",
+        "The primary outcome was a composite of cardiovascular events and all-cause mortality.",
+        "Among 7703 participants included in this analysis, 284 composite events occurred during a median follow-up of 3.43 years.",
+        "Compared to the first tertile evening PP group, the third tertile evening PP group exhibited a 60% (HR = 1.60; 95% CI: 1.12–2.29) higher risk of primary outcome in the final adjusted model.",
+        "A 26% increased risk was observed with each tertile increment (HR = 1.26; 95% CI: 1.05–1.50, P trend = 0.0112).",
+        "For each 10 mmHg increase in evening PP, the risk of outcome events increased by approximately 33%.",
+        "Higher evening home PP significantly predicts an increased risk of composite events (NRI: 0.16, 95% CI: 0.02–0.29), unlike morning SBP, PP, or evening SBP.",
+        "Efforts to monitor evening home PP may be an effective strategy to improve BP control and prevent CVD and mortality.",
+        "Trial Registration: STEP ClinicalTrials.gov number, NCT03015311.",
+        "Keywords: Pulse Pressure, Home Blood Pressure Monitoring, Hypertension, Cardiovascular disease, Risk Prediction"
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Hypertension, the strongest cardiovascular disease (CVD) predictor, is a significant global health concern associated with high morbidity and mortality.",
+        "Its disease burden is exceptionally high in Asian countries experiencing the double burden of population aging and hypertension.",
+        "One-fifth of the Chinese population is aged ≥60, and over half of them have hypertension.",
+        "Therefore, it is paramount to monitor and control blood pressure (BP) to prevent further CVD and related adverse outcomes among this population.",
+        "Home blood pressure monitoring (HBPM) is a reliable, convenient, and cost-effective approach to the monitoring and management of hypertension.",
+        "Compared to conventional office BP monitoring, HBPM enhances treatment adherence and BP control through easy availability, higher patient involvement, timely feedback, better reproducibility, lower costs, and avoidance of white-coat effect.",
+        "Growing evidence has demonstrated the predictive effects of HBPM on CVD risk and mortality.",
+        "International guidelines have also highlighted the importance of HBPM, recommending the measurement to be performed both in the morning and evening for comprehensive assessment of BP fluctuations and better BP management.",
+        "Despite the benefits and recommendations of HBPM in BP management, the best measurement time remains debated.",
+        "A large body of evidence has supported the predicting performance of morning home BP in subsequent CVD risk and mortality.",
+        "For instance, the J-HOP study and the Ohasama Study, both based on the Japanese population, have shown that morning HBPM better predicts stroke risk than evening HBPM.",
+        "However, there are also a few studies showing equal predictive abilities between morning and evening BP.",
+        "For instance, the Finn-Home Study in Finland has found that morning and evening HBPM are equally predictive of fatal and nonfatal CVD.",
+        "This discrepancy may be explained by the different populations, indicators, and outcomes.",
+        "The relatively few studies focusing on evening HBPM have indicated the need for further evidence on its predicting effectiveness.",
+        "Compared to morning HBPM, evening HBPM has less stringent measurement requirements.",
+        "Taken before bedtime, evening readings enjoy a more flexible schedule, potentially enhancing adherence and yielding superior outcomes.",
+        "Additionally, most previous HBPM studies are based on systolic blood pressure (SBP) and diastolic blood pressure (DBP), the already known definite predictors of CVD and mortality.",
+        "Few studies have focused on pulse pressure (PP), the numerical difference between SBP and DBP, though increasing evidence suggests it as a potential predictor of CVD and mortality.",
+        "To fill the research gap, this study investigated the predictive validity of evening PP measured at home in determining the risk of CVD and mortality and compared it with morning home PP using a nationwide Chinese database of older adults with hypertension.",
+        "Clinical relevance: Evening home PP effectively predicts cardiovascular events and mortality in older adults with hypertension.",
+        "Future direction: Future research should focus on standardizing evening home PP measurement, determining its optimal threshold, conducting long-term studies, and validating its applicability across diverse populations to further advance its clinical implementation.",
+        "Consideration for the Asian population: This study specifically investigates older adults with hypertension in China; however, extrapolation to other populations requires careful consideration of cultural, genetic, and socioeconomic differences to ensure intervention accessibility and efficacy."
+      ]
+    },
+    {
+      "name": "Study design and participants",
+      "sentences": [
+        "The current study was derived from the Strategy of BP Intervention in the Elderly Hypertensive Patients (STEP) trial, and the details of the STEP trial’s rationality, design, and procedures have been published elsewhere.",
+        "The STEP trial was a multicenter, randomized controlled trial to examine the effectiveness of different BP control targets in preventing CVD among people aged 60 to 80 years.",
+        "Briefly, 8511 older adults with primary hypertension were recruited at 42 clinical centers throughout China from January 2017 and followed up until December 2020, with a median follow-up of 3.35 years.",
+        "Older Chinese adults aged 60 to 80 years were included if they had hypertension with SBP of 140 to 190 mmHg or were on antihypertensive medication.",
+        "Participants were excluded if they had a history of ischemic or hemorrhagic stroke.",
+        "The participants were randomly assigned to either an intensive (110 ≤ SBP target < 130 mmHg) or a mild (130 ≤ SBP target < 150 mmHg) treatment group to compare various clinical outcomes.",
+        "The STEP study protocol was approved by the institutional review board of Fuwai Hospital and each participating institution, and written informed consent was obtained from all participants."
+      ]
+    },
+    {
+      "name": "Home BP measurement",
+      "sentences": [
+        "Home BP was measured twice in the morning before medication and twice in the evening before sleep at least one day per week during follow-up.",
+        "Each patient was provided with a validated Omron HEM-9200T automatic (Omron Healthcare, Kyoto, Japan) to measure their BP at home.",
+        "The morning BP was measured during the period of 6:00 a.m. to 9:00 a.m., while the evening BP was measured between 6:00p.m. and 9:00 p.m., and the BP data were automatically uploaded to the data collection center.",
+        "Moreover, participants were required to rest for at least five minutes in a seated position before the initial BP measurement, and BP was measured twice at least one minute apart.",
+        "A third BP measurement was performed if the first two readings differed more than 5 mmHg.",
+        "The mean of all available measurements was used for analysis.",
+        "To conduct the current analysis, the average morning and evening home SBP, DBP, and PP were computed for each patient.",
+        "These values were derived from the mean of the patient’s BP measurements taken from enrollment to 12 months after enrollment.",
+        "The morning and evening home PP was obtained by calculating the difference between the average morning and evening home SBP and DBP readings, based on which participants were divided into three tertile groups."
+      ]
+    },
+    {
+      "name": "Study outcomes",
+      "sentences": [
+        "The primary outcome was the occurrence of stroke (ischemic or hemorrhagic), acute coronary syndrome (acute myocardial infarction or hospitalization for unstable angina), acute decompensated heart failure, atrial fibrillation, coronary revascularization, and all-cause mortality.",
+        "The secondary outcomes were stroke, acute coronary syndrome, major cardiovascular events (MACE), and all-cause mortality.",
+        "MACE was defined as a composite of the first occurrence of acute coronary syndrome, acute decompensated heart failure, coronary revascularization, and cardiovascular mortality.",
+        "The first event was included in the analysis if two or more events occurred in the same patient.",
+        "The definition of the outcomes in this study was consistent with the definition in the STEP trial.",
+        "All clinical outcomes were finally assessed by the STEP event adjudication committee."
+      ]
+    },
+    {
+      "name": "Statistical analysis",
+      "sentences": [
+        "Participants were divided into three groups based on the tertiles of evening home PP.",
+        "Baseline characteristics were summarized as means ± SDs for continuous variables and numbers and proportions for categorical variables.",
+        "We compared the differences in baseline characteristics among the three PP groups using one-way ANOVA for continuous data and the Pearson χ2 test for categorical variables.",
+        "Similar baseline analyses were also performed for morning SBP, PP, and evening SBP.",
+        "Cumulative event rates were estimated for outcome for the three evening PP groups using the Kaplan–Meier method, and differences in survival distributions were assessed using the log-rank test.",
+        "Cox proportional regression models were used to evaluate the associations between evening PP (first as categorical variables, then as continuous variables) and the outcomes with two models.",
+        "Model 1 (partially adjusted model) adjusted for treatment group, sex, age, and study site.",
+        "Model 2 (fully adjusted model) further adjusted for BMI, evening home SBP at baseline, heart rate, glucose level, smoking, alcohol use, and coronary heart disease history.",
+        "Multicollinearity was assessed using the variance inflation factor (VIF).",
+        "We also assessed the primary outcome across the evening home PP (as a continuous variable) by using cubic spline regression model, adjusting for the aforementioned covariates.",
+        "The cubic spline function was fitted using three knots.",
+        "To rule out the possibility of reverse causality, we tested the associations between PP and outcomes after excluding participants with a history of coronary heart disease.",
+        "As part of the sensitivity analysis, we also examined the association between morning SBP, PP, evening SBP, and the primary outcome.",
+        "In addition, we calculated the net reclassification improvement (NRI) to examine the incremental prognostic value of PP compared with the traditional model for predicting the risk of composite events.",
+        "A significantly positive NRI indicates improved performance of a new risk prediction model after adding new variables as compared to the existing model.",
+        "All analyses were performed using R Version 4.3.1 (R Foundation for Statistical Computing, Vienna, Austria).",
+        "Two-sided P < 0.05 was considered statistically significant."
+      ]
+    },
+    {
+      "name": "Sample characteristics",
+      "sentences": [
+        "Among the 8511 participants included in the STEP trial, 808 were excluded due to incomplete data on evening mean SBP and DBP, withdrawing from the trial, or experiencing the primary outcome during the 12 months of follow-up, leading to 7703 participants included in the final analysis (Supplementary Fig. 1).",
+        "Their mean age was 66.12 ± 4.78, and 46.7% were male.",
+        "The number of participants in the first, second, and third evening PP tertiles was 2568, 2568, and 2567, respectively (Table 1).",
+        "Participants in the higher evening PP tertiles tended to be older and had a higher prevalence of coronary heart disease (Table 1)."
+      ]
+    },
+    {
+      "name": "Association between evening home PP and outcome events",
+      "sentences": [
+        "During a median follow-up of 3.43 years, there were a total of 284 outcome events.",
+        "For evening home PP, the Kaplan–Meier survival function curves showed a higher cumulative incidence of primary outcome in the highest tertile group than in the lowest tertile group (log-rank test P < 0.0001, Fig. 1).",
+        "Table 2 presents the association between evening PP and the primary outcome, with adjusting for covariates.",
+        "The VIF ranges from 1.0 to 1.8, below the threshold of 5 for multicollinearity.",
+        "Compared to the first PP tertile group, the second PP tertile group had a significantly higher risk of composite events in model 1(HR = 1.40, 95% CI:1.01–1.93), and the third PP tertile group had a significantly higher risk of composite events in both model 1 (HR = 1.76, 95% CI: 1.28–2.41) and model 2 (HR = 1.60, 95% CI: 1.12–2.29).",
+        "Furthermore, a significant increase in the risk of composite events was observed with each tertile increment in model 1 (HR = 1.32; 95% CI: 1.13–1.54, P trend = 0.0004), and model 2 (HR = 1.26; 95% CI: 1.05–1.50, P trend = 0.0112) (Table 2).",
+        "As a continuous variable, evening PP was consistently positively associated with composite events in model 1 (HR = 1.33, 95% CI: 1.17–1.51, P < 0.0001) and model 2 (HR = 1.34, 95% CI: 1.14–1.57, P = 0.0005).",
+        "For each 10 mmHg increase in evening PP, the risk of outcome events increased by ~33% in both models.",
+        "To better explain the observed association, we further analyzed evening PP and morning PP using cubic spline regression in the final adjusted model.",
+        "Results of cubic spline regression are displayed in Fig. 2, where the evening home PP value of 50 mmHg was chosen as a reference.",
+        "In our further analysis, each 10 mmHg increase in evening PP was significantly associated with increased risk of MACE and all-cause mortality in models 1 and 2.",
+        "However, when analyzing PP as a categorical variable, MACE only showed a significant positive association in model 1 (Table 3)."
+      ]
+    },
+    {
+      "name": "Sensitivity analyses",
+      "sentences": [
+        "We performed sensitivity analyses on the association between evening home PP and composite events to address the possibility of reverse causality, and all results remained consistent in the multivariable Cox regression analysis (Supplementary Tables 1).",
+        "In the models, the association between PP and composite events was even higher after excluding participants with a coronary heart disease history.",
+        "For morning SBP and PP as categorical variables, no significant association was observed in either model 1 or model 2, suggesting the association between the primary outcome and morning SBP, as well as morning PP, did not reach the same level of significance observed for evening PP (Supplementary Tables 2, 3 and 5).",
+        "For evening SBP, no significant association was observed between the second tertile of evening SBP and outcomes compared to the first tertile (Supplementary Tables 4 and 5).",
+        "For each 10 mmHg increase in morning SBP, PP and evening SBP, both models showed lower risk of outcome events compared to evening PP (Supplementary Table 5).",
+        "To test whether morning home PP, along with evening home SBP, improved the model prediction performance for outcome events, we calculated four NRI indicators.",
+        "In the traditional model, we controlled for the treatment group, sex, age, BMI, studyevening/evening SBP, heart rate, glucose level, coronary heart disease history, smoking, and alcohol use.",
+        "Adding evening PP improved prognostic performance (NRI: 0.16, 95% CI: 0.02–0.29, P = 0.0229), whereas neither morning SBP, PP, nor evening SBP showed similar improvement (Table 4).",
+        "These findings suggest that PP alone provides added prognostic information for the prediction of outcome events."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "The present research examined, for the first time, the prognostic values of evening home-measured PP in predicting CVD risk and mortality among Chinese older adults with hypertension using a large sample from a multicenter RCT trial.",
+        "Evening PP showed better performance in predicting composite events after adjusting for all potential confounders.",
+        "Subsequent sensitivity analysis excluded reverse causality, further confirming the robustness of the association between evening home PP and composite events.",
+        "When measuring BP, it is important to consider evening home PP as it can provide enhanced personalized assessment and improve CVD risk prediction for older adults with hypertension.",
+        "We have discovered that evening PP is a stronger predictive marker of outcome events than morning SBP, PP, and evening SBP in an older adult population with hypertension, using a simple bedtime BP measurement.",
+        "The result remained consistent after controlling for some well-known predictors of CVD, suggesting that PP provided added prognostic information and could be potentially used as a unique and robust predictor for CVD risk assessment.",
+        "This finding is generally in agreement with previous studies.",
+        "In a cross-sectional study among patients with diabetes mellitus, both morning and evening PP were positively associated with CVD events, with morning PP exhibiting a stronger association.",
+        "Notably, the association between evening PP and CVD risk was more remarkable in individuals aged over 60 years.",
+        "Interestingly, our study showed that morning PP was significantly and positively associated with CVD risk when treated as a continuous variable.",
+        "However, such an association disappeared when morning PP was treated as a categorical variable, indicating that a categorical analysis might lose statistical impact compared to a continuous analysis.",
+        "In general, our results suggested that evening home PP provided a more consistent and robust prediction ability for CVD risk assessment, regardless of the statistical method used.",
+        "Therefore, evening home PP holds promise for assisting individuals with hypertension, especially older adults, in monitoring their CVD health more efficiently and sustainably.",
+        "Noteworthily, our study showed that evening home PP predicted the risk of stroke but not coronary artery disease (CAD), despite the well-demonstrated positive association between PP and CAD in the broad literature.",
+        "This finding seemed to contradict a large number of studies showing CAD as the most commonly reported adverse health outcome related to PP.",
+        "Although unexpected, our result was consistent with Hoshide et al.’s study in a Japanese population, which showed that both morning and evening home PP were associated with stroke risk, while neither morning nor evening home PP was associated with CAD risk.",
+        "One probable explanation may be that Asian countries have a higher burden of stroke, while Western countries have a higher burden of CAD.",
+        "Our study was conducted in an Asian population with more prevalent stroke cases that were more sensitive to BP, making it easier to observe a significant association between PP and stroke risk.",
+        "On the other hand, we did not observe a significant effect of PP on CAD risk, which might be due to the confounding effects of antihypertensive medication use in our study, as this was an intervention study with BP control.",
+        "A previous study observed a significant positive association between home SBP and CAD risk among untreated individuals.",
+        "However, such an association disappeared in patients on antihypertensive medication, suggesting treatment might be a potential confounder.",
+        "In addition, our study showed a significant positive association between evening home PP and all-cause mortality, which might be explained mainly by the high mortality risk related to stroke.",
+        "Currently, there are no standard guidelines specifying the target ranges of PP.",
+        "Still, high PP is an independent risk factor for CVD events and target organ damage, independent of SBP and mean BP.",
+        "It is noteworthy that in older adults with hypertension, PP may be a superior predictor of CVD risk than SBP and DBP.",
+        "Several studies attempted to establish hypertension diagnostic and CVD prognosis cut-offs derived from HBPM, yet without convincing conclusions.",
+        "To our knowledge, only an earlier study suggested that a home PP of ≥76 mmHg predicted all CVD outcomes except stroke in the older population.",
+        "They included 6470 participants from the IDHOCO.",
+        "Still, the HBPM was not standardized in terms of device types, number of measurements, and intervals between readings.",
+        "Our study had a large sample size, and we provided clear instructions on the use of home BP monitors to improve the reliability of BP measurement.",
+        "In this study, we have found that when the evening home PP exceeds 50 mmHg, the composite events risk increases with rising PP.",
+        "Consequently, it is crucial to determine a safe and optimal home PP threshold for individuals with hypertension."
+      ]
+    },
+    {
+      "name": "Implications",
+      "sentences": [
+        "Our study findings suggested that it was important to consider not only the SBP and DBP ranges but also the PP range, thus carrying significant implications in clinical practice.",
+        "PP should be included as an important prognostic factor for CVD in future guidelines to help identify high-risk populations and take proactive interventions.",
+        "In addition, our findings showed that HBPM was a reliable and cost-effective approach for BP monitoring and had the potential to be widely used for active self-monitoring and control of BP at home.",
+        "Using a validated device, following standard procedures, and providing patient education and training were essential to ensure reliable and accurate BP assessment.",
+        "Finally, further research is warranted to establish appropriate PP cut-off values for assessing CVD risk, thereby facilitating the establishment of a scientifically grounded PP threshold in clinical guidelines."
+      ]
+    },
+    {
+      "name": "Limitations",
+      "sentences": [
+        "Based on the well-organized data from the STEP trial, we utilized home BP data collected within one year of enrollment rather than relying solely on baseline data.",
+        "This approach bolstered the reliability of our findings.",
+        "Nonetheless, it is imperative to acknowledge certain limitations inherent in our study.",
+        "First, it should be noted that the STEP trial specifically enrolled Chinese hypertensive adults, thereby the data to access the association between PP measurements and adverse health outcomes in normotensive populations was limited, which would be the direction of future studies.",
+        "Second, the statistical validity of this study may have been compromised by suboptimal adherence to HBPM protocols and the absence of home BP data for over 800 participants.",
+        "It is suggested that more education and training should be provided to older adults with hypertension to improve adherence.",
+        "Third, our study measured evening home PP during the period of 6:00p.m. to 9:00 p.m.",
+        "This evening time measurement was similar to some European studies but different from the J-HOP Study, Ohasama Study, and HOMED-BP study in Japan, which measured BP before going to bed.",
+        "The inconsistent evening PP measurement periods might have an impact on the results due to the different evening activities, such as dinner time and frequency, exercise, bathing, and alcohol use.",
+        "The discrepancy in evening measurement times used in various studies indicates the need for a more consistent time definition to facilitate cross-study comparisons.",
+        "Additionally, adding 24-h ambulatory BP measurements might be necessary to provide a more comprehensive and detailed analysis of the timing effect of PP measurement.",
+        "Finally, this is a secondary analysis of data from a randomized controlled trial; although we fully considered the reverse causality, further primary studies are warranted to confirm our findings."
+      ]
+    },
+    {
+      "name": "Perspective of Asia",
+      "sentences": [
+        "Current evidence suggests that the predictive value of evening home pulse pressure for cardiovascular events and mortality varies across different populations, which may be attributed to different disease burdens between Asian and Western countries.",
+        "Future studies should validate its applicability across diverse populations to facilitate clinical translation."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "In summary, our study showed that elevated evening home PP was associated with a higher risk of composite events.",
+        "These findings underscore the potential of evening home PP as a valuable predictive indicator in CVD prognosis and mortality."
+      ]
+    },
+    {
+      "name": "Acknowledgements",
+      "sentences": [
+        "We sincerely thank all of the members of the STEP Study (Strategy of Blood Pressure Intervention in the Elderly Hypertensive Patients) Group and the study participants for their contribution to this trial."
+      ]
+    },
+    {
+      "name": "Funding",
+      "sentences": [
+        "This work was supported by Beijing Research Ward Excellence Program, BRWEP(Project ID, BRWEP2024W012060100), National Natural Science Foundation of China (Project ID, 82330013), Beijing Municipal Science & Technology Commission(Project ID, Z231100004623009, Z241100009024041), Beijing Natural Science Foundation(Project ID, L248105), Beijing Hospitals Authority Clinical medicine Development of special funding support (code, ZLRK202511)."
+      ]
+    },
+    {
+      "name": "Data availability",
+      "sentences": [
+        "The data supporting the findings of this study are available from the corresponding author upon reasonable request."
+      ]
+    },
+    {
+      "name": "Conflict of interest",
+      "sentences": [
+        "The authors declare no competing interests."
+      ]
+    },
+    {
+      "name": "Supplementary information",
+      "sentences": [
+        "The online version contains supplementary material available at 10.1038/s41440-025-02349-y."
+      ]
+    },
+    {
+      "name": "Data Availability Statement",
+      "sentences": [
+        "The data supporting the findings of this study are available from the corresponding author upon reasonable request."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC12586171",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

@@ -1,0 +1,214 @@
+{
+ "nct": "NCT00094302",
+ "acronym": "TOPCAT",
+ "title": "Aldosterone Antagonist Therapy for Adults With Heart Failure and Preserved Systolic Function",
+ "official_title": "Treatment of Preserved Cardiac Function Heart Failure With an Aldosterone Antagonist (TOPCAT)",
+ "drugs": [
+  "spironolactone"
+ ],
+ "comparator": "Placebo",
+ "condition": "Cardiovascular Diseases, Heart Diseases, Heart Failure, Congestive",
+ "enrollment": 3445,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2013-06",
+ "sponsor": "Carelon Research",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00094302",
+ "eligibility_text": "INCLUSION CRITERIA:\n\n* Heart failure as defined by at least one of symptom (paroxysmal nocturnal dyspnea; orthopnea; or dyspnea on mild or moderate exertion) at the time of screening and at least one sign (any rales post cough; jugular venous pressure(JVP) greater than or equal to 10cm of water(H2O); lower extremity edema; or chest x-ray demonstrating pleural effusion, pulmonary congestion, or cardiomegaly) within 12 months prior to study entry:\n* left ventricular ejection fraction greater than or equal to 45% (per local reading); the ejection fraction must have been obtained within 6 months prior to randomization and after any MI or other event that would affect ejection fraction\n* Controlled systolic blood pressure(BP), defined as a target systolic BP less than 140 mm Hg; participants with BP up to and including 160 mm Hg are eligible for enrollment if they are on three or more medications to control BP\n* Serum potassium less than 5.0 mmol/L prior to randomization\n* At least one hospital admission for which heart failure was a major component of the hospitalization some time within the 12 months prior to study entry OR brain natriuretic peptide (BNP) greater than or equal to 100pg/ml or N-terminal pro-BNP greater than or equal to 360pg/ml within the 60 days prior to study entry\n* Women of child-bearing potential must have a negative serum/urine pregnancy test within 72 hours prior to randomization, must not be lactating, and must agree to use an effective method of contraception during the entire course of study participation\n* Willing to comply with scheduled visits\n* Informed consent form signed by the subject prior to participation in the trial\n\nEXCLUSION CRITERIA:\n\n* Severe systemic illness with an expected life expectancy of less than 3 years\n* Chronic pulmonary disease requiring home O2, oral steroid therapy, or hospitalization for exacerbation within 12 months of study entry, or significant chronic pulmonary disease in the opinion of the investigator\n* Known infiltrative or hypertrophic obstructive cardiomyopathy or known pericardial constriction\n* Primary hemodynamically significant uncorrected valvular heart disease, obstructive or regurgitant, or any valvular disease expected to lead to surgery during the trial\n* Atrial fibrillation with a resting heart rate greater than 90 bpm\n* MI in the past 90 days\n* Coronary artery bypass graft surgery in the past 90 days\n* Percutaneous coronary intervention in the past 30 days\n* Heart transplant recipient\n* Currently implanted left ventricular assist device\n* Stroke in past 90 days\n* Systolic BP (SBP) greater than 160 mm Hg\n* Known orthostatic hypotension\n* Gastrointestinal disorder that could interfere with study drug absorption\n* Use of any aldosterone antagonist or potassium sparing medication in the last 14 days or any known condition that would require the use of an aldosterone antagonist during study participation;\n* Known intolerance to aldosterone antagonists\n* Current lithium use\n* Current participation (including prior 30 days) in any other therapeutic trial\n* Any condition that, in the opinion of the investigator, may prevent the participant from adhering to the trial protocol\n* History of hyperkalemia (serum potassium greater than or equal to 5.5mmol/L) in the past 6 months or serum potassium greater than or equal to 5.0mmol/L within the past 2 weeks\n* Severe renal dysfunction, defined as an estimated glomerular filtration rate(GFR) less than 30ml/min. Participants with serum creatinine greater than or equal to 2.5mg/dl are also excluded even if their GFR is greater than or equal to 30ml/min\n* Known chronic hepatic disease, defined as aspartate aminotransferase(AST) and alanine aminotransferase(ALT) levels greater than 3.0 times the upper limit of normal as read at the local lab.",
+ "registry_ages": {
+  "min": "50 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": null,
+  "sd": null,
+  "bands": [
+   {
+    "label": "<=18 years",
+    "n": 0,
+    "of": 3445,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": "Between 18 and 65 years",
+    "n": 1303,
+    "of": 3445,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": ">=65 years",
+    "n": 2142,
+    "of": 3445,
+    "measure": "Age, Categorical"
+   }
+  ],
+  "of": 3445,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC3605409, PMC4467731, PMC4916914",
+  "rules_added": 1,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Severe renal dysfunction, defined as an estimated glomerular filtration rate(GFR) less than 30ml/min. Participants with serum creatinine greater than or equal to 2.5mg/dl are also excluded even if their GFR is greater than or equal to 30ml/min",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00094302",
+   "verified": true,
+   "id": "NCT00094302-r1",
+   "quote_short": "estimated glomerular filtration rate(GFR) less than 30ml/min",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Severe renal dysfunction, defined as an estimated glomerular filtration rate(GFR) less than 30ml/min. Participants with serum creatinine greater than or equal to 2.5mg/dl are also excluded even if their GFR is greater than or equal to 30ml/min",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "creatinine",
+   "op": ">=",
+   "value": 2.5,
+   "unit": "mg/dL",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00094302",
+   "verified": true,
+   "id": "NCT00094302-r2",
+   "quote_short": "serum creatinine greater than or equal to 2.5mg/dl",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "MI in the past 90 days",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00094302",
+   "verified": true,
+   "id": "NCT00094302-r3"
+  },
+  {
+   "quote": "Stroke in past 90 days",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00094302",
+   "verified": true,
+   "id": "NCT00094302-r4"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 50,
+   "unit": "years",
+   "quote": "50 Years",
+   "source": "registry",
+   "source_field": "minimumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT00094302",
+   "verified": true,
+   "id": "NCT00094302-r5"
+  },
+  {
+   "quote": "severe chronic kidney disease",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "kidney_qualitative",
+   "op": "has",
+   "value": "severe",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3605409/",
+   "verified": true,
+   "id": "NCT00094302-r6",
+   "pmcid": "PMC3605409",
+   "source_label": "a paper from this trial's data (secondary analysis, 2012)",
+   "agent_url": null,
+   "europepmc": {
+    "pmcid": "PMC3605409",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3605409/fullTextXML",
+    "verified": false,
+    "how": "Europe PMC did not return the full text: HTTP Error 500: ",
+    "checked_at": "2026-12-11T14:08:17Z"
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2013)",
+  "year": 2013,
+  "source_type": "paper",
+  "pmcid": "PMC4467731",
+  "doi": "10.1161/CIRCHEARTFAILURE.113.000887",
+  "title": "Cardiac Structure and Function in Heart Failure with Preserved Ejection Fraction: Baseline Findings from the Echocardiographic Study of the Treatment Of Preserved Cardiac Function Heart Failure with an Aldosterone Antagonist (TOPCAT) Trial",
+  "licence": "This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.",
+  "open_licence": false,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4467731/",
+  "agent_url": null,
+  "hop_rule": null,
+  "hop_dim": null
+ },
+ "papers": [
+  {
+   "pmcid": "PMC3605409",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2012)",
+   "year": 2012,
+   "title": "Baseline Characteristics of Patients in the Treatment of Preserved Cardiac Function Heart Failure with an Aldosterone Antagonist (TOPCAT) Trial",
+   "licence": "This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.",
+   "open_licence": false,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3605409/",
+   "agent_url": null,
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3605409/fullTextXML"
+  }
+ ],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:28Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "hf",
+  "label": "heart failure with preserved pumping function",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with heart failure, shown by at least one symptom such as breathlessness and at least one sign such as swelling or rales",
+  "quote": "Heart failure as defined by at least one of symptom (paroxysmal nocturnal dyspnea; orthopnea; or dyspnea on mild or moderate exertion) at the time of screening and at least one sign",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT00094302",
+  "verified": true
+ },
+ "finished": {
+  "year": 2013,
+  "date": "2013-06",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

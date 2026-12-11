@@ -1,0 +1,177 @@
+{
+ "nct": "NCT01897532",
+ "acronym": "CARMELINA",
+ "title": "Cardiovascular and Renal Microvascular Outcome Study With Linagliptin in Patients With Type 2 Diabetes Mellitus (CARMELINA)",
+ "official_title": "CARMELINA: A Multicenter, International, Randomized, Parallel Group, Double-blind, Placebo-controlled, Cardiovascular Safety and Renal Microvascular Outcome Study With Linagliptin, 5 mg Once Daily in Patients With Type 2 Diabetes Mellitus at High Vascular Risk",
+ "drugs": [
+  "linagliptin"
+ ],
+ "comparator": "Placebo",
+ "condition": "Diabetes Mellitus, Type 2",
+ "enrollment": 6991,
+ "phase": [
+  "PHASE4"
+ ],
+ "status": "COMPLETED",
+ "completed": "2018-01-18",
+ "sponsor": "Boehringer Ingelheim",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01897532",
+ "eligibility_text": "Inclusion criteria:\n\n1. Documented diagnosis of T2DM before visit 1(screening).\n2. Male or female patients who are drug-naïve or pre-treated with any antidiabetic background medication, excluding treatment with Glucagon-like Peptide 1 (GLP-1) receptor agonists, Dipeptidyl-peptidase 4 (DPP-4) inhibitors or Sodium Glucose Linked Transporter 2 (SGLT-2) inhibitors if => consecutive 7 days.\n3. Stable antidiabetic background medication (unchanged daily dose) for at least 8 weeks prior to randomization. If insulin is part of the background therapy, the average daily insulin dose should not have changed by more than 10% within the 8 weeks prior to randomization compared with the daily insulin dose at randomization.\n4. HbA1c of => 6.5% and <= 10.0% at Visit 1 (screening)\n5. Age => 18 years at Visit 1(screening). For Japan only: Age => 20 years at Visit 1\n6. Body Mass Index (BMI) <= 45 kg/m2 at Visit 1 (screening)\n7. Signed and dated written informed consent by date of Visit 1(screening) in accordance with Good Clinical Practice (GCP) and local legislation prior to any study related procedure\n8. High risk of cardiovascular (CV) events defined by: 1) albuminuria (micro or macro) and previous macrovascular disease and/or 2) impaired renal function with predefined Urine Albumin Creatinine Ratio (UACR)\n\nExclusion criteria:\n\n1. Type 1 diabetes mellitus.\n2. Treatment (=> 7 consecutive days) with GLP-1 receptor agonists, other DPP-4 inhibitors or SGLT-2 inhibitors prior to informed consent. Note: This also includes clinical trials where these antidiabetic drugs have been provided to the patient.\n3. Active liver disease or impaired hepatic function, defined by serum levels of either Alanine Transaminase (ALT) (SGPT), Aspartate transaminase (AST) (SGOT), or alkaline phosphatase (AP) => 3 x upper limit of normal (ULN) as determined at Visit 1.\n4. Estimated Glomerular filtration Rate (eGFR) <15 ml/min/1.73 m2 (severe renal impairment or End Stage Renal Disease (ESRD), Modification of Diet in Renal Disease (MDRD) formula), as determined during screening at Visit 1 and/or the need for maintenance dialysis.\n5. Any previous (or planned within next 12 months) bariatric surgery (open or laparoscopic) or intervention (gastric sleeve).\n6. Pre-planned coronary artery re-vascularisation (PCI, CABG) or any previous PCI and/or CABG <= 2 months prior informed consent.\n7. Known hypersensitivity or allergy to the investigational products or its excipients.\n8. Any previous or current alcohol or drug abuse that would interfere with trial participation in the opinion of the investigator.\n9. Participation in another trial with an investigational drug ongoing or within 2 months prior to visit 1 (screening).\n10. Pre-menopausal women (last menstruation = 1 year prior to informed consent) who are nursing or pregnant, are of child-bearing potential and are not practicing an acceptable method of birth control (acceptable methods of birth control include tubal ligation, transdermal patch, intra uterine devices/systems (IUDs/IUSs), oral, implantable or injectable contraceptives, sexual abstinence (if allowed by local authorities), double barrier method and vasectomised partner) or do not plan to continue using acceptable method of birth control throughout the study and do not agree to submit to periodic pregnancy testing during participation in the trial.\n11. Patients considered unreliable by the investigator concerning the requirements for follow up during the study and/or compliance with study drug administration, have a life expectancy less than 5 years for non-CV causes, or have cancer other than non-melanoma skin cancer within last 3 years, or has any other condition than mentioned which in the opinion of the investigator, would not allow safe participation in the study.\n12. Acute coronary syndrome (ACS), diagnosed <= 2 months prior to visit 1 (screening).\n13. Stroke or Transient Ischemic Attack (TIA) <= 3 months prior to visit 1 (screening).",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 65.9,
+  "sd": 9.1,
+  "bands": [],
+  "of": 6979,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC5870815, PMC6410488, PMC6613297",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Age => 18 years at Visit 1(screening). For Japan only: Age => 20 years at Visit 1",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01897532",
+   "verified": true,
+   "id": "NCT01897532-r1",
+   "quote_short": "Age => 18 years at Visit 1(screening)",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Estimated Glomerular filtration Rate (eGFR) <15 ml/min/1.73 m2 (severe renal impairment or End Stage Renal Disease (ESRD), Modification of Diet in Renal Disease (MDRD) formula), as determined during screening at Visit 1 and/or the need for maintenance dialysis.",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 15,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01897532",
+   "verified": true,
+   "id": "NCT01897532-r2",
+   "quote_short": "Estimated Glomerular filtration Rate (eGFR) <15 ml/min/1.73 m2",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Estimated Glomerular filtration Rate (eGFR) <15 ml/min/1.73 m2 (severe renal impairment or End Stage Renal Disease (ESRD), Modification of Diet in Renal Disease (MDRD) formula), as determined during screening at Visit 1 and/or the need for maintenance dialysis.",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "dialysis",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01897532",
+   "verified": true,
+   "id": "NCT01897532-r3",
+   "quote_short": "the need for maintenance dialysis",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Pre-planned coronary artery re-vascularisation (PCI, CABG) or any previous PCI and/or CABG <= 2 months prior informed consent.",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 60,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01897532",
+   "verified": true,
+   "id": "NCT01897532-r4",
+   "quote_short": "any previous PCI and/or CABG <= 2 months prior informed consent",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Stroke or Transient Ischemic Attack (TIA) <= 3 months prior to visit 1 (screening)",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01897532",
+   "verified": true,
+   "id": "NCT01897532-r5"
+  }
+ ],
+ "paper": {
+  "kind": "design",
+  "label": "the trial's published design paper (2018)",
+  "year": 2018,
+  "source_type": "paper",
+  "pmcid": "PMC5870815",
+  "doi": "10.1186/s12933-018-0682-3",
+  "title": "Rationale, design, and baseline characteristics of the CArdiovascular safety and Renal Microvascular outcomE study with LINAgliptin (CARMELINA®): a randomized, double-blind, placebo-controlled clinical trial in patients with type 2 diabetes and high cardio-renal risk",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5870815/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC5870815/",
+  "hop_rule": null,
+  "hop_dim": null,
+  "text_sha256": "a6b718274c65d234ddb87556f3bda194a00c8425eef0c989efa38144390e08d1"
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:06Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "t2d",
+  "label": "type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who had a documented diagnosis of type 2 diabetes before the screening visit",
+  "quote": "Documented diagnosis of T2DM before visit 1(screening).",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01897532",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 6991,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 6979,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 6,979, not 6,991."
+ },
+ "finished": {
+  "year": 2018,
+  "date": "2018-01-18",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

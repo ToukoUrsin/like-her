@@ -1,0 +1,62 @@
+[
+ {
+  "nct": "NCT00049829",
+  "quote": "ages ranged from 20 to 70 years",
+  "reason": "paragraph describes another population, not HORIZON-PFT (baseline test: noisy paper text)"
+ },
+ {
+  "nct": "NCT01575834",
+  "quote": "anticoagulant medication",
+  "reason": "FRAME bone-biopsy substudy exclusion, not the main trial (baseline test: noisy paper text)"
+ },
+ {
+  "nct": "NCT01720446",
+  "quote": "an estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m2",
+  "reason": "PIONEER 6 criterion in a pooled SUSTAIN 6/PIONEER 6 paper (baseline test: noisy paper text)"
+ },
+ {
+  "nct": "NCT00478205",
+  "quote": "severe pulmonary, cardiovascular, GI, hematologic, endocrine, hepatic, or renal disease",
+  "reason": "paragraph is from PMC6492390, a separate donepezil 23 mg titration study, not NCT00478205 (paper check)"
+ },
+ {
+  "nct": "NCT00478205",
+  "quote": "normal pressure hydrocephalus, stroke",
+  "reason": "paragraph is from PMC6492390, a separate donepezil 23 mg titration study, not NCT00478205 (paper check)"
+ },
+ {
+  "nct": "NCT01492361",
+  "quote": "aged over 40 years",
+  "reason": "paragraph is from PMC8051397, the protocol of a 60-person alirocumab study, not REDUCE-IT (paper check)"
+ },
+ {
+  "nct": "NCT01492361",
+  "quote": "a significant CV event within the prior 6 months",
+  "reason": "paragraph is from PMC8051397, an alirocumab study, not REDUCE-IT (paper check)"
+ },
+ {
+  "nct": "NCT01492361",
+  "quote": "renal, hepatic thyroid or haematological dysfunction",
+  "reason": "paragraph is from PMC8051397, an alirocumab study, not REDUCE-IT (paper check)"
+ },
+ {
+  "nct": "NCT00089791",
+  "quote": "age > 40 years",
+  "reason": "from PMC12808601, an emotional freedom techniques review (acronym clash), not FREEDOM (paper check)"
+ },
+ {
+  "nct": "NCT01709110",
+  "quote": "aged ≥18 years",
+  "reason": "from PMC10012932, a Vero cell COVID-19 vaccine study (name clash), not VERO (paper check)"
+ },
+ {
+  "nct": "NCT02692716",
+  "quote": "aged ≥20 years",
+  "reason": "from PMC9299616, the PIONEER 9/10 Japan trials, not PIONEER 6 (paper check)"
+ },
+ {
+  "nct": "NCT02993406",
+  "quote": "aged 60 years or older",
+  "reason": "from PMC5588987, the RATE-AF protocol, not CLEAR Outcomes (paper check)"
+ }
+]

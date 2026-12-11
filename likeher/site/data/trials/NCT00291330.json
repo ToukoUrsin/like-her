@@ -1,0 +1,141 @@
+{
+ "nct": "NCT00291330",
+ "acronym": "RE-COVER",
+ "title": "Efficacy and Safety of Dabigatran Compared to Warfarin for 6 Month Treatment of Acute Symptomatic Venous Thromboembolism",
+ "official_title": "A Phase III, Randomised, Double Blind, Parallel-group Study of the Efficacy and Safety of Oral Dabigatran Etexilate 150 mg Twice Daily Compared to Warfarin (INR 2.0-3.0) for 6 Month Treatment of Acute Symptomatic Venous Thromboembolism (VTE), Following Initial Treatment (5-10 Days) With a Parenteral Anticoagulant Approved for This Indication.",
+ "drugs": [
+  "dabigatran"
+ ],
+ "comparator": "warfarin (INR 2-3)",
+ "condition": "Thromboembolism",
+ "enrollment": 2564,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": null,
+ "sponsor": "Boehringer Ingelheim",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00291330",
+ "eligibility_text": "Inclusion criteria\n\n1. Acute deep vein thrombosis (DVT) of the leg involving proximal veins, and/or pulmonary embolism (PE) iin patients for whom at least 6 months of anticoagulant therapy is considered appropriate\n2. Male or female, being 18 years of age or older\n3. Written informed consent for study participation\n\nExclusion criteria\n\n1. Overt symptoms of VTE for longer than 2 weeks prior to enrolment\n2. PE satisfying at least one of the following criteria: Haemodynamic instability, embolectomy is indicated or performed, thrombolytic therapy is indicated or performed, or suspected source of PE is other than the legs\n3. Actual or anticipated use of vena cava filter\n4. Contraindications to anticoagulant therapy\n5. Patients who in the investigators opinion should not be treated with warfarin\n6. Allergy to heparins or other alternate approved therapy used for initial treatment, warfarin or dabigatran, or to one of the excipients included in these medications\n7. Patients who in the investigators judgement are perceived as having an excessive risk of bleeding\n8. Known anaemia\n9. Need of anticoagulant treatment for disorders other than VTE\n10. Recent unstable cardiovascular disease\n11. Elevated AST or ALT > 2x ULN\n12. Liver disease expected to have any potential impact on survival\n13. Patients who have developed transaminase elevations upon exposure to ximelagatran\n14. Severe renal impairment\n15. Women who are pregnant, nursing, or of childbearing potential who refuse to use a medically acceptable form of contraception\n16. Participation in another clinical trial with an investigational drug during the last 30 days or previous participation in this study\n17. Patients considered unsuitable for inclusion by the investigator",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 54.7,
+  "sd": 16,
+  "bands": [],
+  "of": 2539,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": false,
+  "done": false,
+  "source": null,
+  "rules_added": 0
+ },
+ "rules": [
+  {
+   "quote": "Male or female, being 18 years of age or older",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00291330",
+   "verified": true,
+   "id": "NCT00291330-r1",
+   "quote_short": "being 18 years of age or older",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Severe renal impairment",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "kidney_qualitative",
+   "op": "has",
+   "value": "severe",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00291330",
+   "verified": true,
+   "id": "NCT00291330-r2"
+  },
+  {
+   "quote": "Need of anticoagulant treatment for disorders other than VTE",
+   "dim": "anticoagulant",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": [
+    "warfarin",
+    "doac"
+   ],
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00291330",
+   "verified": true,
+   "id": "NCT00291330-r3"
+  },
+  {
+   "quote": "Recent unstable cardiovascular disease",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00291330",
+   "verified": true,
+   "id": "NCT00291330-r4"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:39Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "vte",
+  "label": "a blood clot in a leg or lung (DVT/PE)",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with a new blood clot in a leg vein and/or in the lung who needed at least 6 months of blood thinners",
+  "quote": "Acute deep vein thrombosis (DVT) of the leg involving proximal veins, and/or pulmonary embolism (PE) iin patients for whom at least 6 months of anticoagulant therapy is considered appropriate",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT00291330",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 2564,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 2539,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 2,539, not 2,564."
+ },
+ "finished": {
+  "year": 2009,
+  "date": "2009-05",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "warfarin"
+}

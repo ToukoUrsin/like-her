@@ -1,0 +1,244 @@
+{
+  "title": "Efficacy and Safety of Once-Daily Vibegron for Treatment of Overactive Bladder in Patients Aged ≥65 and ≥75 Years: Subpopulation Analysis from the EMPOWUR Randomized, International, Phase III Study",
+  "authors": [
+    "Varano S, Staskin D, Frankel J, Shortino D, Jankowich R, Mudd PN."
+  ],
+  "journal": "Drugs & Aging",
+  "year": "2021",
+  "ids": {
+    "pmcid": "PMC7882560",
+    "pmid": "33469832",
+    "doi": "10.1007/s40266-020-00829-z"
+  },
+  "license": "cc by-nc",
+  "abstract": "AbstractBackgroundOveractive bladder (OAB) is common among older adults. The efficacy and safety of vibegron for the treatment of OAB were demonstrated in the international, phase III EMPOWUR trial. This subpopulation analysis from EMPOWUR assessed the efficacy and safety of vibegron in patients aged ≥ 65 and ≥ 75 years.MethodsIn EMPOWUR, patients with OAB were randomly assigned 5:5:4 to receive once-daily vibegron 75 mg, placebo, or tolterodine 4 mg extended release, respectively, once daily for 12 weeks. Coprimary efficacy endpoints were change from baseline at week 12 in average daily number of micturitions and urge urinary incontinence (UUI) episodes; a key secondary efficacy endpoint was change from baseline at week 12 in average daily number of urgency episodes. Safety was assessed through adverse events (AEs). Efficacy analyses compared vibegron with placebo; no efficacy comparisons were made between vibegron and tolterodine.ResultsOf the 1463 patients with evaluable efficacy data, 628 patients were aged ≥ 65 years, and 179 were aged ≥ 75 years. After 12 weeks, patients treated with once-daily vibegron 75 mg in both age subgroups showed significant improvements from baseline versus placebo in all three symptoms of OAB: daily micturitions (≥ 65 years, P < 0.0001; ≥75 years, P < 0.05), UUI episodes (≥ 65 years, P < 0.001; ≥ 75 years, P < 0.0001), and urgency episodes (≥ 65 years, P < 0.01; ≥ 75 years, P < 0.01). Significant reductions from baseline versus placebo in daily micturitions, UUI episodes, and urgency episodes were observed beginning at week 2 for patients aged ≥ 65 years treated with vibegron. In patients aged ≥ 65 years, 50.0% of those receiving vibegron versus 29.8% receiving placebo experienced a ≥ 75% reduction in UUI episodes at week 12 (P < 0.0001). Rates of cardiovascular-associated AEs were low for patients receiving vibegron (<2% of patients in either age subgroup) and similar to rates in patients receiving placebo. In patients aged ≥ 65 yea",
+  "sections": [
+    {
+      "name": "Background",
+      "sentences": [
+        "Overactive bladder (OAB) is common among older adults.",
+        "The efficacy and safety of vibegron for the treatment of OAB were demonstrated in the international, phase III EMPOWUR trial.",
+        "This subpopulation analysis from EMPOWUR assessed the efficacy and safety of vibegron in patients aged ≥ 65 and ≥ 75 years."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "In EMPOWUR, patients with OAB were randomly assigned 5:5:4 to receive once-daily vibegron 75 mg, placebo, or tolterodine 4 mg extended release, respectively, once daily for 12 weeks.",
+        "Coprimary efficacy endpoints were change from baseline at week 12 in average daily number of micturitions and urge urinary incontinence (UUI) episodes; a key secondary efficacy endpoint was change from baseline at week 12 in average daily number of urgency episodes.",
+        "Safety was assessed through adverse events (AEs).",
+        "Efficacy analyses compared vibegron with placebo; no efficacy comparisons were made between vibegron and tolterodine."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "Of the 1463 patients with evaluable efficacy data, 628 patients were aged ≥ 65 years, and 179 were aged ≥ 75 years.",
+        "After 12 weeks, patients treated with once-daily vibegron 75 mg in both age subgroups showed significant improvements from baseline versus placebo in all three symptoms of OAB: daily micturitions (≥ 65 years, P < 0.0001; ≥75 years, P < 0.05), UUI episodes (≥ 65 years, P < 0.001; ≥ 75 years, P < 0.0001), and urgency episodes (≥ 65 years, P < 0.01; ≥ 75 years, P < 0.01).",
+        "Significant reductions from baseline versus placebo in daily micturitions, UUI episodes, and urgency episodes were observed beginning at week 2 for patients aged ≥ 65 years treated with vibegron.",
+        "In patients aged ≥ 65 years, 50.0% of those receiving vibegron versus 29.8% receiving placebo experienced a ≥ 75% reduction in UUI episodes at week 12 (P < 0.0001).",
+        "Rates of cardiovascular-associated AEs were low for patients receiving vibegron (<2% of patients in either age subgroup) and similar to rates in patients receiving placebo.",
+        "In patients aged ≥ 65 years, hypertension was reported by 1.2%, 3.1%, and 2.9% of patients receiving vibegron, placebo, and tolterodine, respectively; in patients aged ≥ 75 years, hypertension was reported by 1.3%, 3.3%, and 2.1%, respectively."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "In this subpopulation analysis of patients with OAB aged ≥ 65 and ≥ 75 years from the EMPOWUR study, once-daily vibegron 75 mg showed rapid onset and robust efficacy versus placebo and was generally safe and well tolerated, consistent with results from the overall population."
+      ]
+    },
+    {
+      "name": "Trial Registration",
+      "sentences": [
+        "ClinicalTrials.gov identifier NCT03492281; registered April 10, 2018."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Overactive bladder (OAB) is prevalent in the general population, and prevalence increases with age.",
+        "More than half of women aged 40–45 years report OAB symptoms (36.6% “sometimes” and 25.8% “often”), and more than 85% of women aged 71–75 years report OAB symptoms (48.7% “sometimes” and 39.2% “often”).",
+        "In addition, the percentage of men seeking treatment for OAB is significantly correlated with older age.",
+        "Older patients receiving treatment for OAB often receive a greater number of concomitant medications than those without OAB; such polypharmacy can lead to an increased risk of clinically relevant drug–drug interactions (DDIs).",
+        "Thus, polypharmacy must be carefully considered in the older adult population.",
+        "Symptoms of OAB, including urinary urgency with or without incontinence, can negatively affect patients’ quality of life.",
+        "Current guidelines for the treatment of OAB from the American Urological Association recommend the use of oral anticholinergics or β3-adrenergic receptor agonists as either second-line treatment after behavioral therapy or as first-line therapy in combination with behavioral therapy.",
+        "However, anticholinergics are associated with bothersome side effects such as dry mouth and an increased risk for dementia.",
+        "Guidelines from the American Geriatrics Society recommend limiting the use of anticholinergics in older patients because of increased risk of anticholinergic effects.",
+        "β3-adrenergic receptor agonists infrequently cause dry mouth and have not been associated with drug-related cognitive side effects.",
+        "Vibegron is a novel, potent, highly selective β3-adrenergic receptor agonist that does not inhibit cytochrome P450 (CYP) 2D6.",
+        "The efficacy and safety of vibegron for relieving the symptoms of OAB were demonstrated in EMPOWUR, an international 12-week placebo- and active-controlled phase III trial.",
+        "Patients who received vibegron had significant improvement from baseline for both coprimary endpoints at week 2 compared with placebo, and these improvements were sustained through week 12 (micturition frequency, P < 0.001; urge urinary incontinence [UUI] episode frequency, P < 0.0001).",
+        "This subpopulation analysis from EMPOWUR assessed the efficacy and safety of vibegron in patients aged ≥ 65 and ≥ 75 years."
+      ]
+    },
+    {
+      "name": "Study Design and Participants",
+      "sentences": [
+        "EMPOWUR (NCT03492281) was a 12-week, double-blind, controlled study of vibegron that used both a placebo and an active control (tolterodine); detailed methods have been reported previously.",
+        "The study included a 2-week placebo run-in; participants were required to demonstrate ≥ 80% compliance with self-administration of study treatment.",
+        "Adults were included if they had a history of OAB for at least 3 months before the screening visit and met prespecified criteria for wet or dry OAB (i.e., urinary urgency with or without urge incontinence, respectively).",
+        "Criteria for wet OAB (i.e., urinary incontinence) specified that a 7-day diary showed an average of eight or more daily micturitions and one or more daily UUI episode.",
+        "Criteria for dry OAB specified that a 7-day diary showed an average of eight or more daily micturitions, three or more daily urgency episodes, and fewer than one daily UUI episode.",
+        "Up to 25% of the study population could have dry OAB.",
+        "Enrollment of men was limited to 15% of the study population.",
+        "Patients were excluded if they had a history of 24-h urine volume > 3000 mL in the past 6 months, lower urinary tract pathology (e.g., bladder outlet obstruction) that could account for OAB symptoms, history of stress urinary incontinence surgery within 6 months of screening, intradetrusor injection of botulinum toxin within 9 months of screening, or electrostimulation within 28 days of screening.",
+        "Additional exclusion criteria were diabetes insipidus, uncontrolled hyperglycemia (fasting blood glucose > 150 mg/dL or 8.33 mmol/L and/or non-fasting blood glucose > 200 mg/dL or 11.1 mmol/L or, if in the opinion of the investigator, was uncontrolled), current history or evidence of stage ≥ 2 pelvic organ prolapse or use of pessary for the treatment of pelvic organ prolapse, and history of neurodegenerative diseases (e.g., multiple sclerosis, Parkinson disease) that could affect the lower urinary tract or its nerve supply.",
+        "Patients were randomly assigned 5:5:4 to receive vibegron 75 mg, placebo, or tolterodine 4 mg extended release, respectively, once daily for 12 weeks."
+      ]
+    },
+    {
+      "name": "Efficacy",
+      "sentences": [
+        "Data were collected from a 7-day event and 1-day volume diary completed by the patients at baseline and at weeks 2, 4, 8, and 12.",
+        "The coprimary efficacy endpoints were change from baseline to week 12 in the frequency of micturition and frequency of UUI episodes per day (i.e., number of micturitions and UUI episodes over 24 h).",
+        "A key secondary efficacy measure was change from baseline to week 12 in average number of urgency episodes per day."
+      ]
+    },
+    {
+      "name": "Safety",
+      "sentences": [
+        "Adverse events (AEs) and serious AEs were collected from the time of informed consent until the follow-up visit.",
+        "Treatment-emergent AEs were defined as occurring during the period of time from the first dose through 28 days after the last dose of study medication.",
+        "Hypertension was predefined as an AE of interest and defined as follows: for patients without baseline hypertension, an average of three systolic blood pressure (BP) readings ≥ 140 mmHg and/or diastolic BP readings ≥ 90 mmHg at two consecutive visits; for patients with baseline hypertension, an average of three readings showing increases from baseline of ≥ 20 mmHg systolic BP or ≥ 10 mmHg diastolic BP at two consecutive visits; for any patient, increased dosing or initiation of any medication to treat hypertension.",
+        "Baseline hypertension was defined as systolic BP ≥ 140 mmHg and diastolic BP ≥ 90 mmHg."
+      ]
+    },
+    {
+      "name": "Statistical Analyses",
+      "sentences": [
+        "The subpopulation analysis assessed efficacy and safety in patients aged ≥ 65 and ≥ 75 years (a subset of the population aged ≥ 65 years).",
+        "The full analysis set, defined as all randomized patients who received at least one dose of double-blind study treatment and had at least one evaluable change from baseline micturition frequency assessment, was used for all non-incontinence efficacy endpoints.",
+        "The full analysis set for incontinence was defined as randomized patients who had wet OAB at study entry who received at least one dose of double-blind study treatment and had at least one evaluable change from baseline UUI measurement.",
+        "A mixed model for repeated measures (MMRM) with restricted maximum likelihood estimation was used to evaluate changes from baseline for continuous efficacy endpoints.",
+        "The models included data from weeks 2, 4, 8, and 12.",
+        "Covariates for all patients and patients aged ≥ 65 years included study visit, age group, sex, region, OAB type (full analysis set only), baseline, and interaction terms.",
+        "The model used for patients aged ≥ 75 years was a post hoc analysis and did not include sex or region because of the small sample size.",
+        "Estimates of least squares (LS) means and standard errors (SEs) for each treatment group and the statistical significance levels based on tests of treatment difference (vibegron or tolterodine vs. placebo) were provided.",
+        "For patients aged ≥ 65 years, post hoc responder analyses were performed to determine the proportion of patients with ≥ 50% reduction from baseline in the average number of daily urgency episodes and ≥ 75% or 100% reduction in average number of daily UUI episodes.",
+        "The estimated differences in the proportion of responders (vibegron or tolterodine vs. placebo) were analyzed using the Cochran–Mantel–Haenszel risk difference estimate and were stratified by OAB type (full analysis set only) and sex.",
+        "Missing data were imputed using multiple imputations.",
+        "Safety data were summarized for all patients who received at least one dose of double-blinded study treatment (safety set)."
+      ]
+    },
+    {
+      "name": "Ethical Conduct",
+      "sentences": [
+        "The EMPOWUR study was conducted in compliance with International Conference on Harmonisation of Technical Requirements for Registration of Pharmaceuticals for Human Use Good Clinical Practice.",
+        "Each investigator obtained study approval from an institutional review board, research ethics board, or independent ethics committee before study initiation.",
+        "All patients provided written informed consent before undergoing any study procedures."
+      ]
+    },
+    {
+      "name": "Patients",
+      "sentences": [
+        "The study was conducted between March 2018 and February 2019 at 199 study sites in the USA, Canada, Poland, Hungary, Latvia, and Lithuania.",
+        "In the overall study, 1518 patients were enrolled (≥ 65 years, n = 647; ≥ 75 years, n = 183; Fig. 1), and 1515 patients received at least one dose of study treatment.",
+        "Of these, 1463 patients were included in the full analysis set.",
+        "Overall mean ± standard deviation age of the EMPOWUR study was 60.2 ± 13.3 years.",
+        "In the subpopulation analysis, the full analysis set comprised 628 patients (42.9% of the overall population) aged ≥ 65 years (Fig. 1a; Table 1) and 179 patients (12.2% of the overall population) aged ≥ 75 years (Fig. 1b; Table 1)."
+      ]
+    },
+    {
+      "name": "Efficacy Endpoints",
+      "sentences": [
+        "Treatment with vibegron was associated with significant reductions in LS mean daily number of micturitions versus placebo at week 12 for patients aged ≥ 65 years (P < 0.0001; Fig. 2a) and patients aged ≥ 75 years (P < 0.05: Fig. 2b), consistent with the overall population (P < 0.001).",
+        "Patients treated with vibegron in both age subgroups also had significant reductions in LS mean daily number of UUI episodes versus placebo at week 12 (≥65 years, P< 0.001; ≥ 75 years, P < 0.0001; Fig. 3), consistent with the overall population (P < 0.0001).",
+        "LS mean change from baseline in daily number of UUI episodes at week 12 was the same as or numerically greater for vibegron than for tolterodine across age groups.",
+        "At week 12, LS mean change from baseline in daily urgency episodes was significantly reduced for vibegron versus placebo in both age subgroups (P < 0.01, each; Fig. 4) and in the overall population (P < 0.01).",
+        "Across all efficacy measures, results observed in the population aged ≥ 65 years were similar to results from the overall population.",
+        "For patients aged ≥ 65 years, significant reductions in micturition frequency (Fig. 2a), UUI episodes (Fig. 3a), and daily urgency episodes (Fig. 4a) with vibegron compared with placebo emerged as early as week 2; in the overall population, significant reductions from baseline were observed at every time point versus placebo for both micturition frequency (P < 0.001) and urgency episode frequency (P < 0.01).",
+        "Across age groups, LS mean change from baseline in average daily number of micturitions was numerically greater for vibegron than tolterodine at all time points (Fig. 2).",
+        "In patients aged ≥ 65 years, 50.0% receiving vibegron and 29.8% receiving placebo had a ≥ 75% reduction in UUI episodes (P < 0.0001) from baseline to week 12; 38.7% and 28.8%, respectively, had a ≥ 50% reduction in urgency episodes at week 12 (P < 0.05; Table 2)."
+      ]
+    },
+    {
+      "name": "Safety",
+      "sentences": [
+        "The incidence of AEs with vibegron was generally comparable to that with tolterodine within each age group and to the overall study population (Table 3).",
+        "AEs occurring in ≥ 2% of vibegron-treated patients aged ≥ 65 years and more frequently than placebo were headache, dry mouth, upper respiratory tract infections, nasopharyngitis, diarrhea, and nausea.",
+        "AEs occurring in ≥ 2% of patients aged ≥ 75 years treated with vibegron and more frequently than placebo were urinary tract infection, diarrhea, upper respiratory tract infection, dyspnea, urinary retention, rash, somnolence, and flatulence.",
+        "Dry mouth was more common in tolterodine-treated patients (occurring in ≥ 4% of patients across all age groups) than in vibegron-treated patients.",
+        "Rates of hypertension for vibegron (≥ 65 years, 1.2%; ≥ 75 years, 1.3%; overall, 1.7%) were lower than or similar to the rates reported for both placebo (≥ 65 years, 3.1%; ≥ 75 years, 3.3%; overall, 1.7%) and tolterodine (≥ 65 years, 2.9%; ≥ 75 years, 2.1%; overall, 2.6%).",
+        "The incidence of cardiovascular-associated AEs was infrequent in vibegron-treated patients and similar to that in patients receiving placebo (Table 3)."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "Treatment with vibegron 75 mg once daily for 12 weeks was efficacious in the overall OAB population, including in patients aged ≥ 65 and ≥ 75 years.",
+        "Statistically significant benefits with vibegron versus placebo were seen in patients aged ≥ 65 and ≥ 75 years in the coprimary endpoints of change in frequency of micturition and UUI episodes and in the key secondary endpoint of urgency episodes.",
+        "Compared with tolterodine, numerical differences favoring vibegron were seen in older patients for change in the frequency of micturitions and urgency episodes.",
+        "The efficacy findings in this subpopulation analysis of older age groups are consistent with those demonstrated in the overall EMPOWUR study population.",
+        "Given that the prevalence of OAB increases with age, the consistent efficacy profile of vibegron in the elderly population is clinically important.",
+        "Anticholinergic medications are often prescribed for the treatment of OAB; however, this therapeutic class is associated with AEs such as dry mouth, dry eyes, and constipation, which may be particularly problematic in older patients.",
+        "Additionally, anticholinergic medications have been associated with cognitive decline and dementia and increased falls in postmenopausal women; in patients with OAB, a higher cumulative anticholinergic burden is associated with higher rates of falls and fractures.",
+        "Compared with the overall population, patients who received vibegron had generally similar rates of AEs versus placebo for both the subgroups aged ≥ 65 and ≥ 75 years.",
+        "As expected, dry mouth, a common anticholinergic AE, was consistently more common with tolterodine than with vibegron.",
+        "Rates of cardiovascular-associated AEs were low across all age subgroups of patients receiving vibegron and were similar to those with placebo.",
+        "The low rates of cardiovascular AEs in this study is an important finding, especially given the older patient population.",
+        "Among patients who received vibegron, a highly selective β3-adrenergic receptor agonist, rates of both hypertension and increased BP among adults aged ≥ 65 years or ≥ 75 years were similar to or lower than those in patients who received placebo or tolterodine.",
+        "Vibegron may provide important safety advantages in older patients with OAB.",
+        "The potential for DDIs is an important consideration when selecting an OAB treatment.",
+        "Polypharmacy is common among older patients, and patients with OAB use more concomitant medications than those without OAB.",
+        "Polypharmacy has been reported to be more prevalent among patients with OAB aged ≥ 75 years than those aged < 75 years.",
+        "Further, 74% of patients in long-term care facilities are receiving CYP2D6 substrates.",
+        "Importantly, vibegron does not inhibit CYP isoenzymes, including CYP2D6, which is an important metabolic pathway for many drugs (including those commonly used in elderly populations such as donepezil, tramadol, venlafaxine).",
+        "While sample size calculation was performed for the primary EMPOWUR study, this subpopulation analysis was not powered to detect differences within subgroups and is therefore limited by the small sample size, particularly in the subgroup of patients aged ≥ 75 years.",
+        "Efficacy and safety results for vibegron observed in both age subgroups were consistent with those seen in the overall EMPOWUR population."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "The results of this subpopulation analysis of patients aged ≥ 65 and ≥ 75 years in the EMPOWUR study align with the results of the overall population showing that once-daily vibegron 75 mg is efficacious across all symptoms of OAB and generally safe and well tolerated for the treatment of OAB.",
+        "Vibegron represents a beneficial treatment option for patients with OAB in all age groups studied."
+      ]
+    },
+    {
+      "name": "Acknowledgments",
+      "sentences": [
+        "Medical writing and editorial support was provided by Krystina Neuman, PhD, CMPP, of The Curry Rockefeller Group, LLC (Tarrytown, NY, USA), and was funded by Urovant Sciences (Irvine, CA, USA).",
+        "This study was funded by Urovant Sciences (Irvine, CA, USA)."
+      ]
+    },
+    {
+      "name": "Funding",
+      "sentences": [
+        "This study and medical writing and editorial support for the preparation of this manuscript were funded by Urovant Sciences (Irvine, CA)."
+      ]
+    },
+    {
+      "name": "Conflicts of interest",
+      "sentences": [
+        "S. Varano is principal investigator for Clinical Research Consulting and adjunct professor at Sacred Heart University and University of Bridgeport.",
+        "D. Staskin is an investigator and consultant for Urovant Sciences; a consultant, investigator, and speaker for Astellas Pharma; and a consultant for New Uro B.V. J. Frankel is an investigator for Urovant Sciences, an investigator and speaker for Astellas Pharma and Pfizer Inc., and a speaker for Tolmar Inc.",
+        "D. Shortino, R. Jankowich, and P.N. Mudd Jr are employees of Urovant Sciences and may be shareholders."
+      ]
+    },
+    {
+      "name": "Ethics approval",
+      "sentences": [
+        "The EMPOWUR study was conducted in compliance with Good Clinical Practice.",
+        "Institutional review board, research ethics board, or independent ethics committee was obtained before study initiation.",
+        "All patients provided written informed consent."
+      ]
+    },
+    {
+      "name": "Availability of data and materials",
+      "sentences": [
+        "Request for data from Urovant Sciences (email: medinfo@urovant.com) will be considered from qualified researchers on a case-by-case basis."
+      ]
+    },
+    {
+      "name": "Data Availability Statement",
+      "sentences": [
+        "Request for data from Urovant Sciences (email: medinfo@urovant.com) will be considered from qualified researchers on a case-by-case basis."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC7882560",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

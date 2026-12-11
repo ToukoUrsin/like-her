@@ -1,0 +1,47 @@
+[
+ {
+  "drug": "apixaban",
+  "aliases": [
+   "Eliquis"
+  ],
+  "class": "anticoagulant",
+  "condition": "atrial fibrillation",
+  "trials": [
+   "NCT00412984"
+  ]
+ },
+ {
+  "drug": "rivaroxaban",
+  "aliases": [
+   "Xarelto"
+  ],
+  "class": "anticoagulant",
+  "condition": "atrial fibrillation",
+  "trials": [
+   "NCT00403767"
+  ]
+ },
+ {
+  "drug": "dabigatran",
+  "aliases": [
+   "Pradaxa"
+  ],
+  "class": "anticoagulant",
+  "condition": "atrial fibrillation",
+  "trials": [
+   "NCT00262600"
+  ]
+ },
+ {
+  "drug": "edoxaban",
+  "aliases": [
+   "Savaysa",
+   "Lixiana"
+  ],
+  "class": "anticoagulant",
+  "condition": "atrial fibrillation",
+  "trials": [
+   "NCT00781391"
+  ]
+ }
+]

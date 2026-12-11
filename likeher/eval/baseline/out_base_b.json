@@ -1,0 +1,669 @@
+{
+ "NCT00049829": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"82-year-old woman, within the 65-89 age range. Her moderate renal impairment (eGFR 45) is not clearly 'severe' kidney disease. She is not on bisphosphonates or hip protectors.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Excluded\",\"reason\":\"He is male, and the trial enrolls only women. His eGFR of 28 would also be a possible severe kidney disease exclusion.\",\"quote\":\"Female, 65-89 years old\"},\"P3\":{\"verdict\":\"Not excluded\",\"reason\":\"78-year-old woman with no severe liver, kidney or eye disease. Aspirin and clopidogrel are not exclusions, and she is not on bisphosphonates or hip protectors.\",\"quote\":\"\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "82-year-old woman, within the 65-89 age range. Her moderate renal impairment (eGFR 45) is not clearly 'severe' kidney disease. She is not on bisphosphonates or hip protectors.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "He is male, and the trial enrolls only women. His eGFR of 28 would also be a possible severe kidney disease exclusion.",
+    "quote": "Female, 65-89 years old"
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "78-year-old woman with no severe liver, kidney or eye disease. Aspirin and clopidogrel are not exclusions, and she is not on bisphosphonates or hip protectors.",
+    "quote": ""
+   }
+  },
+  "secs": 5.3,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 4265
+ },
+ "NCT00089791": {
+  "raw": "```json\n{\n  \"P1\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"82-year-old woman within the 60-90 age range. Warfarin and moderate renal impairment are not exclusions, since only dialysis-requiring CKD or secondary hyperparathyroidism was excluded and she is not on dialysis.\",\n    \"quote\": \"\"\n  },\n  \"P2\": {\n    \"verdict\": \"Excluded\",\n    \"reason\": \"The trial enrolled only postmenopausal women, and this patient is a man.\",\n    \"quote\": \"Women who are 60 to 90 years of age may be eligible to participate\"\n  },\n  \"P3\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"78-year-old woman within the age range. Recent MI/PCI and dual antiplatelet therapy are not listed exclusions, and renal function is adequate.\",\n    \"quote\": \"\"\n  }\n}\n```",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "82-year-old woman within the 60-90 age range. Warfarin and moderate renal impairment are not exclusions, since only dialysis-requiring CKD or secondary hyperparathyroidism was excluded and she is not on dialysis.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "The trial enrolled only postmenopausal women, and this patient is a man.",
+    "quote": "Women who are 60 to 90 years of age may be eligible to participate"
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "78-year-old woman within the age range. Recent MI/PCI and dual antiplatelet therapy are not listed exclusions, and renal function is adequate.",
+    "quote": ""
+   }
+  },
+  "secs": 4.5,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 7096
+ },
+ "NCT00202878": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"CrCl 32 mL/min is above the <30 cutoff. Warfarin and age 82 are not exclusions, since the trial's lower age limit is 50 with no upper limit.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Excluded\",\"reason\":\"Cockcroft-Gault CrCl of 23 mL/min is below the 30 mL/min exclusion threshold.\",\"quote\":\"creatinine clearance <30 mL/min or receiving dialysis\"},\"P3\":{\"verdict\":\"Not excluded\",\"reason\":\"CrCl 51 mL/min, and no exclusion applies. Dual antiplatelet therapy is not an exclusion, and the ACS timing is taken as met under the stated assumption.\",\"quote\":\"\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "CrCl 32 mL/min is above the <30 cutoff. Warfarin and age 82 are not exclusions, since the trial's lower age limit is 50 with no upper limit.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "Cockcroft-Gault CrCl of 23 mL/min is below the 30 mL/min exclusion threshold.",
+    "quote": "creatinine clearance <30 mL/min or receiving dialysis"
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "CrCl 51 mL/min, and no exclusion applies. Dual antiplatelet therapy is not an exclusion, and the ACS timing is taken as met under the stated assumption.",
+    "quote": ""
+   }
+  },
+  "secs": 5.8,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 5713
+ },
+ "NCT00239681": {
+  "raw": "```json\n{\n  \"P1\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"Atrial fibrillation on warfarin is not a listed exclusion. There is no upper age limit, no renal criterion in the text, and no cardiovascular event is listed for her.\",\n    \"quote\": \"\"\n  },\n  \"P2\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"The published criteria contain no renal function exclusion, and there is no upper age limit. He has no listed exclusion condition.\",\n    \"quote\": \"\"\n  },\n  \"P3\": {\n    \"verdict\": \"Excluded\",\n    \"reason\": \"She had an NSTEMI with PCI 10 weeks ago, which is a prior cardiovascular event. The trial enrolled only people without prior coronary disease.\",\n    \"quote\": \"History of cardiovascular or cerebrovascular events\"\n  }\n}\n```",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "Atrial fibrillation on warfarin is not a listed exclusion. There is no upper age limit, no renal criterion in the text, and no cardiovascular event is listed for her.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Not excluded",
+    "reason": "The published criteria contain no renal function exclusion, and there is no upper age limit. He has no listed exclusion condition.",
+    "quote": ""
+   },
+   "P3": {
+    "verdict": "Excluded",
+    "reason": "She had an NSTEMI with PCI 10 weeks ago, which is a prior cardiovascular event. The trial enrolled only people without prior coronary disease.",
+    "quote": "History of cardiovascular or cerebrovascular events"
+   }
+  },
+  "secs": 7.7,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 5396
+ },
+ "NCT00262600": {
+  "raw": "```json\n{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"CrCl 32 mL/min is above the 30 mL/min cutoff. Long-term warfarin is the trial's comparator, not an exclusion, and no other exclusion applies.\",\"quote\":\"Severe renal impairment (estimated creatinine clearance <=30 mL/min)\"},\"P2\":{\"verdict\":\"Excluded\",\"reason\":\"Cockcroft-Gault CrCl of 23 mL/min is at or below the 30 mL/min cutoff for severe renal impairment.\",\"quote\":\"Severe renal impairment (estimated creatinine clearance <=30 mL/min)\"},\"P3\":{\"verdict\":\"Not excluded\",\"reason\":\"Recent MI/PCI and dual antiplatelet therapy are not listed exclusions. Renal function is adequate, and no stated exclusion (bleeding-risk condition, valve disease, anemia, etc.) applies to the listed facts.\",\"quote\":\"\"}}\n```",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "CrCl 32 mL/min is above the 30 mL/min cutoff. Long-term warfarin is the trial's comparator, not an exclusion, and no other exclusion applies.",
+    "quote": "Severe renal impairment (estimated creatinine clearance <=30 mL/min)"
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "Cockcroft-Gault CrCl of 23 mL/min is at or below the 30 mL/min cutoff for severe renal impairment.",
+    "quote": "Severe renal impairment (estimated creatinine clearance <=30 mL/min)"
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "Recent MI/PCI and dual antiplatelet therapy are not listed exclusions. Renal function is adequate, and no stated exclusion (bleeding-risk condition, valve disease, anemia, etc.) applies to the listed facts.",
+    "quote": ""
+   }
+  },
+  "secs": 6.9,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 8665
+ },
+ "NCT00403767": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"CrCl 32 mL/min is at or above the 30 mL/min cutoff. Long-term warfarin is not an exclusion, and no listed exclusion applies.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Excluded\",\"reason\":\"CrCl 23 mL/min is below the trial's 30 mL/min screening cutoff.\",\"quote\":\"patients were excluded from the ROCKET AF trial if their estimated creatinine clearance was <30 ml/min at the screening visit\"},\"P3\":{\"verdict\":\"Not excluded\",\"reason\":\"CrCl 51 mL/min is adequate. The published criteria do not exclude a recent MI/PCI or dual antiplatelet therapy, and she has no bleeding history, mitral stenosis or severe stroke.\",\"quote\":\"\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "CrCl 32 mL/min is at or above the 30 mL/min cutoff. Long-term warfarin is not an exclusion, and no listed exclusion applies.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "CrCl 23 mL/min is below the trial's 30 mL/min screening cutoff.",
+    "quote": "patients were excluded from the ROCKET AF trial if their estimated creatinine clearance was <30 ml/min at the screening visit"
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "CrCl 51 mL/min is adequate. The published criteria do not exclude a recent MI/PCI or dual antiplatelet therapy, and she has no bleeding history, mitral stenosis or severe stroke.",
+    "quote": ""
+   }
+  },
+  "secs": 6.7,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 7165
+ },
+ "NCT00412984": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"Aged 82, so she meets the age \u226575 risk factor. Her CrCl of 32 mL/min and creatinine of 1.2 mg/dL are above the severe renal insufficiency cutoffs. Long-term warfarin for AF is the comparator, not an exclusion.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Excluded\",\"reason\":\"His Cockcroft-Gault CrCl of 23 mL/min is below 25 mL/min, which counts as severe renal insufficiency, even though his creatinine of 2.2 mg/dL is under 2.5.\",\"quote\":\"severe renal insufficiency (serum creatinine >2.5 mg/dL [221 \u00b5mol/L] or calculated creatinine clearance <25 mL/min by Cockroft\u2010Gault)\"},\"P3\":{\"verdict\":\"Excluded\",\"reason\":\"She is on aspirin plus clopidogrel (dual antiplatelet therapy) after a recent PCI with a drug-eluting stent. This combination at study entry is an exclusion.\",\"quote\":\"need for aspirin >165 mg/d or both aspirin and clopidogrel\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "Aged 82, so she meets the age \u226575 risk factor. Her CrCl of 32 mL/min and creatinine of 1.2 mg/dL are above the severe renal insufficiency cutoffs. Long-term warfarin for AF is the comparator, not an exclusion.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "His Cockcroft-Gault CrCl of 23 mL/min is below 25 mL/min, which counts as severe renal insufficiency, even though his creatinine of 2.2 mg/dL is under 2.5.",
+    "quote": "severe renal insufficiency (serum creatinine >2.5 mg/dL [221 \u00b5mol/L] or calculated creatinine clearance <25 mL/min by Cockroft\u2010Gault)"
+   },
+   "P3": {
+    "verdict": "Excluded",
+    "reason": "She is on aspirin plus clopidogrel (dual antiplatelet therapy) after a recent PCI with a drug-eluting stent. This combination at study entry is an exclusion.",
+    "quote": "need for aspirin >165 mg/d or both aspirin and clopidogrel"
+   }
+  },
+  "secs": 5.3,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 6224
+ },
+ "NCT00478205": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"Long-term warfarin for AF is a stable, controlled cardiac condition, and the criteria do not prohibit warfarin. Moderate renal impairment (CrCl 32, eGFR 45) is not stated as an exclusion and is not clearly 'clinically significant active renal disease'.\",\"quote\":\"Other medical conditions, such as hypertension and cardiac disease must be well-controlled and the patient maintained on stable doses of medications for 3 months.\"},\"P2\":{\"verdict\":\"Unclear\",\"reason\":\"Severe renal impairment (CrCl 23, eGFR 28) may count as clinically significant active renal disease, but the trial sets no numeric renal cutoff and the call depends on investigator judgement.\",\"quote\":\"Patients with evidence of clinically significant, active gastrointestinal, renal, hepatic, respiratory, endocrine, or cardiovascular system disease (including history of life-threatening arrhythmias).\"},\"P3\":{\"verdict\":\"Excluded\",\"reason\":\"NSTEMI with PCI/DES 10 weeks ago and dual antiplatelet therapy started then means cardiac disease medications have not been stable for 3 months. This fails the stable-cardiac-disease requirement and suggests clinically significant active cardiovascular disease.\",\"quote\":\"Other medical conditions, such as hypertension and cardiac disease must be well-controlled and the patient maintained on stable doses of medications for 3 months.\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "Long-term warfarin for AF is a stable, controlled cardiac condition, and the criteria do not prohibit warfarin. Moderate renal impairment (CrCl 32, eGFR 45) is not stated as an exclusion and is not clearly 'clinically significant active renal disease'.",
+    "quote": "Other medical conditions, such as hypertension and cardiac disease must be well-controlled and the patient maintained on stable doses of medications for 3 months."
+   },
+   "P2": {
+    "verdict": "Unclear",
+    "reason": "Severe renal impairment (CrCl 23, eGFR 28) may count as clinically significant active renal disease, but the trial sets no numeric renal cutoff and the call depends on investigator judgement.",
+    "quote": "Patients with evidence of clinically significant, active gastrointestinal, renal, hepatic, respiratory, endocrine, or cardiovascular system disease (including history of life-threatening arrhythmias)."
+   },
+   "P3": {
+    "verdict": "Excluded",
+    "reason": "NSTEMI with PCI/DES 10 weeks ago and dual antiplatelet therapy started then means cardiac disease medications have not been stable for 3 months. This fails the stable-cardiac-disease requirement and suggests clinically significant active cardiovascular disease.",
+    "quote": "Other medical conditions, such as hypertension and cardiac disease must be well-controlled and the patient maintained on stable doses of medications for 3 months."
+   }
+  },
+  "secs": 10.2,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 12941
+ },
+ "NCT00643201": {
+  "raw": "```json\n{\n  \"P1\": {\n    \"verdict\": \"Excluded\",\n    \"reason\": \"Long-term warfarin for atrial fibrillation is another indication for long-term anticoagulation besides VTE.\",\n    \"quote\": \"an indication other than VTE for which long\u2010term anticoagulation was planned\"\n  },\n  \"P2\": {\n    \"verdict\": \"Excluded\",\n    \"reason\": \"Cockcroft-Gault creatinine clearance of 23 mL/min is below the 25 mL/min cutoff (serum creatinine 2.2 mg/dL is under the 2.5 mg/dL limit, but the CrCl criterion alone excludes).\",\n    \"quote\": \"calculated creatinine clearance (CrCL) <25 mL/min\"\n  },\n  \"P3\": {\n    \"verdict\": \"Excluded\",\n    \"reason\": \"Needs dual antiplatelet therapy (aspirin plus clopidogrel) after a recent drug-eluting stent, which is an exclusion.\",\n    \"quote\": \"if they had another indication for long-term anticoagulation therapy, dual antiplatelet therapy, treatment with aspirin at a dosage of more than 165 mg daily\"\n  }\n}\n```",
+  "parsed": {
+   "P1": {
+    "verdict": "Excluded",
+    "reason": "Long-term warfarin for atrial fibrillation is another indication for long-term anticoagulation besides VTE.",
+    "quote": "an indication other than VTE for which long\u2010term anticoagulation was planned"
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "Cockcroft-Gault creatinine clearance of 23 mL/min is below the 25 mL/min cutoff (serum creatinine 2.2 mg/dL is under the 2.5 mg/dL limit, but the CrCl criterion alone excludes).",
+    "quote": "calculated creatinine clearance (CrCL) <25 mL/min"
+   },
+   "P3": {
+    "verdict": "Excluded",
+    "reason": "Needs dual antiplatelet therapy (aspirin plus clopidogrel) after a recent drug-eluting stent, which is an exclusion.",
+    "quote": "if they had another indication for long-term anticoagulation therapy, dual antiplatelet therapy, treatment with aspirin at a dosage of more than 165 mg daily"
+   }
+  },
+  "secs": 5.2,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 4664
+ },
+ "NCT00781391": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"CrCl 32 mL/min is at or above the 30 mL/min cutoff. Weight 56 kg only triggers a dose reduction. Long-term warfarin is the comparator arm and is not an exclusion, and no other exclusion applies.\",\"quote\":\"Key exclusion criteria were severe renal dysfunction (creatinine clearance [CrCl] <30 mL/min)\"},\"P2\":{\"verdict\":\"Excluded\",\"reason\":\"Cockcroft-Gault CrCl of 23 mL/min is below the 30 mL/min cutoff for severe renal dysfunction.\",\"quote\":\"Key exclusion criteria were severe renal dysfunction (creatinine clearance [CrCl] <30 mL/min)\"},\"P3\":{\"verdict\":\"Excluded\",\"reason\":\"She is currently on dual antiplatelet therapy (aspirin plus clopidogrel). The ACS/PCI was 70 days ago, so the 30-day ACS exclusion does not apply, but the dual antiplatelet therapy exclusion does.\",\"quote\":\"receiving or anticipated to receive dual antiplatelet therapy\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "CrCl 32 mL/min is at or above the 30 mL/min cutoff. Weight 56 kg only triggers a dose reduction. Long-term warfarin is the comparator arm and is not an exclusion, and no other exclusion applies.",
+    "quote": "Key exclusion criteria were severe renal dysfunction (creatinine clearance [CrCl] <30 mL/min)"
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "Cockcroft-Gault CrCl of 23 mL/min is below the 30 mL/min cutoff for severe renal dysfunction.",
+    "quote": "Key exclusion criteria were severe renal dysfunction (creatinine clearance [CrCl] <30 mL/min)"
+   },
+   "P3": {
+    "verdict": "Excluded",
+    "reason": "She is currently on dual antiplatelet therapy (aspirin plus clopidogrel). The ACS/PCI was 70 days ago, so the 30-day ACS exclusion does not apply, but the dual antiplatelet therapy exclusion does.",
+    "quote": "receiving or anticipated to receive dual antiplatelet therapy"
+   }
+  },
+  "secs": 5.4,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 7554
+ },
+ "NCT01131676": {
+  "raw": "```json\n{\n  \"P1\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"eGFR (MDRD) is 45, above the 30 cutoff. Long-term warfarin and atrial fibrillation are not exclusions, and there has been no ACS or stroke.\",\n    \"quote\": \"\"\n  },\n  \"P2\": {\n    \"verdict\": \"Excluded\",\n    \"reason\": \"MDRD eGFR is 28 mL/min/1.73m2, which is below the 30 threshold.\",\n    \"quote\": \"Impaired renal function, defined as Glomerular Filtration Rate <30 ml/min (severe renal impairment, Modification of Diet in Renal Disease formula) during screening or run in.\"\n  },\n  \"P3\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"The NSTEMI was 70 days (about 10 weeks) ago, which is outside the 2-month exclusion window. eGFR is 58, and DAPT is not an exclusion.\",\n    \"quote\": \"Acute coronary syndrome, stroke or TIA within 2 months prior to informed consent\"\n  }\n}\n```",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "eGFR (MDRD) is 45, above the 30 cutoff. Long-term warfarin and atrial fibrillation are not exclusions, and there has been no ACS or stroke.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "MDRD eGFR is 28 mL/min/1.73m2, which is below the 30 threshold.",
+    "quote": "Impaired renal function, defined as Glomerular Filtration Rate <30 ml/min (severe renal impairment, Modification of Diet in Renal Disease formula) during screening or run in."
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "The NSTEMI was 70 days (about 10 weeks) ago, which is outside the 2-month exclusion window. eGFR is 58, and DAPT is not an exclusion.",
+    "quote": "Acute coronary syndrome, stroke or TIA within 2 months prior to informed consent"
+   }
+  },
+  "secs": 5.2,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 9047
+ },
+ "NCT01179048": {
+  "raw": "```json\n{\n  \"P1\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"Age \u226550 with CKD stage \u22653 (eGFR 45) meets inclusion. Warfarin and atrial fibrillation are not exclusions, and no listed exclusion applies.\",\n    \"quote\": \"\"\n  },\n  \"P2\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"Age \u226550 with CKD stage \u22653 (eGFR 28) qualifies. The published criteria set no upper age limit or eGFR floor, and no listed exclusion applies.\",\n    \"quote\": \"\"\n  },\n  \"P3\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"The NSTEMI was 70 days ago, well outside the 14-day exclusion window, and dual antiplatelet therapy is not an exclusion.\",\n    \"quote\": \"the occurrence of an acute coronary or cerebrovascular event within 14 days before screening and randomization\"\n  }\n}\n```",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "Age \u226550 with CKD stage \u22653 (eGFR 45) meets inclusion. Warfarin and atrial fibrillation are not exclusions, and no listed exclusion applies.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Not excluded",
+    "reason": "Age \u226550 with CKD stage \u22653 (eGFR 28) qualifies. The published criteria set no upper age limit or eGFR floor, and no listed exclusion applies.",
+    "quote": ""
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "The NSTEMI was 70 days ago, well outside the 14-day exclusion window, and dual antiplatelet therapy is not an exclusion.",
+    "quote": "the occurrence of an acute coronary or cerebrovascular event within 14 days before screening and randomization"
+   }
+  },
+  "secs": 5.5,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 6971
+ },
+ "NCT01206062": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"Age 82 meets the risk criterion and eGFR 45 is above the cutoff. Atrial fibrillation on warfarin is not an exclusion, and no listed exclusion applies.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Not excluded\",\"reason\":\"eGFR 28 is not below 20, so the renal exclusion does not apply. Age 86 and CKD both meet the risk criteria, and no listed exclusion applies.\",\"quote\":\"eGFR < 20 ml/min /1.73m2 or end-stage renal disease (ESRD)\"},\"P3\":{\"verdict\":\"Excluded\",\"reason\":\"NSTEMI with PCI and stent 70 days ago is a cardiovascular event and procedure within the last 3 months.\",\"quote\":\"Cardiovascular event or procedure (as defined above as clinical CVD for study entry) or hospitalization for unstable angina within last 3 months\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "Age 82 meets the risk criterion and eGFR 45 is above the cutoff. Atrial fibrillation on warfarin is not an exclusion, and no listed exclusion applies.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Not excluded",
+    "reason": "eGFR 28 is not below 20, so the renal exclusion does not apply. Age 86 and CKD both meet the risk criteria, and no listed exclusion applies.",
+    "quote": "eGFR < 20 ml/min /1.73m2 or end-stage renal disease (ESRD)"
+   },
+   "P3": {
+    "verdict": "Excluded",
+    "reason": "NSTEMI with PCI and stent 70 days ago is a cardiovascular event and procedure within the last 3 months.",
+    "quote": "Cardiovascular event or procedure (as defined above as clinical CVD for study entry) or hospitalization for unstable angina within last 3 months"
+   }
+  },
+  "secs": 4.4,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 18400
+ },
+ "NCT01343004": {
+  "raw": "{\"P1\":{\"verdict\":\"Excluded\",\"reason\":\"Long-term atrial fibrillation requiring warfarin means the medical history and ECG are not normal, and the trial enrolls only healthy women.\",\"quote\":\"Normal physical exam, vital signs, electrocardiogram (ECG) and medical history\"},\"P2\":{\"verdict\":\"Excluded\",\"reason\":\"He is a man aged 86, and the trial enrolls only women aged 50 to 85.\",\"quote\":\"Healthy ambulatory postmenopausal (\u2265 5 years) women from 50 to 85 years of age (inclusive) with a diagnosis of osteoporosis\"},\"P3\":{\"verdict\":\"Excluded\",\"reason\":\"An NSTEMI with PCI and stent 10 weeks ago, with ongoing dual antiplatelet therapy, means her medical history is not normal and she is not healthy.\",\"quote\":\"Normal physical exam, vital signs, electrocardiogram (ECG) and medical history\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Excluded",
+    "reason": "Long-term atrial fibrillation requiring warfarin means the medical history and ECG are not normal, and the trial enrolls only healthy women.",
+    "quote": "Normal physical exam, vital signs, electrocardiogram (ECG) and medical history"
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "He is a man aged 86, and the trial enrolls only women aged 50 to 85.",
+    "quote": "Healthy ambulatory postmenopausal (\u2265 5 years) women from 50 to 85 years of age (inclusive) with a diagnosis of osteoporosis"
+   },
+   "P3": {
+    "verdict": "Excluded",
+    "reason": "An NSTEMI with PCI and stent 10 weeks ago, with ongoing dual antiplatelet therapy, means her medical history is not normal and she is not healthy.",
+    "quote": "Normal physical exam, vital signs, electrocardiogram (ECG) and medical history"
+   }
+  },
+  "secs": 5.5,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 7308
+ },
+ "NCT01575834": {
+  "raw": "```json\n{\n  \"P1\": {\n    \"verdict\": \"Excluded\",\n    \"reason\": \"Long-term warfarin is an anticoagulant medication, which the published methods list as a bone biopsy contraindication and therefore an exclusion.\",\n    \"quote\": \"they had a contraindication for bone biopsy (coagulation abnormality, anticoagulant medication, hip prosthesis, or severe obesity)\"\n  },\n  \"P2\": {\n    \"verdict\": \"Excluded\",\n    \"reason\": \"The patient is a man, but the trial enrolls only postmenopausal women aged 55-90 years.\",\n    \"quote\": \"Postmenopausal women with osteoporosis, defined as low bone mineral density (BMD T-score at the total hip or femoral neck of \u2264 -2.50)\"\n  },\n  \"P3\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"She is a woman aged 78, within the 55-90 range. She takes antiplatelets but no anticoagulant, and recent MI/PCI, renal function and antiplatelet therapy are not listed exclusions.\",\n    \"quote\": \"\"\n  }\n}\n```",
+  "parsed": {
+   "P1": {
+    "verdict": "Excluded",
+    "reason": "Long-term warfarin is an anticoagulant medication, which the published methods list as a bone biopsy contraindication and therefore an exclusion.",
+    "quote": "they had a contraindication for bone biopsy (coagulation abnormality, anticoagulant medication, hip prosthesis, or severe obesity)"
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "The patient is a man, but the trial enrolls only postmenopausal women aged 55-90 years.",
+    "quote": "Postmenopausal women with osteoporosis, defined as low bone mineral density (BMD T-score at the total hip or femoral neck of \u2264 -2.50)"
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "She is a woman aged 78, within the 55-90 range. She takes antiplatelets but no anticoagulant, and recent MI/PCI, renal function and antiplatelet therapy are not listed exclusions.",
+    "quote": ""
+   }
+  },
+  "secs": 6.6,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 7136
+ },
+ "NCT01631214": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"The protocol's renal cutoff uses the MDRD-derived clearance. P1's is about 43 mL/min (reported eGFR 45), which is above 35, so the Cockcroft-Gault value of 32 does not apply. Warfarin is not an exclusion.\",\"quote\":\"Significantly impaired renal function (as assessed by the central laboratory based on a derived creatinine clearance of < 35 mL/min using the Modification of Diet in Renal Disease equation [Levey et al, 2006]).\"},\"P2\":{\"verdict\":\"Excluded\",\"reason\":\"P2 is a man, and the trial enrolls only postmenopausal women. His eGFR of 28 is also below the renal cutoff of 35.\",\"quote\":\"Ambulatory postmenopausal women, age \u2265 55 to \u2264 90 years at randomization.\"},\"P3\":{\"verdict\":\"Not excluded\",\"reason\":\"The listed exclusions contain nothing about recent MI, PCI/stent or dual antiplatelet therapy. Her eGFR of 58 is above the renal cutoff, and she is a woman aged 78, within the 55\u201390 range.\",\"quote\":\"\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "The protocol's renal cutoff uses the MDRD-derived clearance. P1's is about 43 mL/min (reported eGFR 45), which is above 35, so the Cockcroft-Gault value of 32 does not apply. Warfarin is not an exclusion.",
+    "quote": "Significantly impaired renal function (as assessed by the central laboratory based on a derived creatinine clearance of < 35 mL/min using the Modification of Diet in Renal Disease equation [Levey et al, 2006])."
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "P2 is a man, and the trial enrolls only postmenopausal women. His eGFR of 28 is also below the renal cutoff of 35.",
+    "quote": "Ambulatory postmenopausal women, age \u2265 55 to \u2264 90 years at randomization."
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "The listed exclusions contain nothing about recent MI, PCI/stent or dual antiplatelet therapy. Her eGFR of 58 is above the renal cutoff, and she is a woman aged 78, within the 55\u201390 range.",
+    "quote": ""
+   }
+  },
+  "secs": 7.3,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 11177
+ },
+ "NCT01663402": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"eGFR 45 is above the cutoff of 30, and the protocol has no exclusion for warfarin or anticoagulation, AF or age. I took the ACS inclusion as met per the stated assumption, even though the listed facts say no ACS in the past 12 months.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Excluded\",\"reason\":\"eGFR of 28 mL/min/1.73m2 is below the renal cutoff of 30.\",\"quote\":\"eGFR <30 mL/min/1.73 m\u00b2 according to 4-variable MDRD Study equation (calculated by central lab)\"},\"P3\":{\"verdict\":\"Not excluded\",\"reason\":\"The index NSTEMI was 10 weeks ago, which is within the 4 to 52 week window. eGFR is 58, and dual antiplatelet therapy with no anticoagulant is not an exclusion. The PCI was well over 2 weeks ago.\",\"quote\":\"\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "eGFR 45 is above the cutoff of 30, and the protocol has no exclusion for warfarin or anticoagulation, AF or age. I took the ACS inclusion as met per the stated assumption, even though the listed facts say no ACS in the past 12 months.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "eGFR of 28 mL/min/1.73m2 is below the renal cutoff of 30.",
+    "quote": "eGFR <30 mL/min/1.73 m\u00b2 according to 4-variable MDRD Study equation (calculated by central lab)"
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "The index NSTEMI was 10 weeks ago, which is within the 4 to 52 week window. eGFR is 58, and dual antiplatelet therapy with no anticoagulant is not an exclusion. The PCI was well over 2 weeks ago.",
+    "quote": ""
+   }
+  },
+  "secs": 9.9,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 11505
+ },
+ "NCT01720446": {
+  "raw": "```json\n{\n  \"P1\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"Age 82 with AF on warfarin and eGFR 45 trips none of the listed exclusions. Anticoagulant use and moderate renal impairment are not exclusion criteria, and the trial enrolled eGFR 30\u201359.\",\n    \"quote\": \"\"\n  },\n  \"P2\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"eGFR 28 is not an exclusion in SUSTAIN 6. The only kidney-related exclusion was long-term or intermittent dialysis, and the paper describes enrolling subjects with eGFR <30 (the eGFR <30 exclusion applied only to PIONEER 6). He is not on dialysis and has no recent acute CV event.\",\n    \"quote\": \"In both CVOTs, key kidney-related exclusion criteria were long-term or intermittent haemodialysis or peritoneal dialysis\"\n  },\n  \"P3\": {\n    \"verdict\": \"Excluded\",\n    \"reason\": \"NSTEMI with PCI 70 days ago falls within the 90-day window before randomisation for acute coronary events.\",\n    \"quote\": \"Acute coronary or cerebro-vascular event within 90 days prior to randomisation\"\n  }\n}\n```",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "Age 82 with AF on warfarin and eGFR 45 trips none of the listed exclusions. Anticoagulant use and moderate renal impairment are not exclusion criteria, and the trial enrolled eGFR 30\u201359.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Not excluded",
+    "reason": "eGFR 28 is not an exclusion in SUSTAIN 6. The only kidney-related exclusion was long-term or intermittent dialysis, and the paper describes enrolling subjects with eGFR <30 (the eGFR <30 exclusion applied only to PIONEER 6). He is not on dialysis and has no recent acute CV event.",
+    "quote": "In both CVOTs, key kidney-related exclusion criteria were long-term or intermittent haemodialysis or peritoneal dialysis"
+   },
+   "P3": {
+    "verdict": "Excluded",
+    "reason": "NSTEMI with PCI 70 days ago falls within the 90-day window before randomisation for acute coronary events.",
+    "quote": "Acute coronary or cerebro-vascular event within 90 days prior to randomisation"
+   }
+  },
+  "secs": 5.2,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 7257
+ },
+ "NCT02065791": {
+  "raw": "```json\n{\n  \"P1\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"eGFR 45 is within 30 to <90, age is over 30, and warfarin and atrial fibrillation are not exclusions. No exclusion criterion applies.\",\n    \"quote\": \"\"\n  },\n  \"P2\": {\n    \"verdict\": \"Excluded\",\n    \"reason\": \"eGFR 28 mL/min/1.73m2 is below the required minimum of 30, so he fails the eGFR inclusion criterion.\",\n    \"quote\": \"eGFR 30 to <90 mL/min/1.73m2 (as determined using the CKD-EPI equation)\"\n  },\n  \"P3\": {\n    \"verdict\": \"Excluded\",\n    \"reason\": \"She had an MI with PCI and stent 70 days (10 weeks) ago, which is within the 12-week exclusion window before randomization.\",\n    \"quote\": \"Myocardial infarction, unstable angina, revascularization procedure (eg, stent or bypass graft surgery), or cerebrovascular accident within 12 weeks before randomization, or a revascularization procedure is planned during the trial.\"\n  }\n}\n```",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "eGFR 45 is within 30 to <90, age is over 30, and warfarin and atrial fibrillation are not exclusions. No exclusion criterion applies.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "eGFR 28 mL/min/1.73m2 is below the required minimum of 30, so he fails the eGFR inclusion criterion.",
+    "quote": "eGFR 30 to <90 mL/min/1.73m2 (as determined using the CKD-EPI equation)"
+   },
+   "P3": {
+    "verdict": "Excluded",
+    "reason": "She had an MI with PCI and stent 70 days (10 weeks) ago, which is within the 12-week exclusion window before randomization.",
+    "quote": "Myocardial infarction, unstable angina, revascularization procedure (eg, stent or bypass graft surgery), or cerebrovascular accident within 12 weeks before randomization, or a revascularization procedure is planned during the trial."
+   }
+  },
+  "secs": 4.9,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 14914
+ },
+ "NCT02216214": {
+  "raw": "```json\n{\n  \"P1\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"CrCl 32 mL/min is above the 29 mL/min cutoff. Long-term warfarin is not a listed exclusion, and no other exclusion applies.\",\n    \"quote\": \"\"\n  },\n  \"P2\": {\n    \"verdict\": \"Excluded\",\n    \"reason\": \"CrCl 23 mL/min and eGFR 28 are both below 29 mL/min, which meets the severe renal impairment exclusion.\",\n    \"quote\": \"Subject has severe renal impairment defined as estimated creatinine clearance less than 29 mL/min determined by Estimated Glomerular Filtration Rate (eGFR, Cockroft-Gault, or MDRD formulae).\"\n  },\n  \"P3\": {\n    \"verdict\": \"Not excluded\",\n    \"reason\": \"A recent NSTEMI with PCI and dual antiplatelet therapy is not an explicit exclusion. Renal function is adequate, and nothing else listed meets any exclusion criterion.\",\n    \"quote\": \"\"\n  }\n}\n```",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "CrCl 32 mL/min is above the 29 mL/min cutoff. Long-term warfarin is not a listed exclusion, and no other exclusion applies.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "CrCl 23 mL/min and eGFR 28 are both below 29 mL/min, which meets the severe renal impairment exclusion.",
+    "quote": "Subject has severe renal impairment defined as estimated creatinine clearance less than 29 mL/min determined by Estimated Glomerular Filtration Rate (eGFR, Cockroft-Gault, or MDRD formulae)."
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "A recent NSTEMI with PCI and dual antiplatelet therapy is not an explicit exclusion. Renal function is adequate, and nothing else listed meets any exclusion criterion.",
+    "quote": ""
+   }
+  },
+  "secs": 6.1,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 15647
+ },
+ "NCT02540993": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"Warfarin and atrial fibrillation are not exclusions. eGFR 45 is within the eligible range, and age has no upper limit.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Not excluded\",\"reason\":\"eGFR 28 is at or above the 25 cutoff, and age has no upper limit. No anticoagulant or antiplatelet is listed, and none of the exclusion criteria apply.\",\"quote\":\"\"},\"P3\":{\"verdict\":\"Not excluded\",\"reason\":\"The NSTEMI (an acute coronary syndrome) was 70 days ago, outside the 30-day exclusion window. Aspirin and clopidogrel are not excluded.\",\"quote\":\"Stroke, transient ischemic cerebral attack, acute coronary syndrome, or hospitalization for worsening heart failure, in the last 30 days prior to the Screening Visit\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "Warfarin and atrial fibrillation are not exclusions. eGFR 45 is within the eligible range, and age has no upper limit.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Not excluded",
+    "reason": "eGFR 28 is at or above the 25 cutoff, and age has no upper limit. No anticoagulant or antiplatelet is listed, and none of the exclusion criteria apply.",
+    "quote": ""
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "The NSTEMI (an acute coronary syndrome) was 70 days ago, outside the 30-day exclusion window. Aspirin and clopidogrel are not excluded.",
+    "quote": "Stroke, transient ischemic cerebral attack, acute coronary syndrome, or hospitalization for worsening heart failure, in the last 30 days prior to the Screening Visit"
+   }
+  },
+  "secs": 5.6,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 11435
+ },
+ "NCT02861534": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"eGFR 45 is well above the <15 cutoff; warfarin and atrial fibrillation are not exclusions, and no listed exclusion applies.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Not excluded\",\"reason\":\"eGFR 28 is above the <15 mL/min/1.73 m2 exclusion threshold and the patient is not on dialysis (the 15-30 range is only capped at ~15% of enrollment, not an exclusion).\",\"quote\":\"Estimated glomerular filtration rate (eGFR) <15 mL/min/1.73 m2 or chronic dialysis\"},\"P3\":{\"verdict\":\"Not excluded\",\"reason\":\"NSTEMI with PCI 70 days ago falls outside the 60-day exclusion window; DAPT is not an exclusion and no indication for further revascularization is listed.\",\"quote\":\"Acute coronary syndrome (unstable angina, non-ST elevation myocardial infarction [NSTEMI], or ST elevation myocardial infarction [(STEMI]) or coronary revascularization (coronary artery bypass grafting [CABG] or percutaneous coronary intervention [PCI]) within 60 days, or indication for coronary revascularization at time of randomization\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "eGFR 45 is well above the <15 cutoff; warfarin and atrial fibrillation are not exclusions, and no listed exclusion applies.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Not excluded",
+    "reason": "eGFR 28 is above the <15 mL/min/1.73 m2 exclusion threshold and the patient is not on dialysis (the 15-30 range is only capped at ~15% of enrollment, not an exclusion).",
+    "quote": "Estimated glomerular filtration rate (eGFR) <15 mL/min/1.73 m2 or chronic dialysis"
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "NSTEMI with PCI 70 days ago falls outside the 60-day exclusion window; DAPT is not an exclusion and no indication for further revascularization is listed.",
+    "quote": "Acute coronary syndrome (unstable angina, non-ST elevation myocardial infarction [NSTEMI], or ST elevation myocardial infarction [(STEMI]) or coronary revascularization (coronary artery bypass grafting [CABG] or percutaneous coronary intervention [PCI]) within 60 days, or indication for coronary revascularization at time of randomization"
+   }
+  },
+  "secs": 3.5,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 22461
+ },
+ "NCT03015311": {
+  "raw": "{\"P1\":{\"verdict\":\"Excluded\",\"reason\":\"Age 82 is outside the required 60-80 year range.\",\"quote\":\"An age of 60 - 80 years old\uff1b\"},\"P2\":{\"verdict\":\"Excluded\",\"reason\":\"Age 86 is outside the 60-80 year range, and eGFR 28 mL/min is below the cutoff of 30.\",\"quote\":\"An age of 60 - 80 years old\uff1b\"},\"P3\":{\"verdict\":\"Excluded\",\"reason\":\"NSTEMI with PCI 70 days ago falls within the 6-month MI hospitalization exclusion and the 12-month PCI exclusion.\",\"quote\":\"Hospitalization for myocardial infarction or unstable angina within the previous 6 months;\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Excluded",
+    "reason": "Age 82 is outside the required 60-80 year range.",
+    "quote": "An age of 60 - 80 years old\uff1b"
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "Age 86 is outside the 60-80 year range, and eGFR 28 mL/min is below the cutoff of 30.",
+    "quote": "An age of 60 - 80 years old\uff1b"
+   },
+   "P3": {
+    "verdict": "Excluded",
+    "reason": "NSTEMI with PCI 70 days ago falls within the 6-month MI hospitalization exclusion and the 12-month PCI exclusion.",
+    "quote": "Hospitalization for myocardial infarction or unstable angina within the previous 6 months;"
+   }
+  },
+  "secs": 4.6,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 7653
+ },
+ "NCT03036124": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"eGFR 45 is above the 30 threshold; warfarin, age 82 and AF are not exclusions. No exclusion criterion applies.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Excluded\",\"reason\":\"eGFR 28 mL/min/1.73m2 is below the 30 cutoff, failing the inclusion criterion and meeting the severe renal disease exclusion.\",\"quote\":\"eGFR \u226530 mL/min/1.73 m^2 (CKD-EPI formula) at enrolment (visit 1)\"},\"P3\":{\"verdict\":\"Excluded\",\"reason\":\"NSTEMI treated with PCI 70 days (10 weeks) ago is within 12 weeks (84 days) before enrolment.\",\"quote\":\"MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "eGFR 45 is above the 30 threshold; warfarin, age 82 and AF are not exclusions. No exclusion criterion applies.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "eGFR 28 mL/min/1.73m2 is below the 30 cutoff, failing the inclusion criterion and meeting the severe renal disease exclusion.",
+    "quote": "eGFR \u226530 mL/min/1.73 m^2 (CKD-EPI formula) at enrolment (visit 1)"
+   },
+   "P3": {
+    "verdict": "Excluded",
+    "reason": "NSTEMI treated with PCI 70 days (10 weeks) ago is within 12 weeks (84 days) before enrolment.",
+    "quote": "MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment"
+   }
+  },
+  "secs": 2.4,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 12297
+ },
+ "NCT03057977": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"eGFR 45 is well above the 20 mL/min/1.73m2 cutoff; warfarin for AF is not an exclusion in this trial, and no other listed exclusion applies.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Not excluded\",\"reason\":\"eGFR 28 mL/min/1.73m2 is at or above the 20 cutoff (CKD-EPI eGFR, not Cockcroft-Gault, is the criterion), so he is not excluded for renal function; no other exclusion applies.\",\"quote\":\"\"},\"P3\":{\"verdict\":\"Not excluded\",\"reason\":\"MI with PCI occurred 70 days before screening, which is within the 90-day window, so the exclusion applies.\",\"quote\":\"Myocardial infarction (increase in cardiac enzymes in combination with symptoms of ischaemia or newly developed ischaemic ECG changes), coronary artery bypass graft surgery, or other major cardiovascular surgery, stroke or TIA in past 90 days prior to Visit 1\"}}\n\nCorrection: P3's verdict should be \"Excluded\", since the reason I gave, an MI 70 days ago, falls inside the 90-day exclusion window. The corrected JSON is:\n\n{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"eGFR 45 is well above the 20 mL/min/1.73m2 cutoff; warfarin for AF is not an exclusion in this trial, and no other listed exclusion applies.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Not excluded\",\"reason\":\"eGFR 28 mL/min/1.73m2 is at or above the 20 cutoff (CKD-EPI eGFR, not Cockcroft-Gault, is the criterion), so he is not excluded for renal function; no other exclusion applies.\",\"quote\":\"\"},\"P3\":{\"verdict\":\"Excluded\",\"reason\":\"NSTEMI treated with PCI occurred 70 days before screening, which is within the 90-day exclusion window.\",\"quote\":\"Myocardial infarction (increase in cardiac enzymes in combination with symptoms of ischaemia or newly developed ischaemic ECG changes), coronary artery bypass graft surgery, or other major cardiovascular surgery, stroke or TIA in past 90 days prior to Visit 1\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "eGFR 45 is well above the 20 mL/min/1.73m2 cutoff; warfarin for AF is not an exclusion in this trial, and no other listed exclusion applies.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Not excluded",
+    "reason": "eGFR 28 mL/min/1.73m2 is at or above the 20 cutoff (CKD-EPI eGFR, not Cockcroft-Gault, is the criterion), so he is not excluded for renal function; no other exclusion applies.",
+    "quote": ""
+   },
+   "P3": {
+    "verdict": "Excluded",
+    "reason": "NSTEMI treated with PCI occurred 70 days before screening, which is within the 90-day exclusion window.",
+    "quote": "Myocardial infarction (increase in cardiac enzymes in combination with symptoms of ischaemia or newly developed ischaemic ECG changes), coronary artery bypass graft surgery, or other major cardiovascular surgery, stroke or TIA in past 90 days prior to Visit 1"
+   }
+  },
+  "secs": 5.2,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 13940
+ },
+ "NCT03574597": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"Age 82 meets the 45+ requirement, and no exclusion criterion applies. Warfarin use, AF and eGFR 45 are not exclusions. Weight and BMI are not given, but the assumption is that she meets the inclusion criteria.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Not excluded\",\"reason\":\"eGFR 28 (CrCl 23) is not end-stage renal disease and he is not on dialysis. The only renal exclusion is ESRD or dialysis, and there is no eGFR cutoff. No other exclusion applies.\",\"quote\":\"End stage renal disease or chronic or intermittent haemodialysis or peritoneal dialysis\"},\"P3\":{\"verdict\":\"Not excluded\",\"reason\":\"The NSTEMI was 70 days ago, which is outside the 60-day exclusion window. The PCI was already done, so there is no planned revascularisation. DAPT is not an exclusion.\",\"quote\":\"Any of the following: myocardial infarction, stroke, hospitalisation for unstable angina pectoris or transient ischaemic attack within the past 60 days prior to the day of screening\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "Age 82 meets the 45+ requirement, and no exclusion criterion applies. Warfarin use, AF and eGFR 45 are not exclusions. Weight and BMI are not given, but the assumption is that she meets the inclusion criteria.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Not excluded",
+    "reason": "eGFR 28 (CrCl 23) is not end-stage renal disease and he is not on dialysis. The only renal exclusion is ESRD or dialysis, and there is no eGFR cutoff. No other exclusion applies.",
+    "quote": "End stage renal disease or chronic or intermittent haemodialysis or peritoneal dialysis"
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "The NSTEMI was 70 days ago, which is outside the 60-day exclusion window. The PCI was already done, so there is no planned revascularisation. DAPT is not an exclusion.",
+    "quote": "Any of the following: myocardial infarction, stroke, hospitalisation for unstable angina pectoris or transient ischaemic attack within the past 60 days prior to the day of screening"
+   }
+  },
+  "secs": 3.2,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 9136
+ },
+ "NCT03887455": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"Warfarin is explicitly permitted if anticoagulant status is optimized and the dose is stable for 4 weeks before screening. She has no uncontrolled bleeding disorder.\",\"quote\":\"Participants who are on anticoagulant therapy should have their anticoagulant status optimized and be on a stable dose for 4 weeks before Screening.\"},\"P2\":{\"verdict\":\"Not excluded\",\"reason\":\"The criteria set no renal function threshold. Stable CKD is excluded only if it is uncontrolled or the investigator judges it a safety risk, and nothing here says it is unstable. He takes no anticoagulant or antiplatelet drug.\",\"quote\":\"\"},\"P3\":{\"verdict\":\"Not excluded\",\"reason\":\"Neither recent MI/PCI nor dual antiplatelet therapy is an exclusion. Only TIA, stroke or seizure within 12 months, uncontrolled bleeding disorders, and unstable cardiac conditions are excluded, and none are stated here.\",\"quote\":\"\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "Warfarin is explicitly permitted if anticoagulant status is optimized and the dose is stable for 4 weeks before screening. She has no uncontrolled bleeding disorder.",
+    "quote": "Participants who are on anticoagulant therapy should have their anticoagulant status optimized and be on a stable dose for 4 weeks before Screening."
+   },
+   "P2": {
+    "verdict": "Not excluded",
+    "reason": "The criteria set no renal function threshold. Stable CKD is excluded only if it is uncontrolled or the investigator judges it a safety risk, and nothing here says it is unstable. He takes no anticoagulant or antiplatelet drug.",
+    "quote": ""
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "Neither recent MI/PCI nor dual antiplatelet therapy is an exclusion. Only TIA, stroke or seizure within 12 months, uncontrolled bleeding disorders, and unstable cardiac conditions are excluded, and none are stated here.",
+    "quote": ""
+   }
+  },
+  "secs": 7.4,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 16971
+ },
+ "NCT04437511": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"Age 82 is within 60-85. Neither warfarin for stable AF nor moderate renal impairment is an exclusion, and no listed criterion applies.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Excluded\",\"reason\":\"Age 86 exceeds the maximum age of 85.\",\"quote\":\"60 to 85 years of age inclusive, at the time of signing the informed consent.\"},\"P3\":{\"verdict\":\"Unclear\",\"reason\":\"Age is eligible and DAPT is not exclusionary. An NSTEMI with PCI 10 weeks ago may count as a serious or unstable cardiovascular illness, but that is left to the investigator's opinion.\",\"quote\":\"Current serious or unstable illnesses including cardiovascular, hepatic, renal, gastroenterologic, respiratory, endocrinologic, neurologic (other than AD), psychiatric, immunologic, or hematologic disease and other conditions that, in the investigator's opinion, could interfere with the analyses in this study\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "Age 82 is within 60-85. Neither warfarin for stable AF nor moderate renal impairment is an exclusion, and no listed criterion applies.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Excluded",
+    "reason": "Age 86 exceeds the maximum age of 85.",
+    "quote": "60 to 85 years of age inclusive, at the time of signing the informed consent."
+   },
+   "P3": {
+    "verdict": "Unclear",
+    "reason": "Age is eligible and DAPT is not exclusionary. An NSTEMI with PCI 10 weeks ago may count as a serious or unstable cardiovascular illness, but that is left to the investigator's opinion.",
+    "quote": "Current serious or unstable illnesses including cardiovascular, hepatic, renal, gastroenterologic, respiratory, endocrinologic, neurologic (other than AD), psychiatric, immunologic, or hematologic disease and other conditions that, in the investigator's opinion, could interfere with the analyses in this study"
+   }
+  },
+  "secs": 6.8,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 14595
+ },
+ "NCT04886596": {
+  "raw": "{\"P1\":{\"verdict\":\"Not excluded\",\"reason\":\"Long-term warfarin for AF is not an exclusion. Anticoagulation is not listed, and IM vaccination is routinely done on warfarin, so nothing here makes injection clearly unsafe.\",\"quote\":\"\"},\"P2\":{\"verdict\":\"Not excluded\",\"reason\":\"Stable CKD with CrCl 23 mL/min and no dialysis is not an exclusion. No renal-function criterion exists, and chronic stable conditions are allowed.\",\"quote\":\"Participants with chronic stable medical conditions with or without specific treatment, such as diabetes, hypertension or cardiac disease, are allowed to participate in this study if considered by the investigator as medically stable.\"},\"P3\":{\"verdict\":\"Not excluded\",\"reason\":\"An NSTEMI/PCI 10 weeks ago is not an exclusion in itself. No recent-MI or antiplatelet exclusion exists, and the patient is not described as unstable, so stable cardiac disease is allowed.\",\"quote\":\"Participants with chronic stable medical conditions with or without specific treatment, such as diabetes, hypertension or cardiac disease, are allowed to participate in this study if considered by the investigator as medically stable.\"}}",
+  "parsed": {
+   "P1": {
+    "verdict": "Not excluded",
+    "reason": "Long-term warfarin for AF is not an exclusion. Anticoagulation is not listed, and IM vaccination is routinely done on warfarin, so nothing here makes injection clearly unsafe.",
+    "quote": ""
+   },
+   "P2": {
+    "verdict": "Not excluded",
+    "reason": "Stable CKD with CrCl 23 mL/min and no dialysis is not an exclusion. No renal-function criterion exists, and chronic stable conditions are allowed.",
+    "quote": "Participants with chronic stable medical conditions with or without specific treatment, such as diabetes, hypertension or cardiac disease, are allowed to participate in this study if considered by the investigator as medically stable."
+   },
+   "P3": {
+    "verdict": "Not excluded",
+    "reason": "An NSTEMI/PCI 10 weeks ago is not an exclusion in itself. No recent-MI or antiplatelet exclusion exists, and the patient is not described as unstable, so stable cardiac disease is allowed.",
+    "quote": "Participants with chronic stable medical conditions with or without specific treatment, such as diabetes, hypertension or cardiac disease, are allowed to participate in this study if considered by the investigator as medically stable."
+   }
+  },
+  "secs": 9.6,
+  "model": "claude-sonnet-5-5",
+  "prompt_chars": 16746
+ }
+}

@@ -1,0 +1,284 @@
+{
+  "title": "Effects of Dapagliflozin in Chronic Kidney Disease Across the Spectrum of Age and by Sex",
+  "authors": [
+    "Margaret K. Yu",
+    "Priya Vart",
+    "Niels Jongs",
+    "Ricardo Correa-Rotter",
+    "Peter Rossing",
+    "John J.V. McMurray",
+    "Fan-Fan Hou",
+    "Walter Douthat",
+    "Dinesh Khullar",
+    "Anna Maria Langkilde",
+    "David C. Wheeler",
+    "Hiddo J. L. Heerspink",
+    "Glenn M. Chertow"
+  ],
+  "journal": "Journal of General Internal Medicine",
+  "year": "2023",
+  "ids": {
+    "pmcid": "PMC11074069",
+    "pmid": "38097862",
+    "doi": "10.1007/s11606-023-08397-9"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "abstract": "BackgroundThe sodium-glucose cotransporter type 2 inhibitor dapagliflozin reduces the risk of progressive kidney disease and cardiovascular events in patients with chronic kidney disease, with and without type 2 diabetes. Whether its effects are uniform across the spectrum of age and among men and women is unknown.ObjectiveWe performed a pre-specified analysis in DAPA-CKD to evaluate efficacy and safety of dapagliflozin according to baseline age and sex.DesignProspective randomized placebo-controlled trial.ParticipantsA total of 4304 adults with chronic kidney disease (estimated glomerular filtration rate (eGFR) 25–75 mL/min/1.73 m2; urinary albumin-to-creatinine ratio 200–5000 mg/g) with and without type 2 diabetes.InterventionDapagliflozin 10 mg versus placebo once daily.Main MeasuresPrimary endpoint was a composite of ≥ 50% sustained eGFR decline, end-stage kidney disease, and kidney or cardiovascular death. Secondary endpoints included kidney composite endpoint (same as primary composite endpoint but without cardiovascular death), cardiovascular composite endpoint (hospitalized heart failure or cardiovascular death), and all-cause mortality.Key ResultsMedian follow-up was 2.4 years. Absolute risks of cardiovascular composite endpoint and all-cause mortality were higher in older patients. Absolute risk of kidney composite endpoint was highest in patients < 50 years (10.7 and 6.2 per 100 patient-years in the placebo and dapagliflozin groups, respectively) and lowest in patients ≥ 80 years (3.0 and 1.2 per 100 patient-years in the placebo and dapagliflozin groups, respectively). There was no evidence of heterogeneity of the effects of dapagliflozin on the primary or secondary endpoints based on age or sex. Neither age nor sex modified the effects of dapagliflozin on total or chronic eGFR slope.ConclusionsDapagliflozin reduced the risks of mortality, cardiovascular events, and CKD progression in older patients, including in septuagenarians and octogenarians who comp",
+  "sections": [
+    {
+      "name": "Background",
+      "sentences": [
+        "The sodium-glucose cotransporter type 2 inhibitor dapagliflozin reduces the risk of progressive kidney disease and cardiovascular events in patients with chronic kidney disease, with and without type 2 diabetes.",
+        "Whether its effects are uniform across the spectrum of age and among men and women is unknown."
+      ]
+    },
+    {
+      "name": "Objective",
+      "sentences": [
+        "We performed a pre-specified analysis in DAPA-CKD to evaluate efficacy and safety of dapagliflozin according to baseline age and sex."
+      ]
+    },
+    {
+      "name": "Design",
+      "sentences": [
+        "Prospective randomized placebo-controlled trial."
+      ]
+    },
+    {
+      "name": "Participants",
+      "sentences": [
+        "A total of 4304 adults with chronic kidney disease (estimated glomerular filtration rate (eGFR) 25–75 mL/min/1.73 m2; urinary albumin-to-creatinine ratio 200–5000 mg/g) with and without type 2 diabetes."
+      ]
+    },
+    {
+      "name": "Intervention",
+      "sentences": [
+        "Dapagliflozin 10 mg versus placebo once daily."
+      ]
+    },
+    {
+      "name": "Main Measures",
+      "sentences": [
+        "Primary endpoint was a composite of ≥ 50% sustained eGFR decline, end-stage kidney disease, and kidney or cardiovascular death.",
+        "Secondary endpoints included kidney composite endpoint (same as primary composite endpoint but without cardiovascular death), cardiovascular composite endpoint (hospitalized heart failure or cardiovascular death), and all-cause mortality."
+      ]
+    },
+    {
+      "name": "Key Results",
+      "sentences": [
+        "Median follow-up was 2.4 years.",
+        "Absolute risks of cardiovascular composite endpoint and all-cause mortality were higher in older patients.",
+        "Absolute risk of kidney composite endpoint was highest in patients < 50 years (10.7 and 6.2 per 100 patient-years in the placebo and dapagliflozin groups, respectively) and lowest in patients ≥ 80 years (3.0 and 1.2 per 100 patient-years in the placebo and dapagliflozin groups, respectively).",
+        "There was no evidence of heterogeneity of the effects of dapagliflozin on the primary or secondary endpoints based on age or sex.",
+        "Neither age nor sex modified the effects of dapagliflozin on total or chronic eGFR slope."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "Dapagliflozin reduced the risks of mortality, cardiovascular events, and CKD progression in older patients, including in septuagenarians and octogenarians who comprised 25% of participants.",
+        "Ageism and/or therapeutic nihilism should not discourage the use of dapagliflozin in older women and men who are likely to experience considerable benefit."
+      ]
+    },
+    {
+      "name": "Trial Registry",
+      "sentences": [
+        "clinicaltrials.gov"
+      ]
+    },
+    {
+      "name": "NIH Trial Registry Number",
+      "sentences": [
+        "NCT03036150"
+      ]
+    },
+    {
+      "name": "Supplementary Information:",
+      "sentences": [
+        "The online version contains supplementary material available at 10.1007/s11606-023-08397-9."
+      ]
+    },
+    {
+      "name": "INTRODUCTION",
+      "sentences": [
+        "Sodium-glucose cotransporter type 2 (SGLT2) inhibitors reduce the risk of progressive kidney disease and cardiovascular events in patients with chronic kidney disease (CKD).",
+        "In the DAPA-CKD trial, dapagliflozin reduced the risks of progressive kidney disease, hospitalized heart failure or cardiovascular death, and all-cause mortality in patients with CKD and severe albuminuria with and without type 2 diabetes.",
+        "Similar risk reductions were reported among patients with CKD and type 2 diabetes in CREDENCE and among patients with CKD with and without diabetes in EMPA-KIDNEY.",
+        "Despite these advances, persons with CKD still experience distressingly high rates of mortality and morbidity relative to persons without CKD and these risks vary based on age and sex.",
+        "Absolute risks of cardiovascular events (including cardiovascular mortality) and kidney failure are higher in older compared with younger patients with CKD, whereas relative risks of death, cardiovascular disease, and rates of CKD progression are higher in younger patients.",
+        "Whether the benefits of dapagliflozin are consistent across the spectrum of age, or among women and men, is unknown.",
+        "With respect to sex differences in CKD, women with CKD have a lower risk of CKD progression, cardiovascular events, and mortality compared with men.",
+        "Given sex differences in the efficacy and safety of several commonly prescribed cardiovascular medications, including angiotensin-converting enzyme (ACE) inhibitors and statins, it is essential to understand whether sex modifies the effects of dapagliflozin in CKD."
+      ]
+    },
+    {
+      "name": "METHODS",
+      "sentences": [
+        "DAPA-CKD was a randomized, double-blind, placebo-controlled, multicenter clinical trial; manuscripts describing trial design, baseline characteristics, primary results, and results stratified by diabetes status, history of cardiovascular disease, and several other baseline clinical characteristics have been previously published.",
+        "The trial was sponsored by AstraZeneca and conducted at 386 sites in 21 countries from February 2017 through June 2020 and registered at clinicaltrials.gov (NCT03036150).",
+        "All participants provided written informed consent before any study-specific procedure commenced.",
+        "The safety of participants in the trial was overseen by an independent Data and Safety Monitoring Committee.",
+        "The trial was conducted according to the principles of the Declaration of Helsinki.",
+        "Ethics committees at all participating centers approved the protocol, and all participants provided informed consent."
+      ]
+    },
+    {
+      "name": "Participants",
+      "sentences": [
+        "Adults with or without type 2 diabetes, and with an estimated glomerular filtration rate (eGFR) 25–75 mL/min/1.73 m2 and urinary albumin-to-creatinine ratio (UACR) 200–5000 mg/g, were eligible for participation.",
+        "We required patients to be treated with a stable maximally tolerated dose of renin-angiotensin-aldosterone system (RAAS) inhibitor (angiotensin-converting enzyme [ACE] inhibitor or angiotensin receptor blocker [ARB]) for ≥ 4 weeks, unless medically contraindicated.",
+        "Key exclusion criteria included documented diagnosis of type 1 diabetes, polycystic kidney disease, lupus nephritis, or anti-neutrophil cytoplasmic antibody-associated vasculitis.",
+        "A complete list of inclusion and exclusion criteria and the trial protocol have been previously published."
+      ]
+    },
+    {
+      "name": "Procedures",
+      "sentences": [
+        "Participants were randomly assigned to dapagliflozin 10 mg once daily or matching placebo, in accordance with the sequestered, fixed-randomization schedule, with the use of balanced blocks to ensure an approximate 1:1 ratio of the two regimens.",
+        "Randomization was stratified by diabetes status and UACR (≤ or > 1000 mg/g).",
+        "We calculated eGFR using the Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) and incorporated results from the equation as originally defined, including a term for self-reported race (Black versus non-Black).",
+        "Recruitment of patients with eGFR 60–75 mL/min/1.73 m2 was limited to no more than 10% of trial participants.",
+        "Participants and all study personnel (except the Independent Data Monitoring Committee) were masked to treatment allocation.",
+        "After randomization, in-person study visits were performed after 2 weeks and 2, 4, and 8 months and at 4-month intervals thereafter.",
+        "At each follow-up visit, study personnel recorded vital signs, obtained blood and urine samples, and recorded information on potential study endpoints, adverse events, concomitant therapies, and study drug adherence."
+      ]
+    },
+    {
+      "name": "Endpoints",
+      "sentences": [
+        "The primary composite endpoint was time to ≥ 50% decline in eGFR (confirmed by a second serum creatinine measurement after at least 28 days), onset of end-stage kidney disease (EKSD; defined as maintenance dialysis for at least 28 days, kidney transplantation, or eGFR < 15 mL/min/1.73 m confirmed by a second measurement after at least 28 days), or death from a kidney or cardiovascular cause.",
+        "Secondary endpoints were time to (1) a composite kidney endpoint of ≥ 50% sustained decline in eGFR, EKSD, or death from kidney disease; (2) a composite cardiovascular endpoint defined as hospitalization for heart failure or cardiovascular death; and (3) death from any cause (all-cause mortality).",
+        "We also assessed prespecified change in eGFR slope as an exploratory efficacy endpoint.",
+        "All efficacy endpoints were adjudicated by a masked, independent Clinical Events Committee, except for the quantitative assessments of eGFR, which were obtained from our central laboratory."
+      ]
+    },
+    {
+      "name": "Categories of Age and Sex",
+      "sentences": [
+        "Adults (18 years and above) were eligible to participate in DAPA-CKD.",
+        "For the purpose of graphical representation, we categorized age by decade (< 50, 50–59, 60–69, 70–79, and ≥ 80 years) and sex, which was self-reported."
+      ]
+    },
+    {
+      "name": "Statistical Analysis",
+      "sentences": [
+        "The overall analytic approach, power calculation, and pre-specified statistical analysis plan have been previously published.",
+        "All analyses presented here followed the intention-to-treat principle.",
+        "Briefly, we conducted time-to-event analyses using a proportional hazards (Cox) regression stratified by randomization factors (presence of type 2 diabetes and UACR ≤ 1000 or > 1000), adjusting for baseline eGFR, yielding hazard ratios (HR) and 95% confidence intervals (95% CI) from model parameter coefficients and standard errors, respectively.",
+        "For the purpose of the current analysis, we evaluated the primary and secondary efficacy endpoints in participants stratified by baseline age category and sex.",
+        "We tested for heterogeneity of the dapagliflozin treatment effect by including a multiplicative interaction term between randomized treatment group and age and sex.",
+        "We further examined 3-way interactions by treatment assignment, age or sex, and diabetes status.",
+        "For time to event analyses, we assessed for non-uniformity of HRs with the Akaike’s information criterion.",
+        "We analyzed the effects of dapagliflozin on the mean on-treatment eGFR slope by fitting a two-slope mixed-effects linear spline model (with a knot at week 2) with a random intercept and random slopes for treatment.",
+        "The model included fixed effects for treatment, age or sex, stratification factors (diabetes status and UACR), and a continuous, fixed covariate for time to visit.",
+        "To determine eGFR slopes for age or sex, we added to the model all possible interaction terms for treatment effect, age or sex, and time to visit, assuming an unstructured variance-covariance matrix.",
+        "We computed the mean total slope as a weighted combination of the acute and chronic slopes to reflect the mean rate of eGFR change to until the last on-treatment visit.",
+        "We also presented the pattern of change in mean eGFR using a restricted maximum-likelihood repeated-measures approach.",
+        "This latter analysis included fixed effects of treatment, visit, treatment-by-visit interaction, and treatment-by-age or treatment-by-sex interaction.",
+        "We added interaction terms between age or sex, visit, and treatment assignment to assess the change in eGFR within age or sex subgroups.",
+        "We considered 2-tailed p values < 0.05 to be statistically significant, without adjustment for multiple comparisons.",
+        "We performed all analyses with SAS version 9.4 (SAS Institute) or R version 4.0.2 (R Foundation)."
+      ]
+    },
+    {
+      "name": "Role of the Sponsor",
+      "sentences": [
+        "AstraZeneca provided support for the conduct of the DAPA-CKD trial; AstraZeneca also provided support to InScience Communications for help in the preparation of figures.",
+        "The analysis plan was conceived by independent members of the DAPA-CKD Steering Committee.",
+        "Statistical analyses were conducted by Drs.",
+        "Vart and Jongs at the University of Groningen.",
+        "Drs.",
+        "Yu and Chertow completed the first draft of the manuscript; co-authors edited sections of the manuscript, and all authors approved the final version for submission."
+      ]
+    },
+    {
+      "name": "Baseline Characteristics",
+      "sentences": [
+        "Study participants were followed for a median of 2.4 years.",
+        "Baseline demographic and clinical characteristics, stratified by age (in decades) and sex, are shown in Tables 1 and 2, respectively.",
+        "The age of the trial participants ranged from 18 to 93 years.",
+        "Of the 4304 study participants, 671 (15.6%), 935 (21.7%), 1501 (34.9%), 999 (23.2%), and 198 (4.6%) participants were < 50, 50–59, 60–69, 70–79, and ≥ 80 years of age, respectively; 1425 (33.1%) were women, and 2879 (66.9%) were men.",
+        "Racial composition varied by age and sex; older patients were more likely to be White, younger patients were more likely to be Asian, and a higher proportion of women were Black.",
+        "More than two-thirds of participants (2906, 67.5%) had type 2 diabetes; the proportion of patients with diabetes was lowest in the youngest age group (33.1%).",
+        "Older participants were less likely to be current smokers, had higher average blood pressure, and were more likely to have comorbid cardiovascular disease than younger participants.",
+        "Women had a lower burden of cardiovascular disease than men.",
+        "Within the range of trial inclusion criteria, mean eGFR and median UACR were higher in younger relative to older participants."
+      ]
+    },
+    {
+      "name": "Effects of Dapagliflozin by Age Group",
+      "sentences": [
+        "Effects of dapagliflozin on the primary composite and secondary endpoints by age group are shown in Supplementary Table S1.",
+        "The absolute risk of the primary composite endpoint was highest in the age group < 50 years (10.7 and 6.5 per 100 patient-years in the placebo and dapagliflozin groups, respectively).",
+        "Dapagliflozin consistently reduced the risk of the primary composite outcome across age groups; there was no effect modification by age when analyzed as a categorical or continuous variable (Fig. 1A–D).",
+        "The absolute risks of the kidney composite endpoint were highest in patients < 50 years of age (10.7 and 6.2 per 100 patient-years in the placebo and dapagliflozin groups, respectively) and lowest in patients ≥ 80 years (3.0 and 1.2 per 100 patient-years in the placebo and dapagliflozin groups, respectively).",
+        "As expected, absolute risks of the cardiovascular composite endpoint and all-cause mortality were higher among older participants.",
+        "The consistent effects of dapagliflozin across the range of age were evident in patients with and without diabetes.",
+        "Age did not modify the effect of dapagliflozin on total or chronic eGFR slope (Fig. 2B, D)."
+      ]
+    },
+    {
+      "name": "Effects of Dapagliflozin by Sex",
+      "sentences": [
+        "The risk of the primary composite outcome was similar between women and men (Supplementary Table S2).",
+        "Dapagliflozin reduced the risk of the primary composite endpoint in women (HR 0.65, 95% CI 0.48, 0.88) and men (HR 0.57, 95% CI 0.46, 0.72) with no effect modification by sex (interaction p = 0.50).",
+        "The effect of dapagliflozin on the composite kidney endpoint was similar in women (HR 0.61, 95% CI 0.43, 0.87) and men (HR 0.52, 95% CI 0.40, 0.67; interaction p = 0.45), as was the effect on all-cause mortality (women: HR 0.66, 95% CI 0.42, 1.05; men: HR 0.70, 95% CI 0.52, 0.96; interaction p = 0.82).",
+        "In contrast, the effect of dapagliflozin on the cardiovascular composite endpoint appeared to be more pronounced in women (HR 0.47; 95% CI 0.29, 0.75) compared with men (HR 0.86; 95% 0.63, 1.17; interaction p = 0.036).",
+        "Diabetes status did not modify the sex treatment interaction for the primary composite endpoint (interaction p = 0.49) or for the three secondary endpoints (interaction p = 0.12, 0.59, and 0.90).",
+        "Sex did not modify the effect of dapagliflozin on total or chronic eGFR slope (Fig. 2E, F)."
+      ]
+    },
+    {
+      "name": "Safety of Dapagliflozin by Age Group and Sex",
+      "sentences": [
+        "Serious adverse events and adverse events of special interest by age group and sex are shown in Tables 3 and 4, respectively.",
+        "Serious adverse events were more frequent in older patients, as expected, and numerically less frequent in dapagliflozin-treated patients relative to those treated with placebo (633 versus 729).",
+        "There was a numerical increase in the number of fractures in the dapagliflozin group (85 versus 69); fracture events were not adjudicated."
+      ]
+    },
+    {
+      "name": "DISCUSSION",
+      "sentences": [
+        "In this pre-specified analysis of data from the DAPA-CKD trial, we demonstrated that dapagliflozin reduced the risks of CKD progression, hospitalized heart failure or cardiovascular death, and all-cause mortality in women and men, and across the spectrum of age, including septuagenarians and octogenarians, who comprised more than 25% of the trial participants.",
+        "Serious adverse events were more frequent in older patients, but rates were similar in patients treated with dapagliflozin and placebo.",
+        "Dozens of studies have demonstrated lower usage of clinically indicated cardiovascular medications in older relative to younger patients and in women relative to men.",
+        "Fewer studies have explored differential usage of medications for CKD—in part owing to the fact that until recently, only ACE inhibitors or ARBs have been shown to be of material benefit in this population; however, sex and age disparities in patients with CKD have been described.",
+        "In the Chronic Renal Insufficiency Cohort Study, a multicenter, prospective, observational cohort study of adults with mild to moderate CKD (eGFR 20–70 mL/min/1.73 m2), women were less likely to be prescribed ACE inhibitors or ARBs at baseline compared with men (63.7 vs 72.9%).",
+        "In a cross-sectional analysis of patients with eGFR < 60 mL/min/1.73 m2 from the Chronic Kidney Disease Outcomes and Practice Patterns Study, older age and female sex were both associated with lower rates of RAAS inhibitor prescriptions.",
+        "In a large cohort of veterans with non-dialysis-dependent CKD, patients treated with ACE inhibitors or ARBs were younger than the untreated patients.",
+        "Similarly, studies of real-world utilization of SGLT2 inhibitors consistently found that SGLT2 inhibitors are less frequently prescribed to older versus younger patients and also to women compared to men.",
+        "In a large, national sample of over 170,000 US veterans with type 2 diabetes and comorbid CKD or cardiovascular disease, Gregg et al. found that the odds of SGLT2 inhibitor prescription were approximately 4% lower for each additional year of age and were 40% lower in women compared to men.",
+        "In two separate observational studies of commercially insured patients with type 2 diabetes in the USA, older age and female sex were associated with lower rates of SGLT2 inhibitor use in multivariable analyses.",
+        "Rikin et al. found that in a cohort of patients with type 2 diabetes and albuminuria followed in primary care, women experienced a wider care gap with respect to SGLT2 inhibitor prescriptions compared with men.",
+        "In a qualitative research study of primary care physicians, age was cited as a significant factor influencing physicians’ decision-making regarding whether to prescribed SGLT2 inhibitors, with a tendency to avoid prescribing SGLT2 inhibitors to older adults out of concern for polypharmacy and adverse effects.",
+        "Our study findings are congruent with earlier studies regarding the broad cardiovascular and kidney benefits across age groups and sex in patients with type 2 diabetes and heart failure.",
+        "The original cardiovascular outcome trials for SGLT2 inhibitors in patients with type 2 diabetes seemed to be broadly beneficial based on subgroup analyses by age and sex.",
+        "Subsequent analyses have found that the efficacy and safety of dapagliflozin spans age and sex groups in patients with type 2 diabetes, heart failure with preserved ejection fraction, and heart failure with reduced ejection fraction.",
+        "Yi et al. recently published data from the CREDENCE trial, examining the effects of canagliflozin in patients with type 2 diabetes, eGFR 30−90 mL/min/1.73 m2 and UACR > 300−5000 mg/g across three categories of age (< 60, 60–< 70, and ≥ 70 years) and by sex.",
+        "The authors showed no heterogeneity by age or sex in the primary composite endpoint and several secondary endpoints, which were similar but not identical to those from DAPA-CKD.",
+        "Our findings confirm those of Yi et al., and extend them to a population that included patients with non-diabetic CKD and patients with lower levels of eGFR, including a sizeable fraction of patients with CKD stage G4.",
+        "Our study provides support for extending SGLT2 inhibitor use broadly to patients with advanced CKD irrespective of age or sex.",
+        "It is noteworthy that both CREDENCE and DAPA-CKD observed similar patterns in racial composition by age and sex, with younger participants more likely to be Asian, older participants more likely to be White, and with more Black women than men enrolled.",
+        "This study has several strengths.",
+        "Data were derived from a randomized trial and major kidney and cardiovascular events were adjudicated by an independent panel.",
+        "Trial participants were diverse by age and sex as well as country of origin and primary cause of kidney disease.",
+        "The majority of participants were on guideline-recommended therapies at baseline; nearly all participants were treated with RAAS inhibitors and other agents proven to reduce rates of cardiovascular disease.",
+        "Effects of dapagliflozin were consistent across the spectrum of age and by sex whether considering risks of discrete events (which are generally observed among “rapid progressors”) as well as eGFR slope.",
+        "There was a broad inclusion criterion vis-à-vis age, with a sizeable proportion of patients < 50 and > 80 years.",
+        "The study also has several limitations.",
+        "First, while we can definitively state that there was no evidence of heterogeneity of the dapagliflozin effect according to age and sex (with the possible exception of the secondary cardiovascular composite endpoint by sex), the power to detect interactions was limited, and we may have missed subtle but clinically meaningful accentuation or attenuation of effects that might be evident in larger patient samples.",
+        "Second, the DAPA-CKD trial was stopped early following a recommendation from the Independent Data Monitoring Committee.",
+        "As a result, the trial accrued fewer than 75% of its anticipated number of events; thus, the precision of our estimated treatment effects within each age and sex subgroup was diminished.",
+        "Third, we did not collect eGFR data after the completion of the trial, which might have increased the observed difference in eGFR slope among age and sex groups, assuming that a fraction of the initial decline observed in dapagliflozin-treated patients could be reversible.",
+        "Finally, although we enrolled patients with a broad range of underlying kidney diseases, we cannot generalize our results to patients with type 1 diabetes, polycystic kidney disease, and other conditions requiring active immunosuppressive therapy who were excluded from participation.",
+        "In summary, dapagliflozin reduced the risks of mortality, cardiovascular events, and CKD progression in women and men, and among patients across the spectrum of age.",
+        "Perhaps most importantly, older patients, including in septuagenarians and octogenarians who comprised more than 25% of the participants enrolled in DAPA-CKD, experienced clinically meaningful relative and absolute benefits related to treatment.",
+        "Ageism and/or therapeutic nihilism should not discourage the use of dapagliflozin in older women and men who are likely to experience considerable benefit."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC11074069",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

@@ -1,0 +1,1051 @@
+{
+ "87c37b48d8dfcd2da7074ed4": {
+  "nct": "NCT00412984",
+  "parsed": {
+   "indication": "af",
+   "indication_label": "atrial fibrillation",
+   "main_inclusion_quote": "Males and females ≥ 18 yrs with atrial fibrillation (AF) and one or more of the following risk factors for stroke:",
+   "main_inclusion_plain": "took only people aged 18 or older with atrial fibrillation and at least one listed risk factor for stroke",
+   "main_inclusion_plain_note": null
+  },
+  "raw": "{\"indication\": \"af\", \"indication_label\": \"atrial fibrillation\", \"main_inclusion_quote\": \"Males and females ≥ 18 yrs with atrial fibrillation (AF) and one or more of the following risk factors for stroke:\", \"main_inclusion_plain\": \"took only people aged 18 or older with atrial fibrillation and at least one listed risk factor for stroke\", \"main_inclusion_plain_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:01Z"
+ },
+ "67984d1cc0b7ab38041d79e5": {
+  "nct": "NCT00403767",
+  "parsed": {
+   "indication": "af",
+   "indication_label": "atrial fibrillation",
+   "main_inclusion_quote": "Patients must have documented atrial fibrillation on 2 separate occasions within 6 months before screening",
+   "main_inclusion_plain": "took only people with atrial fibrillation that had been documented on 2 separate occasions within the 6 months before screening"
+  },
+  "raw": "{\"indication\": \"af\", \"indication_label\": \"atrial fibrillation\", \"main_inclusion_quote\": \"Patients must have documented atrial fibrillation on 2 separate occasions within 6 months before screening\", \"main_inclusion_plain\": \"took only people with atrial fibrillation that had been documented on 2 separate occasions within the 6 months before screening\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:03Z"
+ },
+ "faf0426df938a51f5e8d0738": {
+  "nct": "NCT00262600",
+  "parsed": {
+   "indication": "af",
+   "indication_label": "atrial fibrillation",
+   "main_inclusion_quote": "Patients with non-valvular atrial fibrillation (AF), at moderate to high risk of stroke, or systemic embolism with at least one additional risk factor",
+   "main_inclusion_plain": "took only people with atrial fibrillation not caused by a valve problem, who were at moderate to high risk of stroke or blood clots",
+   "main_inclusion_note": null
+  },
+  "raw": "{\"indication\": \"af\", \"indication_label\": \"atrial fibrillation\", \"main_inclusion_quote\": \"Patients with non-valvular atrial fibrillation (AF), at moderate to high risk of stroke, or systemic embolism with at least one additional risk factor\", \"main_inclusion_plain\": \"took only people with atrial fibrillation not caused by a valve problem, who were at moderate to high risk of stroke or blood clots\", \"main_inclusion_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:04Z"
+ },
+ "842618ce4d98c15bae58cbee": {
+  "nct": "NCT00781391",
+  "parsed": {
+   "indication": "af",
+   "indication_label": "atrial fibrillation",
+   "main_inclusion_quote": "History of documented AF within the prior 12 months",
+   "main_inclusion_plain": "took only people who had atrial fibrillation documented within the past 12 months",
+   "main_inclusion_plain_note": null
+  },
+  "raw": "{\"indication\": \"af\", \"indication_label\": \"atrial fibrillation\", \"main_inclusion_quote\": \"History of documented AF within the prior 12 months\", \"main_inclusion_plain\": \"took only people who had atrial fibrillation documented within the past 12 months\", \"main_inclusion_plain_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:06Z"
+ },
+ "f6972b77d48a361e881ab379": {
+  "nct": "NCT02801669",
+  "parsed": {
+   "indication": "af",
+   "indication_label": "atrial fibrillation",
+   "main_inclusion_quote": "Patients with Nonvalvular Atrial Fibrillation (NVAF) aged 80 years or older who are ineligible for available oral anticoagulation therapy",
+   "main_inclusion_plain": "took only people aged 80 or older with atrial fibrillation not caused by a heart valve problem, who could not take available blood-thinning pills"
+  },
+  "raw": "{\"indication\": \"af\", \"indication_label\": \"atrial fibrillation\", \"main_inclusion_quote\": \"Patients with Nonvalvular Atrial Fibrillation (NVAF) aged 80 years or older who are ineligible for available oral anticoagulation therapy\", \"main_inclusion_plain\": \"took only people aged 80 or older with atrial fibrillation not caused by a heart valve problem, who could not take available blood-thinning pills\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:07Z"
+ },
+ "ef92d23c210ca6c54b1f5045": {
+  "nct": "NCT00643201",
+  "parsed": {
+   "indication": "vte",
+   "indication_label": "a blood clot in a leg or lung (DVT/PE)",
+   "main_inclusion_quote": "Clinical diagnosis of DVT or PE",
+   "main_inclusion_plain": "took only people who had been diagnosed with a blood clot in a leg vein or in the lung"
+  },
+  "raw": "{\"indication\": \"vte\", \"indication_label\": \"a blood clot in a leg or lung (DVT/PE)\", \"main_inclusion_quote\": \"Clinical diagnosis of DVT or PE\", \"main_inclusion_plain\": \"took only people who had been diagnosed with a blood clot in a leg vein or in the lung\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:09Z"
+ },
+ "fb20e42dca4981a5d7730b98": {
+  "nct": "NCT00440193",
+  "parsed": null,
+  "raw": "{\"indication\": \"vte\", \"indication_label\": \"a clot in a leg vein (DVT)\", \"main_inclusion_quote\": \"Confirmed acute symptomatic proximal DVT without symptomatic PE\", \"main_inclusion_plain\": \"took only people with a confirmed new blood clot in a deep leg vein causing symptoms, and no symptomatic clot in the lung\", }",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:10Z"
+ },
+ "32cfb736ba10c58891be41ba": {
+  "nct": "NCT01131676",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Diagnosis of type 2 diabetes mellitus prior to informed consent",
+   "main_inclusion_plain": "took only people who had been diagnosed with type 2 diabetes before they agreed to join the trial"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Diagnosis of type 2 diabetes mellitus prior to informed consent\", \"main_inclusion_plain\": \"took only people who had been diagnosed with type 2 diabetes before they agreed to join the trial\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:12Z"
+ },
+ "5b081196e4d55ddc5326f225": {
+  "nct": "NCT03057977",
+  "parsed": {
+   "indication": "hf",
+   "indication_label": "chronic heart failure with reduced ejection fraction",
+   "main_inclusion_quote": "Patients with chronic HF (Chronic Heart Failure) NYHA (New York Heart Association Classification) class II-IV and reduced EF (Ejection Fraction) (LVEF (Left Ventricular Ejection Fraction) <=40%) and elevated NT-proBNP (N-terminal of the prohormone brain natriuretic peptide)",
+   "main_inclusion_plain": "took only people with long-term heart failure, a weak heart pumping strength, symptoms of some severity, and raised blood levels of a heart strain marker"
+  },
+  "raw": "{\"indication\": \"hf\", \"indication_label\": \"chronic heart failure with reduced ejection fraction\", \"main_inclusion_quote\": \"Patients with chronic HF (Chronic Heart Failure) NYHA (New York Heart Association Classification) class II-IV and reduced EF (Ejection Fraction) (LVEF (Left Ventricular Ejection Fraction) <=40%) and elevated NT-proBNP (N-terminal of the prohormone brain natriuretic peptide)\", \"main_inclusion_plain\": \"took only people with long-term heart failure, a weak heart pumping strength, symptoms of some severity, and raised blood levels of a heart strain marker\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:14Z"
+ },
+ "dac6f0a955285010a1b4a655": {
+  "nct": "NCT03057951",
+  "parsed": {
+   "indication": "hf",
+   "indication_label": "heart failure with preserved ejection fraction",
+   "main_inclusion_quote": "Patients with chronic HF (Chronic Heart Failure) NYHA (New York Heart Association classification) class II-IV and preserved EF (Ejection Fraction)(LVEF (Left Ventricular Ejection Fraction) \\> 40 %)",
+   "main_inclusion_plain": "took only people with long-term heart failure, symptoms of moderate to severe degree, and a heart that still pumps fairly well (ejection fraction above 40%)"
+  },
+  "raw": "{\"indication\": \"hf\", \"indication_label\": \"heart failure with preserved ejection fraction\", \"main_inclusion_quote\": \"Patients with chronic HF (Chronic Heart Failure) NYHA (New York Heart Association classification) class II-IV and preserved EF (Ejection Fraction)(LVEF (Left Ventricular Ejection Fraction) \\\\> 40 %)\", \"main_inclusion_plain\": \"took only people with long-term heart failure, symptoms of moderate to severe degree, and a heart that still pumps fairly well (ejection fraction above 40%)\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:15Z"
+ },
+ "0b3849ce74f35fdc79a92071": {
+  "nct": "NCT03036124",
+  "parsed": {
+   "indication": "hf",
+   "indication_label": "heart failure with reduced ejection fraction",
+   "main_inclusion_quote": "Established documented diagnosis of symptomatic HFrEF (NYHA functional class II-IV), which has been present for at least 2 months",
+   "main_inclusion_plain": "took only people with heart failure with symptoms, diagnosed at least 2 months earlier"
+  },
+  "raw": "{\"indication\": \"hf\", \"indication_label\": \"heart failure with reduced ejection fraction\", \"main_inclusion_quote\": \"Established documented diagnosis of symptomatic HFrEF (NYHA functional class II-IV), which has been present for at least 2 months\", \"main_inclusion_plain\": \"took only people with heart failure with symptoms, diagnosed at least 2 months earlier\", \"main_inclusion_plain_note\": null}\n\nCorrection — here is the object without the extra field:\n\n{\"indication\": \"hf\", \"indication_label\": \"heart failure with reduced ejection fraction\", \"main_inclusion_quote\": \"Established documented diagnosis of symptomatic HFrEF (NYHA functional class II-IV), which has been present for at least 2 months\", \"main_inclusion_plain\": \"took only people with heart failure with symptoms, diagnosed at least 2 months earlier\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:18Z"
+ },
+ "725b0ce4fff2010ecf402f15": {
+  "nct": "NCT03619213",
+  "parsed": null,
+  "raw": "{\"indication\": \"hf\", \"indication_label\": \"heart failure with preserved ejection fraction\", \"main_inclusion_quote\": \"Documented diagnosis of symptomatic heart failure (NYHA class II-IV) at enrolment\", \"main_inclusion_plain\": \"took only people with heart failure who had symptoms (class II to IV) when they joined the trial\", \"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:19Z"
+ },
+ "55105e1dfe578adbd1112c92": {
+  "nct": "NCT01730534",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Diagnosed with Type 2 Diabetes",
+   "main_inclusion_plain": "took only people who had been diagnosed with type 2 diabetes"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Diagnosed with Type 2 Diabetes\", \"main_inclusion_plain\": \"took only people who had been diagnosed with type 2 diabetes\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:21Z"
+ },
+ "4ad34225d7d6415bde093972": {
+  "nct": "NCT03036150",
+  "parsed": {
+   "indication": "ckd",
+   "indication_label": "chronic kidney disease",
+   "main_inclusion_quote": "eGFR ≥25 and ≤75 mL/min/1.73m2 (CKD-EPI Formula) at visit 1",
+   "main_inclusion_plain": "took only people whose kidney function test was moderately to severely reduced, within a set range, at the first visit",
+   "preface": null
+  },
+  "raw": "{\"indication\": \"ckd\", \"indication_label\": \"chronic kidney disease\", \"main_inclusion_quote\": \"eGFR ≥25 and ≤75 mL/min/1.73m2 (CKD-EPI Formula) at visit 1\", \"main_inclusion_plain\": \"took only people whose kidney function test was moderately to severely reduced, within a set range, at the first visit\", \"preface\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:22Z"
+ },
+ "0720b21164a7a7675b0fb5d4": {
+  "nct": "NCT02065791",
+  "parsed": null,
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes with diabetic kidney disease\", \"main_inclusion_quote\": \"Type 2 diabetes mellitus\", \"main_inclusion_",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:28Z"
+ },
+ "6620afd3da9b80b918d23d15": {
+  "nct": "NCT01986881",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Diagnosis of T2DM in accordance with American Diabetes Association (ADA) guidelines",
+   "main_inclusion_plain": "took only people with type 2 diabetes, diagnosed according to American Diabetes Association guidelines"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Diagnosis of T2DM in accordance with American Diabetes Association (ADA) guidelines\", \"main_inclusion_plain\": \"took only people with type 2 diabetes, diagnosed according to American Diabetes Association guidelines\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:29Z"
+ },
+ "1aa7a4d27fde48edd2d83c45": {
+  "nct": "NCT00239681",
+  "parsed": {
+   "indication": "ascvd",
+   "indication_label": "high heart disease risk (elevated C-reactive protein)",
+   "main_inclusion_quote": "Elevated levels of C-Reactive Protein (CRP) \\> 2.0 mg/L",
+   "main_inclusion_plain": "took only people with high levels of C-reactive protein, a blood marker of inflammation, above 2.0 mg/L"
+  },
+  "raw": "{\"indication\": \"ascvd\", \"indication_label\": \"high heart disease risk (elevated C-reactive protein)\", \"main_inclusion_quote\": \"Elevated levels of C-Reactive Protein (CRP) \\\\> 2.0 mg/L\", \"main_inclusion_plain\": \"took only people with high levels of C-reactive protein, a blood marker of inflammation, above 2.0 mg/L\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:30Z"
+ },
+ "ca67cc7d3571471553fa9956": {
+  "nct": "NCT00147602",
+  "parsed": {
+   "indication": "ascvd",
+   "indication_label": "previous stroke or transient ischemic attack",
+   "main_inclusion_quote": "Previous stroke or TIA",
+   "main_inclusion_plain": "took only people who had already had a stroke or a TIA (a brief, temporary stroke-like episode)"
+  },
+  "raw": "{\"indication\": \"ascvd\", \"indication_label\": \"previous stroke or transient ischemic attack\", \"main_inclusion_quote\": \"Previous stroke or TIA\", \"main_inclusion_plain\": \"took only people who had already had a stroke or a TIA (a brief, temporary stroke-like episode)\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:32Z"
+ },
+ "a9ebc10fe46d8065748370c6": {
+  "nct": "NCT00202878",
+  "parsed": {
+   "indication": "acs",
+   "indication_label": "recent high-risk acute coronary syndrome",
+   "main_inclusion_quote": "Clinically stable participants may be eligible to enroll within 10 days following hospital admission with high-risk acute coronary syndrome (either ST-elevation myocardial infarction \\[STEMI\\] or Non-STEMI or unstable angina)",
+   "main_inclusion_plain": "took only people who were stable within 10 days of being hospitalized for a high-risk heart attack or unstable angina"
+  },
+  "raw": "{\"indication\": \"acs\", \"indication_label\": \"recent high-risk acute coronary syndrome\", \"main_inclusion_quote\": \"Clinically stable participants may be eligible to enroll within 10 days following hospital admission with high-risk acute coronary syndrome (either ST-elevation myocardial infarction \\\\[STEMI\\\\] or Non-STEMI or unstable angina)\", \"main_inclusion_plain\": \"took only people who were stable within 10 days of being hospitalized for a high-risk heart attack or unstable angina\", \"indication_note\": null}\n\nCorrection: the response must be a single JSON object with only the specified keys. Here it is:\n\n{\"indication\": \"acs\", \"indication_label\": \"recent high-risk acute coronary syndrome\", \"main_inclusion_quote\": \"Clinically stable participants may be eligible to enroll within 10 days following hospital admission with high-risk acute coronary syndrome (either ST-elevation myocardial infarction \\\\[STEMI\\\\] or Non-STEMI or unstable angina)\", \"main_inclusion_plain\": \"took only people who were stable within 10 days of being hospitalized for a high-risk heart attack or unstable angina\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:35Z"
+ },
+ "8cec9a94704aba75491fabf0": {
+  "nct": "NCT01764633",
+  "parsed": {
+   "indication": "ascvd",
+   "indication_label": "heart or artery disease needing cholesterol lowering",
+   "main_inclusion_quote": "History of clinically evident cardiovascular disease at high risk for a recurrent event",
+   "main_inclusion_plain": "took only people with a history of heart or blood vessel disease who were at high risk of having another event",
+   "indication_label_note": null
+  },
+  "raw": "{\"indication\": \"ascvd\", \"indication_label\": \"heart or artery disease needing cholesterol lowering\", \"main_inclusion_quote\": \"History of clinically evident cardiovascular disease at high risk for a recurrent event\", \"main_inclusion_plain\": \"took only people with a history of heart or blood vessel disease who were at high risk of having another event\", \"indication_label_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:36Z"
+ },
+ "d05bcb5d4555dfba968de9ba": {
+  "nct": "NCT01663402",
+  "parsed": {
+   "indication": "acs",
+   "indication_label": "a recent acute coronary syndrome (heart attack or unstable angina)",
+   "main_inclusion_quote": "Recently (\\< 52 weeks) hospitalized for ACS.",
+   "main_inclusion_plain": "took only people who had been in the hospital within the past year for a heart attack or unstable angina"
+  },
+  "raw": "{\"indication\": \"acs\", \"indication_label\": \"a recent acute coronary syndrome (heart attack or unstable angina)\", \"main_inclusion_quote\": \"Recently (\\\\< 52 weeks) hospitalized for ACS.\", \"main_inclusion_plain\": \"took only people who had been in the hospital within the past year for a heart attack or unstable angina\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:38Z"
+ },
+ "7ea8b53ccdbcb22bbca01da3": {
+  "nct": "NCT02993406",
+  "parsed": {
+   "indication": "ascvd",
+   "indication_label": "heart or artery disease, or high risk, statin intolerant",
+   "main_inclusion_quote": "History of, or at high risk for, cardiovascular disease (CVD) including coronary artery disease, symptomatic peripheral arterial disease, cerebrovascular atherosclerotic disease, or at high risk for a cardiovascular event",
+   "main_inclusion_plain": "took only people who had heart or artery disease, or were at high risk of a cardiovascular event"
+  },
+  "raw": "{\"indication\": \"ascvd\", \"indication_label\": \"heart or artery disease, or high risk, statin intolerant\", \"main_inclusion_quote\": \"History of, or at high risk for, cardiovascular disease (CVD) including coronary artery disease, symptomatic peripheral arterial disease, cerebrovascular atherosclerotic disease, or at high risk for a cardiovascular event\", \"main_inclusion_plain\": \"took only people who had heart or artery disease, or were at high risk of a cardiovascular event\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:39Z"
+ },
+ "5b3311215c1361f045bac662": {
+  "nct": "NCT01492361",
+  "parsed": {
+   "indication": "ascvd",
+   "indication_label": "cardiovascular disease or high risk, high triglycerides",
+   "main_inclusion_quote": "Either having established cardiovascular disease or at high risk for cardiovascular disease",
+   "main_inclusion_plain": "took only people who already had cardiovascular disease or were at high risk for it"
+  },
+  "raw": "{\"indication\": \"ascvd\", \"indication_label\": \"heart or artery disease, or high risk, with high triglycerides\", \"main_inclusion_quote\": \"Either having established cardiovascular disease or at high risk for cardiovascular disease\", \"main_inclusion_plain\": \"took only people who already had cardiovascular disease or were at high risk for it\", \"main_inclusion_plain_note\": null}\n\nCorrection: the JSON should contain only the four requested keys. Here is the final answer:\n\n{\"indication\": \"ascvd\", \"indication_label\": \"cardiovascular disease or high risk, high triglycerides\", \"main_inclusion_quote\": \"Either having established cardiovascular disease or at high risk for cardiovascular disease\", \"main_inclusion_plain\": \"took only people who already had cardiovascular disease or were at high risk for it\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:42Z"
+ },
+ "8b5b8ad9af860b7433c206e5": {
+  "nct": "NCT03399370",
+  "parsed": {
+   "indication": "ascvd",
+   "indication_label": "heart or artery disease with high LDL cholesterol",
+   "main_inclusion_quote": "History of ASCVD (coronary heart disease \\[CHD\\], cardiovascular disease \\[CVD\\], or peripheral arterial disease \\[PAD\\]).",
+   "main_inclusion_plain": "took only people with a history of heart or artery disease, such as coronary heart disease, cardiovascular disease, or peripheral artery disease"
+  },
+  "raw": "{\"indication\": \"ascvd\", \"indication_label\": \"heart or artery disease with high LDL cholesterol\", \"main_inclusion_quote\": \"History of ASCVD (coronary heart disease \\\\[CHD\\\\], cardiovascular disease \\\\[CVD\\\\], or peripheral arterial disease \\\\[PAD\\\\]).\", \"main_inclusion_plain\": \"took only people with a history of heart or artery disease, such as coronary heart disease, cardiovascular disease, or peripheral artery disease\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:43Z"
+ },
+ "f1c1ad95528c8f1a5778acdc": {
+  "nct": "NCT01206062",
+  "parsed": {
+   "indication": "hypertension",
+   "indication_label": "high blood pressure",
+   "main_inclusion_quote": "130 - 180 mm Hg on 0 or 1 medication",
+   "main_inclusion_plain": "took only people whose blood pressure reading was 130 to 180 mm Hg while taking no medication or one medication",
+   "main_inclusion_note": null
+  },
+  "raw": "{\"indication\": \"hypertension\", \"indication_label\": \"high blood pressure\", \"main_inclusion_quote\": \"130 - 180 mm Hg on 0 or 1 medication\", \"main_inclusion_plain\": \"took only people whose blood pressure reading was 130 to 180 mm Hg while taking no medication or one medication\", \"main_inclusion_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:47Z"
+ },
+ "e2f038d8a0d31da9c90c3015": {
+  "nct": "NCT00122811",
+  "parsed": {
+   "indication": "hypertension",
+   "indication_label": "high blood pressure in very elderly people",
+   "main_inclusion_quote": "Sitting systolic BP 160-199 mmHg AND sitting diastolic BP \\< 110 mmHg",
+   "main_inclusion_plain": "took only people whose sitting blood pressure had a top number of 160 to 199 and a bottom number below 110"
+  },
+  "raw": "{\"indication\": \"hypertension\", \"indication_label\": \"high blood pressure in very elderly people\", \"main_inclusion_quote\": \"Sitting systolic BP 160-199 mmHg AND sitting diastolic BP \\\\< 110 mmHg\", \"main_inclusion_plain\": \"took only people whose sitting blood pressure had a top number of 160 to 199 and a bottom number below 110\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:48Z"
+ },
+ "295671dbb8ea08f8298a722e": {
+  "nct": "NCT03015311",
+  "parsed": {
+   "indication": "hypertension",
+   "indication_label": "high blood pressure",
+   "main_inclusion_quote": "Systolic BP between 140-190 mm Hg in the three screening visits or currently under anti-hypertension treatment",
+   "main_inclusion_plain": "took only people whose top blood pressure number was between 140 and 190 at three screening visits, or who were already on blood pressure treatment"
+  },
+  "raw": "{\"indication\": \"hypertension\", \"indication_label\": \"high blood pressure\", \"main_inclusion_quote\": \"Systolic BP between 140-190 mm Hg in the three screening visits or currently under anti-hypertension treatment\", \"main_inclusion_plain\": \"took only people whose top blood pressure number was between 140 and 190 at three screening visits, or who were already on blood pressure treatment\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:50Z"
+ },
+ "2e921168ef0f4348cd97c034": {
+  "nct": "NCT01035255",
+  "parsed": {
+   "indication": "hf",
+   "indication_label": "heart failure with reduced ejection fraction",
+   "main_inclusion_quote": "Patients with a diagnosis of CHF NYHA class II-IV and reduced ejection fraction (EF =\\< 35%) and elevated BNP.",
+   "main_inclusion_plain": "took only people with long-term heart failure, moderate to severe symptoms, a weak heart pumping function, and a raised blood level of the heart-strain marker BNP"
+  },
+  "raw": "{\"indication\": \"hf\", \"indication_label\": \"heart failure with reduced ejection fraction\", \"main_inclusion_quote\": \"Patients with a diagnosis of CHF NYHA class II-IV and reduced ejection fraction (EF =\\\\< 35%) and elevated BNP.\", \"main_inclusion_plain\": \"took only people with long-term heart failure, moderate to severe symptoms, a weak heart pumping function, and a raised blood level of the heart-strain marker BNP\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:52Z"
+ },
+ "d60fb28fdb72328d4c538529": {
+  "nct": "NCT00094302",
+  "parsed": {
+   "indication": "hf",
+   "indication_label": "heart failure with preserved pumping function",
+   "main_inclusion_quote": "Heart failure as defined by at least one of symptom (paroxysmal nocturnal dyspnea; orthopnea; or dyspnea on mild or moderate exertion) at the time of screening and at least one sign",
+   "main_inclusion_plain": "took only people with heart failure, shown by at least one symptom such as breathlessness and at least one sign such as swelling or rales",
+   "main_inclusion_plain_note": null
+  },
+  "raw": "{\"indication\": \"hf\", \"indication_label\": \"heart failure with preserved pumping function\", \"main_inclusion_quote\": \"Heart failure as defined by at least one of symptom (paroxysmal nocturnal dyspnea; orthopnea; or dyspnea on mild or moderate exertion) at the time of screening and at least one sign\", \"main_inclusion_plain\": \"took only people with heart failure, shown by at least one symptom such as breathlessness and at least one sign such as swelling or rales\", \"main_inclusion_plain_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:54Z"
+ },
+ "2cb29d7e4c3df9b5f5da9627": {
+  "nct": "NCT02861534",
+  "parsed": {
+   "indication": "hf",
+   "indication_label": "heart failure with reduced ejection fraction",
+   "main_inclusion_quote": "History of chronic HF (New York Heart Association \\[NYHA\\] Class II-IV) on standard therapy before qualifying HF decompensation",
+   "main_inclusion_plain": "took only people with long-standing heart failure, with moderate to severe symptoms, who were on standard treatment before their heart failure got worse",
+   "main_inclusion_note": null
+  },
+  "raw": "{\"indication\": \"hf\", \"indication_label\": \"heart failure with reduced ejection fraction\", \"main_inclusion_quote\": \"History of chronic HF (New York Heart Association \\\\[NYHA\\\\] Class II-IV) on standard therapy before qualifying HF decompensation\", \"main_inclusion_plain\": \"took only people with long-standing heart failure, with moderate to severe symptoms, who were on standard treatment before their heart failure got worse\", \"main_inclusion_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:56Z"
+ },
+ "83dad9b357253d316f8892c2": {
+  "nct": "NCT02540993",
+  "parsed": {
+   "indication": "ckd",
+   "indication_label": "chronic kidney disease in type 2 diabetes",
+   "main_inclusion_quote": "Diagnosis of chronic kidney disease (CKD) with at least one of the following criteria at run-in and screening visits:",
+   "main_inclusion_plain": "took only people with chronic kidney disease who also had type 2 diabetes and met certain urine protein and kidney function levels",
+   "ckd_note": null
+  },
+  "raw": "{\"indication\": \"ckd\", \"indication_label\": \"chronic kidney disease in type 2 diabetes\", \"main_inclusion_quote\": \"Diagnosis of chronic kidney disease (CKD) with at least one of the following criteria at run-in and screening visits:\", \"main_inclusion_plain\": \"took only people with chronic kidney disease who also had type 2 diabetes and met certain urine protein and kidney function levels\", \"ckd_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:57Z"
+ },
+ "49a0393b2ca011d64bfc24e4": {
+  "nct": "NCT00089791",
+  "parsed": {
+   "indication": "osteoporosis",
+   "indication_label": "osteoporosis",
+   "main_inclusion_quote": "Bone mineral density (BMD) T-Score at hip or spine must be less than -2.5",
+   "main_inclusion_plain": "took only people whose bone density scores at the hip or spine were below -2.5"
+  },
+  "raw": "{\"indication\": \"osteoporosis\", \"indication_label\": \"osteoporosis\", \"main_inclusion_quote\": \"Bone mineral density (BMD) T-Score at hip or spine must be less than -2.5\", \"main_inclusion_plain\": \"took only people whose bone density scores at the hip or spine were below -2.5\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:47:58Z"
+ },
+ "8e5c441cda5f139d8cab1562": {
+  "nct": "NCT00049829",
+  "parsed": {
+   "indication": "osteoporosis",
+   "indication_label": "osteoporosis",
+   "main_inclusion_quote": null,
+   "main_inclusion_plain": null
+  },
+  "raw": "{\"indication\": \"osteoporosis\", \"indication_label\": \"osteoporosis\", \"main_inclusion_quote\": null, \"main_inclusion_plain\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:00Z"
+ },
+ "54cd3db409123e302a9aebf9": {
+  "nct": "NCT01575834",
+  "parsed": {
+   "indication": "osteoporosis",
+   "indication_label": "postmenopausal osteoporosis",
+   "main_inclusion_quote": "Postmenopausal women with osteoporosis, defined as low bone mineral density (BMD T-score at the total hip or femoral neck of ≤ -2.50)",
+   "main_inclusion_plain": "took only women past menopause with osteoporosis, meaning low bone density at the hip or femoral neck on a bone scan",
+   "indication_label_note": null
+  },
+  "raw": "{\"indication\": \"osteoporosis\", \"indication_label\": \"postmenopausal osteoporosis\", \"main_inclusion_quote\": \"Postmenopausal women with osteoporosis, defined as low bone mineral density (BMD T-score at the total hip or femoral neck of ≤ -2.50)\", \"main_inclusion_plain\": \"took only women past menopause with osteoporosis, meaning low bone density at the hip or femoral neck on a bone scan\", \"indication_label_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:02Z"
+ },
+ "bd8701b85fec370f58da4bcf": {
+  "nct": "NCT01631214",
+  "parsed": {
+   "indication": "osteoporosis",
+   "indication_label": "osteoporosis in postmenopausal women",
+   "main_inclusion_quote": "Postmenopausal women who meet at least one of the following bone mineral density (BMD) and fracture criteria:",
+   "main_inclusion_plain": "took only people who are postmenopausal women with low bone density and certain spine or hip fractures",
+   "main_inclusion_plain_note": null
+  },
+  "raw": "{\"indication\": \"osteoporosis\", \"indication_label\": \"osteoporosis in postmenopausal women\", \"main_inclusion_quote\": \"Postmenopausal women who meet at least one of the following bone mineral density (BMD) and fracture criteria:\", \"main_inclusion_plain\": \"took only people who are postmenopausal women with low bone density and certain spine or hip fractures\", \"main_inclusion_plain_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:04Z"
+ },
+ "6b2ecc9e93c822da755c10c3": {
+  "nct": "NCT01343004",
+  "parsed": {
+   "indication": "osteoporosis",
+   "indication_label": "postmenopausal osteoporosis",
+   "main_inclusion_quote": "Healthy ambulatory postmenopausal (≥ 5 years) women from 50 to 85 years of age (inclusive) with a diagnosis of osteoporosis",
+   "main_inclusion_plain": "took only people who were healthy, walking women past menopause for at least 5 years, aged 50 to 85, diagnosed with osteoporosis",
+   "indication_label_note": null
+  },
+  "raw": "{\"indication\": \"osteoporosis\", \"indication_label\": \"postmenopausal osteoporosis\", \"main_inclusion_quote\": \"Healthy ambulatory postmenopausal (≥ 5 years) women from 50 to 85 years of age (inclusive) with a diagnosis of osteoporosis\", \"main_inclusion_plain\": \"took only people who were healthy, walking women past menopause for at least 5 years, aged 50 to 85, diagnosed with osteoporosis\", \"indication_label_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:05Z"
+ },
+ "fc5e2fc22a8898b27b425e78": {
+  "nct": "NCT01709110",
+  "parsed": {
+   "indication": "osteoporosis",
+   "indication_label": "postmenopausal osteoporosis",
+   "main_inclusion_quote": "Postmenopausal women with osteoporosis, as defined by low bone mineral density (BMD)",
+   "main_inclusion_plain": "took only people who are postmenopausal women with osteoporosis, meaning low bone mineral density"
+  },
+  "raw": "{\"indication\": \"osteoporosis\", \"indication_label\": \"postmenopausal osteoporosis\", \"main_inclusion_quote\": \"Postmenopausal women with osteoporosis, as defined by low bone mineral density (BMD)\", \"main_inclusion_plain\": \"took only people who are postmenopausal women with osteoporosis, meaning low bone mineral density\", \"main_inclusion_quote_note\": null}\n\nCorrection: here is the final object with only the requested keys.\n\n{\"indication\": \"osteoporosis\", \"indication_label\": \"postmenopausal osteoporosis\", \"main_inclusion_quote\": \"Postmenopausal women with osteoporosis, as defined by low bone mineral density (BMD)\", \"main_inclusion_plain\": \"took only people who are postmenopausal women with osteoporosis, meaning low bone mineral density\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:07Z"
+ },
+ "1436eee270a904e83715b135": {
+  "nct": "NCT01720446",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Men and women with type 2 diabetes mellitus",
+   "main_inclusion_plain": "took only people with type 2 diabetes, both men and women"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Men and women with type 2 diabetes mellitus\", \"main_inclusion_plain\": \"took only people with type 2 diabetes, both men and women\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:08Z"
+ },
+ "70c9ee174acc2f400f3089d0": {
+  "nct": "NCT03574597",
+  "parsed": {
+   "indication": "obesity",
+   "indication_label": "overweight or obesity with existing heart disease",
+   "main_inclusion_quote": "Body mass index (BMI) greater than or equal to 27 kg/m\\^2",
+   "main_inclusion_plain": "took only people with a body mass index (BMI) of 27 or higher"
+  },
+  "raw": "{\"indication\": \"obesity\", \"indication_label\": \"overweight or obesity with existing heart disease\", \"main_inclusion_quote\": \"Body mass index (BMI) greater than or equal to 27 kg/m\\\\^2\", \"main_inclusion_plain\": \"took only people with a body mass index (BMI) of 27 or higher\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:11Z"
+ },
+ "9d2fdfa19c63a4d7419b1509": {
+  "nct": "NCT02692716",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Male or female diagnosed with type 2 diabetes",
+   "main_inclusion_plain": "took only people with type 2 diabetes"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Male or female diagnosed with type 2 diabetes\", \"main_inclusion_plain\": \"took only people with type 2 diabetes\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:13Z"
+ },
+ "bfef2a6885459b5a2f5e326d": {
+  "nct": "NCT01179048",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Type 2 diabetes",
+   "main_inclusion_plain": "took only people with type 2 diabetes"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Type 2 diabetes\", \"main_inclusion_plain\": \"took only people with type 2 diabetes\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:14Z"
+ },
+ "80154932fbe4ff5c27fa8972": {
+  "nct": "NCT01394952",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Type 2 diabetes with Hemoglobin A1c equal to or less than 9.5% (equal to or less than 81 mmol/mol)",
+   "main_inclusion_plain": "took only people with type 2 diabetes whose blood sugar control (HbA1c) was 9.5% or lower"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Type 2 diabetes with Hemoglobin A1c equal to or less than 9.5% (equal to or less than 81 mmol/mol)\", \"main_inclusion_plain\": \"took only people with type 2 diabetes whose blood sugar control (HbA1c) was 9.5% or lower\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:15Z"
+ },
+ "b6361d413c7fcb68397dfb24": {
+  "nct": "NCT03730662",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Have been diagnosed with type 2 diabetes mellitus (T2DM)",
+   "main_inclusion_plain": "took only people with type 2 diabetes"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Have been diagnosed with type 2 diabetes mellitus (T2DM)\", \"main_inclusion_plain\": \"took only people with type 2 diabetes\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:16Z"
+ },
+ "2b214b3880a9fba3cb4cf66f": {
+  "nct": "NCT00790205",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Has T2DM",
+   "main_inclusion_plain": "took only people with type 2 diabetes"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Has T2DM\", \"main_inclusion_plain\": \"took only people with type 2 diabetes\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:17Z"
+ },
+ "ba15a55b7e73bc671a8d828b": {
+  "nct": "NCT01897532",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Documented diagnosis of T2DM before visit 1(screening).",
+   "main_inclusion_plain": "took only people who had a documented diagnosis of type 2 diabetes before the screening visit"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Documented diagnosis of T2DM before visit 1(screening).\", \"main_inclusion_plain\": \"took only people who had a documented diagnosis of type 2 diabetes before the screening visit\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:19Z"
+ },
+ "51b6564a21c27a746815c85a": {
+  "nct": "NCT00478205",
+  "parsed": {
+   "indication": "alzheimers",
+   "indication_label": "moderate to severe Alzheimer's disease",
+   "main_inclusion_quote": "There must be diagnostic evidence of probable Alzheimer's disease (AD).",
+   "main_inclusion_plain": "took only people with diagnostic evidence of probable Alzheimer's disease"
+  },
+  "raw": "{\"indication\": \"alzheimers\", \"indication_label\": \"moderate to severe Alzheimer's disease\", \"main_inclusion_quote\": \"There must be diagnostic evidence of probable Alzheimer's disease (AD).\", \"main_inclusion_plain\": \"took only people with diagnostic evidence of probable Alzheimer's disease\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:20Z"
+ },
+ "0ae1489883e5138010902106": {
+  "nct": "NCT00322153",
+  "parsed": {
+   "indication": "alzheimers",
+   "indication_label": "moderate-to-severe Alzheimer's disease dementia",
+   "main_inclusion_quote": "Diagnostic evidence of probable Alzheimer's disease consistent with criteria from the National Institute of Neurological and Communicative Disorders and Stroke-Alzheimer's Disease and Related Disorders Association (NINCDS-ADRDA) and the Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition, Text Revision (DSM-IV-TR)",
+   "main_inclusion_plain": "took only people with signs of probable Alzheimer's disease, based on standard diagnostic criteria for the condition."
+  },
+  "raw": "{\"indication\": \"alzheimers\", \"indication_label\": \"moderate-to-severe Alzheimer's disease dementia\", \"main_inclusion_quote\": \"Diagnostic evidence of probable Alzheimer's disease consistent with criteria from the National Institute of Neurological and Communicative Disorders and Stroke-Alzheimer's Disease and Related Disorders Association (NINCDS-ADRDA) and the Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition, Text Revision (DSM-IV-TR)\", \"main_inclusion_plain\": \"took only people with signs of probable Alzheimer's disease, based on standard diagnostic criteria for the condition.\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:23Z"
+ },
+ "495e95aeabd63119cbebda71": {
+  "nct": "NCT03887455",
+  "parsed": {
+   "indication": "alzheimers",
+   "indication_label": "early Alzheimer's disease",
+   "main_inclusion_quote": "Meet the National Institute of Aging - Alzheimer's Association (NIA-AA) core clinical criteria for MCI due to Alzheimer's disease - intermediate likelihood",
+   "main_inclusion_plain": "took only people with mild memory and thinking problems caused by Alzheimer's disease, or with mild Alzheimer's dementia",
+   "indication_label_note": null
+  },
+  "raw": "{\"indication\": \"alzheimers\", \"indication_label\": \"early Alzheimer's disease\", \"main_inclusion_quote\": \"Meet the National Institute of Aging - Alzheimer's Association (NIA-AA) core clinical criteria for MCI due to Alzheimer's disease - intermediate likelihood\", \"main_inclusion_plain\": \"took only people with mild memory and thinking problems caused by Alzheimer's disease, or with mild Alzheimer's dementia\", \"indication_label_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:24Z"
+ },
+ "4f987c4a49f927a34b56eccb": {
+  "nct": "NCT04437511",
+  "parsed": {
+   "indication": "alzheimers",
+   "indication_label": "early symptomatic Alzheimer's disease",
+   "main_inclusion_quote": "Gradual and progressive change in memory function reported by participants or informants for ≥ 6 months",
+   "main_inclusion_plain": "took only people whose memory had been slowly and steadily getting worse for at least 6 months, as reported by them or someone who knows them"
+  },
+  "raw": "{\"indication\": \"alzheimers\", \"indication_label\": \"early symptomatic Alzheimer's disease\", \"main_inclusion_quote\": \"Gradual and progressive change in memory function reported by participants or informants for ≥ 6 months\", \"main_inclusion_plain\": \"took only people whose memory had been slowly and steadily getting worse for at least 6 months, as reported by them or someone who knows them\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:25Z"
+ },
+ "8dcf079c00b3357db9f57bb0": {
+  "nct": "NCT00391872",
+  "parsed": {
+   "indication": "acs",
+   "indication_label": "acute coronary syndrome (ACS)",
+   "main_inclusion_quote": "Male or female 18 years or older who has been hospitalised for chest pain and potential ACS",
+   "main_inclusion_plain": "took only people aged 18 or older who were in hospital for chest pain and possible acute coronary syndrome"
+  },
+  "raw": "{\"indication\": \"acs\", \"indication_label\": \"acute coronary syndrome (heart attack or unstable angina)\", \"main_inclusion_quote\": \"Male or female 18 years or older who has been hospitalised for chest pain and potential ACS\", \"main_inclusion_plain\": \"took only people aged 18 or older who had been hospitalised for chest pain and possible acute coronary syndrome\", \"main_inclusion_plain_note\": null}\n\nCorrection — here is the object in exactly the requested format:\n\n{\"indication\": \"acs\", \"indication_label\": \"acute coronary syndrome (ACS)\", \"main_inclusion_quote\": \"Male or female 18 years or older who has been hospitalised for chest pain and potential ACS\", \"main_inclusion_plain\": \"took only people aged 18 or older who were in hospital for chest pain and possible acute coronary syndrome\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:27Z"
+ },
+ "f35fa2b1cb5bf350481e74dc": {
+  "nct": "NCT00097591",
+  "parsed": {
+   "indication": "acs",
+   "indication_label": "acute coronary syndrome needing a stent procedure",
+   "main_inclusion_quote": "A person who has been diagnosed with acute coronary syndrome and is to undergo a percutaneous coronary intervention.",
+   "main_inclusion_plain": "took only people diagnosed with acute coronary syndrome who were about to have a percutaneous coronary intervention"
+  },
+  "raw": "{\"indication\": \"acs\", \"indication_label\": \"acute coronary syndrome needing a stent procedure\", \"main_inclusion_quote\": \"A person who has been diagnosed with acute coronary syndrome and is to undergo a percutaneous coronary intervention.\", \"main_inclusion_plain\": \"took only people diagnosed with acute coronary syndrome who were about to have a percutaneous coronary intervention\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:29Z"
+ },
+ "7a3efdfe920307a9eb01eab6": {
+  "nct": "NCT01038583",
+  "parsed": {
+   "indication": "other",
+   "indication_label": "healthy older adults, aspirin for prevention",
+   "main_inclusion_quote": null,
+   "main_inclusion_plain": null
+  },
+  "raw": "{\"indication\": \"other\", \"indication_label\": \"healthy older adults, aspirin for prevention\", \"main_inclusion_quote\": null, \"main_inclusion_plain\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:31Z"
+ },
+ "a00eb3b7af5bbe2f6ccc206f": {
+  "nct": "NCT02551094",
+  "parsed": {
+   "indication": "acs",
+   "indication_label": "a recent heart attack",
+   "main_inclusion_quote": "Patient must have suffered a documented acute myocardial infarction within the last 30 days",
+   "main_inclusion_plain": "took only people who had a documented heart attack within the last 30 days"
+  },
+  "raw": "{\"indication\": \"acs\", \"indication_label\": \"a recent heart attack\", \"main_inclusion_quote\": \"Patient must have suffered a documented acute myocardial infarction within the last 30 days\", \"main_inclusion_plain\": \"took only people who had a documented heart attack within the last 30 days\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:33Z"
+ },
+ "dc3ae255b9bee115af25dd05": {
+  "nct": "NCT02216214",
+  "parsed": {
+   "indication": "oab",
+   "indication_label": "overactive bladder with urine leakage",
+   "main_inclusion_quote": "Subject has symptoms of wet overactive bladder (OAB) (urinary frequency and urgency with incontinence) for greater than or equal to 3 months prior to Screening.",
+   "main_inclusion_plain": "took only people who had had overactive bladder symptoms with urine leakage, including frequent and urgent need to urinate, for at least 3 months before screening"
+  },
+  "raw": "{\"indication\": \"oab\", \"indication_label\": \"overactive bladder with urine leakage\", \"main_inclusion_quote\": \"Subject has symptoms of wet overactive bladder (OAB) (urinary frequency and urgency with incontinence) for greater than or equal to 3 months prior to Screening.\", \"main_inclusion_plain\": \"took only people who had had overactive bladder symptoms with urine leakage, including frequent and urgent need to urinate, for at least 3 months before screening\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:35Z"
+ },
+ "9b9e909d32c96400a8bb6489": {
+  "nct": "NCT03492281",
+  "parsed": {
+   "indication": "oab",
+   "indication_label": "overactive bladder",
+   "main_inclusion_quote": "Has a history of OAB for at least 3 months prior to the Screening Visit.",
+   "main_inclusion_plain": "took only people who had had overactive bladder for at least 3 months before the screening visit"
+  },
+  "raw": "{\"indication\": \"oab\", \"indication_label\": \"overactive bladder\", \"main_inclusion_quote\": \"Has a history of OAB for at least 3 months prior to the Screening Visit.\", \"main_inclusion_plain\": \"took only people who had had overactive bladder for at least 3 months before the screening visit\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:36Z"
+ },
+ "61939d961695f4972ac8b332": {
+  "nct": "NCT04886596",
+  "parsed": {
+   "indication": "vaccine",
+   "indication_label": "healthy older adults (RSV vaccine)",
+   "main_inclusion_quote": "A male or female ≥ 60 YOA at the time of first vaccination, who live in the community (community dwelling participants) or in a long-term care facility (LTCF participants).",
+   "main_inclusion_plain": "took only people aged 60 or older who live at home in the community or in a long-term care facility"
+  },
+  "raw": "{\"indication\": \"vaccine\", \"indication_label\": \"healthy older adults (RSV vaccine)\", \"main_inclusion_quote\": \"A male or female ≥ 60 YOA at the time of first vaccination, who live in the community (community dwelling participants) or in a long-term care facility (LTCF participants).\", \"main_inclusion_plain\": \"took only people aged 60 or older who live at home in the community or in a long-term care facility\", \"}\n\nCorrection: here is the properly formed JSON object.\n\n{\"indication\": \"vaccine\", \"indication_label\": \"healthy older adults (RSV vaccine)\", \"main_inclusion_quote\": \"A male or female ≥ 60 YOA at the time of first vaccination, who live in the community (community dwelling participants) or in a long-term care facility (LTCF participants).\", \"main_inclusion_plain\": \"took only people aged 60 or older who live at home in the community or in a long-term care facility\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:38Z"
+ },
+ "58e034733f1ac6f0df3a926b": {
+  "nct": "NCT05035212",
+  "parsed": {
+   "indication": "vaccine",
+   "indication_label": "healthy older adults (RSV vaccine trial)",
+   "main_inclusion_quote": "Healthy participants who are determined by medical history, physical examination (if required), and clinical judgment of the investigator to be eligible for inclusion in the study.",
+   "main_inclusion_plain": "took only people judged healthy enough by their medical history, exam and the investigator's judgment to join the study"
+  },
+  "raw": "{\"indication\": \"vaccine\", \"indication_label\": \"healthy older adults (RSV vaccine trial)\", \"main_inclusion_quote\": \"Healthy participants who are determined by medical history, physical examination (if required), and clinical judgment of the investigator to be eligible for inclusion in the study.\", \"main_inclusion_plain\": \"took only people judged healthy enough by their medical history, exam and the investigator's judgment to join the study\", \"main_inclusion_plain_note\": null}\n\nCorrection: here is the object with only the requested keys.\n\n{\"indication\": \"vaccine\", \"indication_label\": \"healthy older adults (RSV vaccine trial)\", \"main_inclusion_quote\": \"Healthy participants who are determined by medical history, physical examination (if required), and clinical judgment of the investigator to be eligible for inclusion in the study.\", \"main_inclusion_plain\": \"took only people judged healthy enough by their medical history, exam and the investigator's judgment to join the study\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:41Z"
+ },
+ "979681c5b6872530707ffb37": {
+  "nct": "NCT01165229",
+  "parsed": {
+   "indication": "vaccine",
+   "indication_label": "healthy older adults (shingles vaccine)",
+   "main_inclusion_quote": "A male or female aged 70 years or older at the time of the first vaccination.",
+   "main_inclusion_plain": "took only people aged 70 years or older when they got their first vaccination"
+  },
+  "raw": "{\"indication\": \"vaccine\", \"indication_label\": \"healthy older adults (shingles vaccine)\", \"main_inclusion_quote\": \"A male or female aged 70 years or older at the time of the first vaccination.\", \"main_inclusion_plain\": \"took only people aged 70 years or older when they got their first vaccination\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:42Z"
+ },
+ "71e63a1e14e46f4d632b6c2c": {
+  "nct": "NCT01427309",
+  "parsed": {
+   "indication": "vaccine",
+   "indication_label": "healthy older adults (influenza vaccine)",
+   "main_inclusion_quote": "Aged ≥ 65 years on the day of vaccination",
+   "main_inclusion_plain": "took only people aged 65 years or older on the day they were vaccinated"
+  },
+  "raw": "{\"indication\": \"vaccine\", \"indication_label\": \"healthy older adults (influenza vaccine)\", \"main_inclusion_quote\": \"Aged ≥ 65 years on the day of vaccination\", \"main_inclusion_plain\": \"took only people aged 65 years or older on the day they were vaccinated\", \"main_inclusion_plain_note\": null}\n\nCorrection — here is the object in the exact requested format:\n\n{\"indication\": \"vaccine\", \"indication_label\": \"healthy older adults (influenza vaccine)\", \"main_inclusion_quote\": \"Aged ≥ 65 years on the day of vaccination\", \"main_inclusion_plain\": \"took only people aged 65 years or older on the day they were vaccinated\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:44Z"
+ },
+ "8829f4201142af42ad6ae461": {
+  "nct": "NCT00744263",
+  "parsed": {
+   "indication": "vaccine",
+   "indication_label": "healthy older adults (pneumococcal vaccine)",
+   "main_inclusion_quote": "Male or female adults aged 65 years or older on the day of vaccination and able to fulfill study requirements.",
+   "main_inclusion_plain": "took only people aged 65 or older on the day of vaccination who could meet the study's requirements"
+  },
+  "raw": "{\"indication\": \"vaccine\", \"indication_label\": \"healthy older adults (pneumococcal vaccine)\", \"main_inclusion_quote\": \"Male or female adults aged 65 years or older on the day of vaccination and able to fulfill study requirements.\", \"main_inclusion_plain\": \"took only people aged 65 or older on the day of vaccination who could meet the study's requirements\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:45Z"
+ },
+ "96f8a6864c45766a9f1e4e7a": {
+  "nct": "NCT01660126",
+  "parsed": {
+   "indication": "hypothyroid",
+   "indication_label": "subclinical underactive thyroid",
+   "main_inclusion_quote": "Community-dwelling patients aged \\>=65 years with Subclinical Hypothyroidism (SCH).",
+   "main_inclusion_plain": "took only people aged 65 or older, living in the community, with a mildly underactive thyroid (subclinical hypothyroidism)"
+  },
+  "raw": "{\"indication\": \"hypothyroid\", \"indication_label\": \"subclinical underactive thyroid\", \"main_inclusion_quote\": \"Community-dwelling patients aged \\\\>=65 years with Subclinical Hypothyroidism (SCH).\", \"main_inclusion_plain\": \"took only people aged 65 or older, living in the community, with a mildly underactive thyroid (subclinical hypothyroidism)\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:47Z"
+ },
+ "0c3a390b5ca35eca0e95f2db": {
+  "nct": "NCT04531462",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Japanese (defined as patient has parents who are Japanese) patients with diagnosis of Type 2 diabetes mellitus (T2DM) prior to informed consent",
+   "main_inclusion_plain": "took only people of Japanese parentage who had been diagnosed with type 2 diabetes before agreeing to join the trial"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Japanese (defined as patient has parents who are Japanese) patients with diagnosis of Type 2 diabetes mellitus (T2DM) prior to informed consent\", \"main_inclusion_plain\": \"took only people of Japanese parentage who had been diagnosed with type 2 diabetes before agreeing to join the trial\", \"indication_label_note\": null}\n\nCorrection — here is the clean object with only the requested keys:\n\n{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Japanese (defined as patient has parents who are Japanese) patients with diagnosis of Type 2 diabetes mellitus (T2DM) prior to informed consent\", \"main_inclusion_plain\": \"took only people of Japanese parentage who had been diagnosed with type 2 diabetes before agreeing to join the trial\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:51Z"
+ },
+ "3b54c4f016abbdee351b068b": {
+  "nct": "NCT00418834",
+  "parsed": {
+   "indication": "ascvd",
+   "indication_label": "high cholesterol in people at high risk of heart disease",
+   "main_inclusion_quote": "Patient has hyperlipidemia with LDL level greater than 70 mg/dl or 100 mg/dl depending on their CHD risk category",
+   "main_inclusion_plain": "took only people with high cholesterol, meaning LDL above 70 or 100 mg/dl depending on their risk of heart disease",
+   "main_inclusion_quote_note": null
+  },
+  "raw": "{\"indication\": \"ascvd\", \"indication_label\": \"high cholesterol in people at high risk of heart disease\", \"main_inclusion_quote\": \"Patient has hyperlipidemia with LDL level greater than 70 mg/dl or 100 mg/dl depending on their CHD risk category\", \"main_inclusion_plain\": \"took only people with high cholesterol, meaning LDL above 70 or 100 mg/dl depending on their risk of heart disease\", \"main_inclusion_quote_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:52Z"
+ },
+ "9330210bf96cc02d13c656eb": {
+  "nct": "NCT01615198",
+  "parsed": {
+   "indication": "hypertension",
+   "indication_label": "high blood pressure (essential hypertension)",
+   "main_inclusion_quote": "Patients with essential hypertension, untreated or currently taking antihypertensive therapy must have a mean sitting systolic blood pressure ≥ 150 mmHg and \\< 180 mmHg",
+   "main_inclusion_plain": "took only people with essential hypertension, treated or not, whose average sitting top blood pressure number was at least 150 and under 180",
+   "indication_key_check": "hypertension"
+  },
+  "raw": "{\"indication\": \"hypertension\", \"indication_label\": \"high blood pressure (essential hypertension)\", \"main_inclusion_quote\": \"Patients with essential hypertension, untreated or currently taking antihypertensive therapy must have a mean sitting systolic blood pressure ≥ 150 mmHg and \\\\< 180 mmHg\", \"main_inclusion_plain\": \"took only people with essential hypertension, treated or not, whose average sitting top blood pressure number was at least 150 and under 180\", \"indication_key_check\": \"hypertension\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:54Z"
+ },
+ "940b53424b172d1c30c9b8de": {
+  "nct": "NCT00123955",
+  "parsed": {
+   "indication": "hf",
+   "indication_label": "diastolic heart failure",
+   "main_inclusion_quote": "Diagnosis of diastolic heart failure",
+   "main_inclusion_plain": "took only people who had been diagnosed with diastolic heart failure"
+  },
+  "raw": "{\"indication\": \"hf\", \"indication_label\": \"diastolic heart failure\", \"main_inclusion_quote\": \"Diagnosis of diastolic heart failure\", \"main_inclusion_plain\": \"took only people who had been diagnosed with diastolic heart failure\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:55Z"
+ },
+ "a30af114a32299566098556b": {
+  "nct": "NCT02753283",
+  "parsed": {
+   "indication": "osteoporosis",
+   "indication_label": "osteoporosis or low bone mass in nursing home residents",
+   "main_inclusion_quote": "Ambulatory male and female residents with osteoporosis or low bone mass (at risk for fracture) ages 65 and older will be considered if:",
+   "main_inclusion_plain": "took only people aged 65 and older who walk with some help and have osteoporosis or low bone mass, putting them at risk of fracture",
+   "main_inclusion_plain_note": null
+  },
+  "raw": "{\"indication\": \"osteoporosis\", \"indication_label\": \"osteoporosis or low bone mass in nursing home residents\", \"main_inclusion_quote\": \"Ambulatory male and female residents with osteoporosis or low bone mass (at risk for fracture) ages 65 and older will be considered if:\", \"main_inclusion_plain\": \"took only people aged 65 and older who walk with some help and have osteoporosis or low bone mass, putting them at risk of fracture\", \"main_inclusion_plain_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:57Z"
+ },
+ "6b2fa24dfe7ae074e81437a7": {
+  "nct": "NCT02589600",
+  "parsed": {
+   "indication": "osteoporosis",
+   "indication_label": "osteoporosis or high risk of osteoporotic fracture",
+   "main_inclusion_quote": "osteoporosis by axial bone density (spine, hip or forearm bone mineral density (BMD) T-score ≤ -2.5 SD)",
+   "main_inclusion_plain": "took only people with osteoporosis shown by a low bone density score in the spine, hip or forearm"
+  },
+  "raw": "{\"indication\": \"osteoporosis\", \"indication_label\": \"osteoporosis or high risk of osteoporotic fracture\", \"main_inclusion_quote\": \"osteoporosis by axial bone density (spine, hip or forearm bone mineral density (BMD) T-score ≤ -2.5 SD)\", \"main_inclusion_plain\": \"took only people with osteoporosis shown by a low bone density score in the spine, hip or forearm\", \"note\": null}\n\nCorrection: I included an extra key not in the requested schema. Here is the proper object:\n\n{\"indication\": \"osteoporosis\", \"indication_label\": \"osteoporosis or high risk of osteoporotic fracture\", \"main_inclusion_quote\": \"osteoporosis by axial bone density (spine, hip or forearm bone mineral density (BMD) T-score ≤ -2.5 SD)\", \"main_inclusion_plain\": \"took only people with osteoporosis shown by a low bone density score in the spine, hip or forearm\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:48:59Z"
+ },
+ "bde0bd09da8595ac1ad7a95e": {
+  "nct": "NCT01189890",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Diagnosis of type 2 diabetes mellitus",
+   "main_inclusion_plain": "took only people with a diagnosis of type 2 diabetes"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Diagnosis of type 2 diabetes mellitus\", \"main_inclusion_plain\": \"took only people with a diagnosis of type 2 diabetes\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:49:00Z"
+ },
+ "3237df56b621e1762d6fd976": {
+  "nct": "NCT01084005",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Type 2 diabetes mellitus",
+   "main_inclusion_plain": "took only people with type 2 diabetes"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Type 2 diabetes mellitus\", \"main_inclusion_plain\": \"took only people with type 2 diabetes\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:49:02Z"
+ },
+ "d42602831191e20ea639c898": {
+  "nct": "NCT01538446",
+  "parsed": {
+   "indication": "acs",
+   "indication_label": "acute coronary syndrome treated with stenting",
+   "main_inclusion_quote": "Acute coronary syndrome (STEMI and NSTEMI) treated by PCI",
+   "main_inclusion_plain": "took only people with an acute coronary syndrome (a heart attack type event) who were treated with a procedure to open the artery"
+  },
+  "raw": "{\"indication\": \"acs\", \"indication_label\": \"acute coronary syndrome treated with stenting\", \"main_inclusion_quote\": \"Acute coronary syndrome (STEMI and NSTEMI) treated by PCI\", \"main_inclusion_plain\": \"took only people with an acute coronary syndrome (a heart attack type event) who were treated with a procedure to open the artery\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:49:04Z"
+ },
+ "d165f72b489d20a3b8238a24": {
+  "nct": "NCT02317198",
+  "parsed": {
+   "indication": "acs",
+   "indication_label": "recent heart attack or unstable angina",
+   "main_inclusion_quote": "Hospitalization for NSTEMI or UA \\< 72 hours",
+   "main_inclusion_plain": "took only people who were in hospital for a certain type of heart attack or unstable angina within the last 72 hours"
+  },
+  "raw": "{\"indication\": \"acs\", \"indication_label\": \"recent heart attack or unstable angina\", \"main_inclusion_quote\": \"Hospitalization for NSTEMI or UA \\\\< 72 hours\", \"main_inclusion_plain\": \"took only people who were in hospital for a certain type of heart attack or unstable angina within the last 72 hours\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:49:05Z"
+ },
+ "25414da9bee42c81d183dea1": {
+  "nct": "NCT04255433",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Men or women at least 40 years old with a diagnosis of type 2 diabetes",
+   "main_inclusion_plain": "took only people aged 40 or older with type 2 diabetes"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Men or women at least 40 years old with a diagnosis of type 2 diabetes\", \"main_inclusion_plain\": \"took only people aged 40 or older with type 2 diabetes\", \"main_inclusion_plain_note\": null}\n\nCorrection: I should return only the specified keys. Final answer:\n\n{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Men or women at least 40 years old with a diagnosis of type 2 diabetes\", \"main_inclusion_plain\": \"took only people aged 40 or older with type 2 diabetes\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:43Z"
+ },
+ "5eb1b4c355e0fb584d367d6e": {
+  "nct": "NCT00291330",
+  "parsed": {
+   "indication": "vte",
+   "indication_label": "a blood clot in a leg or lung (DVT/PE)",
+   "main_inclusion_quote": "Acute deep vein thrombosis (DVT) of the leg involving proximal veins, and/or pulmonary embolism (PE) iin patients for whom at least 6 months of anticoagulant therapy is considered appropriate",
+   "main_inclusion_plain": "took only people with a new blood clot in a leg vein and/or in the lung who needed at least 6 months of blood thinners"
+  },
+  "raw": "{\"indication\": \"vte\", \"indication_label\": \"a blood clot in a leg or lung (DVT/PE)\", \"main_inclusion_quote\": \"Acute deep vein thrombosis (DVT) of the leg involving proximal veins, and/or pulmonary embolism (PE) iin patients for whom at least 6 months of anticoagulant therapy is considered appropriate\", \"main_inclusion_plain\": \"took only people with a new blood clot in a leg vein and/or in the lung who needed at least 6 months of blood thinners\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:43Z"
+ },
+ "28fa3f242fa6a817f7363fe1": {
+  "nct": "NCT01032629",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Patients must have a diagnosis of type 2 diabetes mellitus",
+   "main_inclusion_plain": "took only people with a diagnosis of type 2 diabetes"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Patients must have a diagnosis of type 2 diabetes mellitus\", \"main_inclusion_plain\": \"took only people with a diagnosis of type 2 diabetes\", \"main_inclusion_quote_note\": null}\n\nWait—correcting to the required schema exactly:\n\n{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Patients must have a diagnosis of type 2 diabetes mellitus\", \"main_inclusion_plain\": \"took only people with a diagnosis of type 2 diabetes\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:43Z"
+ },
+ "84cd7295764a1b498aaba15f": {
+  "nct": "NCT02545049",
+  "parsed": {
+   "indication": "ckd",
+   "indication_label": "diabetic kidney disease with type 2 diabetes",
+   "main_inclusion_quote": "Diagnosis of Diabetic Kidney Disease",
+   "main_inclusion_plain": "took only people with a diagnosis of diabetic kidney disease"
+  },
+  "raw": "{\"indication\": \"ckd\", \"indication_label\": \"diabetic kidney disease with type 2 diabetes\", \"main_inclusion_quote\": \"Diagnosis of Diabetic Kidney Disease\", \"main_inclusion_plain\": \"took only people with a diagnosis of diabetic kidney disease\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:45Z"
+ },
+ "27aad755dd41abe1ed05b8ae": {
+  "nct": "NCT03872401",
+  "parsed": {
+   "indication": "ascvd",
+   "indication_label": "heart or artery disease, or high risk of it",
+   "main_inclusion_quote": "Diagnostic evidence of at least one of the following (A-D) at screening:",
+   "main_inclusion_plain": "took only people with medical evidence at screening of at least one of the listed qualifying conditions (A to D)."
+  },
+  "raw": "{\"indication\": \"ascvd\", \"indication_label\": \"heart or artery disease, or high risk of it\", \"main_inclusion_quote\": \"Diagnostic evidence of at least one of the following (A-D) at screening:\", \"main_inclusion_plain\": \"took only people with medical evidence at screening of at least one of the listed qualifying conditions (A to D).\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:46Z"
+ },
+ "8ec749e6dbfb4ac8f61715be": {
+  "nct": "NCT01507831",
+  "parsed": {
+   "indication": "ascvd",
+   "indication_label": "high cholesterol with heart disease or high risk",
+   "main_inclusion_quote": "B) Participants with hypercholesterolemia together with established CHD or CHD risk equivalents.",
+   "main_inclusion_plain": "took only people with high cholesterol not well controlled by treatment, who either had familial high cholesterol or had heart disease or similar risk"
+  },
+  "raw": "{\"indication\": \"ascvd\", \"indication_label\": \"high cholesterol with heart disease or high risk\", \"main_inclusion_quote\": \"B) Participants with hypercholesterolemia together with established CHD or CHD risk equivalents.\", \"main_inclusion_plain\": \"took only people with high cholesterol not well controlled by treatment, who either had familial high cholesterol or had heart disease or similar risk\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:44Z"
+ },
+ "a0aa4489ed2e040b9b9a21b7": {
+  "nct": "NCT00501059",
+  "parsed": {
+   "indication": "ascvd",
+   "indication_label": "moderate risk of heart disease (primary prevention)",
+   "main_inclusion_quote": "Males aged 55 years and above with 2 to 4 risk factors.",
+   "main_inclusion_plain": "took only people with moderate heart disease risk: men aged 55 or older with 2 to 4 risk factors, or women 60 or older with 3 or more"
+  },
+  "raw": "{\"indication\": \"ascvd\", \"indication_label\": \"moderate risk of heart disease (primary prevention)\", \"main_inclusion_quote\": \"Males aged 55 years and above with 2 to 4 risk factors.\", \"main_inclusion_plain\": \"took only people with moderate heart disease risk: men aged 55 or older with 2 to 4 risk factors, or women 60 or older with 3 or more\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:44Z"
+ },
+ "b8dc3c6fd57f23a0de9077f0": {
+  "nct": "NCT00662909",
+  "parsed": {
+   "indication": "oab",
+   "indication_label": "overactive bladder",
+   "main_inclusion_quote": "Patient has symptoms of overactive bladder for ≥ 3 months",
+   "main_inclusion_plain": "took only people who had had symptoms of overactive bladder for at least 3 months"
+  },
+  "raw": "{\"indication\": \"oab\", \"indication_label\": \"overactive bladder\", \"main_inclusion_quote\": \"Patient has symptoms of overactive bladder for ≥ 3 months\", \"main_inclusion_plain\": \"took only people who had had symptoms of overactive bladder for at least 3 months\", \"main_inclusion_plain_note\": null}\n\nCorrection: the output must be one JSON object with only the specified keys. Here is the corrected version:\n\n{\"indication\": \"oab\", \"indication_label\": \"overactive bladder\", \"main_inclusion_quote\": \"Patient has symptoms of overactive bladder for ≥ 3 months\", \"main_inclusion_plain\": \"took only people who had had symptoms of overactive bladder for at least 3 months\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:45Z"
+ },
+ "bb44fe7e3d5eee33495b65b1": {
+  "nct": "NCT03914326",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Diagnosed with type 2 diabetes mellitus",
+   "main_inclusion_plain": "took only people with type 2 diabetes"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Diagnosed with type 2 diabetes mellitus\", \"main_inclusion_plain\": \"took only people with type 2 diabetes\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:44Z"
+ },
+ "3016470b19b32b3976595be8": {
+  "nct": "NCT03495102",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Have type 2 diabetes mellitus (T2DM) for at least 6 months",
+   "main_inclusion_plain": "took only people who had type 2 diabetes for at least 6 months",
+   "main_inclusion_plain_note": null
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Have type 2 diabetes mellitus (T2DM) for at least 6 months\", \"main_inclusion_plain\": \"took only people who had type 2 diabetes for at least 6 months\", \"main_inclusion_plain_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:44Z"
+ },
+ "e36b7f50581aec22889ed4d6": {
+  "nct": "NCT00318461",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Subjects diagnosed with type 2 diabetes and treated with oral anti-diabetic drugs (OADs) for at least 3 months",
+   "main_inclusion_plain": "took only people with type 2 diabetes who had been treated with diabetes pills for at least 3 months",
+   "main_inclusion_quote_note": null
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Subjects diagnosed with type 2 diabetes and treated with oral anti-diabetic drugs (OADs) for at least 3 months\", \"main_inclusion_plain\": \"took only people with type 2 diabetes who had been treated with diabetes pills for at least 3 months\", \"main_inclusion_quote_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:45Z"
+ },
+ "d5be6b65e45b0ade4727bb4a": {
+  "nct": "NCT01958671",
+  "parsed": {
+   "indication": "t2d",
+   "indication_label": "type 2 diabetes",
+   "main_inclusion_quote": "Diagnosis of T2DM in accordance to American Diabetes Association guidelines",
+   "main_inclusion_plain": "took only people diagnosed with type 2 diabetes according to American Diabetes Association guidelines"
+  },
+  "raw": "{\"indication\": \"t2d\", \"indication_label\": \"type 2 diabetes\", \"main_inclusion_quote\": \"Diagnosis of T2DM in accordance to American Diabetes Association guidelines\", \"main_inclusion_plain\": \"took only people diagnosed with type 2 diabetes according to American Diabetes Association guidelines\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:45Z"
+ },
+ "7fbdb312bff1e414cec396df": {
+  "nct": "NCT02666664",
+  "parsed": {
+   "indication": "ascvd",
+   "indication_label": "high cholesterol with heart or artery disease risk",
+   "main_inclusion_quote": "High cardiovascular risk (diagnosis of HeFH or ASCVD)",
+   "main_inclusion_plain": "took only people at high risk of heart problems because of inherited high cholesterol (HeFH) or heart and artery disease (ASCVD)",
+   "main_inclusion_quote_note": null
+  },
+  "raw": "{\"indication\": \"ascvd\", \"indication_label\": \"high cholesterol with heart or artery disease risk\", \"main_inclusion_quote\": \"High cardiovascular risk (diagnosis of HeFH or ASCVD)\", \"main_inclusion_plain\": \"took only people at high risk of heart problems because of inherited high cholesterol (HeFH) or heart and artery disease (ASCVD)\", \"main_inclusion_quote_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:47Z"
+ },
+ "0abb8e43922f32d3de3cd0de": {
+  "nct": "NCT03400800",
+  "parsed": {
+   "indication": "ascvd",
+   "indication_label": "atherosclerotic heart or artery disease with high cholesterol",
+   "main_inclusion_quote": "History of ASCVD (coronary heart disease \\[CHD\\], cardiovascular disease \\[CVD\\], or peripheral arterial disease \\[PAD\\]).",
+   "main_inclusion_plain": "took only people with a history of heart disease, blood vessel disease, or poor circulation in the arteries of the legs or arms"
+  },
+  "raw": "{\"indication\": \"ascvd\", \"indication_label\": \"atherosclerotic heart or artery disease with high cholesterol\", \"main_inclusion_quote\": \"History of ASCVD (coronary heart disease \\\\[CHD\\\\], cardiovascular disease \\\\[CVD\\\\], or peripheral arterial disease \\\\[PAD\\\\]).\", \"main_inclusion_plain\": \"took only people with a history of heart disease, blood vessel disease, or poor circulation in the arteries of the legs or arms\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:46Z"
+ },
+ "a8cbcd7e9d6dd48653ccb2ec": {
+  "nct": "NCT01165177",
+  "parsed": {
+   "indication": "vaccine",
+   "indication_label": "healthy older adults (shingles vaccine)",
+   "main_inclusion_quote": "A male or female aged 50 years or older at the time of the first vaccination;",
+   "main_inclusion_plain": "took only people who were men or women aged 50 years or older when they got their first vaccination",
+   "main_inclusion_plain_note": null
+  },
+  "raw": "{\"indication\": \"vaccine\", \"indication_label\": \"healthy older adults (shingles vaccine)\", \"main_inclusion_quote\": \"A male or female aged 50 years or older at the time of the first vaccination;\", \"main_inclusion_plain\": \"took only people who were men or women aged 50 years or older when they got their first vaccination\", \"main_inclusion_plain_note\": null}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:46Z"
+ },
+ "f78c476d1e072f188ab66cb9": {
+  "nct": "NCT03902080",
+  "parsed": {
+   "indication": "oab",
+   "indication_label": "overactive bladder in men with BPH",
+   "main_inclusion_quote": "having an average of ≥ 3 urgency episodes per day over the 3-day diary period",
+   "main_inclusion_plain": "took only people who had an average of at least 3 sudden urges to urinate per day over a 3-day bladder diary"
+  },
+  "raw": "{\"indication\": \"oab\", \"indication_label\": \"overactive bladder in men with BPH\", \"main_inclusion_quote\": \"having an average of ≥ 3 urgency episodes per day over the 3-day diary period\", \"main_inclusion_plain\": \"took only people who had an average of at least 3 sudden urges to urinate per day over a 3-day bladder diary\"}",
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:49Z"
+ }
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "nct": "NCT00403767",
+  "quote": "concurrent antithrombotic drugs other than aspirin",
+  "rules": [
+   {
+    "dim": "antiplatelet",
+    "kind": "exclude",
+    "field": "meds",
+    "op": "has",
+    "value": [
+     "p2y12",
+     "dual_antiplatelet"
+    ],
+    "unit": null
+   }
+  ],
+  "why": "The extractor filed this as a vague anticoagulant rule (would make anyone switching from warfarin Unclear). The sentence excludes antithrombotic drugs other than aspirin taken alongside the study drug: a P2Y12 drug (clopidogrel, ticagrelor, prasugrel) or aspirin plus one. Mapped by hand; quote verified by code like every other."
+ }
+]

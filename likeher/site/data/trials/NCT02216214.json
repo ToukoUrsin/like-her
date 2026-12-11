@@ -1,0 +1,160 @@
+{
+ "nct": "NCT02216214",
+ "acronym": "PILLAR",
+ "title": "Study to Evaluate the Efficacy, Safety, and Tolerability of Mirabegron in Older Adult Subjects With Overactive Bladder (OAB)",
+ "official_title": "A Phase 4, Double-Blind, Randomized, Placebo-Controlled, Parallel Group, Multi-Center Study to Evaluate the Efficacy, Safety, and Tolerability of Mirabegron in Older Adult Subjects With Overactive Bladder (OAB)",
+ "drugs": [
+  "mirabegron"
+ ],
+ "comparator": "Placebo",
+ "condition": "Overactive Bladder (OAB)",
+ "enrollment": 888,
+ "phase": [
+  "PHASE4"
+ ],
+ "status": "COMPLETED",
+ "completed": "2018-01-02",
+ "sponsor": "Astellas Pharma Global Development, Inc.",
+ "registry_url": "https://clinicaltrials.gov/study/NCT02216214",
+ "eligibility_text": "Inclusion Criteria assessed at Visit 1 (Screening):\n\n* Subject is willing and able to complete the micturition diary and questionnaires correctly.\n* Subject has symptoms of wet overactive bladder (OAB) (urinary frequency and urgency with incontinence) for greater than or equal to 3 months prior to Screening.\n* Subject agrees not to participate in another interventional study from the time of screening until the final study visit.\n\nInclusion Criteria assessed after placebo run-in period at Visit 3 (Baseline):\n\n* Subject continues to meet all inclusion criteria of Visit 1.\n* Subjects must experience at least one incontinence episode in the placebo run-in period based on the 3-day micturition diary.\n* Subject must experience at least 3 episodes of urgency (grade 3 or 4) based on the 3-day micturition diary.\n* Subject must experience an average of greater than or equal to 8 micturitions/day based on the 3-day micturition diary.\n\nExclusion Criteria assessed at Visit 1 (Screening):\n\n* Subject has ongoing symptoms suggestive of bladder outlet obstruction (BOO) or history of BOO that is currently not well controlled.\n* Subject has Post-Void Residual Volume (PVR) greater than 150 mL.\n* Subject has neurogenic bladder or neurological dysfunction or injury which could affect the lower urinary tract or nerve supply.\n* Subject has significant stress incontinence or mixed stress/urgency incontinence where stress is the predominant factor as determined by the Investigator (for female subjects confirmed by a cough provocation test). Subjects with a history of stress incontinence that is currently treated (e.g. remote history of surgery for stress incontinence) may be included as long as they pass cough provocation test.\n* Subject has an indwelling catheter or practices intermittent self-catheterization.\n* Subject has evidence of Urinary Tract Infection (UTI). Urine culture and sensitivity will be performed for positive leukocytes, or nitrites, or turbidity, or at the investigator's discretion and will be confirmed with a culture greater than 100,000 cfu/mL. If a subject has a UTI at Screening (Visit 1), the subject can be rescreened after successful treatment of the UTI (confirmed by a laboratory result of negative urine culture).\n* Subject has a chronic inflammatory condition such as interstitial cystitis, bladder stones, previous pelvic radiation therapy, or previous or current malignant disease of the pelvic organs (i.e., within the confines of the pelvis including the bladder and rectum in both sexes and the uterus, ovaries, and fallopian tubes in females; organs of the lower gastrointestinal tract are not necessarily considered pelvic organs as the distal ascending colon, the full transverse colon and proximal portion of the descending colon are in the abdomen).\n* Subject resides in a nursing home.\n* Subject is likely to enter a hospital or nursing home due to medical instability within the next 6 months in the opinion of the Investigator.\n* Subject has received intravesical injection in the past 12 months with botulinum toxin, resiniferatoxin, or capsaicin.\n* Subject has received electro-stimulation therapy for OAB (e.g. sacral nerve stimulation or Percutaneous Tibial Nerve Stimulation [PTNS]).\n* Subject began or has changed a bladder training program or pelvic floor exercises less than 30 days prior to Screening.\n* Subject has moderate or severe hepatic impairment defined as Child-Pugh Class B or C.\n* Subject has severe renal impairment defined as estimated creatinine clearance less than 29 mL/min determined by Estimated Glomerular Filtration Rate (eGFR, Cockroft-Gault, or MDRD formulae). A subject with end stage renal disease or undergoing dialysis is also not a candidate for the study.\n* Subject has severe uncontrolled hypertension, which is defined as a sitting systolic blood pressure greater than or equal to 180 mmHg and/or diastolic blood pressure greater than or equal to 110 mmHg.\n* Subject has evidence of QT prolongation on electrocardiogram (ECG) defined as QTc greater than 450 msec for males, QTc greater than 470 msec for females or a known history of QT prolongation.\n* Subject has a clinically significant ECG abnormality, as determined by the Investigator.\n* Subject has aspartate aminotransferase (AST) or alanine aminotransferase (ALT) greater than 2x upper limit of normal (ULN), or γ-GT greater than 3x ULN and considered clinically significant by the Investigator.\n* Subject has a hypersensitivity to any components of mirabegron, other β-AR agonists, or any of the inactive ingredients.\n* Subject has any clinically significant condition, which in the opinion of the Investigator makes the subject unsuitable for study participation.\n* Subject has been treated with an experimental device within 28 days or received an investigational agent within 28 days or 5 half-lives, whichever is longer, prior to Screening.\n* Subject has a concurrent malignancy or history of any malignancy (within the past 5 years), except non-metastatic basal or squamous cell carcinoma of the skin that has been treated successfully.\n* Subject with current history of alcohol and/or drug abuse.\n* Subject is using prohibited medications which cannot be stopped safely during the period.\n* Subject has stopped, started or changed the dose of a restricted medication within the last 30 days prior to Screening.\n* Subject is involved in the conduct of the study as an employee of the Astellas group, third party associated with the study, or the study site team.\n* Subject has previously received mirabegron.\n\nExclusion Criteria assessed after placebo run-in period at Visit 3 (Baseline):\n\n* Subject fulfills any exclusion criteria of Visit 1 (subject does not need to repeat screening assessments [PVR, cough provocation test, chemistry/hematology/urinalysis]).\n* Subject was non-compliant during 2-week placebo run-in period, defined as taking less than 80% or greater than 120% of study medication.\n* Subject has any systolic blood pressure measurement > 180 mmHg or diastolic blood pressure measurement > 110 in the 3-day diary or during the baseline visit.",
+ "registry_ages": {
+  "min": "65 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 71.8,
+  "sd": 5.8,
+  "bands": [
+   {
+    "label": "< 75 years",
+    "n": 638,
+    "of": 887,
+    "measure": "Age Categorical"
+   },
+   {
+    "label": "≥ 75 years",
+    "n": 249,
+    "of": 887,
+    "measure": "Age Categorical"
+   }
+  ],
+  "of": 887,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "https://cdn.clinicaltrials.gov/large-docs/14/NCT02216214/Prot_000.pdf",
+  "rules_added": 0,
+  "kind": "protocol"
+ },
+ "rules": [
+  {
+   "quote": "Subject has severe renal impairment defined as estimated creatinine clearance less than 29 mL/min determined by Estimated Glomerular Filtration Rate (eGFR, Cockroft-Gault, or MDRD formulae). A subject with end stage renal disease or undergoing dialysis is also not a candidate for the study.",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<",
+   "value": 29,
+   "unit": "mL/min",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02216214",
+   "verified": true,
+   "id": "NCT02216214-r1",
+   "quote_short": "estimated creatinine clearance less than 29 mL/min",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Subject has severe renal impairment defined as estimated creatinine clearance less than 29 mL/min determined by Estimated Glomerular Filtration Rate (eGFR, Cockroft-Gault, or MDRD formulae). A subject with end stage renal disease or undergoing dialysis is also not a candidate for the study.",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "dialysis",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02216214",
+   "verified": true,
+   "id": "NCT02216214-r2",
+   "quote_short": "A subject with end stage renal disease or undergoing dialysis is also not a candidate for the study.",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 65,
+   "unit": "years",
+   "quote": "65 Years",
+   "source": "registry",
+   "source_field": "minimumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT02216214",
+   "verified": true,
+   "id": "NCT02216214-r3"
+  }
+ ],
+ "paper": {
+  "kind": "protocol",
+  "label": "the trial's protocol (posted on ClinicalTrials.gov)",
+  "year": null,
+  "source_type": "protocol",
+  "pmcid": null,
+  "doi": null,
+  "title": "Trial protocol posted on ClinicalTrials.gov (Prot_000.pdf)",
+  "licence": null,
+  "open_licence": false,
+  "url": "https://cdn.clinicaltrials.gov/large-docs/14/NCT02216214/Prot_000.pdf",
+  "agent_url": null
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "group": "older_adults",
+ "group_label": "made for older adults",
+ "older_adults": {
+  "why": "the registry's minimum age is 65",
+  "min_age": 65
+ },
+ "indication": {
+  "key": "oab",
+  "label": "overactive bladder with urine leakage",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who had had overactive bladder symptoms with urine leakage, including frequent and urgent need to urinate, for at least 3 months before screening",
+  "quote": "Subject has symptoms of wet overactive bladder (OAB) (urinary frequency and urgency with incontinence) for greater than or equal to 3 months prior to Screening.",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT02216214",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 888,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 887,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 887, not 888."
+ },
+ "finished": {
+  "year": 2017,
+  "date": "2017-11-29",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

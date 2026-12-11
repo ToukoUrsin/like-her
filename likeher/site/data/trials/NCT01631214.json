@@ -1,0 +1,154 @@
+{
+ "nct": "NCT01631214",
+ "acronym": "ARCH",
+ "title": "Study to Determine the Efficacy and Safety of Romosozumab in the Treatment of Postmenopausal Women With Osteoporosis",
+ "official_title": "A Multicenter, International, Randomized, Double-blind, Alendronate-controlled Study to Determine the Efficacy and Safety of Romosozumab in the Treatment of Postmenopausal Women With Osteoporosis",
+ "drugs": [
+  "romosozumab"
+ ],
+ "comparator": "Alendronate/Alendronate",
+ "condition": "Postmenopausal Women With Osteoporosis",
+ "enrollment": 4093,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2017-06-29",
+ "sponsor": "Amgen",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01631214",
+ "eligibility_text": "Inclusion Criteria:\n\nPostmenopausal women who meet at least one of the following bone mineral density (BMD) and fracture criteria:\n\n* BMD T-score at the total hip or femoral neck of ≤ -2.50 and EITHER:\n\n  * at least 1 moderate (semiquantitative grade [SQ]2) or severe (SQ3) vertebral fracture OR\n  * at least 2 mild (SQ1) vertebral fractures OR\n* BMD T-score at the total hip or femoral neck of ≤ -2.00 and EITHER:\n\n  * at least 2 moderate (SQ2) or severe (SQ3) vertebral fractures OR\n  * a fracture of the proximal femur that occurred within 3 to 24 months prior to randomization.\n\nExclusion Criteria:\n\n* History of metabolic or bone disease (except osteoporosis)\n* Use of agents affecting bone metabolism\n* Vitamin D insufficiency\n* History of solid organ or bone marrow transplants\n* Hyper- or hypocalcemia\n* Hyper- or hypothyroidism\n* Hyper- or hypoparathyroidism\n* Possible signs of intolerance to alendronate",
+ "registry_ages": {
+  "min": "55 Years",
+  "max": "90 Years"
+ },
+ "sex": "FEMALE",
+ "age_baseline": {
+  "mean": 74.3,
+  "sd": 7.5,
+  "bands": [
+   {
+    "label": "< 75 years",
+    "n": 1949,
+    "of": 4093,
+    "measure": "Age Strata per Randomization"
+   },
+   {
+    "label": "≥ 75 years",
+    "n": 2144,
+    "of": 4093,
+    "measure": "Age Strata per Randomization"
+   }
+  ],
+  "of": 4093,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "https://cdn.clinicaltrials.gov/large-docs/14/NCT01631214/Prot_000.pdf",
+  "rules_added": 1,
+  "kind": "protocol"
+ },
+ "rules": [
+  {
+   "quote": "Postmenopausal women who meet at least one of the following bone mineral density (BMD) and fracture criteria:",
+   "dim": "other",
+   "kind": "include",
+   "field": "sex",
+   "op": "has",
+   "value": "female",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01631214",
+   "verified": true,
+   "id": "NCT01631214-r1",
+   "quote_short": "Postmenopausal women",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 55,
+   "unit": "years",
+   "quote": "55 Years",
+   "source": "registry",
+   "source_field": "minimumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT01631214",
+   "verified": true,
+   "id": "NCT01631214-r2"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<=",
+   "value": 90,
+   "unit": "years",
+   "quote": "90 Years",
+   "source": "registry",
+   "source_field": "maximumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT01631214",
+   "verified": true,
+   "id": "NCT01631214-r3"
+  },
+  {
+   "quote": "derived creatinine clearance of < 35 mL/min",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<",
+   "value": 35,
+   "unit": "mL/min",
+   "source": "protocol",
+   "source_url": "https://cdn.clinicaltrials.gov/large-docs/14/NCT01631214/Prot_000.pdf",
+   "verified": true,
+   "id": "NCT01631214-r4",
+   "source_label": "the trial's protocol (posted on ClinicalTrials.gov)"
+  }
+ ],
+ "paper": {
+  "kind": "protocol",
+  "label": "the trial's protocol (posted on ClinicalTrials.gov)",
+  "year": null,
+  "source_type": "protocol",
+  "pmcid": null,
+  "doi": null,
+  "title": "Trial protocol posted on ClinicalTrials.gov (Prot_000.pdf)",
+  "licence": null,
+  "open_licence": false,
+  "url": "https://cdn.clinicaltrials.gov/large-docs/14/NCT01631214/Prot_000.pdf",
+  "agent_url": null
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "osteoporosis",
+  "label": "osteoporosis in postmenopausal women",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who are postmenopausal women with low bone density and certain spine or hip fractures",
+  "quote": "Postmenopausal women who meet at least one of the following bone mineral density (BMD) and fracture criteria:",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01631214",
+  "verified": true
+ },
+ "finished": {
+  "year": 2017,
+  "date": "2017-02-27",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "alendronate"
+}

@@ -1,0 +1,920 @@
+{
+  "protocol": "paper-agents/v1",
+  "papers": {
+    "PMC10092219": {
+      "title": "Effects of empagliflozin on cardiovascular and renal outcomes in heart failure with reduced ejection fraction according to age: a secondary analysis of EMPEROR‐Reduced",
+      "year": "2022",
+      "pmcid": "PMC10092219",
+      "pmid": "36194680",
+      "doi": "10.1002/ejhf.2707",
+      "license": "cc by-nc",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC10092219/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC10092219/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC10092219/text.json",
+      "sha256": "3c5ab319653af450d13b449166a4ce3a5c23d7988bc41c684f755c307fff0e69",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC10092219/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC10092219/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC10124676": {
+      "title": "Study design of a phase 4, real-world study (COMPOSUR) to evaluate vibegron in patients with overactive bladder",
+      "year": "2023",
+      "pmcid": "PMC10124676",
+      "pmid": "37095473",
+      "doi": "10.1186/s12894-023-01240-7",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC10124676/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC10124676/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC10124676/text.json",
+      "sha256": "1345ff70b37475342ca5183f99a1650a0b69ebac835829aa42b3244ef193e2a0",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC10124676/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC10124676/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC10463803": {
+      "title": "Effect of semaglutide on major adverse cardiovascular events by baseline kidney parameters in participants with type 2 diabetes and at high risk of cardiovascular disease: SUSTAIN 6 and PIONEER 6 post hoc pooled analysis",
+      "year": "2023",
+      "pmcid": "PMC10463803",
+      "pmid": "37620807",
+      "doi": "10.1186/s12933-023-01949-7",
+      "license": "cc by",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC10463803/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC10463803/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC10463803/text.json",
+      "sha256": "fe173eb0359a6e283258f848705d6a0f6a1258e6e267e2d05828c9f32e3da2b6",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC10463803/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC10463803/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC10952937": {
+      "title": "Finerenone cardiovascular and kidney outcomes by age and sex: FIDELITY post hoc analysis of two phase 3, multicentre, double-blind trials",
+      "year": "2024",
+      "pmcid": "PMC10952937",
+      "pmid": "38508632",
+      "doi": "10.1136/bmjopen-2023-076444",
+      "license": "cc by-nc",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC10952937/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC10952937/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC10952937/text.json",
+      "sha256": "56deb23e7be56689d78ef097a703106e5a1a674dc8179cbd417ca5e64a5df210",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC10952937/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC10952937/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC11074069": {
+      "title": "Effects of Dapagliflozin in Chronic Kidney Disease Across the Spectrum of Age and by Sex",
+      "year": "2023",
+      "pmcid": "PMC11074069",
+      "pmid": "38097862",
+      "doi": "10.1007/s11606-023-08397-9",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC11074069/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC11074069/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC11074069/text.json",
+      "sha256": "17ccfeec1818b42ef5126418c0c8b26084ff27cbaefc1d0dad26ddb8541e9377",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC11074069/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC11074069/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC11084061": {
+      "title": "Updated safety results from phase 3 lecanemab study in early Alzheimer’s disease",
+      "year": "2024",
+      "pmcid": "PMC11084061",
+      "pmid": "38730496",
+      "doi": "10.1186/s13195-024-01441-8",
+      "license": "cc by",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC11084061/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC11084061/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC11084061/text.json",
+      "sha256": "d9b27eb7c7774471600977fe1262bd33012f2e2f4e002fc6be4038aef0c6069c",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC11084061/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC11084061/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC11252526": {
+      "title": "Effect of Qualifying Atherosclerotic Cardiovascular Disease Diagnosis Proximity on Cardiovascular Risk and Benefit of Empagliflozin in the EMPA-REG OUTCOME Trial",
+      "year": "2024",
+      "pmcid": "PMC11252526",
+      "pmid": "39026628",
+      "doi": "10.1016/j.cjco.2024.01.013",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC11252526/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC11252526/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC11252526/text.json",
+      "sha256": "978a0c5b88adbb7c43571f8ca5de015a41f2c8b0abc781d860cdf7b358111bbc",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC11252526/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC11252526/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC11759727": {
+      "title": "Post Hoc Analysis of SURPASS-1 to -5: Efficacy and Safety of Tirzepatide in Adults with Type 2 Diabetes are Independent of Baseline Characteristics",
+      "year": "2024",
+      "pmcid": "PMC11759727",
+      "pmid": "39531161",
+      "doi": "10.1007/s13300-024-01660-0",
+      "license": "cc by-nc",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC11759727/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC11759727/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC11759727/text.json",
+      "sha256": "5a63dfcbadd0683e59df36027d6f5c042426c515aaa1fbcc9d37c03479e5f16e",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC11759727/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC11759727/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC12053352": {
+      "title": "Benefit–Risk Assessment of Rivaroxaban in Older Patients With Nonvalvular Atrial Fibrillation or Venous Thromboembolism",
+      "year": "2025",
+      "pmcid": "PMC12053352",
+      "pmid": "40163217",
+      "doi": "10.1007/s40266-025-01192-7",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC12053352/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC12053352/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC12053352/text.json",
+      "sha256": "e739048d8773fd56f2e391f80cbd277a48743dd360ddf045ea722b37820cff11",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC12053352/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC12053352/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC12074766": {
+      "title": "Bempedoic Acid for Prevention of Cardiovascular Events in People With Obesity: A CLEAR Outcomes Subset Analysis",
+      "year": "2025",
+      "pmcid": "PMC12074766",
+      "pmid": "39921511",
+      "doi": "10.1161/jaha.124.037898",
+      "license": "cc by-nc-nd",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC12074766/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC12074766/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC12074766/text.json",
+      "sha256": "8903deef943f675c04123d9592ff9cd4f45b9c61b865aff307e247b279dd8b11",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC12074766/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC12074766/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC12332864": {
+      "title": "Abaloparatide effects on BMD in acetabular regions corresponding to DeLee and Charnley zones in women with postmenopausal osteoporosis",
+      "year": "2025",
+      "pmcid": "PMC12332864",
+      "pmid": "40786602",
+      "doi": "10.1016/j.bonr.2025.101858",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC12332864/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC12332864/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC12332864/text.json",
+      "sha256": "8038b4873e69c1bb34d5a31c3f10edc017683e595f7ec57318cfff6b4285cf38",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC12332864/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC12332864/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC12586171": {
+      "title": "Evening home pulse pressure predicted cardiovascular events and mortality in older adults with hypertension: findings based on the STEP trial",
+      "year": "2025",
+      "pmcid": "PMC12586171",
+      "pmid": "40858751",
+      "doi": "10.1038/s41440-025-02349-y",
+      "license": "cc by",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC12586171/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC12586171/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC12586171/text.json",
+      "sha256": "cd611c5906c33391f5c56f94920ec066ea7f174ba4ec104b564e8b27d17511a4",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC12586171/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC12586171/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC12728728": {
+      "title": "Semaglutide and Hospitalizations in Patients With Obesity and Established Cardiovascular Disease",
+      "year": "2025",
+      "pmcid": "PMC12728728",
+      "pmid": "41433034",
+      "doi": "10.1001/jamacardio.2025.4824",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC12728728/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC12728728/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC12728728/text.json",
+      "sha256": "384ca892ea4872289ad61d8e75fe65a98f4b8cc345b32e5c376959bd92453c92",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC12728728/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC12728728/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC13337159": {
+      "title": "Inclisiran in Patients with CKD",
+      "year": "2026",
+      "pmcid": "PMC13337159",
+      "pmid": "41604274",
+      "doi": "10.1681/asn.0000001006",
+      "license": "cc by",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC13337159/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC13337159/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC13337159/text.json",
+      "sha256": "acae56262118189638385f9c750897755b22abcf80b3773ceba42df67ee5ab80",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC13337159/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC13337159/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC1769508": {
+      "title": "Fracture risk and the use of a diuretic (indapamide sr) ± perindopril: a substudy of the Hypertension in the Very Elderly Trial (HYVET)",
+      "year": "2006",
+      "pmcid": "PMC1769508",
+      "pmid": "17177983",
+      "doi": "10.1186/1745-6215-7-33",
+      "license": "cc by",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC1769508/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC1769508/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC1769508/text.json",
+      "sha256": "c7214a1a3e553480b1a13a3a0ce6dca6758bdd2e90c39177fe80fa71022c6b70",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC1769508/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC1769508/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC3117310": {
+      "title": "Ticagrelor versus clopidogrel in patients with acute coronary syndromes intended for non-invasive management: substudy from prospective randomised PLATelet inhibition and patient Outcomes (PLATO) trial",
+      "year": "2011",
+      "pmcid": "PMC3117310",
+      "pmid": "21685437",
+      "doi": "10.1136/bmj.d3527",
+      "license": "cc by-nc",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC3117310/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC3117310/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC3117310/text.json",
+      "sha256": "69677ab84366e0a942f64e14134ea36c175e72a78785ea630832b7cc1621dfbd",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC3117310/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC3117310/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC3680656": {
+      "title": "The Safety, Tolerability, and Efficacy of Once-Daily Memantine (28 mg): A Multinational, Randomized, Double-Blind, Placebo-Controlled Trial in Patients with Moderate-to-Severe Alzheimer’s Disease Taking Cholinesterase Inhibitors",
+      "year": "2013",
+      "pmcid": "PMC3680656",
+      "pmid": "23733403",
+      "doi": "10.1007/s40263-013-0077-7",
+      "license": "cc by-nc",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC3680656/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC3680656/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC3680656/text.json",
+      "sha256": "be118943cce0ee6b307e554daeaa48c36189de7815ec86516ada665e79ce5bf8",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC3680656/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC3680656/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC3880048": {
+      "title": "Rationale and design of the costs, health status and outcomes in community-acquired pneumonia (CHO-CAP) study in elderly persons hospitalized with CAP",
+      "year": "2013",
+      "pmcid": "PMC3880048",
+      "pmid": "24354588",
+      "doi": "10.1186/1471-2334-13-597",
+      "license": "cc by",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC3880048/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC3880048/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC3880048/text.json",
+      "sha256": "3abc2674bfda0167f453a190b3d828583fc28983fa809253e94d69ed468234bc",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC3880048/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC3880048/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC3896794": {
+      "title": "Rivaroxaban for the treatment of symptomatic deep-vein thrombosis and pulmonary embolism in Chinese patients: a subgroup analysis of the EINSTEIN DVT and PE studies",
+      "year": "2013",
+      "pmcid": "PMC3896794",
+      "pmid": "24341332",
+      "doi": "10.1186/1477-9560-11-25",
+      "license": "cc by",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC3896794/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC3896794/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC3896794/text.json",
+      "sha256": "4f3542fa252579066a4f9a77100a3093aef948aa3bf9acafde4ea85a01e11c6a",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC3896794/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC3896794/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC4104493": {
+      "title": "Efficacy and safety of apixaban compared with warfarin according to age for stroke prevention in atrial fibrillation: observations from the ARISTOTLE trial",
+      "year": "2014",
+      "pmcid": "PMC4104493",
+      "pmid": "24561548",
+      "doi": "10.1093/eurheartj/ehu046",
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC4104493/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC4104493/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC4104493/text.json",
+      "sha256": "a285f619e7b093b3488b783e34dd3fa3d28dbf53b1169649e3ea9ee90c84c678",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC4104493/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC4104493/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC4238810": {
+      "title": "Femoral and Vertebral Strength Improvements in Postmenopausal Women With Osteoporosis Treated With Denosumab",
+      "year": "2013",
+      "pmcid": "PMC4238810",
+      "pmid": "23794225",
+      "doi": "10.1002/jbmr.2024",
+      "license": "cc by-nc-nd",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC4238810/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC4238810/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC4238810/text.json",
+      "sha256": "3d1e05bf623e9774dc8bf0ffb2225c0f9cbf0adce21c8864d23d2dbbdbeaca1d",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC4238810/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC4238810/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC4404571": {
+      "title": "No evidence that frailty modifies the positive impact of antihypertensive treatment in very elderly people: an investigation of the impact of frailty upon treatment effect in the HYpertension in the Very Elderly Trial (HYVET) study, a double-blind, placebo-controlled study of antihypertensives in people with hypertension aged 80 and over",
+      "year": "2015",
+      "pmcid": "PMC4404571",
+      "pmid": "25880068",
+      "doi": "10.1186/s12916-015-0328-1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC4404571/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC4404571/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC4404571/text.json",
+      "sha256": "68b06395169878a16a332f070237a4d1513b4472ab2f396ae871dc9193d2680d",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC4404571/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC4404571/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC4595742": {
+      "title": "Efficacy and safety of LCZ696 (sacubitril-valsartan) according to age: insights from PARADIGM-HF",
+      "year": "2015",
+      "pmcid": "PMC4595742",
+      "pmid": "26231885",
+      "doi": "10.1093/eurheartj/ehv330",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC4595742/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC4595742/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC4595742/text.json",
+      "sha256": "b7906d668af7e61032be5caecd705acf320f6b9dff09c5839a0a7d35ee9f8b93",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC4595742/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC4595742/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC4889207": {
+      "title": "Efficacy and Safety of Edoxaban in Elderly Patients With Atrial Fibrillation in the ENGAGE AF–TIMI 48 Trial",
+      "year": "2016",
+      "pmcid": "PMC4889207",
+      "pmid": "27207971",
+      "doi": "10.1161/jaha.116.003432",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC4889207/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC4889207/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC4889207/text.json",
+      "sha256": "c145214bb6142167f7925088395dad1fc5b0e19db729f09689b1f467dd5eb823",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC4889207/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC4889207/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC5870815": {
+      "title": "Rationale, design, and baseline characteristics of the CArdiovascular safety and Renal Microvascular outcomE study with LINAgliptin (CARMELINA®): a randomized, double-blind, placebo-controlled clinical trial in patients with type 2 diabetes and high cardio-renal risk",
+      "year": "2018",
+      "pmcid": "PMC5870815",
+      "pmid": "29540217",
+      "doi": "10.1186/s12933-018-0682-3",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC5870815/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC5870815/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC5870815/text.json",
+      "sha256": "a6b718274c65d234ddb87556f3bda194a00c8425eef0c989efa38144390e08d1",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC5870815/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC5870815/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC6492390": {
+      "title": "Safety and tolerability of donepezil 23 mg with or without intermediate dose titration in patients with Alzheimer’s disease taking donepezil 10 mg: a multicenter, randomized, open-label, parallel-design, three-arm, prospective trial",
+      "year": "2019",
+      "pmcid": "PMC6492390",
+      "pmid": "31039806",
+      "doi": "10.1186/s13195-019-0492-1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC6492390/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC6492390/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC6492390/text.json",
+      "sha256": "729fbf94f56be44db6f81022320e3740cd876b579b389b54f6a8b9d6e2be5b53",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC6492390/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC6492390/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC6625590": {
+      "title": "Quality of Life Impact of an Adjuvanted Recombinant Zoster Vaccine in Adults Aged 50 Years and Older",
+      "year": "2018",
+      "pmcid": "PMC6625590",
+      "pmid": "29955836",
+      "doi": "10.1093/gerona/gly150",
+      "license": "cc by-nc",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC6625590/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC6625590/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC6625590/text.json",
+      "sha256": "a738cd146258522cdf434fde2916f5f00c44bd0414f0e8c54acd1663c5aca1da",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC6625590/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC6625590/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC7027577": {
+      "title": "Bone‐Forming and Antiresorptive Effects of Romosozumab in Postmenopausal Women With Osteoporosis: Bone Histomorphometry and Microcomputed Tomography Analysis After 2 and 12 Months of Treatment",
+      "year": "2019",
+      "pmcid": "PMC7027577",
+      "pmid": "31233639",
+      "doi": "10.1002/jbmr.3735",
+      "license": "cc by-nc-nd",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC7027577/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC7027577/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC7027577/text.json",
+      "sha256": "b293623c568a3ff13a6c34d466e12338afdaab988a2c8a5d29b873aa2b3ba6d4",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC7027577/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC7027577/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC7308542": {
+      "title": "Effect of alirocumab on cardiovascular outcomes after acute coronary syndromes according to age: an ODYSSEY OUTCOMES trial analysis",
+      "year": "2019",
+      "pmcid": "PMC7308542",
+      "pmid": "31732742",
+      "doi": "10.1093/eurheartj/ehz809",
+      "license": "cc by-nc",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC7308542/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC7308542/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC7308542/text.json",
+      "sha256": "5be22731ece29229f4e5bbe1cd8858475dcf577381b0a58ebcdd34f8305aaa02",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC7308542/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC7308542/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC7497508": {
+      "title": "Efficacy of teriparatide compared with risedronate on FRAX®-defined major osteoporotic fractures: results of the VERO clinical trial",
+      "year": "2020",
+      "pmcid": "PMC7497508",
+      "pmid": "32474650",
+      "doi": "10.1007/s00198-020-05463-4",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC7497508/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC7497508/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC7497508/text.json",
+      "sha256": "4404dfc41298af7a0ec1a9638d6a46d2813fdf6e9545353e7856587b95fee6f2",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC7497508/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC7497508/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC7700755": {
+      "title": "Time-to-treatment initiation of colchicine and cardiovascular outcomes after myocardial infarction in the Colchicine Cardiovascular Outcomes Trial (COLCOT)",
+      "year": "2020",
+      "pmcid": "PMC7700755",
+      "pmid": "32860034",
+      "doi": "10.1093/eurheartj/ehaa659",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC7700755/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC7700755/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC7700755/text.json",
+      "sha256": "225d71ba36c256d795ef05a362d6a2a2b81bb320802cdc5bf47d5fc22502143d",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC7700755/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC7700755/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC7726979": {
+      "title": "Association of Different Estimates of Renal Function With Cardiovascular Mortality and Bleeding in Atrial Fibrillation",
+      "year": "2020",
+      "pmcid": "PMC7726979",
+      "pmid": "32865097",
+      "doi": "10.1161/jaha.120.017155",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC7726979/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC7726979/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC7726979/text.json",
+      "sha256": "e3d41c12f097dffef1dc4e7186601baccd5f5c262b4e066ef657b69c4b4a44b1",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC7726979/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC7726979/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC7758931": {
+      "title": "Clinical outcomes in patients with atrial fibrillation and frailty: insights from the ENGAGE AF-TIMI 48 trial",
+      "year": "2020",
+      "pmcid": "PMC7758931",
+      "pmid": "33357217",
+      "doi": "10.1186/s12916-020-01870-w",
+      "license": "cc by",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC7758931/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC7758931/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC7758931/text.json",
+      "sha256": "8a4969791facb57292f86084aab6161ee0d367d0eb8cdee9d1318cd1ccbb2de6",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC7758931/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC7758931/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC7882560": {
+      "title": "Efficacy and Safety of Once-Daily Vibegron for Treatment of Overactive Bladder in Patients Aged ≥65 and ≥75 Years: Subpopulation Analysis from the EMPOWUR Randomized, International, Phase III Study",
+      "year": "2021",
+      "pmcid": "PMC7882560",
+      "pmid": "33469832",
+      "doi": "10.1007/s40266-020-00829-z",
+      "license": "cc by-nc",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC7882560/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC7882560/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC7882560/text.json",
+      "sha256": "1445714c4ff3e39bfc3f0941bac863f0ba0e30be202b7578094faaeb1b0fa8ef",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC7882560/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC7882560/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC8051397": {
+      "title": "Investigating the Lowest Threshold of Vascular Benefits from LDL Cholesterol Lowering with a PCSK9 mAb Inhibitor (Alirocumab) in Patients with Stable Cardiovascular Disease (INTENSITY-HIGH): protocol and study rationale for a randomised, open label, parallel group, mechanistic study",
+      "year": "2021",
+      "pmcid": "PMC8051397",
+      "pmid": "33849844",
+      "doi": "10.1136/bmjopen-2020-037457",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC8051397/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC8051397/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC8051397/text.json",
+      "sha256": "5021a1c371e2b0a5683544776ac417242bbe20a9d39cfe25bf3c66e88458628b",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC8051397/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC8051397/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC8189096": {
+      "title": "The adjuvanted recombinant zoster vaccine is efficacious and safe in Asian adults ≥ 50 years of age: a sub-cohort analysis of the ZOE-50 and ZOE-70 randomized trials",
+      "year": "2021",
+      "pmcid": "PMC8189096",
+      "pmid": "33606577",
+      "doi": "10.1080/21645515.2020.1859321",
+      "license": "cc by",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC8189096/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC8189096/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC8189096/text.json",
+      "sha256": "f9169787e5837b02ba39dab0c6579099328be92b1288de4f733f07e6b23f02d9",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC8189096/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC8189096/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC8189985": {
+      "title": "Efficacy, Safety, and Exposure of Apixaban in Patients with High Body Weight or Obesity and Venous Thromboembolism: Insights from AMPLIFY",
+      "year": "2021",
+      "pmcid": "PMC8189985",
+      "pmid": "33890242",
+      "doi": "10.1007/s12325-021-01716-8",
+      "license": "cc by-nc",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC8189985/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC8189985/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC8189985/text.json",
+      "sha256": "56af13032355bd3f3ce5f9d9c5704d4b035d8be7f6cb2bf6d96e0002e82a44a4",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC8189985/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC8189985/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC8352126": {
+      "title": "Prospective Evaluation of Malignancy in 17,708 Patients Randomized to Ezetimibe Versus Placebo",
+      "year": "2020",
+      "pmcid": "PMC8352126",
+      "pmid": "34396246",
+      "doi": "10.1016/j.jaccao.2020.07.008",
+      "license": "cc by-nc-nd",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC8352126/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC8352126/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC8352126/text.json",
+      "sha256": "46124859e3b581dfce5d446385a9bcd5f98dce757d76f69ca6ba7cc820e0fd62",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC8352126/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC8352126/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC8499340": {
+      "title": "Glycemic efficacy and safety of the SGLT2 inhibitor ertugliflozin in patients with type 2 diabetes and stage 3 chronic kidney disease: an analysis from the VERTIS CV randomized trial",
+      "year": "2021",
+      "pmcid": "PMC8499340",
+      "pmid": "34620621",
+      "doi": "10.1136/bmjdrc-2021-002484",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC8499340/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC8499340/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC8499340/text.json",
+      "sha256": "8ee53a6925b7a59eb62af3f136a8e463dad81fdc2dfb2c2705ac8a204da5fcd6",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC8499340/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC8499340/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC9008564": {
+      "title": "Effect of 15-mg Edoxaban on Clinical Outcomes in 3 Age Strata in Older Patients With Atrial Fibrillation",
+      "year": "2022",
+      "pmcid": "PMC9008564",
+      "pmid": "35416910",
+      "doi": "10.1001/jamacardio.2022.0480",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC9008564/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC9008564/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC9008564/text.json",
+      "sha256": "d9066e6d8a3027bd755199019d7c87d8d2707f68bdccae1ae548302362f64255",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC9008564/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC9008564/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC9113813": {
+      "title": "No Effect of Levothyroxine on Hemoglobin in Older Adults With Subclinical Hypothyroidism: Pooled Results From 2 Randomized Controlled Trials",
+      "year": "2022",
+      "pmcid": "PMC9113813",
+      "pmid": "35218666",
+      "doi": "10.1210/clinem/dgac106",
+      "license": "cc by-nc-nd",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC9113813/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC9113813/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC9113813/text.json",
+      "sha256": "80a5e6fe9a8369be3d654f595c646c63c777edc90558be936726f9c319f23ff2",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC9113813/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC9113813/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC4265383": {
+      "title": "Clinical characteristics and outcomes with rivaroxaban vs. warfarin in patients with non-valvular atrial fibrillation but underlying native mitral and aortic valve disease participating in the ROCKET AF trial",
+      "year": "2014",
+      "pmcid": "PMC4265383",
+      "pmid": "25148838",
+      "doi": "10.1093/eurheartj/ehu305",
+      "license": "cc by-nc",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC4265383/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC4265383/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC4265383/text.json",
+      "sha256": "74fcf2ac90cb92c41b36e1cfa161420d9693c03e58872f9b8809d13561e5a490",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC4265383/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC4265383/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC7823314": {
+      "title": "Denosumab Safety and Efficacy Among Participants in the FREEDOM Extension Study With Mild to Moderate Chronic Kidney Disease",
+      "year": "2021",
+      "pmcid": "PMC7823314",
+      "pmid": "33211870",
+      "doi": "10.1210/clinem/dgaa851",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC7823314/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC7823314/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC7823314/text.json",
+      "sha256": "489774adf3d011b8e5eb584849e06e43c760a2c0d5efbc04bd756132db6d9129",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC7823314/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC7823314/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC4845271": {
+      "title": "Apixaban Reduces Hospitalizations in Patients With Venous Thromboembolism: An Analysis of the Apixaban for the Initial Management of Pulmonary Embolism and Deep‐Vein Thrombosis as First‐Line Therapy (AMPLIFY) Trial",
+      "year": "2015",
+      "pmcid": "PMC4845271",
+      "pmid": "26627879",
+      "doi": "10.1161/jaha.115.002340",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC4845271/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC4845271/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC4845271/text.json",
+      "sha256": "c9fb01411563220088057415eb1ae4b3b40e54da5b448e187cf9398e7bb6b356",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC4845271/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC4845271/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC6064581": {
+      "title": "Semaglutide s.c. Once-Weekly in Type 2 Diabetes: A Population Pharmacokinetic Analysis",
+      "year": "2018",
+      "pmcid": "PMC6064581",
+      "pmid": "29907893",
+      "doi": "10.1007/s13300-018-0458-5",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC6064581/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC6064581/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC6064581/text.json",
+      "sha256": "5d5b6d3f2b118ba0e1634531f2e8fe9429423b118992b8676264b3043d8dff4b",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC6064581/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC6064581/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC9245817": {
+      "title": "Cardiovascular Events and Long‐Term Risk of Sudden Death Among Stabilized Patients After Acute Coronary Syndrome: Insights From IMPROVE‐IT",
+      "year": "2022",
+      "pmcid": "PMC9245817",
+      "pmid": "35112882",
+      "doi": "10.1161/jaha.121.022733",
+      "license": "cc by-nc-nd",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC9245817/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC9245817/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC9245817/text.json",
+      "sha256": "65909a1c988be06d852b209ce61ee64a5b5ef4ba7c6c9ae3dd8c72322305e71c",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC9245817/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC9245817/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC3901347": {
+      "title": "Atorvastatin 10 mg plus ezetimibe versus titration to atorvastatin 40 mg: attainment of European and Canadian guideline lipid targets in high-risk subjects ≥65 years",
+      "year": "2014",
+      "pmcid": "PMC3901347",
+      "pmid": "24411003",
+      "doi": "10.1186/1476-511x-13-13",
+      "license": "cc by",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC3901347/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC3901347/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC3901347/text.json",
+      "sha256": "4d0cc21a5f1ca65e08fc9bc7ffb913f21fbb4c8e53a03c41046463828677827e",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC3901347/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC3901347/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    },
+    "PMC4580720": {
+      "title": "Direct Oral Anticoagulants for the Prevention of Stroke in Patients with Nonvalvular Atrial Fibrillation: Understanding Differences and Similarities",
+      "year": "2015",
+      "pmcid": "PMC4580720",
+      "pmid": "26370208",
+      "doi": "10.1007/s40265-015-0452-4",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "agent": "https://ask-the-source-papers.netlify.app/lh/PMC4580720/paper",
+      "agent3": "https://ask-the-source-papers.netlify.app/lh/PMC4580720/v3/paper",
+      "text": "https://ask-the-source-papers.netlify.app/lh/PMC4580720/text.json",
+      "sha256": "7b5fd3065892fd279064dd0a33d7371f519e9356e2049c0ea5e44b2ac07a6571",
+      "bridge": "https://ask-the-source-papers.netlify.app/lh/PMC4580720/bridge/action-bridge.html",
+      "rules": "https://ask-the-source-papers.netlify.app/lh/PMC4580720/rules.json",
+      "reads": [
+        "get_eligibility_rules",
+        "get_age_result",
+        "list_trials"
+      ]
+    }
+  },
+  "library": "https://ask-the-source-papers.netlify.app/lh/library/oa_library",
+  "library3": "https://ask-the-source-papers.netlify.app/lh/library3/oa_library",
+  "updated": "2026-12-11T14:09:35.071Z"
+}

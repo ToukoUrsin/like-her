@@ -1,0 +1,204 @@
+{
+ "nct": "NCT01131676",
+ "acronym": "EMPA-REG OUTCOME",
+ "title": "BI 10773 (Empagliflozin) Cardiovascular Outcome Event Trial in Type 2 Diabetes Mellitus Patients (EMPA-REG OUTCOME).",
+ "official_title": "A Phase III, Multicentre, International, Randomised, Parallel Group, Double Blind Cardiovascular Safety Study of BI 10773 (10 mg and 25 mg Administered Orally Once Daily) Compared to Usual Care in Type 2 Diabetes Mellitus Patients With Increased Cardiovascular Risk",
+ "drugs": [
+  "empagliflozin"
+ ],
+ "comparator": "Placebo",
+ "condition": "Diabetes Mellitus, Type 2",
+ "enrollment": 7064,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2015-04",
+ "sponsor": "Boehringer Ingelheim",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01131676",
+ "eligibility_text": "Inclusion criteria:\n\n1. Diagnosis of type 2 diabetes mellitus prior to informed consent\n2. Male or female patients on diet and exercise regimen who are drug naive or pre treated with any background therapy. Antidiabetic therapy has to be unchanged for 12 weeks prior to randomization.\n3. Glycosylated haemoglobin (HbA1c) of >= 7.0% and <=10% for patients on background therapy or HbA1c >= 7.0% and <= 9.0% for drug naive patients\n4. Age >= 18 years\n5. Body Mass index <= 45 at Visit 1\n6. Signed and dated informed consent\n7. High cardiovascular risk\n\nExclusion criteria:\n\n1. Uncontrolled hyperglycaemia with a glucose level >240 mg/dl (>13.3 mmol/L) after an overnight fast during placebo run-in and confirmed by a second measurement (not on the same day)\n2. Indication of liver disease, defined by serum levels of either alanine aminotransferase (ALT), aspartate aminotransferase ALT or alkaline phosphatase above 3 x upper limit of normal (ULN) as determined at screening and/or run in.\n3. Planned cardiac surgery or angioplasty within 3 months\n4. Impaired renal function, defined as Glomerular Filtration Rate <30 ml/min (severe renal impairment, Modification of Diet in Renal Disease formula) during screening or run in.\n5. Bariatric surgery within the past two years and other gastrointestinal surgeries that induce chronic malabsorption\n6. Blood dyscrasias or any disorders causing haemolysis or unstable Red Blood Cell (e.g. malaria, babesiosis, haemolytic anemia)\n7. Medical history of cancer (except for basal cell carcinoma) and/or treatment for cancer within the last 5 years\n8. Contraindications to background therapy according to the local label\n9. Treatment with anti-obesity drugs (e.g. sibutramine, orlistat) 3 months prior to informed consent or any other treatment at the time of screening (i.e. surgery, aggressive diet regimen, etc.) leading to unstable body weight\n10. Current treatment with systemic steroids at time of informed consent or change in dosage of thyroid hormones within 6 weeks prior to informed consent or any other uncontrolled endocrine disorder except type 2 diabetes mellitus\n11. Pre-menopausal women (last menstruation <+ 1 year prior to informed consent) who:\n\n    * are nursing or pregnant or\n    * are of child-bearing potential and are not practicing an acceptable method of birth control, or do not plan to continue using this method throughout the study and do not agree to submit to periodic pregnancy testing during participation in the trial. Acceptable methods of birth control include tubal ligation, transdermal patch, intra uterine devices/systems, oral, implantable or injectable contraceptives, sexual abstinence, double barrier method and vasectomised partner\n12. Alcohol or drug abuse within the 3 months prior to informed consent that would interfere with trial participation or any ongoing condition leading to a decreased compliance to study procedures or study drug intake\n13. Participation in another trial with an investigational drug within 30 days prior to informed consent\n14. Any other clinical condition that would jeopardize patients safety while participating in this clinical trial\n15. Acute coronary syndrome, stroke or TIA within 2 months prior to informed consent",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 63.1,
+  "sd": 8.6,
+  "bands": [],
+  "of": 7020,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC11252526, PMC4072621, PMC8718931",
+  "rules_added": 1,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Age >= 18 years",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01131676",
+   "verified": true,
+   "id": "NCT01131676-r1"
+  },
+  {
+   "quote": "Impaired renal function, defined as Glomerular Filtration Rate <30 ml/min (severe renal impairment, Modification of Diet in Renal Disease formula) during screening or run in.",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01131676",
+   "verified": true,
+   "id": "NCT01131676-r2",
+   "quote_short": "Glomerular Filtration Rate <30 ml/min",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Acute coronary syndrome, stroke or TIA within 2 months prior to informed consent",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 60,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01131676",
+   "verified": true,
+   "id": "NCT01131676-r3"
+  },
+  {
+   "quote": "Acute coronary syndrome, stroke or TIA within 2 months prior to informed consent",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 60,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01131676",
+   "verified": true,
+   "id": "NCT01131676-r4"
+  },
+  {
+   "quote": "an estimated glomerular filtration rate (eGFR) according to the Modification of Diet in Renal Disease formula of ≥ 30 mL/min per 1.73 m2",
+   "dim": "kidney",
+   "kind": "include",
+   "field": "egfr",
+   "op": ">=",
+   "value": 30,
+   "unit": "mL/min/1.73m2",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252526/",
+   "verified": true,
+   "id": "NCT01131676-r5",
+   "in_agent_text": true,
+   "pmcid": "PMC11252526",
+   "source_label": "a paper from this trial's data (secondary analysis, 2024)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC11252526/",
+   "quote_short": "of ≥ 30 mL/min per 1.73 m2",
+   "quote_whole_clause": true,
+   "clause_fix": "quote started mid-clause",
+   "europepmc": {
+    "pmcid": "PMC11252526",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11252526/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Participants",
+    "start": 380,
+    "end": 516
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2024)",
+  "year": 2024,
+  "source_type": "paper",
+  "pmcid": "PMC11252526",
+  "doi": "10.1016/j.cjco.2024.01.013",
+  "title": "Effect of Qualifying Atherosclerotic Cardiovascular Disease Diagnosis Proximity on Cardiovascular Risk and Benefit of Empagliflozin in the EMPA-REG OUTCOME Trial",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252526/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC11252526/",
+  "hop_rule": "NCT01131676-r5",
+  "hop_dim": "kidney",
+  "text_sha256": "978a0c5b88adbb7c43571f8ca5de015a41f2c8b0abc781d860cdf7b358111bbc",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11252526/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC11252526",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2024)",
+   "year": 2024,
+   "title": "Effect of Qualifying Atherosclerotic Cardiovascular Disease Diagnosis Proximity on Cardiovascular Risk and Benefit of Empagliflozin in the EMPA-REG OUTCOME Trial",
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252526/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC11252526/",
+   "text_sha256": "978a0c5b88adbb7c43571f8ca5de015a41f2c8b0abc781d860cdf7b358111bbc",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11252526/fullTextXML"
+  }
+ ],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "t2d",
+  "label": "type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who had been diagnosed with type 2 diabetes before they agreed to join the trial",
+  "quote": "Diagnosis of type 2 diabetes mellitus prior to informed consent",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01131676",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 7064,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 7020,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 7,020, not 7,064."
+ },
+ "finished": {
+  "year": 2015,
+  "date": "2015-04",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

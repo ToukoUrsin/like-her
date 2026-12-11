@@ -1,0 +1,136 @@
+{
+ "nct": "NCT01427309",
+ "acronym": "FIM12 (high-dose flu)",
+ "title": "A Study of Fluzone® High-Dose Vaccine Compared With Fluzone® Vaccine In Elderly Adults",
+ "official_title": "Efficacy Study of Fluzone® High-Dose Vaccine Compared With Fluzone® Vaccine In Elderly Adults",
+ "drugs": [
+  "high-dose flu vaccine"
+ ],
+ "comparator": "Trivalent Inactivated Influenza Vaccine",
+ "condition": "Influenza",
+ "enrollment": 31989,
+ "phase": [
+  "PHASE4"
+ ],
+ "status": "COMPLETED",
+ "completed": "2013-11",
+ "sponsor": "Sanofi Pasteur, a Sanofi Company",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01427309",
+ "eligibility_text": "Inclusion Criteria:\n\n* Aged ≥ 65 years on the day of vaccination\n* Informed consent form signed and dated\n* Able to attend all scheduled visits and to comply with all trial procedures.\n\nExclusion Criteria:\n\n* Participation at the time of study enrollment (or in the 4 weeks preceding the trial vaccination), or planned participation during each year of the trial period, in another clinical trial investigating a vaccine, drug, medical device, or medical procedure (Note: Concomitant participation in an observational trial is acceptable)\n* Vaccination against influenza in the 6 months preceding the trial vaccination\n* Systemic hypersensitivity to eggs, chicken proteins, or any of the vaccine components, or a history of a life-threatening reaction to Fluzone High-Dose or Fluzone vaccine or to a vaccine containing any of the same substances\n* Personal history of Guillain-Barré Syndrome\n* Dementia or any other cognitive condition at a stage that could interfere with following the trial procedures\n* Thrombocytopenia contraindicating intramuscular (IM) vaccination, as judged by the investigator\n* Bleeding disorder or receipt of anticoagulants in the 3 weeks preceding inclusion, contraindicating intramuscular vaccination, as judged by the investigator\n* Current alcohol abuse or drug addiction\n* Subject deprived of freedom by an administrative or court order, or in an emergency setting, or hospitalized involuntarily\n* Identified as an Investigator or employee of the Investigator or study center with direct involvement in the proposed study, or identified as an immediate family member (i.e., parent, spouse, natural or adopted child) of the Investigator or employee with direct involvement in the proposed study\n* Moderate or severe acute illness with or without fever (oral temperature > 99.0ºF [> 37.2ºC]). If this contraindication exists, vaccination will be deferred until the individual has been medically stable and/or afebrile (temperature ≤ 99.0 ºF [≤ 37.2ºC]) for at least 24 hours\n* Signs and symptoms of an acute infectious respiratory illness. If this exists, vaccination will be deferred until the symptoms resolve.",
+ "registry_ages": {
+  "min": "65 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 73.3,
+  "sd": 5.82,
+  "bands": [
+   {
+    "label": "<=18 years",
+    "n": 0,
+    "of": 31983,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": "Between 18 and 65 years",
+    "n": 0,
+    "of": 31983,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": ">=65 years",
+    "n": 31983,
+    "of": 31983,
+    "measure": "Age, Categorical"
+   }
+  ],
+  "of": 31983,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": false,
+  "source": null,
+  "rules_added": 0
+ },
+ "rules": [
+  {
+   "quote": "Aged ≥ 65 years on the day of vaccination",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 65,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01427309",
+   "verified": true,
+   "id": "NCT01427309-r1"
+  },
+  {
+   "quote": "Bleeding disorder or receipt of anticoagulants in the 3 weeks preceding inclusion, contraindicating intramuscular vaccination, as judged by the investigator",
+   "dim": "anticoagulant",
+   "kind": "exclude",
+   "field": "anticoag_qualitative",
+   "op": "has",
+   "value": "any",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01427309",
+   "verified": true,
+   "id": "NCT01427309-r2",
+   "quote_short": "receipt of anticoagulants in the 3 weeks preceding inclusion, contraindicating intramuscular vaccination, as judged by the investigator",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:10:00Z",
+  "patient_data_sent": 0
+ },
+ "group": "older_adults",
+ "group_label": "made for older adults",
+ "older_adults": {
+  "why": "the registry's minimum age is 65",
+  "min_age": 65
+ },
+ "indication": {
+  "key": "vaccine",
+  "label": "healthy older adults (influenza vaccine)",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people aged 65 years or older on the day they were vaccinated",
+  "quote": "Aged ≥ 65 years on the day of vaccination",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01427309",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 31989,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 31983,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 31,983, not 31,989."
+ },
+ "finished": {
+  "year": 2013,
+  "date": "2013-05",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "the standard-dose flu vaccine"
+}

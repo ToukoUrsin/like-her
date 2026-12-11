@@ -1,0 +1,305 @@
+{
+  "title": "Benefit–Risk Assessment of Rivaroxaban in Older Patients With Nonvalvular Atrial Fibrillation or Venous Thromboembolism",
+  "authors": [
+    "Paul P. Dobesh",
+    "Albert A. Volkl",
+    "Ákos Ferenc Pap",
+    "C. V. Damaraju",
+    "Bennett Levitan",
+    "Zhong Yuan",
+    "Alpesh N. Amin"
+  ],
+  "journal": "Drugs & Aging",
+  "year": "2025",
+  "ids": {
+    "pmcid": "PMC12053352",
+    "pmid": "40163217",
+    "doi": "10.1007/s40266-025-01192-7"
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "abstract": "BackgroundBoth bleeding and adverse ischemic events increase with age, compounding the benefit–risk balance of anticoagulants in older patients. We present analyses using benefit–risk methods to better understand the age-dependence of the benefit–risk profile of rivaroxaban in patients with nonvalvular atrial fibrillation (NVAF) or venous thromboembolism (VTE).MethodsRandomized controlled trial data from the ROCKET-AF (NVAF) and EINSTEIN DVT, EINSTEIN PE, EINSTEIN-Extension, and EINSTEIN CHOICE in (VTE) were used. For ROCKET-AF, benefits and risks were assessed with incidence rates for key thrombotic and bleeding endpoints and a net clinical benefit (NCB) measure. Cumulative incidences (estimated by the Kaplan–Meier method) were estimated at day 185 for EINSTEIN and EINSTEIN Extension and 1 year for EINSTEIN CHOICE. Incidence differences were calculated for the overall population and age subgroups of < 65, 65–75, and > 75 years.ResultsIn ROCKET-AF, rate differences in the composite NCB outcome (vascular death, stroke, myocardial infarction, fatal bleeding, critical organ bleeding, and non-CNS systemic embolism) favored rivaroxaban overall and by age < 65, 65–75, and > 75 years (−84, −25, −61, and −150 cases per 10,000 patient-years, respectively). In the pooled EINSTEIN DVT and EINSTEIN PE studies, cumulative incidence differences for the composite NCB outcome (recurrent VTE and major bleeding) were −103, 3, −105, and −544 per 10,000 patients, respectively. For extended VTE treatment with rivaroxaban versus placebo in EINSTEIN-Extension, NCB results were −536, −492, −556, and −601 per 10,000 patients, respectively. In the EINSTEIN CHOICE analysis, NCB favored rivaroxaban 20 mg versus aspirin (−284, −255, −339, and −338, respectively) and rivaroxaban 10 mg versus aspirin (−339, −328, −485, and −80, respectively).ConclusionsThis analysis demonstrated a positive benefit–risk profile with rivaroxaban versus trial comparators in older patients with NVAF or VTE, with bene",
+  "sections": [
+    {
+      "name": "Background",
+      "sentences": [
+        "Both bleeding and adverse ischemic events increase with age, compounding the benefit–risk balance of anticoagulants in older patients.",
+        "We present analyses using benefit–risk methods to better understand the age-dependence of the benefit–risk profile of rivaroxaban in patients with nonvalvular atrial fibrillation (NVAF) or venous thromboembolism (VTE)."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "Randomized controlled trial data from the ROCKET-AF (NVAF) and EINSTEIN DVT, EINSTEIN PE, EINSTEIN-Extension, and EINSTEIN CHOICE in (VTE) were used.",
+        "For ROCKET-AF, benefits and risks were assessed with incidence rates for key thrombotic and bleeding endpoints and a net clinical benefit (NCB) measure.",
+        "Cumulative incidences (estimated by the Kaplan–Meier method) were estimated at day 185 for EINSTEIN and EINSTEIN Extension and 1 year for EINSTEIN CHOICE.",
+        "Incidence differences were calculated for the overall population and age subgroups of < 65, 65–75, and > 75 years."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "In ROCKET-AF, rate differences in the composite NCB outcome (vascular death, stroke, myocardial infarction, fatal bleeding, critical organ bleeding, and non-CNS systemic embolism) favored rivaroxaban overall and by age < 65, 65–75, and > 75 years (−84, −25, −61, and −150 cases per 10,000 patient-years, respectively).",
+        "In the pooled EINSTEIN DVT and EINSTEIN PE studies, cumulative incidence differences for the composite NCB outcome (recurrent VTE and major bleeding) were −103, 3, −105, and −544 per 10,000 patients, respectively.",
+        "For extended VTE treatment with rivaroxaban versus placebo in EINSTEIN-Extension, NCB results were −536, −492, −556, and −601 per 10,000 patients, respectively.",
+        "In the EINSTEIN CHOICE analysis, NCB favored rivaroxaban 20 mg versus aspirin (−284, −255, −339, and −338, respectively) and rivaroxaban 10 mg versus aspirin (−339, −328, −485, and −80, respectively)."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "This analysis demonstrated a positive benefit–risk profile with rivaroxaban versus trial comparators in older patients with NVAF or VTE, with benefit–risk increasingly favoring rivaroxaban with increasing age.",
+        "Clinical Trial Registration: http://ClinicalTrials.gov, identifiers: NCT00403767 (ROCKET-AF), NCT00440193 (EINSTEIN DVT), NCT00439777 (EINSTEIN PE), NCT00439725 (EINSTEIN Extension), and NCT02064439 (EINSTEIN CHOICE)."
+      ]
+    },
+    {
+      "name": "Supplementary Information",
+      "sentences": [
+        "The online version contains supplementary material available at 10.1007/s40266-025-01192-7."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Anticoagulants, including the direct factor Xa inhibitor rivaroxaban, are recommended for reducing the risk of stroke for patients with nonvalvular atrial fibrillation (NVAF) and for prevention and treatment of venous thromboembolism (VTE).",
+        "The use of evidence-based approaches for shared decision-making in patients with atrial fibrillation (AF) and VTE are highlighted in several of the latest guidelines and should include symptom severity, quality of life, and the benefits and risks of treatment along with the patient’s own goals and preferences.",
+        "Guidelines emphasize the importance of patient preferences in shared decision-making for long-term anticoagulation, with enhanced adherence to treatment guidelines expected to result from continuing patient engagement in selecting interventions that consider the patient’s values and associated comorbidities.",
+        "Anticoagulant treatment in older patients with NVAF and VTE requires special consideration of benefit–risk tradeoffs.",
+        "Studies have shown that the risk of both stroke and embolic events increases with age, as do the risks of anticoagulant-associated bleeding events.",
+        "This is evident in the setting of AF, since increasing age is a major determinant of thrombotic risk in the CHA2DS2-VASc, ATRIA, and the GARFIELD-AF risk scores.",
+        "Increasing age is also a factor in the HAS-BLED, GARFIELD-AF, HEMORR2HAGES, and ORBIT bleeding risk scores in the setting of AF.",
+        "In the setting of VTE, the IMPROVE, Padua, and Caprini risk scoring tools include increased age as a factor for increased risk of VTE in their models, while the American College of Chest Physicians and RIETE modules have increasing age as a contributor for higher risk of bleeding in these patients.",
+        "In addition, the risk of stroke and bleeding events increases with certain comorbidities that are known to be common in older adults (e.g., previous stroke, hypertension, heart failure, diabetes, vascular disease, renal or hepatic disease, and cancer).",
+        "These potential influences of common comorbidities highlight the need for detailed data on treatment benefits and risks.",
+        "In this paper, we conducted structured benefit–risk assessments, stratified specifically by age (< 65, 65–75, and > 75 years), by applying published concepts and methodologies across multiple randomized clinical trials that assessed the efficacy and safety of rivaroxaban treatment in patients with NVAF or VTE.",
+        "Previously published results from these trials primarily focused on hazard ratios (HRs) to describe between-treatment differences (which can be challenging to interpret in the context of benefit–risk assessment), used composite endpoints that encompassed a very wide range of clinical impact, and had endpoints that double counted some events.",
+        "For these reasons, the current benefit–risk assessments used absolute risk differences between treatment arms, paired benefit and risk endpoints that may have similar clinical impact, and avoided double counting where possible.",
+        "The analyses also included the temporal course of benefit–risk, demonstrating how benefit–risk balance manifested over the course of treatment.",
+        "These approaches were carried out in the same age subgroups across multiple trials, aiming to provide more compelling evidence about the benefits and risks of anticoagulation therapy in older patients."
+      ]
+    },
+    {
+      "name": "Data Sharing Statement",
+      "sentences": [
+        "The data sharing policy of Janssen Pharmaceutical Companies of Johnson and Johnson (J&J) is available at https://www.janssen.com/clinical-trials/transparency.",
+        "The data supporting the findings of this study may be obtained from the authors, if the request is approvable per the J&J data sharing policy."
+      ]
+    },
+    {
+      "name": "Data Sources and Patient Populations",
+      "sentences": [
+        "This analysis used a structured framework approach to assess benefit–risk in the rivaroxaban pivotal, randomized, controlled trials of patients with NVAF or VTE, including deep vein thrombosis (DVT) and pulmonary embolism (PE): Rivaroxaban Once Daily Oral Direct Factor Xa Inhibition Compared with Vitamin K Antagonism for Prevention of Stroke and Embolism Trial in Atrial Fibrillation (ROCKET-AF, ClinicalTrials.gov identifier: NCT00403767), Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Deep Vein Thrombosis (EINSTEIN DVT, NCT00440193), Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Pulmonary Embolism) (EINSTEIN PE, NCT00439777), Once-Daily Oral Direct Factor Xa Inhibitor Rivaroxaban In The Long-Term Prevention Of Recurrent Symptomatic Venous Thromboembolism In Patients With Symptomatic Deep-Vein Thrombosis Or Pulmonary Embolism (EINSTEIN Extension, NCT00439725), and Reduced-dosed Rivaroxaban in the Long-term Prevention of Recurrent Symptomatic Venous Thromboembolism (EINSTEIN CHOICE, NCT02064439).",
+        "The study designs, patient populations, and primary efficacy and safety results have been published previously and are briefly summarized in Table 1.",
+        "For ROCKET-AF, the primary efficacy endpoint was the composite of stroke and noncentral nervous system (CNS) systemic embolism.",
+        "The principal safety endpoint was International Society on Thrombosis and Haemostasis (ISTH) major bleeding (fatal bleeding, critical organ bleeding, transfusion of ≥2 units, or hemoglobin decrease ≥2 g/dL) and nonmajor clinically relevant (NMCR) bleeding (overt bleeding that did not meet major bleeding criteria but associated with medical intervention, unscheduled physician contact, interruption or discontinuation of study drug, or discomfort or impairment of daily activities).",
+        "In the EINSTEIN DVT/PE studies, the primary efficacy endpoint was symptomatic recurrent VTE, defined as the composite of fatal or nonfatal PE or DVT.",
+        "The principal safety outcome was major bleeding, as described for ROCKET-AF.",
+        "In EINSTEIN CHOICE, the primary efficacy endpoint was the composite of symptomatic, recurrent fatal or nonfatal VTE, and the primary safety outcome was major bleeding.",
+        "Appropriate national regulatory authorities and the ethics/institutional review boards at all participating centers approved each study.",
+        "All patients provided written informed consent.",
+        "The present benefit–risk assessment used the same analytical methods as specified in the statistical analysis plan for each individual trial.",
+        "Due to its double-blind, noninferiority design, the safety/on-treatment analysis was used for ROCKET-AF, in which events were assessed in all patients who took greater than or equal to one dose of study medication from the first dose to 2 days following permanent study drug discontinuation.",
+        "Because EINSTEIN DVT and PE were open-label, noninferiority studies, the intent-to-treat (ITT) approach was used, in which events were assessed in all randomized subjects with valid informed consent from randomization up to the end of the intended duration of treatment.",
+        "Data from EINSTEIN DVT and EINSTEIN PE were pooled for the analyses.",
+        "For EINSTEIN-CHOICE, the full analysis set, consisting of all randomized patients who received at least one dose of study medication, was used."
+      ]
+    },
+    {
+      "name": "Benefit–Risk Assessment",
+      "sentences": [
+        "Previously published results from the clinical trials used HRs to describe between-treatment differences as their primary focus.",
+        "In quantitative benefit–risk assessments, HRs are generally not used because varying baseline rates make multiple separate HRs for efficacy and safety outcomes difficult to compare directly.",
+        "Additionally, the endpoints used in cardiovascular trials are generally composites that encompass a wide range of clinical impact (e.g., major bleeding ranges from fatal bleeds and disabling stroke through transient reductions in hemoglobin with no sequelae).",
+        "The endpoints often double count events (e.g., stroke and major bleeding both include fatal bleeding and hemorrhagic strokes).",
+        "For these reasons, the current benefit–risk assessments used absolute risk differences between treatment arms, applying endpoints that have narrower ranges of clinical impact, and avoiding double counting where possible by considering mutually exclusive endpoints.",
+        "This approach, including these more specific endpoints, were prespecified for the initial regulatory submission of the ROCKET-AF and EINSTEIN trials and used for the overall trial, but analyses were not conducted for the age subgroups.",
+        "Note that the following terms are used interchangeably in this study: rate difference per 10,000 patient-years, risk difference per 10,000 patient-years, and excess number of patients with an event (assuming a hypothetical population of 10,000 patients).",
+        "For the ROCKET-AF trial, the benefits and risks were assessed as incidence rate differences with 95% confidence intervals (CIs) per 10,000 patient years (due to a relatively long-term study and variable follow-up time of patients).",
+        "These were defined as the difference in incidence rate between the two treatments scaled to a hypothetical population of 10,000 patient-years.",
+        "The scaling to 10,000 better reflects benefits and risks at a population level and generally simplifies rapid interpretation of data for a group of endpoints.",
+        "These rate differences can be interpreted as the number of people per 10,000 patient-years who would experience the event when treated with rivaroxaban minus the number in the same-sized population treated with warfarin.",
+        "Since all events are harmful, negative rate differences indicate fewer harmful events with rivaroxaban and favor rivaroxaban, while positive rate differences indicate more harmful events with rivaroxaban and favor warfarin.",
+        "For the EINSTEIN DVT/PE and Extension studies, the between-treatment differences in Kaplan–Meier cumulative incidences at day 185 (6 months) were used for benefit–risk assessment due to the design of a relatively short and fixed treatment durations, which is consistent with current treatment guidelines for VTE.",
+        "Day 185 was chosen because the number of patients who remained in EINSTEIN dropped (due to the study design with three differing planned treatment durations) from approximately 85% at day 150 to 30% at day 185, and the data for low-incidence events can become highly variable and challenging to interpret in subsequent assessment time points.",
+        "These risk differences can be interpreted as the number of people per 10,000 patients who would experience the event by day 185 when treated with rivaroxaban minus the number in the same-sized population treated with the comparator.",
+        "For EINSTEIN-CHOICE, 1-year Kaplan–Meier cumulative incidences were used to compared benefits and risks.",
+        "Negative risk differences favor rivaroxaban, and positive risk differences favor the comparator.",
+        "Benefit–risk assessment results were summarized in forest plots and effects tables to provide a comprehensive view of the overall benefit–risk profile and to enable readers to apply their own clinical judgment to “weigh” the endpoints for their own interpretation.",
+        "The 95% CIs for the risk differences reflect statistical uncertainty only since no hypothesis tests were conducted, and no adjustments for multiplicity were applied.",
+        "Confidence limits were calculated applying asymptotic method (Greenwood’s formula for standard error estimation).",
+        "Additionally, it is important to note that the incidences and risk differences for the components of the composite endpoints generally do not sum to the incidences and risk differences for the composite endpoints because some patients may experience more than one component of the composite (e.g., a patient having a critical organ bleed may also have a transfusion and show a large reduction in hemoglobin).",
+        "To show benefit–risk over time, between-treatment differences in Kaplan-Meier cumulative incidences for key composite efficacy and safety endpoints were plotted."
+      ]
+    },
+    {
+      "name": "Net Clinical Benefit",
+      "sentences": [
+        "Net clinical benefit (NCB) endpoints were calculated as a composite endpoint for each trial.",
+        "While the choice of events included in a NCB endpoint could be considered subjective and the time-to-first analysis only accounts for the first of those events a patient experiences, NCB endpoints can be a useful summary metric to assist in interpreting the pattern or trends in the data.",
+        "For patients with NVAF in ROCKET-AF, the composite endpoint included vascular death, stroke, myocardial infarction (MI), fatal bleeding, critical organ bleeding, and non-CNS systemic embolism.",
+        "This definition of NCB includes ischemic and hemorrhagic events that are fatal or cause irreversible harm.",
+        "In particular, transfusions and hemoglobin reductions are not included because they do not have fatal or irreversibly harmful sequelae (or else they would have been included in fatal bleeding or critical organ bleeding).",
+        "This definition aligns with the US Food and Drug Administration’s approach to benefit–risk in cardiovascular studies of focusing on fatal and irreversibly harmful events.",
+        "For patients with VTE in the EINSTEIN studies, the composite endpoint included the primary efficacy endpoint (symptomatic recurrent DVT or nonfatal or fatal PE) and major bleeding.",
+        "To ensure outcomes of comparable severity were included, NMCR bleeding was not incorporated into the composite endpoint for VTE.",
+        "Since many DVTs can be transient with no long-term sequelae, this definition of NCB was designed to include events with a wider range of clinical impact than the NCB for ROCKET-AF, including the transfusions and hemoglobin reductions in ISTH major bleeding.",
+        "In both cases, the efficacy and safety events in the NCB outcomes were selected to include the primary efficacy endpoint and hemorrhagic events with roughly similar clinical impact (weight), making their use of time-to-event measurements with equal weight for each event a reasonable composite metric."
+      ]
+    },
+    {
+      "name": "Nonvalvular Atrial Fibrillation",
+      "sentences": [
+        "Of the 14,236 patients in the ROCKET-AF trial, 23% were < 65 years of age, 39% were 65–75 years of age, and 38% were > 75 years of age.",
+        "The rate differences per 10,000 patient-years for different efficacy and safety outcomes are presented in Fig. 1 and Supplementary Online Resource Table 1.",
+        "The rate difference (95% CI) for the primary efficacy outcome of stroke and systemic embolism (SSE) in the trial overall was −44 (−81, −8) events, favoring rivaroxaban over warfarin.",
+        "The differences appeared to increase with age, with a rate difference of +7 (−59, 73) events for patients aged < 65 years, −45 (−102, 13) events for patients aged 65–75 years, and −79 (−143, −15) events for patients aged > 75 years.",
+        "Most of this difference was driven by differences in stroke, with −29 (−65, 6) events favoring rivaroxaban in the overall trial and +25 (−39, 88) events, −31 (−88, 25) events, and −64 (−126, −2) events in the increasing age groups, respectively.",
+        "For the composite endpoint of SSE, MI, and vascular death (major secondary efficacy endpoint 2), the rate difference in the overall study was −72 (−126, −18) events, favoring rivaroxaban over warfarin.",
+        "As with the primary efficacy endpoint, the magnitude of the benefit of rivaroxaban increased with increasing age (−22 [−121, 77], −56 [−141, 29], and −124 [−221, −27] events in patients aged < 65, 65–75, and > 75 years, respectively).",
+        "Note that for composite endpoints, patients are only counted once even if they have an event for each of the components.",
+        "In terms of safety, the rate difference (95% CI) in major bleeding in the trial overall was +14 (−35, 64) events, favoring warfarin over rivaroxaban (Fig. 1).",
+        "The rate differences varied across the different age groups, with +5 (−74, 84) major bleeding events in patients aged < 65 years, −30 (−104, 45) events in patients aged 65–75 years, and +69 (−27, 166) events in those aged > 75 years.",
+        "When considering the more clinically significant events of fatal bleeding and critical organ bleeding, the rate difference overall was −41 (−68, −15) events, favoring rivaroxaban.",
+        "The rate differences were −24 (−70, 22) events in patients aged < 65 years, −53 (−92, −13) events in patients aged 65–75 years, and −41 (−92, 11) events in those aged > 75 years, with all groups favoring rivaroxaban.",
+        "When combining efficacy and safety events for an evaluation of NCB, events need to be of similar clinical impact to patients.",
+        "Consequently, the NCB evaluation in these patients with NVAF was the combination of SSE, MI, vascular death, fatal bleeding, and critical organ bleeding.",
+        "In the trial overall, the rate difference (95% CI) in the NCB was −84 (−142, −26) events, favoring rivaroxaban (Fig. 2 and Supplementary Online Resource Table 2).",
+        "The rate difference grew from −25 (−128, 78) events in patients aged < 65 years, to −61 (−151, 30) events in patients aged 65–75 years, to −150 (−255, −45) events in patients aged > 75 years.",
+        "Therefore, the NCB of rivaroxaban compared with warfarin in the ROCKET-AF trial is clearly favorable in older patients.",
+        "Benefit–risk balance over time was also evaluated based on Kaplan–Meier cumulative incidence differences for the primary efficacy endpoint, major bleeding, and fatal/critical organ bleeding, as shown in Fig. 3 for patients aged ≥ 65 years and in Supplementary Online Resource Fig. 1 for the other age groups.",
+        "Note that these plots reflect the between-treatment difference in rates, so while individual Kaplan–Meier cumulative incidences are monotonic, these curves can both increase and decrease over time.",
+        "For patients aged ≥ 65 years, the primary efficacy endpoint and the composite of fatal and critical organ bleeding both favor rivaroxaban shortly after randomization and increasingly favor rivaroxaban over time.",
+        "Major bleeding varies between no between-treatment difference and about 50 more events on rivaroxaban than warfarin per 10,000 patients.",
+        "This shows benefits outweighing risks early and increasingly favoring rivaroxaban over time."
+      ]
+    },
+    {
+      "name": "Treatment of VTE",
+      "sentences": [
+        "Of the 8281 patients in the pooled EINSTEIN DVT and EINSTEIN PE trials, 63% were aged < 65 years, 23% were aged 65–75 years, and 15% were aged > 75 years.",
+        "The difference (95% CI) in excess number of patients with an event per 10,000 patients based on Kaplan–Meier cumulative incidences at day 185 for the primary efficacy outcome of recurrent symptomatic DVT and nonfatal or fatal PE in the trial overall was −35 (−99, 29) events, favoring rivaroxaban (Fig. 4 and Supplementary Online Resource Table 3).",
+        "The risk difference increased with age from −4 (−82, 74) events in patients aged < 65 years, to −40 (−170, 89) events in patients aged 65–75 years, and up to −164 (−359, 31) events in patients aged > 75 years.",
+        "Reflecting the reduction in major bleeding in the trial overall, the difference (95% CI) in excess number of patients with an event was −81 (−135, −27) events favoring rivaroxaban.",
+        "The difference of in excess number of patients with major bleeding events improved for rivaroxaban in older patients, with +7 (−45, 59), −88 (−222, 47), and −436 (−641, −231) events in patients aged < 65, 65–75, and > 75 years, respectively.",
+        "Interestingly, the risk difference grew in favor of rivaroxaban with each increased age category for every component of major bleeding (fatal bleeding, critical organ bleeding, need for transfusion of at least two units, and a drop in hemoglobin by at least 2 g/dL; Fig. 4).",
+        "Consequently, the greatest difference in major bleeding with rivaroxaban occurred in the age groups most at risk for major bleeding.",
+        "In the EINSTEIN trials, NCB was defined as the combination of symptomatic recurrent DVT, nonfatal or fatal PE, and major bleeding (Fig. 2).",
+        "In the trial overall, the risk difference (95% CI) in NCB was −103 (−185, −21) events, favoring rivaroxaban.",
+        "The risk difference by age group was +3 (−90, 96) events in patients aged < 65 years, −105 (−287, 77) events in patients aged 65–75 years, and −544 (−815, −273) events in patients aged > 75 years.",
+        "Therefore, the NCB of rivaroxaban compared with enoxaparin bridged to a vitamin K antagonist (VKA) in the pooled EINSTEIN DVT and EINSTEIN PE trials was clearly favorable in older patients and appears to be increasingly favorable with age.",
+        "Benefit–risk balance over time was also evaluated based on Kaplan–Meier cumulative incidence differences for the primary efficacy event and major bleeding, as shown in Fig. 5 for patients aged ≥ 65 years and Supplementary Online Resource Fig. 2 for the other age groups.",
+        "Both the primary efficacy outcome and major bleeding start to favor rivaroxaban shortly after randomization and remain favorable for rivaroxaban throughout."
+      ]
+    },
+    {
+      "name": "Secondary VTE Prevention",
+      "sentences": [
+        "The role of rivaroxaban in longer-term secondary VTE prevention was first evaluated in the EINSTEIN Extension trial.",
+        "Of the 1196 patients in the EINSTEIN Extension trial, 61% were aged < 65 years, 23% were aged 65–75 years, and 16% were aged > 75 years.",
+        "In this trial, the risk difference (95% CI) per 10,000 patients for the primary outcome of symptomatic DVT and nonfatal or fatal PE was −604 (−828, −379) events, favoring rivaroxaban compared with placebo (Fig. 6 and Supplementary Online Resource Table 4).",
+        "The risk differences were −549 (−824, −274), −556 (−1022, −90), and −837 (−1479, −196) in patients aged < 65, 65–75, and > 75 years, respectively.",
+        "The risk difference (95% CI) of major bleeding in the EINSTEIN Extension trial was +68 (2, 134) events, favoring placebo over rivaroxaban.",
+        "The risk difference showed variation based on age group, with +57 (−22, 135) events, favoring placebo in patients aged < 65 years, and a zero difference in patients aged 65–75 years.",
+        "The greatest risk difference was found in patients aged >75 years, with +236 (−88, 560) events, favoring placebo.",
+        "NCB in the EINSTEIN Extension trial included symptomatic DVT, nonfatal or fatal PE, and major bleeding (Fig. 2).",
+        "The difference in NCB was −536 (−770, −301) events, favoring rivaroxaban.",
+        "The risk difference (95% CI) favoring rivaroxaban increased in each of the age categories: −492 (−778, −207) events in patients aged < 65 years, −556 (−1022, −90) events in patients aged 65–75 years, and −601 (−1318, 115) events in patients aged > 75 years.",
+        "Benefit–risk balance over time was also evaluated based on Kaplan–Meier cumulative incidence differences for the primary efficacy outcome and major bleeding, as shown in Fig. 7 for patients aged ≥ 65 years.",
+        "There is an increasing benefit favoring rivaroxaban through day 185 of treatment for the primary efficacy outcome; major bleeding reaches a plateau at day 98.",
+        "A similar pattern is seen overall and in the 65–75 and > 75 years subgroups (Supplementary Online Resource Fig. 3).",
+        "In the EINSTEIN CHOICE trial, rivaroxaban 20 and 10 mg were compared with low-dose aspirin instead of placebo.",
+        "Of the 3365 patients in the EINSTEIN CHOICE trial, 61% were aged < 65 years, 27% were aged 65–75 years, and 12% were aged > 75 years.",
+        "The rate differences for the same primary efficacy endpoint as the other EINSTEIN trials were −312 events and −341 events favoring rivaroxaban 20 and 10 mg, respectively, compared with low-dose aspirin (Fig. 8).",
+        "The rate difference for major bleeding in the trial overall did not favor rivaroxaban 20 mg (+28 events).",
+        "There was a zero-rate difference between rivaroxaban 10 mg compared with low-dose aspirin in EINSTEIN CHOICE.",
+        "Interestingly, the rate difference transitioned from favoring aspirin in patients aged < 65 years for rivaroxaban 20 mg (+72 events) and rivaroxaban 10 mg (+45 events), to favoring rivaroxaban in patients aged 65–75 years (−36 events for rivaroxaban 20 mg and −71 events for rivaroxaban 10 mg) and in those aged > 75 years (−71 for both rivaroxaban doses).",
+        "In the EINSTEIN CHOICE trial overall, the rate difference in NCB was −284 events favoring rivaroxaban 20 mg and −339 events favoring rivaroxaban 10 mg compared with low-dose aspirin (Fig. 2).",
+        "The rate difference in NCB favored rivaroxaban 20 mg versus aspirin across all age subgroups at −255 events for patients aged < 65 years, −339 events for patients aged 65–75 years, and −338 events for patients aged > 75 years.",
+        "Similarly, rate differences in NCB favored rivaroxaban 10 mg versus aspirin in all age subgroups with a smaller effect in patients aged > 75 years (−328 for patients aged < 65 years, −485 for patients aged 65–75 years, and −80 for patients aged > 75 years).",
+        "Using Kaplan–Meier cumulative incidence differences for the primary efficacy outcome and major bleeding, benefit–risk balance over time showed an increasing benefit favoring both doses of rivaroxaban compared with aspirin over 1 year for recurrent VTE for patients aged ≥ 65 years (Fig. 9).",
+        "Similar patterns were observed overall and across all age subgroups for rivaroxaban 20 and 10 mg versus aspirin (Supplementary Online Resource Figs. 4 and 5)."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "As anticoagulants are increasingly used in older patients, understanding how benefits and risks of treatment change with age is increasingly addressed in regulatory and clinical literature.",
+        "The previously published clinical trial results were mostly focused on HRs to determine between-treatment differences, and they used composite endpoints encompassing a very wide range of clinical impact and other endpoints that double counted some events.",
+        "In this paper, we used a structured benefit–risk approach to address these limitations and assess benefit–risk in age subgroups.",
+        "The novelty of this work is also evident in the application of these methods across multiple strata of the trials, including prespecified age subgroups using both prespecified NCB outcomes and pairwise analyses of efficacy versus safety components.",
+        "The risk of stroke and thrombotic events increases with age in patients with NVAF or VTE.",
+        "In an age-based analysis of the ROCKET-AF trial, the rate of SSE increased from 1.5% per 100 patient years in patients younger than 55 years of age, to 1.9% in those 55–64 years of age, to 2.2% in those 64–74 years of age, to 2.6% in those aged 75 years or older.",
+        "The same trend was observed for the composite endpoint of SSE, MI, and vascular death, with rates going from 4.4% in patients younger than 55 years of age to 8.0% in patients aged 85 years or older.",
+        "An age-based analysis of the Apixaban for Reduction in Stroke and Other Thromboembolic Events in Atrial Fibrillation (ARISTOTLE) trial demonstrated similar findings, with an annualized rate of SSE of 0.93% in those younger than 65 years of age, to 1.5% in those 65–74 years of age, to 1.9% in those aged 75 years or older.",
+        "Due to their higher rates of thrombotic events, older patients have the potential to realize an even greater benefit from anticoagulation compared with younger patients, which is clinically important because not only is the incidence of thrombosis higher with age but the effect of thrombosis on patient’s lives and recovery is more challenging.",
+        "In terms of safety, in the same analysis of the ROCKET-AF trial, the rate of major bleeding increased several fold with increasing age, with a rate of 1.2% per 100 patient years in those younger than 55 years of age, to 2.5% in those 55–64 years of age, to 3.1% in those 65–74 years of age, to 4.4% in those 75–84 years of age, to 7.0% in those aged 85 years or older.",
+        "In the same analysis of the ARISTOLE trial, the rate of major bleeding increased more than three-fold from 1.3% to 2.4% to 4.2% in patients younger than 65 years of age, 64–74 years of age, and those aged 75 years or older, respectively.",
+        "These data demonstrated the increased risk of bleeding with anticoagulants with increasing age.",
+        "Consequently, it is particularly important to understand the benefits and risks of anticoagulation treatment in older patients.",
+        "The current analysis of data from rivaroxaban randomized controlled trials demonstrated a positive benefit–risk profile with rivaroxaban in older patients with NVAF or VTE that was consistent with or greater than the overall study populations.",
+        "Risk differences in NCB generally appeared to increase in favor of rivaroxaban with older age, thus minimizing the risk of thrombotic and bleeding complications in the older.",
+        "In the setting of VTE, age also contributes to an exponentially higher incidence of VTE.",
+        "In one population-based study, the incidence of DVT increased from 43 per 100,000 population in patients aged 50–59 years to 119 per 100,000 in those aged 60–69 years, 232 per 100,000 in those aged 70–79 years, and 291 per 100,000 in those aged 80 years or more.",
+        "A similar finding was identified for patients with PE, with the incidence increasing from 19 per 100,000 in patients aged 50–59 years to 159 per 100,000 in patients aged 80 years or more.",
+        "An additional study demonstrated an increase in the relative risk of DVT of 1.26 to 1.54 to 1.65 to 1.73 for every 5 years of life over the age of 60–69 years.",
+        "The relative risk increase for PE was 1.39–1.79 to 2.07–2.29 for the same age groups.",
+        "Therefore, there is an increasing potential benefit of adequate prevention and treatment of VTE with anticoagulation in older patients.",
+        "The findings from the previously published benefit–risk analysis of EINSTEIN CHOICE trial, align with our results from the other EINSTEIN studies.",
+        "The rate difference for the primary efficacy endpoint of recurrent VTE favored rivaroxaban 20 and 10 mg compared with aspirin across the age subgroups.",
+        "The differences for major bleeding in EINSTEIN CHOICE overall did not favor rivaroxaban 20 mg (+28 events), but the difference was less than when rivaroxaban was compared with placebo in EINSTEIN Extension.",
+        "There was no difference in major bleeding between rivaroxaban 10 mg versus low-dose aspirin.",
+        "The differences in NCB favored rivaroxaban across all age groups and increased with increasing age for the comparison between rivaroxaban 20 and 10 mg and low-dose aspirin.",
+        "In a similar analysis to ours, the use of high-dose edoxaban was compared with warfarin in patients with NVAF using data from the Effective Anticoagulation with Factor Xa Next Generation in Atrial Fibrillation–Thrombolysis in Myocardial Infarction (ENGAGE AF-TIMI) 48 trial.",
+        "Using a NCB definition of SSE, major bleeding, or death from any cause, the difference was −5 events for patients younger than 65 years of age, −94 events for patients 65–74 years of age, and −144 events for those aged 75 years or older, favoring high-dose edoxaban compared with warfarin.",
+        "When changing the definition of NCB to SSE, life-threatening bleeding, or death from any cause, the difference was +20, −92, and −126 events across the different age groups, respectively.",
+        "An analysis of apixaban compared with warfarin based on age was also conducted using data from the ARISTOTLE trial.",
+        "Using a definition of NCB of SSE, major bleeding, or death from any cause, there was no evidence of a different treatment effect according to age (< 65 years, 65–75 years of age, and > 75 years).",
+        "Unfortunately, the specific data for these findings are not provided.",
+        "Real-world evidence also supports our findings and increases the confidence in our results.",
+        "Patti and colleagues evaluated data prospectively collected from the Prevention of Thromboembolic Events—European Registry in Atrial Fibrillation (PREFER) and PREFER in AF PROLONGATION European registries of patients with AF aged 75 years or older (n = 3825) receiving a direct oral anticoagulant (DOAC) or VKA.",
+        "Using a definition of NCB very similar to ours in patients with AF, DOACs were superior to VKAs (6.6% versus 9.1% per 100 patient years).",
+        "This finding was driven by a 42% relative reduction in major bleeding (2.7% versus 3.8% per 100 patient years) and a 29% relative reduction in ischemic events (4.1% versus 5.8% per 100 patient years).",
+        "The odds ratio for NCB was 0.58 for rivaroxaban and 0.73 for apixaban and dabigatran compared with VKA.",
+        "Baker and colleagues conducted a systematic review of observational studies comparing rivaroxaban with warfarin in patients at least 65 years of age.",
+        "The authors identified 29 studies up to April of 2023, with a majority of the trials demonstrating benefit of rivaroxaban over warfarin in this age group.",
+        "Findings from the current analysis are consistent with the efficacy and safety profiles of rivaroxaban in patients with NVAF or VTE across prespecified age subgroups that were previously demonstrated in the pivotal trials (Table 1).",
+        "The reporting and interpretation of subgroup analyses from randomized controlled trials are often viewed with caution by researchers due to the potential for false positive results due to multiple comparisons and false negative results due to inadequate power.",
+        "Such analyses, therefore, are commonly perceived as hypothesis generating rather than confirmatory.",
+        "Regulatory guidance on the investigation of subgroups in confirmatory trials also suggests that the consistent findings of the treatment effects in well-defined clinical subgroups that are replicated across available clinical trials can be compelling even in the absence of a definitive mechanistic explanation.",
+        "In the current report, the subgroup analyses by age category were performed similarly across these trials.",
+        "The data suggest that the benefit–risk profile associated with rivaroxaban therapy versus comparator was positive and even more pronounced in older patients, and the strength of the evidence is compelling because of the consistent findings across studies.",
+        "Benefit–risk data, when provided at the level of individual clinical outcomes, can help clinicians and patients balance the efficacy and safety endpoints that are most important to them when making treatment decisions.",
+        "While benefit–risk analysis has been used in other studies of anticoagulation treatments, the preferred methods to conduct these types of analyses remain a matter of debate.",
+        "Details surrounding the specific nuances of our benefit–risk analysis were described in the methods section.",
+        "An important factor considered in the current analysis is that endpoints used in cardiovascular clinical trials are generally composites that encompass a wide range of clinical impact; for example, “major bleeding” ranges from fatal bleeds or disabling intracerebral hemorrhage through transient reductions in hemoglobin with no sequelae.",
+        "The endpoints used in the clinical trials also often double count events, such that the outcomes “stroke” and “major bleeding” both include fatal bleeding and hemorrhagic stroke.",
+        "Therefore, we used an approach to stratify the randomized controlled clinical trial data by age and then calculate risk differences for every endpoint measured, with elimination of double-counting that disentangles the data.",
+        "We also used the same analysis set for efficacy and safety, and we have consolidated the data from three randomized controlled clinical trials.",
+        "This age-stratified analysis allows randomized controlled trial data to be used for clinician-driven ranking of specific benefits and risks, deemed by the clinician as most important.",
+        "Lastly, NCB analyses are advantageous to estimate the overall relative benefits by considering both the benefits and risks of therapy.",
+        "Thus, an anticoagulant therapy that lowers the risk of embolic events more than it increases the risk of bleeding would have a favorable NCB.",
+        "Overall, these results provide valuable, granular clinical endpoint information that allows for multiple comparisons and can be used when weighing the benefits and risks of anticoagulant therapy in older patients.",
+        "A limitation of the current analysis is that it is derived from study subgroup analyses from randomized controlled trials that were not designed specifically to enroll patients > 65 years of age.",
+        "As a result, fewer patients aged > 75 years were enrolled (especially in the EINSTEIN studies), and thus, the 95% CIs for some endpoints in some age groups are wide.",
+        "Additionally, there is a need for additional evidence of the benefit–risk profile of rivaroxaban in patients aged > 85 years; however, such analyses in this subgroup would be subject to considerable statistical uncertainty due to small sample sizes.",
+        "Although we believe that the findings from this benefit–risk assessment apply to most patients with NVAF or VTE, it is important to note the characteristics of patients enrolled in the randomized clinical trials, particularly that the ROCKET-AF trial included patients at high risk of stroke with a baseline mean CHADS2 score of 3.5.",
+        "These analyses were conducted ad hoc and not for hypothesis testing.",
+        "Our findings have important implications for clinicians caring for older patients.",
+        "As the use of anticoagulants becomes more common in the field of cardiovascular medicine, the question of benefit–risk is becoming increasingly important to understand, especially in aging populations.",
+        "Although the increased bleeding risk of oral anticoagulants is well recognized, the increased potential for benefit should also be considered.",
+        "Through our use of high-quality randomized, controlled trial data, our findings provide clinicians with granular information that can be provided to patients on specific benefits and risk and consider the total NCB when considering rivaroxaban across older patient groups for NVAF and VTE.",
+        "Risk differences in NCB generally appeared to increase in favor of rivaroxaban with increasing age.",
+        "Taken together, these results are important to show consistency of the overall trial results regarding the efficacy and safety of rivaroxaban in older adults and provide valuable information to aid shared decision-making for clinicians and patients."
+      ]
+    },
+    {
+      "name": "Supplementary Information",
+      "sentences": [
+        "Below is the link to the electronic supplementary material."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC12053352",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

@@ -1,0 +1,374 @@
+[
+ {
+  "nct": "NCT00089791",
+  "id": "NCT00089791-r4",
+  "pmcid": "PMC7823314",
+  "quote": "CKD requiring dialysis"
+ },
+ {
+  "nct": "NCT00094302",
+  "id": "NCT00094302-r6",
+  "pmcid": "PMC3605409",
+  "quote": "severe chronic kidney disease"
+ },
+ {
+  "nct": "NCT00097591",
+  "id": "NCT00097591-r5",
+  "pmcid": "PMC4151878",
+  "quote": "the receipt of any thienopyridine within 5 days of randomization"
+ },
+ {
+  "nct": "NCT00122811",
+  "id": "NCT00122811-r4",
+  "pmcid": "PMC1769508",
+  "quote": "Patients must be over the age of 80"
+ },
+ {
+  "nct": "NCT00122811",
+  "id": "NCT00122811-r5",
+  "pmcid": "PMC1769508",
+  "quote": "no evidence of renal failure"
+ },
+ {
+  "nct": "NCT00122811",
+  "id": "age_result",
+  "pmcid": "PMC4404571",
+  "quote": "The HYpertension in the Very Elderly Trial (HYVET) was a double-blind, placebo-controlled study of antihypertensives in people with hypertension aged 80 and over, which found that treatment with antihypertensives would lead to a reduction in risk of stroke, cardiovascular events, and total mortality"
+ },
+ {
+  "nct": "NCT00202878",
+  "id": "NCT00202878-r2",
+  "pmcid": "PMC8352126",
+  "quote": "age ≥50 years"
+ },
+ {
+  "nct": "NCT00202878",
+  "id": "NCT00202878-r3",
+  "pmcid": "PMC8352126",
+  "quote": "creatinine clearance <30 ml/min"
+ },
+ {
+  "nct": "NCT00202878",
+  "id": "NCT00202878-r4",
+  "pmcid": "PMC9245817",
+  "quote": "receiving dialysis"
+ },
+ {
+  "nct": "NCT00202878",
+  "id": "NCT00202878-r5",
+  "pmcid": "PMC9245817",
+  "quote": "stroke or transient ischemic attack"
+ },
+ {
+  "nct": "NCT00322153",
+  "id": "NCT00322153-r4",
+  "pmcid": "PMC3680656",
+  "quote": "clinically significant and active pulmonary, gastrointestinal, renal, hepatic, endocrine, or cardiovascular system disease or cancer"
+ },
+ {
+  "nct": "NCT00391872",
+  "id": "NCT00391872-r4",
+  "pmcid": "PMC3117310",
+  "quote": "need for dialysis"
+ },
+ {
+  "nct": "NCT00403767",
+  "id": "NCT00403767-r2",
+  "pmcid": "PMC4265383",
+  "quote": "severe renal insufficiency (creatinine clearance <30 mL/min)"
+ },
+ {
+  "nct": "NCT00403767",
+  "id": "NCT00403767-r3",
+  "pmcid": "PMC4265383",
+  "quote": "concurrent antithrombotic drugs other than aspirin (≤100 mg/day as monotherapy was allowed)"
+ },
+ {
+  "nct": "NCT00403767",
+  "id": "NCT00403767-r4",
+  "pmcid": "PMC4265383",
+  "quote": "concurrent antithrombotic drugs other than aspirin (≤100 mg/day as monotherapy was allowed)"
+ },
+ {
+  "nct": "NCT00403767",
+  "id": "NCT00403767-r5",
+  "pmcid": "PMC4265383",
+  "quote": "concurrent antithrombotic drugs other than aspirin (≤100 mg/day as monotherapy was allowed)"
+ },
+ {
+  "nct": "NCT00403767",
+  "id": "NCT00403767-r7",
+  "pmcid": "PMC4580720",
+  "quote": "Patients were ineligible if they had experienced a recent stroke (within 14 days in RE-LY or ROCKET AF; 7 days in ARISTOTLE; 30 days in ENGAGE AF)"
+ },
+ {
+  "nct": "NCT00403767",
+  "id": "age_result",
+  "pmcid": "PMC12053352",
+  "quote": "In ROCKET-AF, rate differences in the composite NCB outcome (vascular death, stroke, myocardial infarction, fatal bleeding, critical organ bleeding, and non-CNS systemic embolism) favored rivaroxaban overall and by age < 65, 65–75, and > 75 years (−84, −25, −61, and −150 cases per 10,000 patient-years, respectively)."
+ },
+ {
+  "nct": "NCT00412984",
+  "id": "NCT00412984-r2",
+  "pmcid": "PMC7726979",
+  "quote": "severe renal insufficiency (serum creatinine >2.5 mg/dL [221 μmol/L] or calculated creatinine clearance <25 mL/min by Cockroft-Gault)"
+ },
+ {
+  "nct": "NCT00412984",
+  "id": "NCT00412984-r3",
+  "pmcid": "PMC7726979",
+  "quote": "severe renal insufficiency (serum creatinine >2.5 mg/dL [221 μmol/L] or calculated creatinine clearance <25 mL/min by Cockroft-Gault)"
+ },
+ {
+  "nct": "NCT00412984",
+  "id": "NCT00412984-r4",
+  "pmcid": "PMC7726979",
+  "quote": "conditions other than AF that required anticoagulation such as prosthetic heart valve"
+ },
+ {
+  "nct": "NCT00412984",
+  "id": "NCT00412984-r5",
+  "pmcid": "PMC7726979",
+  "quote": "need for aspirin >165 mg/d or both aspirin and clopidogrel"
+ },
+ {
+  "nct": "NCT00412984",
+  "id": "NCT00412984-r6",
+  "pmcid": "PMC7726979",
+  "quote": "need for aspirin >165 mg/d or both aspirin and clopidogrel"
+ },
+ {
+  "nct": "NCT00412984",
+  "id": "NCT00412984-r7",
+  "pmcid": "PMC7726979",
+  "quote": "stroke within 7 days"
+ },
+ {
+  "nct": "NCT00412984",
+  "id": "age_result",
+  "pmcid": "PMC4104493",
+  "quote": "Results were also consistent for the 13% of patients ≥80 years."
+ },
+ {
+  "nct": "NCT00418834",
+  "id": "NCT00418834-r2",
+  "pmcid": "PMC3901347",
+  "quote": "impaired renal function (creatinine ≥2.0 mg/d or a history of nephrotic range proteinuria)"
+ },
+ {
+  "nct": "NCT00440193",
+  "id": "NCT00440193-r3",
+  "pmcid": "PMC3896794",
+  "quote": "creatinine clearance (CrCl) <30 mL/min"
+ },
+ {
+  "nct": "NCT00440193",
+  "id": "age_result",
+  "pmcid": "PMC12053352",
+  "quote": "The risk difference increased with age from −4 (−82, 74) events in patients aged < 65 years, to −40 (−170, 89) events in patients aged 65–75 years, and up to −164 (−359, 31) events in patients aged > 75 years."
+ },
+ {
+  "nct": "NCT00643201",
+  "id": "NCT00643201-r3",
+  "pmcid": "PMC4845271",
+  "quote": "serum creatinine >2.5 mg/dL"
+ },
+ {
+  "nct": "NCT00643201",
+  "id": "NCT00643201-r5",
+  "pmcid": "PMC4845271",
+  "quote": "an indication other than VTE for which long-term anticoagulation was planned"
+ },
+ {
+  "nct": "NCT00643201",
+  "id": "NCT00643201-r6",
+  "pmcid": "PMC8189985",
+  "quote": "dual antiplatelet therapy"
+ },
+ {
+  "nct": "NCT00643201",
+  "id": "NCT00643201-r7",
+  "pmcid": "PMC8189985",
+  "quote": "treatment with aspirin at a dosage of more than 165 mg daily"
+ },
+ {
+  "nct": "NCT00781391",
+  "id": "NCT00781391-r2",
+  "pmcid": "PMC4889207",
+  "quote": "an estimated creatinine clearance (CrCl) <30 mL/min"
+ },
+ {
+  "nct": "NCT00781391",
+  "id": "NCT00781391-r3",
+  "pmcid": "PMC7758931",
+  "quote": "other indications for anticoagulation therapy"
+ },
+ {
+  "nct": "NCT00781391",
+  "id": "NCT00781391-r4",
+  "pmcid": "PMC4889207",
+  "quote": "need for dual antiplatelet therapy"
+ },
+ {
+  "nct": "NCT00781391",
+  "id": "NCT00781391-r5",
+  "pmcid": "PMC4889207",
+  "quote": "acute coronary syndrome, stroke, or revascularization procedure within 30 days prior to enrollment"
+ },
+ {
+  "nct": "NCT00781391",
+  "id": "NCT00781391-r6",
+  "pmcid": "PMC4889207",
+  "quote": "acute coronary syndrome, stroke, or revascularization procedure within 30 days prior to enrollment"
+ },
+ {
+  "nct": "NCT00781391",
+  "id": "age_result",
+  "pmcid": "PMC4889207",
+  "quote": "In the elderly (≥75 years), the rates of stroke/systemic embolic event were similar with edoxaban versus warfarin (hazard ratio 0.83 [0.66–1.04]), while major bleeding was significantly reduced with edoxaban (hazard ratio 0.83 [0.70–0.99])."
+ },
+ {
+  "nct": "NCT00790205",
+  "id": "NCT00790205-r2",
+  "pmcid": "PMC5864139",
+  "quote": "Patients with an estimated glomerular filtration rate of <30 mL/min/1.73 m2 were not eligible for enrollment"
+ },
+ {
+  "nct": "NCT01035255",
+  "id": "age_result",
+  "pmcid": "PMC4595742",
+  "quote": "From a treatment perspective, the most important finding was that the benefit of LCZ696 over enalapril was consistent across the age categories studied, although in the analysis of age as a continuous variable there was some uncertainty about fatal outcomes in the most elderly patients because of the modest number of patients age 85 years or older (n = 121)."
+ },
+ {
+  "nct": "NCT01038583",
+  "id": "NCT01038583-r6",
+  "pmcid": "PMC7957959",
+  "quote": "concurrent use of anticoagulants or other antiplatelet agents"
+ },
+ {
+  "nct": "NCT01131676",
+  "id": "NCT01131676-r5",
+  "pmcid": "PMC11252526",
+  "quote": "an estimated glomerular filtration rate (eGFR) according to the Modification of Diet in Renal Disease formula of ≥ 30 mL/min per 1.73 m2"
+ },
+ {
+  "nct": "NCT01165229",
+  "id": "NCT01165229-r2",
+  "pmcid": "PMC8189096",
+  "quote": "Adults aged ≥50 years"
+ },
+ {
+  "nct": "NCT01165229",
+  "id": "age_result",
+  "pmcid": "PMC6625590",
+  "quote": "The VE in reducing burden of illness was lower in patients aged 80 years and older (ie, 82.2%)."
+ },
+ {
+  "nct": "NCT01179048",
+  "id": "NCT01179048-r2",
+  "pmcid": "PMC4985288",
+  "quote": "an acute coronary or cerebrovascular event within 14 days before screening and randomization"
+ },
+ {
+  "nct": "NCT01179048",
+  "id": "NCT01179048-r3",
+  "pmcid": "PMC4985288",
+  "quote": "an acute coronary or cerebrovascular event within 14 days before screening and randomization"
+ },
+ {
+  "nct": "NCT01343004",
+  "id": "NCT01343004-r4",
+  "pmcid": "PMC12332864",
+  "quote": "aged 49 to 86 years"
+ },
+ {
+  "nct": "NCT01343004",
+  "id": "NCT01343004-r5",
+  "pmcid": "PMC12332864",
+  "quote": "aged 49 to 86 years"
+ },
+ {
+  "nct": "NCT01663402",
+  "id": "age_result",
+  "pmcid": "PMC7308542",
+  "quote": "consistent for MACE when dichotomizing at age 75 years (HR 0.85, 0.64–1.13 in ≥75 vs. 0.85, 0.78–0.93 in <75, Pinteraction = 0.19)."
+ },
+ {
+  "nct": "NCT01709110",
+  "id": "NCT01709110-r4",
+  "pmcid": "PMC7497508",
+  "quote": "aged > 45 years"
+ },
+ {
+  "nct": "NCT01709110",
+  "id": "NCT01709110-r5",
+  "pmcid": "PMC7497508",
+  "quote": "calculated endogenous creatinine clearance of < 30 mL/min/m2"
+ },
+ {
+  "nct": "NCT01720446",
+  "id": "NCT01720446-r4",
+  "pmcid": "PMC6064581",
+  "quote": "an age ≥ 18 years"
+ },
+ {
+  "nct": "NCT01720446",
+  "id": "NCT01720446-r5",
+  "pmcid": "PMC10463803",
+  "quote": "long-term or intermittent haemodialysis or peritoneal dialysis"
+ },
+ {
+  "nct": "NCT01986881",
+  "id": "NCT01986881-r4",
+  "pmcid": "PMC8499340",
+  "quote": "eGFR <30 mL/min/1.73 m2"
+ },
+ {
+  "nct": "NCT02540993",
+  "id": "age_result",
+  "pmcid": "PMC10952937",
+  "quote": "In this study, markers of kidney damage (eGFR decline and UACR) were reduced with finerenone in age subgroups; however, no benefit on kidney outcomes was observed in the ≥75 years age group."
+ },
+ {
+  "nct": "NCT02801669",
+  "id": "age_result",
+  "pmcid": "PMC9008564",
+  "quote": "15-mg edoxaban reduced the incidence of stroke or systemic embolism compared with placebo consistently across the 3 age strata"
+ },
+ {
+  "nct": "NCT02801669",
+  "id": "main_inclusion",
+  "pmcid": "PMC9008564",
+  "quote": "Patients had to be considered ineligible for OACs (warfarin, dabigatran, rivaroxaban, apixaban, or edoxaban) at the recommended therapeutic strength (warfarin) or the approved doses for 1 or more of the following reasons: low creatinine clearance (15-30 mL per minute), history of bleeding from a critical area/organ or gastrointestinal bleeding, low body weight (≤45 kg), continuous use of nonsteroidal anti-inflammatory drugs (NSAIDs), and current use of an antiplatelet drug."
+ },
+ {
+  "nct": "NCT03036150",
+  "id": "age_result",
+  "pmcid": "PMC11074069",
+  "quote": "Absolute risk of kidney composite endpoint was highest in patients < 50 years (10.7 and 6.2 per 100 patient-years in the placebo and dapagliflozin groups, respectively) and lowest in patients ≥ 80 years (3.0 and 1.2 per 100 patient-years in the placebo and dapagliflozin groups, respectively)."
+ },
+ {
+  "nct": "NCT03057977",
+  "id": "age_result",
+  "pmcid": "PMC10092219",
+  "quote": "Compared with placebo, empagliflozin reduced the primary endpoint consistently across the three age groups (hazard ratio 0.71 [95% confidence interval 0.57–0.89] for <65 years, 0.72 [0.57–0.93] for 65–74 years, 0.86 [0.67–1.10] for ≥75 years, interaction p‐trend test = 0.24)."
+ },
+ {
+  "nct": "NCT03399370",
+  "id": "NCT03399370-r3",
+  "pmcid": "PMC13337159",
+  "quote": "the protocol was later amended to remove the eGFR criterion and to instead require no current or planned dialysis or kidney transplantation"
+ },
+ {
+  "nct": "NCT03492281",
+  "id": "age_result",
+  "pmcid": "PMC7882560",
+  "quote": "Statistically significant benefits with vibegron versus placebo were seen in patients aged ≥ 65 and ≥ 75 years in the coprimary endpoints of change in frequency of micturition and UUI episodes and in the key secondary endpoint of urgency episodes."
+ },
+ {
+  "nct": "NCT03574597",
+  "id": "NCT03574597-r5",
+  "pmcid": "PMC12728728",
+  "quote": "presence of end-stage kidney disease"
+ }
+]

@@ -1,0 +1,5428 @@
+{
+ "a077861b29e543a78dcec60c": {
+  "nct": "NCT00412984",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"≥ 18 yrs\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "≥ 18 yrs"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 2.2,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "03eef2184482e6ca4b7330d5": {
+  "nct": "NCT00403767",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"minimumAge=18 Years\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "minimumAge=18 Years"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.3,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "82599cd66a3969269147b2ae": {
+  "nct": "NCT00262600",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<=\",\"value\":30,\"severity\":\"severe\",\"quote\":\"Severe renal impairment (estimated creatinine clearance <=30 mL/min)\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"anticoagulation_for_other_indication\",\"trial_indication\":\"non-valvular atrial fibrillation\",\"quote\":\"Prosthetic heart valves requiring anticoagulation per se\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":180,\"quote\":\"Severe, disabling stroke within the previous 6 months\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":14,\"quote\":\"any stroke within the previous 14 days\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<=",
+     "value": 30,
+     "severity": "severe",
+     "quote": "Severe renal impairment (estimated creatinine clearance <=30 mL/min)"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "anticoagulation_for_other_indication",
+     "trial_indication": "non-valvular atrial fibrillation",
+     "quote": "Prosthetic heart valves requiring anticoagulation per se"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": 180,
+     "quote": "Severe, disabling stroke within the previous 6 months"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": 14,
+     "quote": "any stroke within the previous 14 days"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.8,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "1718c87f5270fe9f1c8913be": {
+  "nct": "NCT00781391",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":21,\"quote\":\"21 years of age or older\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 21,
+     "quote": "21 years of age or older"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 1.8,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "0fe5aa4d0501e26ec61542e3": {
+  "nct": "NCT00643201",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"≥ 18 years of age\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"Significantly impaired kidney or liver function\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "≥ 18 years of age"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "Significantly impaired kidney or liver function"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 3.1,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "8f237281840fa06e234a9c89": {
+  "nct": "NCT00440193",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"Legal lower age limitations (country specific)\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"anticoagulation_for_other_indication\",\"trial_indication\":\"DVT/PE\",\"quote\":\"Other indication for VKA than DVT and/or PE\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "Legal lower age limitations (country specific)"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "anticoagulation_for_other_indication",
+     "trial_indication": "DVT/PE",
+     "quote": "Other indication for VKA than DVT and/or PE"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 3.7,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "8a314896503111aa8023997d": {
+  "nct": "NCT01131676",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"Age >= 18 years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"Glomerular Filtration Rate <30 ml/min\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"ACS\",\"stroke\",\"TIA\"],\"within_days\":60,\"quote\":\"Acute coronary syndrome, stroke or TIA within 2 months prior to informed consent\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "Age >= 18 years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "Glomerular Filtration Rate <30 ml/min"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "ACS",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 60,
+     "quote": "Acute coronary syndrome, stroke or TIA within 2 months prior to informed consent"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 3.6,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "787bd58239b111d745570aad": {
+  "nct": "NCT03057977",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"age >= 18 years at screening\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":20,\"severity\":null,\"quote\":\"eGFR (Estimated Glomerular Filtration Rate) < 20 mL/min/1.73 m2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"requiring dialysis\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"CABG\",\"stroke\",\"TIA\"],\"within_days\":90,\"quote\":\"Myocardial infarction, coronary artery bypass graft surgery, or other major cardiovascular surgery, stroke or TIA (Transient Ischaemic Attack) in past 90 days\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "age >= 18 years at screening"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 20,
+     "severity": null,
+     "quote": "eGFR (Estimated Glomerular Filtration Rate) < 20 mL/min/1.73 m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "requiring dialysis"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "CABG",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 90,
+     "quote": "Myocardial infarction, coronary artery bypass graft surgery, or other major cardiovascular surgery, stroke or TIA (Transient Ischaemic Attack) in past 90 days"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.4,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "354a3bb72fc5d1f7e82c1153": {
+  "nct": "NCT03057951",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"age >= 18 years at screening\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":20,\"severity\":null,\"quote\":\"eGFR (Estimated Glomerular Filtration Rate) < 20 mL/min/1.73 m2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"requiring dialysis\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"CABG\",\"stroke\",\"TIA\"],\"within_days\":90,\"quote\":\"Myocardial infarction, coronary artery bypass graft surgery or other major cardiovascular surgery, stroke or TIA (Transient Ischaemic Attack) in past 90 days\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "age >= 18 years at screening"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 20,
+     "severity": null,
+     "quote": "eGFR (Estimated Glomerular Filtration Rate) < 20 mL/min/1.73 m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "requiring dialysis"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "CABG",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 90,
+     "quote": "Myocardial infarction, coronary artery bypass graft surgery or other major cardiovascular surgery, stroke or TIA (Transient Ischaemic Attack) in past 90 days"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.5,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "c75d8977fb4ee289db0ebfd0": {
+  "nct": "NCT03036124",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"Male or female, aged ≥18 years\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\">=\",\"value\":30,\"severity\":null,\"quote\":\"eGFR ≥30 mL/min/1.73 m^2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":\"severe\",\"quote\":\"eGFR <30 mL/min/1.73 m^2\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"unstable_angina\",\"stroke\",\"TIA\"],\"within_days\":84,\"quote\":\"MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"PCI\",\"CABG\",\"revascularization\"],\"within_days\":84,\"quote\":\"Coronary revascularization (percutaneous coronary intervention or coronary artery bypass grafting) or valvular repair/replacement within 12 weeks prior to enrolment\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "Male or female, aged ≥18 years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": ">=",
+     "value": 30,
+     "severity": null,
+     "quote": "eGFR ≥30 mL/min/1.73 m^2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": "severe",
+     "quote": "eGFR <30 mL/min/1.73 m^2"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "unstable_angina",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 84,
+     "quote": "MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "PCI",
+      "CABG",
+      "revascularization"
+     ],
+     "within_days": 84,
+     "quote": "Coronary revascularization (percutaneous coronary intervention or coronary artery bypass grafting) or valvular repair/replacement within 12 weeks prior to enrolment"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.9,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "f4b241256c237cd467ba0066": {
+  "nct": "NCT03619213",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":40,\"quote\":\"age ≥40 years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":25,\"severity\":null,\"quote\":\"eGFR <25 mL/min/1.73 m2\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"unstable_angina\",\"PCI\",\"CABG\",\"revascularization\"],\"within_days\":84,\"quote\":\"MI, unstable angina, coronary revascularization\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\",\"TIA\"],\"within_days\":84,\"quote\":\"Stroke or transient ischemic attack (TIA) within 12 weeks prior to enrolment\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 40,
+     "quote": "age ≥40 years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 25,
+     "severity": null,
+     "quote": "eGFR <25 mL/min/1.73 m2"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "unstable_angina",
+      "PCI",
+      "CABG",
+      "revascularization"
+     ],
+     "within_days": 84,
+     "quote": "MI, unstable angina, coronary revascularization"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 84,
+     "quote": "Stroke or transient ischemic attack (TIA) within 12 weeks prior to enrolment"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.3,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "32c6bf27905a533585637eeb": {
+  "nct": "NCT01730534",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":40,\"quote\":\"Female or male aged ≥40 years\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 40,
+     "quote": "Female or male aged ≥40 years"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 1.1,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "d3c3c9a33b476df76f64eff8": {
+  "nct": "NCT03036150",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"aged ≥18 years\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\">=\",\"value\":25,\"severity\":null,\"quote\":\"eGFR ≥25 and ≤75 mL/min/1.73m2\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\"<=\",\"value\":75,\"severity\":null,\"quote\":\"eGFR ≥25 and ≤75 mL/min/1.73m2\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"unstable_angina\",\"stroke\",\"TIA\"],\"within_days\":84,\"quote\":\"MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "aged ≥18 years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": ">=",
+     "value": 25,
+     "severity": null,
+     "quote": "eGFR ≥25 and ≤75 mL/min/1.73m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": "<=",
+     "value": 75,
+     "severity": null,
+     "quote": "eGFR ≥25 and ≤75 mL/min/1.73m2"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "unstable_angina",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 84,
+     "quote": "MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 3.5,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "ca3c6a2d0265aa27586ba499": {
+  "nct": "NCT02065791",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":30,\"quote\":\"minimumAge=30 Years\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\">=\",\"value\":30,\"severity\":null,\"quote\":\"eGFR) of >= 30\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":90,\"severity\":null,\"quote\":\"less than (<) 90 mL/min/1.73 m^2\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 30,
+     "quote": "minimumAge=30 Years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": ">=",
+     "value": 30,
+     "severity": null,
+     "quote": "eGFR) of >= 30"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 90,
+     "severity": null,
+     "quote": "less than (<) 90 mL/min/1.73 m^2"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 4.9,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "53f7dd4dd13dcf423cc364ea": {
+  "nct": "NCT00239681",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"Men 50 years or older\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"ACS\",\"unstable_angina\",\"PCI\",\"CABG\",\"revascularization\",\"stroke\",\"TIA\"],\"within_days\":null,\"quote\":\"History of cardiovascular or cerebrovascular events\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "Men 50 years or older"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "ACS",
+      "unstable_angina",
+      "PCI",
+      "CABG",
+      "revascularization",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": null,
+     "quote": "History of cardiovascular or cerebrovascular events"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 3.6,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "6a3193c8c80118a060651823": {
+  "nct": "NCT00147602",
+  "mode": "registry",
+  "raw": "{\"rules\":[]}",
+  "parsed": {
+   "rules": []
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 2.3,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "c01b916265f5024838f06d81": {
+  "nct": "NCT00202878",
+  "mode": "registry",
+  "raw": "{\"rules\":[]}",
+  "parsed": {
+   "rules": []
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 1.8,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "87067a11d4b72d9c500016a0": {
+  "nct": "NCT01764633",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":40,\"quote\":\"Male or female ≥ 40 to ≤ 85 years of age\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":85,\"quote\":\"Male or female ≥ 40 to ≤ 85 years of age\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 40,
+     "quote": "Male or female ≥ 40 to ≤ 85 years of age"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 85,
+     "quote": "Male or female ≥ 40 to ≤ 85 years of age"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 1.6,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "b73e23c45a93199f37444c73": {
+  "nct": "NCT01663402",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"exclude_if\",\"op\":\"<\",\"value\":40,\"quote\":\"Age < 40 years.\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "exclude_if",
+     "op": "<",
+     "value": 40,
+     "quote": "Age < 40 years."
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 2.4,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "31c7ceb0473cc6ccdda99e66": {
+  "nct": "NCT01206062",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"At least 50 years old\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":20,\"severity\":null,\"quote\":\"eGFR < 20 ml/min /1.73m2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"end-stage renal disease (ESRD)\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"ACS\",\"unstable_angina\",\"PCI\",\"CABG\",\"revascularization\"],\"within_days\":90,\"quote\":\"Cardiovascular event or procedure (as defined above as clinical CVD for study entry) or hospitalization for unstable angina within last 3 months\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":null,\"quote\":\"History of stroke (not CE or stenting)\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "At least 50 years old"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 20,
+     "severity": null,
+     "quote": "eGFR < 20 ml/min /1.73m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "end-stage renal disease (ESRD)"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "ACS",
+      "unstable_angina",
+      "PCI",
+      "CABG",
+      "revascularization"
+     ],
+     "within_days": 90,
+     "quote": "Cardiovascular event or procedure (as defined above as clinical CVD for study entry) or hospitalization for unstable angina within last 3 months"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": null,
+     "quote": "History of stroke (not CE or stenting)"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.8,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "17980179326f9a9e5fbde4a7": {
+  "nct": "NCT00122811",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":80,\"quote\":\"Aged 80 or older\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"creatinine_umol_l\",\"op\":\">\",\"value\":150,\"severity\":null,\"quote\":\"Renal failure (serum creatinine of more than 150 µmol/l)\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":180,\"quote\":\"Previous documented cerebral or subarachnoid haemorrhage in the last 6 months.\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 80,
+     "quote": "Aged 80 or older"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "creatinine_umol_l",
+     "op": ">",
+     "value": 150,
+     "severity": null,
+     "quote": "Renal failure (serum creatinine of more than 150 µmol/l)"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": 180,
+     "quote": "Previous documented cerebral or subarachnoid haemorrhage in the last 6 months."
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 3.5,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "c79378d0bb0c166c395d75cd": {
+  "nct": "NCT03015311",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":60,\"quote\":\"An age of 60 - 80 years old\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":80,\"quote\":\"An age of 60 - 80 years old\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"end stage renal disease (ESRD) on dialysis\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"estimated glomerular filtration rate (eGFR) <30 mL/min\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"creatinine_mg_dl\",\"op\":\">\",\"value\":2.5,\"severity\":null,\"quote\":\"serum creatine >2.5 mg/dl\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"unstable_angina\"],\"within_days\":180,\"quote\":\"Hospitalization for myocardial infarction or unstable angina within the previous 6 months\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"PCI\",\"CABG\",\"revascularization\"],\"within_days\":365,\"quote\":\"Coronary revascularization (PCI or CABG) within the previous 12 months\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":null,\"quote\":\"History of large atherosclerotic cerebral infarction or hemorrhagic stroke\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 60,
+     "quote": "An age of 60 - 80 years old"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 80,
+     "quote": "An age of 60 - 80 years old"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "end stage renal disease (ESRD) on dialysis"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "estimated glomerular filtration rate (eGFR) <30 mL/min"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "creatinine_mg_dl",
+     "op": ">",
+     "value": 2.5,
+     "severity": null,
+     "quote": "serum creatine >2.5 mg/dl"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "unstable_angina"
+     ],
+     "within_days": 180,
+     "quote": "Hospitalization for myocardial infarction or unstable angina within the previous 6 months"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "PCI",
+      "CABG",
+      "revascularization"
+     ],
+     "within_days": 365,
+     "quote": "Coronary revascularization (PCI or CABG) within the previous 12 months"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": null,
+     "quote": "History of large atherosclerotic cerebral infarction or hemorrhagic stroke"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 6.7,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "2282a522f79a554818e74d26": {
+  "nct": "NCT01035255",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"Outpatients ≥ 18 years of age\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"Estimated GFR < 30 mL/min/1.73m2 as measured by the simplified MDRD formula\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "Outpatients ≥ 18 years of age"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "Estimated GFR < 30 mL/min/1.73m2 as measured by the simplified MDRD formula"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 1.5,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "b9ad5aad14c053a59ee8a9de": {
+  "nct": "NCT02540993",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"Men or women ≥18 years of age\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\">=\",\"value\":25,\"severity\":null,\"quote\":\"eGFR ≥25 to <75 mL/min/1.73 m²\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":75,\"severity\":null,\"quote\":\"eGFR ≥25 to <75 mL/min/1.73 m²\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"Dialysis for acute renal failure within 12 weeks of run-in visit\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"moderate\",\"quote\":\"Known significant non-diabetic renal disease\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\",\"TIA\",\"ACS\"],\"within_days\":30,\"quote\":\"Stroke, transient ischemic cerebral attack, acute coronary syndrome, or hospitalization for worsening heart failure, in the last 30 days prior to the screening visit\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "Men or women ≥18 years of age"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": ">=",
+     "value": 25,
+     "severity": null,
+     "quote": "eGFR ≥25 to <75 mL/min/1.73 m²"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 75,
+     "severity": null,
+     "quote": "eGFR ≥25 to <75 mL/min/1.73 m²"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "Dialysis for acute renal failure within 12 weeks of run-in visit"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "moderate",
+     "quote": "Known significant non-diabetic renal disease"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke",
+      "TIA",
+      "ACS"
+     ],
+     "within_days": 30,
+     "quote": "Stroke, transient ischemic cerebral attack, acute coronary syndrome, or hospitalization for worsening heart failure, in the last 30 days prior to the screening visit"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 8.1,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "893c042bae337969278ac8ed": {
+  "nct": "NCT00089791",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":60,\"quote\":\"Women who are 60 to 90 years of age may be eligible to participate\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":90,\"quote\":\"Women who are 60 to 90 years of age may be eligible to participate\"},{\"dim\":\"sex\",\"only\":\"FEMALE\",\"quote\":\"Women who are 60 to 90 years of age may be eligible to participate\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 60,
+     "quote": "Women who are 60 to 90 years of age may be eligible to participate"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 90,
+     "quote": "Women who are 60 to 90 years of age may be eligible to participate"
+    },
+    {
+     "dim": "sex",
+     "only": "FEMALE",
+     "quote": "Women who are 60 to 90 years of age may be eligible to participate"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 1.2,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "26b5d231652cfe2d178f737c": {
+  "nct": "NCT00049829",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"Female, 65-89 years old\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":89,\"quote\":\"Female, 65-89 years old\"},{\"dim\":\"sex\",\"only\":\"FEMALE\",\"quote\":\"Female, 65-89 years old\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"No history of severe liver, kidney or eye disease\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "Female, 65-89 years old"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 89,
+     "quote": "Female, 65-89 years old"
+    },
+    {
+     "dim": "sex",
+     "only": "FEMALE",
+     "quote": "Female, 65-89 years old"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "No history of severe liver, kidney or eye disease"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 2.5,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "aef6c51f71c8a5d60da412bb": {
+  "nct": "NCT01575834",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"sex\",\"only\":\"FEMALE\",\"quote\":\"Postmenopausal women with osteoporosis\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "sex",
+     "only": "FEMALE",
+     "quote": "Postmenopausal women with osteoporosis"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 1.8,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "f37e6a14e299bd252b3bfc5c": {
+  "nct": "NCT01631214",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"sex\",\"only\":\"FEMALE\",\"quote\":\"Postmenopausal women\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "sex",
+     "only": "FEMALE",
+     "quote": "Postmenopausal women"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 1.5,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "3584704ed49774001d46d22f": {
+  "nct": "NCT01343004",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"from 50 to 85 years of age (inclusive)\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":85,\"quote\":\"from 50 to 85 years of age (inclusive)\"},{\"dim\":\"sex\",\"only\":\"FEMALE\",\"quote\":\"postmenopausal (≥ 5 years) women\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "from 50 to 85 years of age (inclusive)"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 85,
+     "quote": "from 50 to 85 years of age (inclusive)"
+    },
+    {
+     "dim": "sex",
+     "only": "FEMALE",
+     "quote": "postmenopausal (≥ 5 years) women"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 2.7,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "6da198a17c941aebefb0d510": {
+  "nct": "NCT01720446",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"Age above or equal to 50 years at screening\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"ACS\",\"unstable_angina\",\"stroke\",\"TIA\"],\"within_days\":90,\"quote\":\"Acute coronary or cerebro-vascular event within 90 days prior to randomisation\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "Age above or equal to 50 years at screening"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "ACS",
+      "unstable_angina",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 90,
+     "quote": "Acute coronary or cerebro-vascular event within 90 days prior to randomisation"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 3.9,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "e187935cccfed7635306ea99": {
+  "nct": "NCT01179048",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"Age min. 50 years at screening\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "Age min. 50 years at screening"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 3.6,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "98e653335350b0d32cb826bc": {
+  "nct": "NCT01394952",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"chronic renal failure\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"ACS\",\"stroke\",\"TIA\"],\"within_days\":60,\"quote\":\"Acute coronary or cerebrovascular event within past 2 months\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "chronic renal failure"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "ACS",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 60,
+     "quote": "Acute coronary or cerebrovascular event within past 2 months"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 4.1,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "1183b24707258376794de75c": {
+  "nct": "NCT03574597",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":45,\"quote\":\"age greater than or equal to 45 years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"End stage renal disease or chronic or intermittent haemodialysis or peritoneal dialysis\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"stroke\",\"unstable_angina\",\"TIA\"],\"within_days\":60,\"quote\":\"myocardial infarction, stroke, hospitalisation for unstable angina pectoris or transient ischaemic attack within the past 60 days\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 45,
+     "quote": "age greater than or equal to 45 years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "End stage renal disease or chronic or intermittent haemodialysis or peritoneal dialysis"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "stroke",
+      "unstable_angina",
+      "TIA"
+     ],
+     "within_days": 60,
+     "quote": "myocardial infarction, stroke, hospitalisation for unstable angina pectoris or transient ischaemic attack within the past 60 days"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 4.5,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "cbe6e34e61788a975eace5ca": {
+  "nct": "NCT00478205",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":45,\"quote\":\"Adult patients, 45 to 90 years of age, inclusive\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":90,\"quote\":\"Adult patients, 45 to 90 years of age, inclusive\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"moderate\",\"quote\":\"clinically significant, active gastrointestinal, renal, hepatic, respiratory, endocrine, or cardiovascular system disease\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 45,
+     "quote": "Adult patients, 45 to 90 years of age, inclusive"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 90,
+     "quote": "Adult patients, 45 to 90 years of age, inclusive"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "moderate",
+     "quote": "clinically significant, active gastrointestinal, renal, hepatic, respiratory, endocrine, or cardiovascular system disease"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 4.4,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "6f13057541c1d42bc95ec577": {
+  "nct": "NCT03887455",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"aged greater than or equal to (>=) 50\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":90,\"quote\":\"less than or equal to (<=) 90 years\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"TIA\",\"stroke\"],\"within_days\":360,\"quote\":\"History of transient ischemic attacks (TIA), stroke, or seizures within 12 months of Screening\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"any\",\"quote\":\"renal disease) which are not stably and adequately controlled\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "aged greater than or equal to (>=) 50"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 90,
+     "quote": "less than or equal to (<=) 90 years"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "TIA",
+      "stroke"
+     ],
+     "within_days": 360,
+     "quote": "History of transient ischemic attacks (TIA), stroke, or seizures within 12 months of Screening"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "any",
+     "quote": "renal disease) which are not stably and adequately controlled"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 6.1,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "d767b6d0fedf1508a3e338a0": {
+  "nct": "NCT04437511",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":60,\"quote\":\"minimumAge=60 Years\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":85,\"quote\":\"maximumAge=85 Years\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 60,
+     "quote": "minimumAge=60 Years"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 85,
+     "quote": "maximumAge=85 Years"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 2.5,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "4b89e6cc80b02fb83317971b": {
+  "nct": "NCT00391872",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"18 years or older\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"any_oral_anticoagulant\",\"trial_indication\":null,\"quote\":\"Persons who are being treated with blood clotting agents that cannot be stopped\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"PCI\"],\"within_days\":null,\"quote\":\"Persons who have already been treated with an invasive (angioplasty) procedure for the current episode of ACS\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "18 years or older"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "any_oral_anticoagulant",
+     "trial_indication": null,
+     "quote": "Persons who are being treated with blood clotting agents that cannot be stopped"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "PCI"
+     ],
+     "within_days": null,
+     "quote": "Persons who have already been treated with an invasive (angioplasty) procedure for the current episode of ACS"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 3.5,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "351f488a1950bbdc216f230d": {
+  "nct": "NCT02861534",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"minimumAge=18 Years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":15,\"severity\":null,\"quote\":\"Estimated glomerular filtration rate (eGFR) <15 mL/min/1.73 m2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"chronic dialysis\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"ACS\",\"unstable_angina\",\"MI\",\"revascularization\",\"CABG\",\"PCI\"],\"within_days\":60,\"quote\":\"Acute coronary syndrome (unstable angina, non-ST elevation myocardial infarction [NSTEMI], or ST elevation myocardial infarction [(STEMI]) or coronary revascularization (coronary artery bypass grafting [CABG] or percutaneous coronary intervention [PCI]) within 60 days\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"TIA\",\"stroke\"],\"within_days\":60,\"quote\":\"transient ischemic attack (TIA) or stroke within 60 days\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "minimumAge=18 Years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 15,
+     "severity": null,
+     "quote": "Estimated glomerular filtration rate (eGFR) <15 mL/min/1.73 m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "chronic dialysis"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "ACS",
+      "unstable_angina",
+      "MI",
+      "revascularization",
+      "CABG",
+      "PCI"
+     ],
+     "within_days": 60,
+     "quote": "Acute coronary syndrome (unstable angina, non-ST elevation myocardial infarction [NSTEMI], or ST elevation myocardial infarction [(STEMI]) or coronary revascularization (coronary artery bypass grafting [CABG] or percutaneous coronary intervention [PCI]) within 60 days"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "TIA",
+      "stroke"
+     ],
+     "within_days": 60,
+     "quote": "transient ischemic attack (TIA) or stroke within 60 days"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 7.0,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "f9c2a2be6d4baa58acf56cea": {
+  "nct": "NCT02216214",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"minimumAge=65 Years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":29,\"severity\":\"severe\",\"quote\":\"estimated creatinine clearance less than 29 mL/min\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"A subject with end stage renal disease or undergoing dialysis is also not a candidate for the study.\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "minimumAge=65 Years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 29,
+     "severity": "severe",
+     "quote": "estimated creatinine clearance less than 29 mL/min"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "A subject with end stage renal disease or undergoing dialysis is also not a candidate for the study."
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 4.1,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "046e5112701f84cabefdf79f": {
+  "nct": "NCT04886596",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":60,\"quote\":\"A male or female ≥ 60 YOA at the time of first vaccination\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 60,
+     "quote": "A male or female ≥ 60 YOA at the time of first vaccination"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 1.1,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "3e2025c6545eb6fadb1ccc6e": {
+  "nct": "NCT01165229",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":70,\"quote\":\"A male or female aged 70 years or older at the time of the first vaccination.\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 70,
+     "quote": "A male or female aged 70 years or older at the time of the first vaccination."
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 1.5,
+  "seeded_from": "baseline/out_ours_reg.json"
+ },
+ "d81dd88d3f85d374d10575b8": {
+  "nct": "NCT00412984",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"creatinine_mg_dl\",\"op\":\">\",\"value\":2.5,\"severity\":\"severe\",\"quote\":\"serum creatinine >2.5 mg/dL\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":25,\"severity\":\"severe\",\"quote\":\"calculated creatinine clearance <25 mL/min\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"anticoagulation_for_other_indication\",\"trial_indication\":\"atrial fibrillation\",\"quote\":\"conditions other than AF that required anticoagulation\"},{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"aspirin_above_mg\",\"mg\":165,\"quote\":\"need for aspirin >165 mg/d\"},{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"dual_antiplatelet\",\"mg\":null,\"quote\":\"both aspirin and clopidogrel\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":7,\"quote\":\"stroke within 7 days\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "creatinine_mg_dl",
+     "op": ">",
+     "value": 2.5,
+     "severity": "severe",
+     "quote": "serum creatinine >2.5 mg/dL"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 25,
+     "severity": "severe",
+     "quote": "calculated creatinine clearance <25 mL/min"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "anticoagulation_for_other_indication",
+     "trial_indication": "atrial fibrillation",
+     "quote": "conditions other than AF that required anticoagulation"
+    },
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "aspirin_above_mg",
+     "mg": 165,
+     "quote": "need for aspirin >165 mg/d"
+    },
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "dual_antiplatelet",
+     "mg": null,
+     "quote": "both aspirin and clopidogrel"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": 7,
+     "quote": "stroke within 7 days"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 6.7,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "0bec2d736812e4df19298864": {
+  "nct": "NCT00403767",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"estimated creatinine clearance was <30 ml/min\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "estimated creatinine clearance was <30 ml/min"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 2.6,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "1120f015ff33dfa9c17c1d61": {
+  "nct": "NCT00781391",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":21,\"quote\":\"aged ≥21 years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"creatinine clearance <30 mL/min\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"anticoagulation_for_other_indication\",\"trial_indication\":\"atrial fibrillation\",\"quote\":\"other indications for anticoagulation therapy\"},{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"dual_antiplatelet\",\"mg\":null,\"quote\":\"use of dual antiplatelet therapy\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"ACS\",\"revascularization\",\"stroke\"],\"within_days\":30,\"quote\":\"acute coronary syndromes, coronary revascularization, or stroke within 30 days before randomisation\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 21,
+     "quote": "aged ≥21 years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "creatinine clearance <30 mL/min"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "anticoagulation_for_other_indication",
+     "trial_indication": "atrial fibrillation",
+     "quote": "other indications for anticoagulation therapy"
+    },
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "dual_antiplatelet",
+     "mg": null,
+     "quote": "use of dual antiplatelet therapy"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "ACS",
+      "revascularization",
+      "stroke"
+     ],
+     "within_days": 30,
+     "quote": "acute coronary syndromes, coronary revascularization, or stroke within 30 days before randomisation"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.8,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "272e6d6157bf0d53086cec3f": {
+  "nct": "NCT00643201",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"aged 18 years or older\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"creatinine_mg_dl\",\"op\":\">\",\"value\":2.5,\"severity\":null,\"quote\":\"serum creatinine >2.5 mg/dL\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":25,\"severity\":null,\"quote\":\"calculated creatinine clearance (CrCl) <25 mL/min\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"anticoagulation_for_other_indication\",\"trial_indication\":\"VTE\",\"quote\":\"an indication other than VTE for which long\"},{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"dual_antiplatelet\",\"mg\":null,\"quote\":\"dual antiplatelet therapy\"},{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"aspirin_above_mg\",\"mg\":165,\"quote\":\"treatment with aspirin at a dosage of more than 165 mg daily\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "aged 18 years or older"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "creatinine_mg_dl",
+     "op": ">",
+     "value": 2.5,
+     "severity": null,
+     "quote": "serum creatinine >2.5 mg/dL"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 25,
+     "severity": null,
+     "quote": "calculated creatinine clearance (CrCl) <25 mL/min"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "anticoagulation_for_other_indication",
+     "trial_indication": "VTE",
+     "quote": "an indication other than VTE for which long"
+    },
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "dual_antiplatelet",
+     "mg": null,
+     "quote": "dual antiplatelet therapy"
+    },
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "aspirin_above_mg",
+     "mg": 165,
+     "quote": "treatment with aspirin at a dosage of more than 165 mg daily"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 6.3,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "973ffd45586d9cd14a33aeec": {
+  "nct": "NCT00440193",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"creatinine clearance (CrCl) <30 mL/min\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"anticoagulation_for_other_indication\",\"trial_indication\":\"deep vein thrombosis or pulmonary embolism\",\"quote\":\"another indication for a VKA\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "creatinine clearance (CrCl) <30 mL/min"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "anticoagulation_for_other_indication",
+     "trial_indication": "deep vein thrombosis or pulmonary embolism",
+     "quote": "another indication for a VKA"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 4.0,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "2d3acaba398b750937b61d31": {
+  "nct": "NCT01131676",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"aged ≥18 years\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\">=\",\"value\":30,\"severity\":null,\"quote\":\"of ≥ 30 mL/min per 1.73 m2\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"ACS\",\"stroke\",\"TIA\"],\"within_days\":60,\"quote\":\"Participants with acute coronary syndrome, stroke (either ischemic or hemorrhagic). or transient ischemic attack < 2 months prior to informed consent were excluded\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "aged ≥18 years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": ">=",
+     "value": 30,
+     "severity": null,
+     "quote": "of ≥ 30 mL/min per 1.73 m2"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "ACS",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 60,
+     "quote": "Participants with acute coronary syndrome, stroke (either ischemic or hemorrhagic). or transient ischemic attack < 2 months prior to informed consent were excluded"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.6,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "b0a1e2d848b2cdfff58b60b8": {
+  "nct": "NCT03057977",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"Age ≥ 18 years at screening\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":20,\"severity\":null,\"quote\":\"eGFR < 20 mL/min/1.73 m2 (CKD-EPI)\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"requiring dialysis\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"CABG\",\"stroke\",\"TIA\"],\"within_days\":90,\"quote\":\"coronary artery bypass graft surgery, or other major cardiovascular surgery, stroke or TIA in past 90 days prior to Visit 1\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "Age ≥ 18 years at screening"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 20,
+     "severity": null,
+     "quote": "eGFR < 20 mL/min/1.73 m2 (CKD-EPI)"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "requiring dialysis"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "CABG",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 90,
+     "quote": "coronary artery bypass graft surgery, or other major cardiovascular surgery, stroke or TIA in past 90 days prior to Visit 1"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 8.4,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "523d24bb6097ebf1da5b732b": {
+  "nct": "NCT03057951",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"Age ≥ 18 years at screening\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":20,\"severity\":null,\"quote\":\"eGFR < 20 mL/min/1.73 m2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"requiring dialysis\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"CABG\",\"stroke\",\"TIA\"],\"within_days\":90,\"quote\":\"stroke or TIA in past 90 days prior to Visit 1\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "Age ≥ 18 years at screening"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 20,
+     "severity": null,
+     "quote": "eGFR < 20 mL/min/1.73 m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "requiring dialysis"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "CABG",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 90,
+     "quote": "stroke or TIA in past 90 days prior to Visit 1"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.3,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "8677ff3a6f573dd80e0df4c3": {
+  "nct": "NCT03036124",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"aged ≥18 years at the time of consent\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\">=\",\"value\":30,\"severity\":null,\"quote\":\"eGFR ≥30 ml/min/1.73 m2 (CKD-EPI formula) at enrolment (visit 1)\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":\"severe\",\"quote\":\"Severe (eGFR <30 mL/min/1.73 m2 by CKD-EPI)\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"unstable_angina\",\"stroke\",\"TIA\"],\"within_days\":84,\"quote\":\"MI, unstable angina, stroke or transient ischemic attack (TIA) within 12 weeks prior\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"PCI\",\"CABG\",\"revascularization\"],\"within_days\":84,\"quote\":\"Coronary revascularization (percutaneous coronary intervention [PCI] or coronary artery bypass grafting [CABG])\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "aged ≥18 years at the time of consent"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": ">=",
+     "value": 30,
+     "severity": null,
+     "quote": "eGFR ≥30 ml/min/1.73 m2 (CKD-EPI formula) at enrolment (visit 1)"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": "severe",
+     "quote": "Severe (eGFR <30 mL/min/1.73 m2 by CKD-EPI)"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "unstable_angina",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 84,
+     "quote": "MI, unstable angina, stroke or transient ischemic attack (TIA) within 12 weeks prior"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "PCI",
+      "CABG",
+      "revascularization"
+     ],
+     "within_days": 84,
+     "quote": "Coronary revascularization (percutaneous coronary intervention [PCI] or coronary artery bypass grafting [CABG])"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 7.4,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "c9cef1219c644b9a39283c64": {
+  "nct": "NCT03619213",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":40,\"quote\":\"age ≥40 years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":25,\"severity\":null,\"quote\":\"eGFR <25 mL/min/1.73 m2\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"unstable_angina\",\"revascularization\",\"PCI\",\"CABG\"],\"within_days\":84,\"quote\":\"MI, unstable angina, coronary revascularization (percutaneous coronary intervention (PCI)\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\",\"TIA\"],\"within_days\":84,\"quote\":\"Stroke or transient ischemic attack (TIA) within 12 weeks prior to enrolment.\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 40,
+     "quote": "age ≥40 years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 25,
+     "severity": null,
+     "quote": "eGFR <25 mL/min/1.73 m2"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "unstable_angina",
+      "revascularization",
+      "PCI",
+      "CABG"
+     ],
+     "within_days": 84,
+     "quote": "MI, unstable angina, coronary revascularization (percutaneous coronary intervention (PCI)"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 84,
+     "quote": "Stroke or transient ischemic attack (TIA) within 12 weeks prior to enrolment."
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.0,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "dd936e110a0783770ac6f872": {
+  "nct": "NCT01730534",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":40,\"quote\":\"Female or male aged ≥ 40 years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":60,\"severity\":null,\"quote\":\"CrCl < 60 ml/min\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"ACS\",\"TIA\",\"stroke\",\"revascularization\"],\"within_days\":56,\"quote\":\"Acute cardiovascular event[e.g., acute coronary syndrome (ACS), transient ischemic attack (TIA), stroke, any revascularization\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 40,
+     "quote": "Female or male aged ≥ 40 years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 60,
+     "severity": null,
+     "quote": "CrCl < 60 ml/min"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "ACS",
+      "TIA",
+      "stroke",
+      "revascularization"
+     ],
+     "within_days": 56,
+     "quote": "Acute cardiovascular event[e.g., acute coronary syndrome (ACS), transient ischemic attack (TIA), stroke, any revascularization"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.0,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "d2965fe31a4a863e80d50730": {
+  "nct": "NCT03036150",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"aged ≥18 years\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\">=\",\"value\":25,\"severity\":null,\"quote\":\"eGFR ≥25 and ≤75 mL/min/1.73m2\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\"<=\",\"value\":75,\"severity\":null,\"quote\":\"eGFR ≥25 and ≤75 mL/min/1.73m2\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"unstable_angina\",\"stroke\",\"TIA\"],\"within_days\":84,\"quote\":\"MI, unstable angina, stroke or transient ischemic attack (TIA) within 12 weeks prior\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"revascularization\",\"PCI\",\"CABG\"],\"within_days\":84,\"quote\":\"Coronary revascularization (percutaneous coronary intervention [PCI] or coronary\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "aged ≥18 years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": ">=",
+     "value": 25,
+     "severity": null,
+     "quote": "eGFR ≥25 and ≤75 mL/min/1.73m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": "<=",
+     "value": 75,
+     "severity": null,
+     "quote": "eGFR ≥25 and ≤75 mL/min/1.73m2"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "unstable_angina",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 84,
+     "quote": "MI, unstable angina, stroke or transient ischemic attack (TIA) within 12 weeks prior"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "revascularization",
+      "PCI",
+      "CABG"
+     ],
+     "within_days": 84,
+     "quote": "Coronary revascularization (percutaneous coronary intervention [PCI] or coronary"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 6.1,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "64056438da612ef62382d18a": {
+  "nct": "NCT02065791",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":30,\"quote\":\"Man or woman 30 years-old\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\">=\",\"value\":30,\"severity\":null,\"quote\":\"eGFR 30 to <90 mL/min/1.73m2\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":90,\"severity\":null,\"quote\":\"eGFR 30 to <90 mL/min/1.73m2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"a history of\\nchronic dialysis or renal transplant\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"unstable_angina\",\"revascularization\",\"PCI\",\"CABG\",\"stroke\"],\"within_days\":84,\"quote\":\"cerebrovascular accident within 12 weeks before randomization\"}]}\n\nWait — the dialysis quote contains a line break that may not match. Corrected output:\n\n{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":30,\"quote\":\"Man or woman 30 years-old\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\">=\",\"value\":30,\"severity\":null,\"quote\":\"eGFR 30 to <90 mL/min/1.73m2\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":90,\"severity\":null,\"quote\":\"eGFR 30 to <90 mL/min/1.73m2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"chronic dialysis or renal transplant\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"unstable_angina\",\"revascularization\",\"PCI\",\"CABG\",\"stroke\"],\"within_days\":84,\"quote\":\"cerebrovascular accident within 12 weeks before randomization\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 30,
+     "quote": "Man or woman 30 years-old"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": ">=",
+     "value": 30,
+     "severity": null,
+     "quote": "eGFR 30 to <90 mL/min/1.73m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 90,
+     "severity": null,
+     "quote": "eGFR 30 to <90 mL/min/1.73m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "chronic dialysis or renal transplant"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "unstable_angina",
+      "revascularization",
+      "PCI",
+      "CABG",
+      "stroke"
+     ],
+     "within_days": 84,
+     "quote": "cerebrovascular accident within 12 weeks before randomization"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 8.0,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "3b857c2ab88e5be805f624b9": {
+  "nct": "NCT00239681",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"men ≥ 50 years\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "men ≥ 50 years"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 4.5,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "3678019dc36527f684302538": {
+  "nct": "NCT00147602",
+  "mode": "paper",
+  "raw": "{\"rules\":[]}",
+  "parsed": {
+   "rules": []
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 2.2,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "ccc9c67c9b5885d3b8af72d1": {
+  "nct": "NCT00202878",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"age ≥50 years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"creatinine clearance <30 ml/min\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"receiving dialysis\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\",\"TIA\"],\"within_days\":1,\"quote\":\"stroke or transient ischemic attack\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "age ≥50 years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "creatinine clearance <30 ml/min"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "receiving dialysis"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 1,
+     "quote": "stroke or transient ischemic attack"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.1,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "37d1ff7c5c1a48bf1de0b2c8": {
+  "nct": "NCT01663402",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"exclude_if\",\"op\":\"<\",\"value\":40,\"quote\":\"Age < 40 years.\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"eGFR <30 mL/min/1.73 m²\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"ACS\"],\"within_days\":14,\"quote\":\"New ACS within 2 weeks prior to the randomization Visit (V3).\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"PCI\",\"CABG\",\"revascularization\"],\"within_days\":14,\"quote\":\"Coronary revascularization (PCI or CABG) planned after randomization and/or\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "exclude_if",
+     "op": "<",
+     "value": 40,
+     "quote": "Age < 40 years."
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "eGFR <30 mL/min/1.73 m²"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "ACS"
+     ],
+     "within_days": 14,
+     "quote": "New ACS within 2 weeks prior to the randomization Visit (V3)."
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "PCI",
+      "CABG",
+      "revascularization"
+     ],
+     "within_days": 14,
+     "quote": "Coronary revascularization (PCI or CABG) planned after randomization and/or"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 7.3,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "49935d20abc804161cf26b0d": {
+  "nct": "NCT01206062",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"At least 50 years old\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":20,\"severity\":null,\"quote\":\"eGFR < 20 ml/min /1.73m2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"end-stage renal disease (ESRD)\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"ACS\",\"unstable_angina\",\"PCI\",\"CABG\",\"revascularization\"],\"within_days\":90,\"quote\":\"hospitalization for unstable angina within last 3 months\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":null,\"quote\":\"History of stroke (not CE or stenting)\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "At least 50 years old"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 20,
+     "severity": null,
+     "quote": "eGFR < 20 ml/min /1.73m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "end-stage renal disease (ESRD)"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "ACS",
+      "unstable_angina",
+      "PCI",
+      "CABG",
+      "revascularization"
+     ],
+     "within_days": 90,
+     "quote": "hospitalization for unstable angina within last 3 months"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": null,
+     "quote": "History of stroke (not CE or stenting)"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 6.8,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "baf4d57dd13eb40f02e64be2": {
+  "nct": "NCT00122811",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">\",\"value\":80,\"quote\":\"Patients must be over the age of 80\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"no evidence of renal failure\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">",
+     "value": 80,
+     "quote": "Patients must be over the age of 80"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "no evidence of renal failure"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 2.8,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "30b44c2a357f188a7815e56b": {
+  "nct": "NCT03015311",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":60,\"quote\":\"Older Chinese adults aged 60 to 80 years were included\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":80,\"quote\":\"Older Chinese adults aged 60 to 80 years were included\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":null,\"quote\":\"Participants were excluded if they had a history of ischemic or hemorrhagic stroke\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 60,
+     "quote": "Older Chinese adults aged 60 to 80 years were included"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 80,
+     "quote": "Older Chinese adults aged 60 to 80 years were included"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": null,
+     "quote": "Participants were excluded if they had a history of ischemic or hemorrhagic stroke"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 3.8,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "c4141b0f746667a563b40ecd": {
+  "nct": "NCT01035255",
+  "mode": "paper",
+  "raw": "{\"rules\":[]}",
+  "parsed": {
+   "rules": []
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 1.8,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "445fe9da6ee1b299cfb2fbfe": {
+  "nct": "NCT02540993",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"Men or women aged 18 years and older\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\">=\",\"value\":25,\"severity\":null,\"quote\":\"eGFR ≥ 25 but < 75 mL/min/1.73 m2\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":75,\"severity\":null,\"quote\":\"eGFR ≥ 25 but < 75 mL/min/1.73 m2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"Dialysis for acute renal failure within 12 weeks prior to the Run-in Visit\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"any\",\"quote\":\"Known significant non-diabetic renal disease, including clinically relevant renal artery\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\",\"TIA\",\"ACS\"],\"within_days\":30,\"quote\":\"Stroke, transient ischemic cerebral attack, acute coronary syndrome, or hospitalization for\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "Men or women aged 18 years and older"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": ">=",
+     "value": 25,
+     "severity": null,
+     "quote": "eGFR ≥ 25 but < 75 mL/min/1.73 m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 75,
+     "severity": null,
+     "quote": "eGFR ≥ 25 but < 75 mL/min/1.73 m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "Dialysis for acute renal failure within 12 weeks prior to the Run-in Visit"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "any",
+     "quote": "Known significant non-diabetic renal disease, including clinically relevant renal artery"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke",
+      "TIA",
+      "ACS"
+     ],
+     "within_days": 30,
+     "quote": "Stroke, transient ischemic cerebral attack, acute coronary syndrome, or hospitalization for"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 8.1,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "dec1d57fbbba597ff0c5963d": {
+  "nct": "NCT00089791",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":60,\"quote\":\"aged between 60 and 90 years\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":90,\"quote\":\"aged between 60 and 90 years\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">\",\"value\":40,\"quote\":\"age > 40 years\"},{\"dim\":\"sex\",\"only\":\"FEMALE\",\"quote\":\"Postmenopausal women\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"CKD requiring dialysis\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 60,
+     "quote": "aged between 60 and 90 years"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 90,
+     "quote": "aged between 60 and 90 years"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">",
+     "value": 40,
+     "quote": "age > 40 years"
+    },
+    {
+     "dim": "sex",
+     "only": "FEMALE",
+     "quote": "Postmenopausal women"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "CKD requiring dialysis"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.6,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "09dfda089e34a070702a51f2": {
+  "nct": "NCT00049829",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":20,\"quote\":\"ages ranged from 20 to 70 years\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":70,\"quote\":\"ages ranged from 20 to 70 years\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 20,
+     "quote": "ages ranged from 20 to 70 years"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 70,
+     "quote": "ages ranged from 20 to 70 years"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 2.5,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "829f3f89b3795266dd0854fb": {
+  "nct": "NCT01575834",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":55,\"quote\":\"aged 55 to 90 years\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":90,\"quote\":\"aged 55 to 90 years\"},{\"dim\":\"sex\",\"only\":\"FEMALE\",\"quote\":\"Ambulatory women with osteoporosis\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"any_oral_anticoagulant\",\"trial_indication\":null,\"quote\":\"anticoagulant medication\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 55,
+     "quote": "aged 55 to 90 years"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 90,
+     "quote": "aged 55 to 90 years"
+    },
+    {
+     "dim": "sex",
+     "only": "FEMALE",
+     "quote": "Ambulatory women with osteoporosis"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "any_oral_anticoagulant",
+     "trial_indication": null,
+     "quote": "anticoagulant medication"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.0,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "72726f097daabf5d82ce5b54": {
+  "nct": "NCT01631214",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":55,\"quote\":\"age ≥ 55 to ≤ 90 years\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":90,\"quote\":\"age ≥ 55 to ≤ 90 years\"},{\"dim\":\"sex\",\"only\":\"FEMALE\",\"quote\":\"Ambulatory postmenopausal women\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":35,\"severity\":null,\"quote\":\"derived creatinine clearance of < 35 mL/min\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 55,
+     "quote": "age ≥ 55 to ≤ 90 years"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 90,
+     "quote": "age ≥ 55 to ≤ 90 years"
+    },
+    {
+     "dim": "sex",
+     "only": "FEMALE",
+     "quote": "Ambulatory postmenopausal women"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 35,
+     "severity": null,
+     "quote": "derived creatinine clearance of < 35 mL/min"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 4.8,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "7bbfd76a3a4d5db6a54c9232": {
+  "nct": "NCT01343004",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":49,\"quote\":\"aged 49 to 86 years\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":86,\"quote\":\"aged 49 to 86 years\"},{\"dim\":\"sex\",\"only\":\"FEMALE\",\"quote\":\"postmenopausal women\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 49,
+     "quote": "aged 49 to 86 years"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 86,
+     "quote": "aged 49 to 86 years"
+    },
+    {
+     "dim": "sex",
+     "only": "FEMALE",
+     "quote": "postmenopausal women"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 3.2,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "a61cb8a6defb83715f77c0be": {
+  "nct": "NCT01720446",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"an age ≥ 18 years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"long-term or intermittent haemodialysis or peritoneal dialysis\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"an estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m2\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "an age ≥ 18 years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "long-term or intermittent haemodialysis or peritoneal dialysis"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "an estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m2"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.1,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "6183783f1ba73cf4c053f682": {
+  "nct": "NCT01179048",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"ACS\",\"unstable_angina\",\"stroke\",\"TIA\"],\"within_days\":14,\"quote\":\"an acute coronary or cerebrovascular event within 14 days before screening and randomization\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "ACS",
+      "unstable_angina",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 14,
+     "quote": "an acute coronary or cerebrovascular event within 14 days before screening and randomization"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 4.2,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "4d9a491483a608eec562466e": {
+  "nct": "NCT01394952",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":15,\"severity\":null,\"quote\":\"<15 mL/minute/1.73m2)\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"are on chronic dialysis at screening\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"ACS\",\"unstable_angina\",\"stroke\",\"TIA\"],\"within_days\":60,\"quote\":\"Have experienced an acute coronary or cerebrovascular event within 2 months\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 15,
+     "severity": null,
+     "quote": "<15 mL/minute/1.73m2)"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "are on chronic dialysis at screening"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "ACS",
+      "unstable_angina",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 60,
+     "quote": "Have experienced an acute coronary or cerebrovascular event within 2 months"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 6.6,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "fded4161a5f28aa1521d5521": {
+  "nct": "NCT03574597",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":45,\"quote\":\"≥45 years of age\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"presence of end-stage kidney disease\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"need for chronic or intermittent dialysis\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"stroke\",\"unstable_angina\",\"TIA\"],\"within_days\":60,\"quote\":\"prior MI, stroke, hospitalization for unstable angina pectoris, or a transient ischemic attack within 60 days of screening\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 45,
+     "quote": "≥45 years of age"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "presence of end-stage kidney disease"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "need for chronic or intermittent dialysis"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "stroke",
+      "unstable_angina",
+      "TIA"
+     ],
+     "within_days": 60,
+     "quote": "prior MI, stroke, hospitalization for unstable angina pectoris, or a transient ischemic attack within 60 days of screening"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 6.1,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "5d947b691cf154b06e868158": {
+  "nct": "NCT00478205",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":45,\"quote\":\"age ranged between 45 and 90\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":90,\"quote\":\"age ranged between 45 and 90\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"severe pulmonary, cardiovascular, GI, hematologic, endocrine, hepatic, or renal disease\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":null,\"quote\":\"normal pressure hydrocephalus, stroke\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 45,
+     "quote": "age ranged between 45 and 90"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 90,
+     "quote": "age ranged between 45 and 90"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "severe pulmonary, cardiovascular, GI, hematologic, endocrine, hepatic, or renal disease"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": null,
+     "quote": "normal pressure hydrocephalus, stroke"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 6.3,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "fa75a5c01ce3a10cb2410318": {
+  "nct": "NCT03887455",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"age 50 to 90 years old\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":90,\"quote\":\"age 50 to 90 years old\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "age 50 to 90 years old"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 90,
+     "quote": "age 50 to 90 years old"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 2.5,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "586d7376ce9050d77f5fc8e1": {
+  "nct": "NCT04437511",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":60,\"quote\":\"60 to 85 years of age inclusive\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":85,\"quote\":\"60 to 85 years of age inclusive\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"cardiovascular, hepatic, renal,\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 60,
+     "quote": "60 to 85 years of age inclusive"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 85,
+     "quote": "60 to 85 years of age inclusive"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "cardiovascular, hepatic, renal,"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 3.9,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "689a74fbc9689793aac82200": {
+  "nct": "NCT00391872",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"need for dialysis\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"any_oral_anticoagulant\",\"trial_indication\":null,\"quote\":\"need for oral anticoagulation treatment\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "need for dialysis"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "any_oral_anticoagulant",
+     "trial_indication": null,
+     "quote": "need for oral anticoagulation treatment"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 4.3,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "c7e61cdc12012dfb19b6569f": {
+  "nct": "NCT02861534",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"aged 18 years or older\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":15,\"severity\":null,\"quote\":\"Modification of Diet in Renal Disease (MDRD) equation <15 mL/min/1.73 m 2 or\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"chronic dialysis\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"ACS\",\"unstable_angina\",\"MI\",\"PCI\",\"CABG\",\"revascularization\"],\"within_days\":60,\"quote\":\"intervention [PCI]) within 60 days prior to randomization\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\",\"TIA\"],\"within_days\":60,\"quote\":\"transient ischemic attack (TIA) or stroke within 60\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "aged 18 years or older"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 15,
+     "severity": null,
+     "quote": "Modification of Diet in Renal Disease (MDRD) equation <15 mL/min/1.73 m 2 or"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "chronic dialysis"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "ACS",
+      "unstable_angina",
+      "MI",
+      "PCI",
+      "CABG",
+      "revascularization"
+     ],
+     "within_days": 60,
+     "quote": "intervention [PCI]) within 60 days prior to randomization"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 60,
+     "quote": "transient ischemic attack (TIA) or stroke within 60"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 8.2,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "e0e73bc1b1352b106f39fce8": {
+  "nct": "NCT02216214",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"greater than or equal to 65 years of age\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":29,\"severity\":\"severe\",\"quote\":\"severe renal impairment defined as estimated creatinine clearance less than\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"A subject with end stage renal disease or undergoing dialysis is also\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "greater than or equal to 65 years of age"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 29,
+     "severity": "severe",
+     "quote": "severe renal impairment defined as estimated creatinine clearance less than"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "A subject with end stage renal disease or undergoing dialysis is also"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 5.2,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "79476ea82873107ac6595d63": {
+  "nct": "NCT04886596",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":60,\"quote\":\"≥ 60 YOA\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 60,
+     "quote": "≥ 60 YOA"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 2.6,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "6b727336b163da38605ab715": {
+  "nct": "NCT01165229",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"Adults aged ≥50 years\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "Adults aged ≥50 years"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "secs": 2.2,
+  "seeded_from": "baseline/out_ours_paper.json"
+ },
+ "9aef4fcd383042467e92db63": {
+  "nct": "NCT00262600",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"creatinine clearance <30 mL/min\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":14,\"quote\":\"stroke within 14 days\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":180,\"quote\":\"severe stroke within 6 months\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "creatinine clearance <30 mL/min"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": 14,
+     "quote": "stroke within 14 days"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": 180,
+     "quote": "severe stroke within 6 months"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:07:44Z",
+  "secs": 4.0
+ },
+ "4aff96212bb0d73321ed7cce": {
+  "nct": "NCT02801669",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":80,\"quote\":\"aged 80 years or older\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 80,
+     "quote": "aged 80 years or older"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:07:46Z",
+  "secs": 1.5
+ },
+ "5bd889dcb8f1739927a55c04": {
+  "nct": "NCT02801669",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":80,\"quote\":\"aged 80 years or older\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 80,
+     "quote": "aged 80 years or older"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:07:50Z",
+  "secs": 4.5
+ },
+ "b70f3f2c48b46d1555018095": {
+  "nct": "NCT01986881",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":40,\"quote\":\"minimumAge=40 Years\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"stroke\",\"PCI\",\"revascularization\"],\"within_days\":null,\"quote\":\"Experiencing a cardiovascular event (myocardial infarction or stroke) or undergoing coronary angioplasty or peripheral intervention procedure between the Screening Visit and randomization\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"CABG\"],\"within_days\":90,\"quote\":\"Undergoing any cardiovascular surgery (valvular surgery) within 3 months of study participation\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 40,
+     "quote": "minimumAge=40 Years"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "stroke",
+      "PCI",
+      "revascularization"
+     ],
+     "within_days": null,
+     "quote": "Experiencing a cardiovascular event (myocardial infarction or stroke) or undergoing coronary angioplasty or peripheral intervention procedure between the Screening Visit and randomization"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "CABG"
+     ],
+     "within_days": 90,
+     "quote": "Undergoing any cardiovascular surgery (valvular surgery) within 3 months of study participation"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:07:56Z",
+  "secs": 5.4
+ },
+ "a28e5e068844c792549207fa": {
+  "nct": "NCT01986881",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":40,\"quote\":\"Adult patients (≥40 years of age)\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"eGFR <30 mL/min/1.73 m2\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 40,
+     "quote": "Adult patients (≥40 years of age)"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "eGFR <30 mL/min/1.73 m2"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:07:57Z",
+  "secs": 1.4
+ },
+ "973a9a290c31e1b8ce791dc7": {
+  "nct": "NCT01764633",
+  "mode": "paper",
+  "raw": "{\"rules\":[]}",
+  "parsed": {
+   "rules": []
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:07:58Z",
+  "secs": 1.1
+ },
+ "98272e228e4451451c1a96b9": {
+  "nct": "NCT02993406",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"Age between 18 and 85 years\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":85,\"quote\":\"Age between 18 and 85 years\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"ACS\",\"stroke\",\"TIA\"],\"within_days\":90,\"quote\":\"Recent (within 90 days of screening) history of major cardiovascular events, transient ischemic attack (TIA), or unstable or symptomatic cardiac arrhythmia\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "Age between 18 and 85 years"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 85,
+     "quote": "Age between 18 and 85 years"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "ACS",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 90,
+     "quote": "Recent (within 90 days of screening) history of major cardiovascular events, transient ischemic attack (TIA), or unstable or symptomatic cardiac arrhythmia"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:02Z",
+  "secs": 3.8
+ },
+ "0386e5108fa0716208f4f271": {
+  "nct": "NCT02993406",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":60,\"quote\":\"aged 60 years or older\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"aged 18 to 85 years\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":85,\"quote\":\"aged 18 to 85 years\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 60,
+     "quote": "aged 60 years or older"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "aged 18 to 85 years"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 85,
+     "quote": "aged 18 to 85 years"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:06Z",
+  "secs": 3.7
+ },
+ "8d840747a82b0eb5cf809724": {
+  "nct": "NCT01492361",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":45,\"quote\":\"ages 45 and older\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 45,
+     "quote": "ages 45 and older"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:08Z",
+  "secs": 1.7
+ },
+ "b8415ae8da1f19ba10ee28e3": {
+  "nct": "NCT01492361",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">\",\"value\":40,\"quote\":\"aged over 40 years\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"ACS\",\"unstable_angina\",\"PCI\",\"CABG\",\"revascularization\",\"stroke\",\"TIA\"],\"within_days\":180,\"quote\":\"a significant CV event within the prior 6 months\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"any\",\"quote\":\"renal, hepatic thyroid or haematological dysfunction\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">",
+     "value": 40,
+     "quote": "aged over 40 years"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "ACS",
+      "unstable_angina",
+      "PCI",
+      "CABG",
+      "revascularization",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 180,
+     "quote": "a significant CV event within the prior 6 months"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "any",
+     "quote": "renal, hepatic thyroid or haematological dysfunction"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:12Z",
+  "secs": 4.8
+ },
+ "2cec4514483506b8503c29ea": {
+  "nct": "NCT03399370",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"Male or female participants ≥18 years of age.\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "Male or female participants ≥18 years of age."
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:14Z",
+  "secs": 1.2
+ },
+ "6535036f6ec32b64f72bbe4a": {
+  "nct": "NCT03399370",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\">\",\"value\":30,\"severity\":null,\"quote\":\"screening eGFR >30 ml/min per 1.73 m2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"no current or planned dialysis or kidney transplantation\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": ">",
+     "value": 30,
+     "severity": null,
+     "quote": "screening eGFR >30 ml/min per 1.73 m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "no current or planned dialysis or kidney transplantation"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:17Z",
+  "secs": 3.4
+ },
+ "3ec98f76786ffe9155a96377": {
+  "nct": "NCT00094302",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"minimumAge=50 Years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"estimated glomerular filtration rate(GFR) less than 30ml/min\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"creatinine_mg_dl\",\"op\":\">=\",\"value\":2.5,\"severity\":null,\"quote\":\"serum creatinine greater than or equal to 2.5mg/dl\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\"],\"within_days\":90,\"quote\":\"MI in the past 90 days\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"CABG\"],\"within_days\":90,\"quote\":\"Coronary artery bypass graft surgery in the past 90 days\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"PCI\"],\"within_days\":30,\"quote\":\"Percutaneous coronary intervention in the past 30 days\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":90,\"quote\":\"Stroke in past 90 days\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "minimumAge=50 Years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "estimated glomerular filtration rate(GFR) less than 30ml/min"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "creatinine_mg_dl",
+     "op": ">=",
+     "value": 2.5,
+     "severity": null,
+     "quote": "serum creatinine greater than or equal to 2.5mg/dl"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI"
+     ],
+     "within_days": 90,
+     "quote": "MI in the past 90 days"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "CABG"
+     ],
+     "within_days": 90,
+     "quote": "Coronary artery bypass graft surgery in the past 90 days"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "PCI"
+     ],
+     "within_days": 30,
+     "quote": "Percutaneous coronary intervention in the past 30 days"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": 90,
+     "quote": "Stroke in past 90 days"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:23Z",
+  "secs": 6.0
+ },
+ "53af1896908e38be3026a2c7": {
+  "nct": "NCT00094302",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"age ≥50 years old\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"eGFR <30 ml/min\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"creatinine_mg_dl\",\"op\":\">=\",\"value\":2.5,\"severity\":null,\"quote\":\"serum creatinine ≥2.5 mg/dl\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"severe chronic kidney disease\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"CABG\"],\"within_days\":90,\"quote\":\"MI or coronary artery bypass surgery in past 3 months\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"PCI\"],\"within_days\":30,\"quote\":\"percutaneous coronary intervention in the past 30 days\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "age ≥50 years old"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "eGFR <30 ml/min"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "creatinine_mg_dl",
+     "op": ">=",
+     "value": 2.5,
+     "severity": null,
+     "quote": "serum creatinine ≥2.5 mg/dl"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "severe chronic kidney disease"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "CABG"
+     ],
+     "within_days": 90,
+     "quote": "MI or coronary artery bypass surgery in past 3 months"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "PCI"
+     ],
+     "within_days": 30,
+     "quote": "percutaneous coronary intervention in the past 30 days"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:28Z",
+  "secs": 5.2
+ },
+ "f38ca194d6f8ff9633579693": {
+  "nct": "NCT01709110",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"sex\",\"only\":\"FEMALE\",\"quote\":\"Postmenopausal women\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"Significant impairment of hepatic or renal function\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "sex",
+     "only": "FEMALE",
+     "quote": "Postmenopausal women"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "Significant impairment of hepatic or renal function"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:31Z",
+  "secs": 2.8
+ },
+ "3d67dc8fc0080ddc50b448b5": {
+  "nct": "NCT01709110",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">\",\"value\":45,\"quote\":\"aged > 45 years\"},{\"dim\":\"sex\",\"only\":\"FEMALE\",\"quote\":\"ambulatory postmenopausal women\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"calculated endogenous creatinine clearance of < 30 mL/min/m2\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"aged ≥18 years\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">",
+     "value": 45,
+     "quote": "aged > 45 years"
+    },
+    {
+     "dim": "sex",
+     "only": "FEMALE",
+     "quote": "ambulatory postmenopausal women"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "calculated endogenous creatinine clearance of < 30 mL/min/m2"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "aged ≥18 years"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:36Z",
+  "secs": 4.6
+ },
+ "2b476ef1cdc48ea0cd329d0d": {
+  "nct": "NCT02692716",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"Age at least 50 years at screening\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":\"severe\",\"quote\":\"eGFR (glomerular filtration rate, estimated) below 30 mL/min/1.73 m^2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"Chronic or intermittent hemodialysis or peritoneal dialysis\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"stroke\",\"unstable_angina\",\"TIA\"],\"within_days\":60,\"quote\":\"myocardial infarction, stroke or hospitalisation for unstable angina or transient ischaemic attack within the past 60 days prior to screening\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "Age at least 50 years at screening"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": "severe",
+     "quote": "eGFR (glomerular filtration rate, estimated) below 30 mL/min/1.73 m^2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "Chronic or intermittent hemodialysis or peritoneal dialysis"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "stroke",
+      "unstable_angina",
+      "TIA"
+     ],
+     "within_days": 60,
+     "quote": "myocardial infarction, stroke or hospitalisation for unstable angina or transient ischaemic attack within the past 60 days prior to screening"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:42Z",
+  "secs": 5.9
+ },
+ "01cd409c3d0b41db1a21c38d": {
+  "nct": "NCT02692716",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":20,\"quote\":\"aged ≥20 years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"long-term or intermittent haemodialysis or peritoneal dialysis\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":\"severe\",\"quote\":\"severe kidney impairment classified as GFR < 30 mL/min/1.73 m2\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 20,
+     "quote": "aged ≥20 years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "long-term or intermittent haemodialysis or peritoneal dialysis"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": "severe",
+     "quote": "severe kidney impairment classified as GFR < 30 mL/min/1.73 m2"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:46Z",
+  "secs": 4.6
+ },
+ "8c1849c258820914d2bb8609": {
+  "nct": "NCT03730662",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"stroke\"],\"within_days\":60,\"quote\":\"Have had a heart attack, stroke, or hospitalization for congestive heart failure in the past 2 months\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "stroke"
+     ],
+     "within_days": 60,
+     "quote": "Have had a heart attack, stroke, or hospitalization for congestive heart failure in the past 2 months"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:49Z",
+  "secs": 2.5
+ },
+ "8dca051dd17fe160fd5e0124": {
+  "nct": "NCT03730662",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"adults aged ≥ 18 years\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "adults aged ≥ 18 years"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:50Z",
+  "secs": 1.2
+ },
+ "f19672e121df7d6558fd03e7": {
+  "nct": "NCT00790205",
+  "mode": "registry",
+  "raw": "{\"rules\":[]}",
+  "parsed": {
+   "rules": []
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:52Z",
+  "secs": 1.8
+ },
+ "0b2a87cd7623e0f769dfd6d4": {
+  "nct": "NCT00790205",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"Eligible participants were ≥50 years old\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"Patients with an estimated glomerular filtration rate of <30 mL/min/1.73 m2 were not eligible for enrollment\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "Eligible participants were ≥50 years old"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "Patients with an estimated glomerular filtration rate of <30 mL/min/1.73 m2 were not eligible for enrollment"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:54Z",
+  "secs": 1.8
+ },
+ "c476e221deb436dcb973892e": {
+  "nct": "NCT01897532",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"Age => 18 years at Visit 1(screening)\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":15,\"severity\":null,\"quote\":\"Estimated Glomerular filtration Rate (eGFR) <15 ml/min/1.73 m2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"the need for maintenance dialysis\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"PCI\",\"CABG\"],\"within_days\":60,\"quote\":\"any previous PCI and/or CABG <= 2 months prior informed consent\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"ACS\"],\"within_days\":60,\"quote\":\"Acute coronary syndrome (ACS), diagnosed <= 2 months prior to visit 1 (screening)\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\",\"TIA\"],\"within_days\":90,\"quote\":\"Stroke or Transient Ischemic Attack (TIA) <= 3 months prior to visit 1 (screening)\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "Age => 18 years at Visit 1(screening)"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 15,
+     "severity": null,
+     "quote": "Estimated Glomerular filtration Rate (eGFR) <15 ml/min/1.73 m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "the need for maintenance dialysis"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "PCI",
+      "CABG"
+     ],
+     "within_days": 60,
+     "quote": "any previous PCI and/or CABG <= 2 months prior informed consent"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "ACS"
+     ],
+     "within_days": 60,
+     "quote": "Acute coronary syndrome (ACS), diagnosed <= 2 months prior to visit 1 (screening)"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 90,
+     "quote": "Stroke or Transient Ischemic Attack (TIA) <= 3 months prior to visit 1 (screening)"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:59Z",
+  "secs": 5.8
+ },
+ "4d700748d71adeb6fba8efea": {
+  "nct": "NCT01897532",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"ACS\"],\"within_days\":60,\"quote\":\"Individuals who had had an acute coronary syndrome in the 2 months prior to screening were ineligible\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\",\"TIA\"],\"within_days\":90,\"quote\":\"those who had had a stroke or transient ischemic attack in the 3 months before screening\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"PCI\",\"CABG\"],\"within_days\":60,\"quote\":\"had had PCI and/or CABG in the 2 months before screening\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":15,\"severity\":null,\"quote\":\"of < 15 mL/min/1.73 m2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"the receipt of maintenance dialysis\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "ACS"
+     ],
+     "within_days": 60,
+     "quote": "Individuals who had had an acute coronary syndrome in the 2 months prior to screening were ineligible"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 90,
+     "quote": "those who had had a stroke or transient ischemic attack in the 3 months before screening"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "PCI",
+      "CABG"
+     ],
+     "within_days": 60,
+     "quote": "had had PCI and/or CABG in the 2 months before screening"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 15,
+     "severity": null,
+     "quote": "of < 15 mL/min/1.73 m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "the receipt of maintenance dialysis"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:06Z",
+  "secs": 6.7
+ },
+ "8c414dfd052d8b74c3216ec3": {
+  "nct": "NCT00322153",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"Ambulatory patients aged >/= 50 years\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":1825,\"quote\":\"stroke, Parkinson's disease, seizure disorder, or head injury with loss of consciousness within the prior 5 years\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":null,\"quote\":\"evidence of hydrocephalus, stroke, a space-occupying lesion\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "Ambulatory patients aged >/= 50 years"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": 1825,
+     "quote": "stroke, Parkinson's disease, seizure disorder, or head injury with loss of consciousness within the prior 5 years"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": null,
+     "quote": "evidence of hydrocephalus, stroke, a space-occupying lesion"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:10Z",
+  "secs": 4.3
+ },
+ "4df8d5072236cccf79db7e54": {
+  "nct": "NCT00322153",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"moderate\",\"quote\":\"clinically significant and active pulmonary, gastrointestinal, renal, hepatic, endocrine, or cardiovascular system disease or cancer\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "moderate",
+     "quote": "clinically significant and active pulmonary, gastrointestinal, renal, hepatic, endocrine, or cardiovascular system disease or cancer"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:14Z",
+  "secs": 3.9
+ },
+ "8d8f6a969c4bd6935e174a46": {
+  "nct": "NCT00097591",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"A person who is of the legal age of 18\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":90,\"quote\":\"an ischemic stroke within the last 3 months\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":null,\"quote\":\"a hemorrhagic stroke at any time in the past\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"qualitative\",\"trial_indication\":null,\"quote\":\"on medication that can cause bleeding\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "A person who is of the legal age of 18"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": 90,
+     "quote": "an ischemic stroke within the last 3 months"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": null,
+     "quote": "a hemorrhagic stroke at any time in the past"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "qualitative",
+     "trial_indication": null,
+     "quote": "on medication that can cause bleeding"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:19Z",
+  "secs": 4.9
+ },
+ "eb4e19a93abe0770c01c5622": {
+  "nct": "NCT00097591",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"p2y12_inhibitor\",\"mg\":null,\"quote\":\"the receipt of any thienopyridine within 5 days of randomization\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "p2y12_inhibitor",
+     "mg": null,
+     "quote": "the receipt of any thienopyridine within 5 days of randomization"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:22Z",
+  "secs": 2.6
+ },
+ "067e4a2d22bfac8561b53634": {
+  "nct": "NCT01038583",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"African American and Hispanic persons age 65 or older\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"ACS\",\"unstable_angina\",\"PCI\",\"CABG\",\"revascularization\",\"stroke\",\"TIA\"],\"within_days\":null,\"quote\":\"A history of a diagnosed cardiovascular event\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"qualitative\",\"trial_indication\":null,\"quote\":\"Current continuous use of aspirin or other anti-platelet drug or anticoagulant for secondary prevention\"},{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"qualitative\",\"mg\":null,\"quote\":\"Current continuous use of aspirin or other anti-platelet drug or anticoagulant for secondary prevention\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "African American and Hispanic persons age 65 or older"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "ACS",
+      "unstable_angina",
+      "PCI",
+      "CABG",
+      "revascularization",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": null,
+     "quote": "A history of a diagnosed cardiovascular event"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "qualitative",
+     "trial_indication": null,
+     "quote": "Current continuous use of aspirin or other anti-platelet drug or anticoagulant for secondary prevention"
+    },
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "qualitative",
+     "mg": null,
+     "quote": "Current continuous use of aspirin or other anti-platelet drug or anticoagulant for secondary prevention"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:27Z",
+  "secs": 5.3
+ },
+ "a91a443a90719fcc1427411d": {
+  "nct": "NCT01038583",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"≥65 years of age among blacks and Hispanics in the United States\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"any_oral_anticoagulant\",\"trial_indication\":null,\"quote\":\"concurrent use of anticoagulants or other antiplatelet agents\"},{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"qualitative\",\"mg\":null,\"quote\":\"current regular use of an anticoagulant or antiplatelet medication other than aspirin\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"ACS\",\"unstable_angina\",\"PCI\",\"CABG\",\"revascularization\",\"stroke\",\"TIA\"],\"within_days\":null,\"quote\":\"free of cardiovascular disease\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "≥65 years of age among blacks and Hispanics in the United States"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "any_oral_anticoagulant",
+     "trial_indication": null,
+     "quote": "concurrent use of anticoagulants or other antiplatelet agents"
+    },
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "qualitative",
+     "mg": null,
+     "quote": "current regular use of an anticoagulant or antiplatelet medication other than aspirin"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "ACS",
+      "unstable_angina",
+      "PCI",
+      "CABG",
+      "revascularization",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": null,
+     "quote": "free of cardiovascular disease"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:37Z",
+  "secs": 9.4
+ },
+ "63da007a8eb4cdebfde3ecc9": {
+  "nct": "NCT02551094",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"at least 18 years of age\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"moderate\",\"quote\":\"creatinine greater than 2 times the upper limit of normal\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"CABG\"],\"within_days\":1095,\"quote\":\"prior coronary artery bypass graft within the past 3 years\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":90,\"quote\":\"recent stroke (within the past 3 months)\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "at least 18 years of age"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "moderate",
+     "quote": "creatinine greater than 2 times the upper limit of normal"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "CABG"
+     ],
+     "within_days": 1095,
+     "quote": "prior coronary artery bypass graft within the past 3 years"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": 90,
+     "quote": "recent stroke (within the past 3 months)"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:42Z",
+  "secs": 5.1
+ },
+ "717480c753a705520bbb68d7": {
+  "nct": "NCT02551094",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"adult patients (≥18 years)\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":90,\"quote\":\"recent stroke (<3 months)\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"CABG\"],\"within_days\":1095,\"quote\":\"recent (<3 years), or planned coronary artery bypass graft (CABG)\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "adult patients (≥18 years)"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": 90,
+     "quote": "recent stroke (<3 months)"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "CABG"
+     ],
+     "within_days": 1095,
+     "quote": "recent (<3 years), or planned coronary artery bypass graft (CABG)"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:46Z",
+  "secs": 4.1
+ },
+ "236b99b49b9d9f473f4ca20c": {
+  "nct": "NCT03492281",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"Has an estimated glomerular filtration rate (eGFR) < 30 mL/min/1.73 m2.\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\",\"TIA\",\"unstable_angina\",\"MI\",\"PCI\",\"CABG\",\"revascularization\"],\"within_days\":180,\"quote\":\"Has a history of cerebral vascular accident, transient ischemic attack, unstable angina, myocardial infarction, coronary artery interventions\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "Has an estimated glomerular filtration rate (eGFR) < 30 mL/min/1.73 m2."
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke",
+      "TIA",
+      "unstable_angina",
+      "MI",
+      "PCI",
+      "CABG",
+      "revascularization"
+     ],
+     "within_days": 180,
+     "quote": "Has a history of cerebral vascular accident, transient ischemic attack, unstable angina, myocardial infarction, coronary artery interventions"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:51Z",
+  "secs": 5.5
+ },
+ "ac13d524fcde41fac717229e": {
+  "nct": "NCT03492281",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"≥ 18 years of age\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "≥ 18 years of age"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:53Z",
+  "secs": 1.9
+ },
+ "6b31d053cc3f489517da1b39": {
+  "nct": "NCT05035212",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":60,\"quote\":\"Male or female participants ≥60 years of age.\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"end-stage renal disease with or without dialysis\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 60,
+     "quote": "Male or female participants ≥60 years of age."
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "end-stage renal disease with or without dialysis"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:57Z",
+  "secs": 3.7
+ },
+ "b726a6632bbcf809bcab342a": {
+  "nct": "NCT01427309",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"Aged ≥ 65 years on the day of vaccination\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"qualitative\",\"trial_indication\":null,\"quote\":\"receipt of anticoagulants in the 3 weeks preceding inclusion, contraindicating intramuscular vaccination, as judged by the investigator\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "Aged ≥ 65 years on the day of vaccination"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "qualitative",
+     "trial_indication": null,
+     "quote": "receipt of anticoagulants in the 3 weeks preceding inclusion, contraindicating intramuscular vaccination, as judged by the investigator"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:10:00Z",
+  "secs": 2.6
+ },
+ "bfa6eec50ec73ccc1fa33a76": {
+  "nct": "NCT00744263",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"Male or female adults aged 65 years or older on the day of vaccination\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "Male or female adults aged 65 years or older on the day of vaccination"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:10:01Z",
+  "secs": 1.2
+ },
+ "a7882176c1c8ff133d8d6da7": {
+  "nct": "NCT00744263",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"65 years and older\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "65 years and older"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:10:03Z",
+  "secs": 2.1
+ },
+ "702fada6a000affbf049976f": {
+  "nct": "NCT01660126",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"aged >=65 years\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"ACS\",\"MI\",\"unstable_angina\"],\"within_days\":28,\"quote\":\"Recent acute coronary syndrome, including myocardial infarction or unstable angina (within 4 weeks).\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "aged >=65 years"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "ACS",
+      "MI",
+      "unstable_angina"
+     ],
+     "within_days": 28,
+     "quote": "Recent acute coronary syndrome, including myocardial infarction or unstable angina (within 4 weeks)."
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:10:06Z",
+  "secs": 3.0
+ },
+ "3be699980a94850c68504fa0": {
+  "nct": "NCT01660126",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"persons aged 65 years and older\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "persons aged 65 years and older"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:10:12Z",
+  "secs": 6.4
+ },
+ "5ddb7c9f1661511809c44e59": {
+  "nct": "NCT00403767",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":30,\"severity\":\"severe\",\"quote\":\"severe renal insufficiency (creatinine clearance <30 mL/min)\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"qualitative\",\"trial_indication\":null,\"quote\":\"concurrent antithrombotic drugs other than aspirin\"},{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"aspirin_above_mg\",\"mg\":100,\"quote\":\"aspirin (≤100 mg/day as monotherapy was allowed)\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 30,
+     "severity": "severe",
+     "quote": "severe renal insufficiency (creatinine clearance <30 mL/min)"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "qualitative",
+     "trial_indication": null,
+     "quote": "concurrent antithrombotic drugs other than aspirin"
+    },
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "aspirin_above_mg",
+     "mg": 100,
+     "quote": "aspirin (≤100 mg/day as monotherapy was allowed)"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T07:33:09Z",
+  "secs": 5.2
+ },
+ "a47973e055d37420cb1aa023": {
+  "nct": "NCT00781391",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":21,\"quote\":\"21 years of age or older\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"an estimated creatinine clearance (CrCl) <30 mL/min\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"anticoagulation_for_other_indication\",\"trial_indication\":\"atrial fibrillation\",\"quote\":\"other indications for anticoagulation therapy\"},{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"dual_antiplatelet\",\"mg\":null,\"quote\":\"need for dual antiplatelet therapy\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"ACS\",\"revascularization\",\"stroke\"],\"within_days\":30,\"quote\":\"acute coronary syndrome, stroke, or revascularization procedure within 30 days prior to enrollment\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 21,
+     "quote": "21 years of age or older"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "an estimated creatinine clearance (CrCl) <30 mL/min"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "anticoagulation_for_other_indication",
+     "trial_indication": "atrial fibrillation",
+     "quote": "other indications for anticoagulation therapy"
+    },
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "dual_antiplatelet",
+     "mg": null,
+     "quote": "need for dual antiplatelet therapy"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "ACS",
+      "revascularization",
+      "stroke"
+     ],
+     "within_days": 30,
+     "quote": "acute coronary syndrome, stroke, or revascularization procedure within 30 days prior to enrollment"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T07:33:14Z",
+  "secs": 5.1
+ },
+ "58adc143f19e820f17c372ca": {
+  "nct": "NCT04531462",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"Age ≥65 years at informed consent\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":45,\"severity\":null,\"quote\":\"(eGFR) <45 milliliter per minute per 1.73 square meter\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"ACS\",\"unstable_angina\",\"stroke\",\"TIA\"],\"within_days\":84,\"quote\":\"Acute coronary syndrome (ST-elevation myocardial infarction [STEMI], non-STEMI, and unstable angina pectoris), stroke or transient ischemic attack within 12 weeks prior to informed consent\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "Age ≥65 years at informed consent"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 45,
+     "severity": null,
+     "quote": "(eGFR) <45 milliliter per minute per 1.73 square meter"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "ACS",
+      "unstable_angina",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 84,
+     "quote": "Acute coronary syndrome (ST-elevation myocardial infarction [STEMI], non-STEMI, and unstable angina pectoris), stroke or transient ischemic attack within 12 weeks prior to informed consent"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:42:54Z",
+  "secs": 4.3
+ },
+ "5deade817274733d56a53c0f": {
+  "nct": "NCT04531462",
+  "mode": "paper",
+  "raw": "{\"rules\":[]}",
+  "parsed": {
+   "rules": []
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:42:55Z",
+  "secs": 1.1
+ },
+ "21b58984fc5573620f947c83": {
+  "nct": "NCT00418834",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"Patient is age 65 or older\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "Patient is age 65 or older"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:42:56Z",
+  "secs": 1.1
+ },
+ "0c4395a4d23f9b8b5663d85d": {
+  "nct": "NCT00418834",
+  "mode": "paper",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"creatinine_mg_dl\",\"op\":\">=\",\"value\":2.0,\"severity\":null,\"quote\":\"creatinine ≥2.0 mg/d\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "creatinine_mg_dl",
+     "op": ">=",
+     "value": 2.0,
+     "severity": null,
+     "quote": "creatinine ≥2.0 mg/d"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:42:59Z",
+  "secs": 2.3
+ },
+ "423b62ac1f3db693f24dbe41": {
+  "nct": "NCT01615198",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"TIA\"],\"within_days\":360,\"quote\":\"Transient ischemic cerebral attack (TIA) during the 12 months prior to Visit 1\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":null,\"quote\":\"any history of stroke\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"CABG\",\"PCI\"],\"within_days\":360,\"quote\":\"History of myocardial infarction, coronary bypass surgery or any percutaneous coronary intervention (PCI) during the 12 months prior to Visit 1\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "TIA"
+     ],
+     "within_days": 360,
+     "quote": "Transient ischemic cerebral attack (TIA) during the 12 months prior to Visit 1"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": null,
+     "quote": "any history of stroke"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "CABG",
+      "PCI"
+     ],
+     "within_days": 360,
+     "quote": "History of myocardial infarction, coronary bypass surgery or any percutaneous coronary intervention (PCI) during the 12 months prior to Visit 1"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:43:02Z",
+  "secs": 3.9
+ },
+ "ff4dbd9196fac3c8ad53d1d8": {
+  "nct": "NCT00123955",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":60,\"quote\":\"Ages 60 or older\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"any\",\"quote\":\"Renal insufficiency\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\"],\"within_days\":null,\"quote\":\"Recent or debilitating stroke\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 60,
+     "quote": "Ages 60 or older"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "any",
+     "quote": "Renal insufficiency"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke"
+     ],
+     "within_days": null,
+     "quote": "Recent or debilitating stroke"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:43:05Z",
+  "secs": 2.5
+ },
+ "85dd72eea9ee294bd5ad3652": {
+  "nct": "NCT02753283",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"ages 65 and older\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"Those on dialysis\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":15,\"severity\":null,\"quote\":\"eGFR<15ml/min\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "ages 65 and older"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "Those on dialysis"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 15,
+     "severity": null,
+     "quote": "eGFR<15ml/min"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:43:08Z",
+  "secs": 2.6
+ },
+ "1b9b4951b032854bdf260f5f": {
+  "nct": "NCT02589600",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"women age ≥65 years\"},{\"dim\":\"sex\",\"only\":\"FEMALE\",\"quote\":\"Men because osteoporosis is less common in men\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"CrCl\",\"op\":\"<\",\"value\":35,\"severity\":null,\"quote\":\"Patients with a calculated creatinine clearance < 35 ml/min\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "women age ≥65 years"
+    },
+    {
+     "dim": "sex",
+     "only": "FEMALE",
+     "quote": "Men because osteoporosis is less common in men"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "CrCl",
+     "op": "<",
+     "value": 35,
+     "severity": null,
+     "quote": "Patients with a calculated creatinine clearance < 35 ml/min"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:43:10Z",
+  "secs": 2.7
+ },
+ "121e6b41746fc76e03f874e4": {
+  "nct": "NCT01189890",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":65,\"quote\":\"minimumAge=65 Years\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":85,\"quote\":\"maximumAge=85 Years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"any\",\"quote\":\"History of blood disorder, certain cancers, heart, liver or kidney disease\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 65,
+     "quote": "minimumAge=65 Years"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 85,
+     "quote": "maximumAge=85 Years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "any",
+     "quote": "History of blood disorder, certain cancers, heart, liver or kidney disease"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:43:15Z",
+  "secs": 4.6
+ },
+ "c2237338ef670962c5bed637": {
+  "nct": "NCT01084005",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":70,\"quote\":\"Age >= 70 years\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"stroke\",\"TIA\"],\"within_days\":90,\"quote\":\"Myocardial infarction, stroke or TIA within 3 months prior to informed consent\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 70,
+     "quote": "Age >= 70 years"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 90,
+     "quote": "Myocardial infarction, stroke or TIA within 3 months prior to informed consent"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:43:16Z",
+  "secs": 1.3
+ },
+ "8a07682c5ffc5e083a33f84d": {
+  "nct": "NCT01538446",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":75,\"quote\":\"Age ≥ 75 years\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"any_oral_anticoagulant\",\"trial_indication\":null,\"quote\":\"Are receiving vitamin K antagonist\"},{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"aspirin_above_mg\",\"mg\":160,\"quote\":\"study authorizes doses ranging from 75-160 mg\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\",\"TIA\"],\"within_days\":null,\"quote\":\"Prior history of ischemic or hemorrhagic stroke or transient ischemic attack\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 75,
+     "quote": "Age ≥ 75 years"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "any_oral_anticoagulant",
+     "trial_indication": null,
+     "quote": "Are receiving vitamin K antagonist"
+    },
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "aspirin_above_mg",
+     "mg": 160,
+     "quote": "study authorizes doses ranging from 75-160 mg"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke",
+      "TIA"
+     ],
+     "within_days": null,
+     "quote": "Prior history of ischemic or hemorrhagic stroke or transient ischemic attack"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:43:21Z",
+  "secs": 5.2
+ },
+ "9e97267c54fca619d55ee80f": {
+  "nct": "NCT02317198",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":70,\"quote\":\"At least 70 years of age.\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"Severe renal function impairment needing dialysis.\"},{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"dual_antiplatelet\",\"mg\":null,\"quote\":\"ACS under dual antiplatelet therapy, e.g. aspirin with a P2Y12 inhibitor; clopidogrel, prasugrel, ticagrelor.\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 70,
+     "quote": "At least 70 years of age."
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "Severe renal function impairment needing dialysis."
+    },
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "dual_antiplatelet",
+     "mg": null,
+     "quote": "ACS under dual antiplatelet therapy, e.g. aspirin with a P2Y12 inhibitor; clopidogrel, prasugrel, ticagrelor."
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:43:26Z",
+  "secs": 4.3
+ },
+ "13ddbb754c31feb033758001": {
+  "nct": "NCT04255433",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":40,\"quote\":\"at least 40 years old\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":15,\"severity\":\"severe\",\"quote\":\"estimated glomerular filtration rate (eGFR) <15 mL/minute/1.73 m2\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"are on chronic dialysis\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"PCI\",\"stroke\",\"revascularization\"],\"within_days\":60,\"quote\":\"Have had an MI, percutaneous coronary revascularization procedure, ischemic stroke, carotid stenting or surgical revascularization, nontraumatic amputation, or peripheral vascular procedure (eg, stenting or surgical revascularization) less than 60 days prior to screening\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"CABG\"],\"within_days\":1825,\"quote\":\"Have had coronary artery bypass graft surgery less than 5 years prior to screening\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 40,
+     "quote": "at least 40 years old"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 15,
+     "severity": "severe",
+     "quote": "estimated glomerular filtration rate (eGFR) <15 mL/minute/1.73 m2"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "are on chronic dialysis"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "PCI",
+      "stroke",
+      "revascularization"
+     ],
+     "within_days": 60,
+     "quote": "Have had an MI, percutaneous coronary revascularization procedure, ischemic stroke, carotid stenting or surgical revascularization, nontraumatic amputation, or peripheral vascular procedure (eg, stenting or surgical revascularization) less than 60 days prior to screening"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "CABG"
+     ],
+     "within_days": 1825,
+     "quote": "Have had coronary artery bypass graft surgery less than 5 years prior to screening"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:41Z",
+  "secs": 6.7
+ },
+ "63a2d4f597f1ca66af017785": {
+  "nct": "NCT00291330",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"being 18 years of age or older\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"Severe renal impairment\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"anticoagulation_for_other_indication\",\"trial_indication\":\"VTE\",\"quote\":\"Need of anticoagulant treatment for disorders other than VTE\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"ACS\",\"unstable_angina\"],\"within_days\":null,\"quote\":\"Recent unstable cardiovascular disease\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "being 18 years of age or older"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "Severe renal impairment"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "anticoagulation_for_other_indication",
+     "trial_indication": "VTE",
+     "quote": "Need of anticoagulant treatment for disorders other than VTE"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "ACS",
+      "unstable_angina"
+     ],
+     "within_days": null,
+     "quote": "Recent unstable cardiovascular disease"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:39Z",
+  "secs": 4.6
+ },
+ "e04420a08ae72543c8c33d65": {
+  "nct": "NCT01032629",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":30,\"quote\":\"30 yrs old\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 30,
+     "quote": "30 yrs old"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:38Z",
+  "secs": 3.5
+ },
+ "0e391d907e056df9f43d12a5": {
+  "nct": "NCT02545049",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"Men or women ≥18 years of age\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"moderate\",\"quote\":\"Confirmed significant non-diabetic renal disease\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"dialysis\",\"op\":null,\"value\":null,\"severity\":null,\"quote\":\"Dialysis for acute renal failure within 12 weeks of Run-in visit\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "Men or women ≥18 years of age"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "moderate",
+     "quote": "Confirmed significant non-diabetic renal disease"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "dialysis",
+     "op": null,
+     "value": null,
+     "severity": null,
+     "quote": "Dialysis for acute renal failure within 12 weeks of Run-in visit"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:39Z",
+  "secs": 4.3
+ },
+ "636a426a0f407dbb2c1c0b76": {
+  "nct": "NCT03872401",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"≥ 50 (men)\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<\",\"value\":80,\"quote\":\"˂ 80 years of age\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":15,\"severity\":null,\"quote\":\"eGFR ˂ 15 mL/min/1.73 m^2\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"stroke\"],\"within_days\":null,\"quote\":\"MI or stroke prior to randomization\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"CABG\"],\"within_days\":90,\"quote\":\"CABG ˂ 3 months prior to screening\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "≥ 50 (men)"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<",
+     "value": 80,
+     "quote": "˂ 80 years of age"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 15,
+     "severity": null,
+     "quote": "eGFR ˂ 15 mL/min/1.73 m^2"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "stroke"
+     ],
+     "within_days": null,
+     "quote": "MI or stroke prior to randomization"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "CABG"
+     ],
+     "within_days": 90,
+     "quote": "CABG ˂ 3 months prior to screening"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:39Z",
+  "secs": 5.2
+ },
+ "f441da1dfb621c887c7ce53f": {
+  "nct": "NCT01507831",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"exclude_if\",\"op\":\"<\",\"value\":18,\"quote\":\"Age < 18 years\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "exclude_if",
+     "op": "<",
+     "value": 18,
+     "quote": "Age < 18 years"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:36Z",
+  "secs": 1.5
+ },
+ "0c2183fdf4fc29a97894f42a": {
+  "nct": "NCT00501059",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":55,\"quote\":\"Males aged 55 years and above\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"severe\",\"quote\":\"Severe renal disease or damage based on the clinical judgement of the investigator\"},{\"dim\":\"anticoagulant\",\"kind\":\"exclude_if\",\"scope\":\"any_oral_anticoagulant\",\"trial_indication\":null,\"quote\":\"Current use of an anticoagulant medication\"},{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"qualitative\",\"mg\":null,\"quote\":\"A definite indication for acetylsalicylic acid therapy, other antiplatelet drug, or anticoagulant in the opinion of the physician\"},{\"dim\":\"antiplatelet\",\"kind\":\"exclude_if\",\"scope\":\"qualitative\",\"mg\":null,\"quote\":\"Chronic, frequent (> 5 days/month) use of NSAIDs (including aspirin, or aspirin containing products)\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"stroke\",\"PCI\",\"CABG\",\"revascularization\"],\"within_days\":null,\"quote\":\"History of a documented vascular event, such as MI, stroke, coronary artery angioplasty or stenting, coronary artery bypass graft\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 55,
+     "quote": "Males aged 55 years and above"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "severe",
+     "quote": "Severe renal disease or damage based on the clinical judgement of the investigator"
+    },
+    {
+     "dim": "anticoagulant",
+     "kind": "exclude_if",
+     "scope": "any_oral_anticoagulant",
+     "trial_indication": null,
+     "quote": "Current use of an anticoagulant medication"
+    },
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "qualitative",
+     "mg": null,
+     "quote": "A definite indication for acetylsalicylic acid therapy, other antiplatelet drug, or anticoagulant in the opinion of the physician"
+    },
+    {
+     "dim": "antiplatelet",
+     "kind": "exclude_if",
+     "scope": "qualitative",
+     "mg": null,
+     "quote": "Chronic, frequent (> 5 days/month) use of NSAIDs (including aspirin, or aspirin containing products)"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "stroke",
+      "PCI",
+      "CABG",
+      "revascularization"
+     ],
+     "within_days": null,
+     "quote": "History of a documented vascular event, such as MI, stroke, coronary artery angioplasty or stenting, coronary artery bypass graft"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:42Z",
+  "secs": 8.0
+ },
+ "c16d8d987ab7ffb5fffc9861": {
+  "nct": "NCT00662909",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"minimumAge=18 Years\"},{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"creatinine_umol_l\",\"op\":\">\",\"value\":150,\"severity\":null,\"quote\":\"serum creatinine of >150 μmol/L\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "minimumAge=18 Years"
+    },
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "creatinine_umol_l",
+     "op": ">",
+     "value": 150,
+     "severity": null,
+     "quote": "serum creatinine of >150 μmol/L"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:38Z",
+  "secs": 3.7
+ },
+ "137d7b7823b51b912329e7fb": {
+  "nct": "NCT03914326",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"age equal to or above 50 years at the time of signing informed consent\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"stroke\",\"unstable_angina\",\"TIA\"],\"within_days\":60,\"quote\":\"myocardial infarction, stroke, hospitalisation for unstable angina pectoris or transient ischaemic attack within the past 60 days prior to the day of screening\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "age equal to or above 50 years at the time of signing informed consent"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "stroke",
+      "unstable_angina",
+      "TIA"
+     ],
+     "within_days": 60,
+     "quote": "myocardial infarction, stroke, hospitalisation for unstable angina pectoris or transient ischaemic attack within the past 60 days prior to the day of screening"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:40Z",
+  "secs": 4.1
+ },
+ "32486df7efba2da43b303207": {
+  "nct": "NCT03495102",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"Estimated glomerular filtration rate (eGFR) <30 milliliters/minute/1.73m^2\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"stroke\"],\"within_days\":60,\"quote\":\"Have had a heart attack or stroke in the past 2 months\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "Estimated glomerular filtration rate (eGFR) <30 milliliters/minute/1.73m^2"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "stroke"
+     ],
+     "within_days": 60,
+     "quote": "Have had a heart attack or stroke in the past 2 months"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:41Z",
+  "secs": 3.0
+ },
+ "079745b2458a58127610d6c3": {
+  "nct": "NCT00318461",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"minimumAge=18 Years\"},{\"dim\":\"age\",\"kind\":\"require\",\"op\":\"<=\",\"value\":80,\"quote\":\"maximumAge=80 Years\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "minimumAge=18 Years"
+    },
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": "<=",
+     "value": 80,
+     "quote": "maximumAge=80 Years"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:41Z",
+  "secs": 3.4
+ },
+ "972e6795a9823180c8f35f41": {
+  "nct": "NCT01958671",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"minimumAge=18 Years\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"unstable_angina\",\"revascularization\",\"stroke\",\"TIA\"],\"within_days\":90,\"quote\":\"History of myocardial infarction, unstable angina, arterial revascularization, stroke, transient ischemic attack, or New York Heart Association (NYHA) functional class III-IV heart failure within 3 months of study participation\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "minimumAge=18 Years"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "unstable_angina",
+      "revascularization",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 90,
+     "quote": "History of myocardial infarction, unstable angina, arterial revascularization, stroke, transient ischemic attack, or New York Heart Association (NYHA) functional class III-IV heart failure within 3 months of study participation"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:42Z",
+  "secs": 3.3
+ },
+ "c5fdf02742ef17367cf8111c": {
+  "nct": "NCT02666664",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"qualitative\",\"op\":null,\"value\":null,\"severity\":\"any\",\"quote\":\"Renal dysfunction or nephrotic syndrome or history of nephritis\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"MI\",\"ACS\",\"unstable_angina\",\"PCI\",\"CABG\",\"revascularization\",\"stroke\",\"TIA\"],\"within_days\":90,\"quote\":\"Significant cardiovascular disease or cardiovascular event in the past 3 months\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "qualitative",
+     "op": null,
+     "value": null,
+     "severity": "any",
+     "quote": "Renal dysfunction or nephrotic syndrome or history of nephritis"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "MI",
+      "ACS",
+      "unstable_angina",
+      "PCI",
+      "CABG",
+      "revascularization",
+      "stroke",
+      "TIA"
+     ],
+     "within_days": 90,
+     "quote": "Significant cardiovascular disease or cardiovascular event in the past 3 months"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:43Z",
+  "secs": 3.7
+ },
+ "a4a93f05541f35b1e00ae7c6": {
+  "nct": "NCT03400800",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":18,\"quote\":\"Male or female participants ≥18 years of age.\"},{\"dim\":\"kidney\",\"kind\":\"require\",\"measure\":\"eGFR\",\"op\":\">\",\"value\":30,\"severity\":null,\"quote\":\"Calculated glomerular filtration rate >30 mL/min by estimated glomerular filtration rate (eGFR)\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 18,
+     "quote": "Male or female participants ≥18 years of age."
+    },
+    {
+     "dim": "kidney",
+     "kind": "require",
+     "measure": "eGFR",
+     "op": ">",
+     "value": 30,
+     "severity": null,
+     "quote": "Calculated glomerular filtration rate >30 mL/min by estimated glomerular filtration rate (eGFR)"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:41Z",
+  "secs": 1.7
+ },
+ "509c562e429f90f7f58c965e": {
+  "nct": "NCT01165177",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"age\",\"kind\":\"require\",\"op\":\">=\",\"value\":50,\"quote\":\"A male or female aged 50 years or older at the time of the first vaccination\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "age",
+     "kind": "require",
+     "op": ">=",
+     "value": 50,
+     "quote": "A male or female aged 50 years or older at the time of the first vaccination"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:41Z",
+  "secs": 1.3
+ },
+ "5e1adb7a049dfb65a543d4fd": {
+  "nct": "NCT03902080",
+  "mode": "registry",
+  "raw": "{\"rules\":[{\"dim\":\"kidney\",\"kind\":\"exclude_if\",\"measure\":\"eGFR\",\"op\":\"<\",\"value\":30,\"severity\":null,\"quote\":\"Has an estimated glomerular filtration rate < 30 mL/min/1.73 meters squared (m^2)\"},{\"dim\":\"recent_cv_event\",\"kind\":\"exclude_if\",\"events\":[\"stroke\",\"TIA\",\"unstable_angina\",\"MI\",\"CABG\",\"PCI\",\"revascularization\"],\"within_days\":180,\"quote\":\"Has a history of cerebral vascular accident, transient ischemic attack, unstable angina, myocardial infarction, coronary artery interventions\"}]}",
+  "parsed": {
+   "rules": [
+    {
+     "dim": "kidney",
+     "kind": "exclude_if",
+     "measure": "eGFR",
+     "op": "<",
+     "value": 30,
+     "severity": null,
+     "quote": "Has an estimated glomerular filtration rate < 30 mL/min/1.73 meters squared (m^2)"
+    },
+    {
+     "dim": "recent_cv_event",
+     "kind": "exclude_if",
+     "events": [
+      "stroke",
+      "TIA",
+      "unstable_angina",
+      "MI",
+      "CABG",
+      "PCI",
+      "revascularization"
+     ],
+     "within_days": 180,
+     "quote": "Has a history of cerebral vascular accident, transient ischemic attack, unstable angina, myocardial infarction, coronary artery interventions"
+    }
+   ]
+  },
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:45Z",
+  "secs": 4.4
+ }
+}

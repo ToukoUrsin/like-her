@@ -1,0 +1,336 @@
+{
+  "title": "Bone‐Forming and Antiresorptive Effects of Romosozumab in Postmenopausal Women With Osteoporosis: Bone Histomorphometry and Microcomputed Tomography Analysis After 2 and 12 Months of Treatment",
+  "authors": [
+    "Chavassieux P, Chapurlat R, Portero-Muzy N, Roux JP, Garcia P, Brown JP, Libanati C, Boyce RW, Wang A, Grauer A."
+  ],
+  "journal": "Journal of Bone and Mineral Research",
+  "year": "2019",
+  "ids": {
+    "pmcid": "PMC7027577",
+    "pmid": "31233639",
+    "doi": "10.1002/jbmr.3735"
+  },
+  "license": "cc by-nc-nd",
+  "abstract": "ABSTRACTSclerostin, a protein produced by osteocytes, inhibits bone formation. Administration of sclerostin antibody results in increased bone formation in multiple animal models. Romosozumab, a humanized sclerostin antibody, has a dual effect on bone, transiently increasing serum biochemical markers of bone formation and decreasing serum markers of bone resorption, leading to increased BMD and reduction in fracture risk in humans. We aimed to evaluate the effects of romosozumab on bone tissue. In a subset of 107 postmenopausal women with osteoporosis in the multicenter, international, randomized, double‐blind, placebo‐controlled Fracture Study in Postmenopausal Women with Osteoporosis (FRAME), transiliac bone biopsies were performed either after 2 (n = 34) or 12 (n = 73) months of treatment with 210 mg once monthly of romosozumab or placebo to evaluate histomorphometry and microcomputed tomography‐based microarchitectural endpoints. After 2 months, compared with either baseline values assessed after a quadruple fluorochrome labeling or placebo, significant increases (P < 0.05 to P < 0.001) in dynamic parameters of formation (median MS/BS: romosozumab 1.51% and 5.64%; placebo 1.60% and 2.31% at baseline and month 2, respectively) were associated with a significant decrease compared with placebo in parameters of resorption in cancellous (median ES/BS: placebo 3.4%, romosozumab 1.8%; P = 0.022) and endocortical (median ES/BS: placebo 6.3%, romosozumab 1.6%; P = 0.003) bone. At 12 months, cancellous bone formation was significantly lower (P < 0.05 to P < 0.001) in romosozumab versus placebo and the lower values for resorption endpoints seen at month 2 persisted (P < 0.001), signaling a decrease in bone turnover (P = 0.006). No significant change was observed in periosteal and endocortical bone. This resulted in an increase in bone mass and trabecular thickness with improved trabecular connectivity, without significant modification of cortical porosity at month 12. In c",
+  "sections": [
+    {
+      "name": "ABSTRACT",
+      "sentences": [
+        "Sclerostin, a protein produced by osteocytes, inhibits bone formation.",
+        "Administration of sclerostin antibody results in increased bone formation in multiple animal models.",
+        "Romosozumab, a humanized sclerostin antibody, has a dual effect on bone, transiently increasing serum biochemical markers of bone formation and decreasing serum markers of bone resorption, leading to increased BMD and reduction in fracture risk in humans.",
+        "We aimed to evaluate the effects of romosozumab on bone tissue.",
+        "In a subset of 107 postmenopausal women with osteoporosis in the multicenter, international, randomized, double‐blind, placebo‐controlled Fracture Study in Postmenopausal Women with Osteoporosis (FRAME), transiliac bone biopsies were performed either after 2 (n = 34) or 12 (n = 73) months of treatment with 210 mg once monthly of romosozumab or placebo to evaluate histomorphometry and microcomputed tomography‐based microarchitectural endpoints.",
+        "After 2 months, compared with either baseline values assessed after a quadruple fluorochrome labeling or placebo, significant increases (P < 0.05 to P < 0.001) in dynamic parameters of formation (median MS/BS: romosozumab 1.51% and 5.64%; placebo 1.60% and 2.31% at baseline and month 2, respectively) were associated with a significant decrease compared with placebo in parameters of resorption in cancellous (median ES/BS: placebo 3.4%, romosozumab 1.8%; P = 0.022) and endocortical (median ES/BS: placebo 6.3%, romosozumab 1.6%; P = 0.003) bone.",
+        "At 12 months, cancellous bone formation was significantly lower (P < 0.05 to P < 0.001) in romosozumab versus placebo and the lower values for resorption endpoints seen at month 2 persisted (P < 0.001), signaling a decrease in bone turnover (P = 0.006).",
+        "No significant change was observed in periosteal and endocortical bone.",
+        "This resulted in an increase in bone mass and trabecular thickness with improved trabecular connectivity, without significant modification of cortical porosity at month 12.",
+        "In conclusion, romosozumab produced an early and transient increase in bone formation, but a persistent decrease in bone resorption.",
+        "Antiresorptive action eventually resulted in decreased bone turnover.",
+        "This effect resulted in significant increases in bone mass and improved microarchitecture.© 2019 The Authors.",
+        "Journal of Bone and Mineral Research published by Wiley Periodicals, Inc. on behalf of American Society for Bone and Mineral Research (ASBMR).",
+        "Keywords: BONE HISTOMORPHOMETRY, MICROCOMPUTED TOMOGRAPHY, OSTEOPOROSIS, BONE MODELING, BONE REMODELING"
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Osteoporosis is a skeletal disorder characterized by a deterioration in bone mass, microarchitecture, and strength, with a consequent increase in fracture risk.",
+        "In postmenopausal women, this bone loss results from an imbalance between bone resorption and formation, with resorption exceeding formation.",
+        "Available antiosteoporotic treatments are divided into two main categories: (1) inhibitors of resorption, such as selective estrogen receptor modulators, bisphosphonates, or denosumab, an antibody against RANKL, which are used for the chronic treatment of osteoporosis; and (2) stimulators of bone formation, such as parathyroid hormone analogs, which act by increasing remodeling, and are used to rapidly improve bone mass and structure.",
+        "Because resorption and formation are coupled during remodeling, bisphosphonates, the most prescribed antiresorptive drugs, markedly decrease bone turnover, inducing a gradual augmentation of the BMD.",
+        "BMD is initially increased because of a reduction in the remodeling space, a component of which is the degree of matrix mineralization, at least for the first few years of treatment, with other mechanisms potentially contributing to ongoing gains beyond 5 years, depending on the agent,.",
+        "In contrast, parathyroid hormone analogs increase bone formation, resorption, and turnover, as well as increase BMD, mainly by increasing bone formation.",
+        "Sclerostin is a protein produced by the osteocytes that inhibits bone formation by inhibiting canonical Wnt signaling,.",
+        "Inherited sclerostin deficiency is characterized by a high bone mass, high BMD, and a reduced fracture risk.",
+        "Romosozumab (Amgen, Thousand Oaks, CA, USA and UCB Pharma, Brussels, Belgium), a bone‐forming agent, is a humanized monoclonal antibody that binds and inhibits sclerostin, thereby promoting osteoblast differentiation and activity.",
+        "Romosozumab results in increased cortical and cancellous bone formation, mass, and strength, as reported in different animal models,,.",
+        "Previous studies in humans have shown a transient increase in bone formation markers and a decrease in bone resorption markers,,,.",
+        "In postmenopausal women with moderate osteoporosis, this dual effect of romosozumab led to significant and large increases in BMD and a reduction in fracture risk compared with placebo.",
+        "In postmenopausal women with more severe osteoporosis, romosozumab treatment led to more marked BMD increases than alendronate and superior fracture risk reduction.",
+        "The purpose of the present study was to characterize the effects of romosozumab on bone tissue by bone histomorphometry early in treatment at 2 months and to evaluate in another patient cohort the evolution of these effects after 12 months of romosozumab administration in postmenopausal women with osteoporosis.",
+        "Bone histomorphometry allows the study of bone at the tissue or cell level to assess the intermediary levels of organization of bone (ie, the osteon or basic structural unit in cortical and cancellous bone).",
+        "The use of fluorochrome labeling allows the measurement of dynamic parameters and adds a time dimension to the quantitative analysis.",
+        "Transiliac bone biopsies were obtained at 2 months or 12 months in two different cohorts.",
+        "For the biopsies obtained at 2 months, the quadruple fluorochrome labeling procedure was used to compare, in a single bone biopsy, the dynamic bone formation parameters at baseline and after 2 months of romosozumab.",
+        "This technique, when performed over a short period, such as 2 months, allows the evaluation of longitudinal data with only one biopsy, each serving as her own pretreatment control.",
+        "In addition, the 3D analysis of the bone structure and microarchitecture was performed by microcomputed tomography (µCT)."
+      ]
+    },
+    {
+      "name": "Study design",
+      "sentences": [
+        "The Fracture Study in Postmenopausal Women with Osteoporosis (FRAME) was a phase III, multicenter, international, randomized, double‐blind, placebo‐controlled parallel‐group study (ClinicalTrials.gov identifier: NCT01575834) to assess the effects of a monthly subcutaneous administration of 210 mg romosozumab compared with placebo for 12 months; both groups then received an additional 12 months of open‐label denosumab at a dose of 60 mg every 6 months, as previously reported.",
+        "A total of 222 centers in Europe, Central/Latin America, Asia, North America, and Australia/New Zealand participated in this study, and 18 centers in Europe, Central/Latin America, North America, and New Zealand contributed samples to the bone biopsy analysis presented here."
+      ]
+    },
+    {
+      "name": "Randomization and masking",
+      "sentences": [
+        "In the FRAME trial, patients were randomized 1:1 in a double‐blind manner to either the romosozumab or placebo treatment group using an interactive voice‐response system.",
+        "Randomization was stratified by age (< 75 years, ≥ 75 years) and prevalent vertebral fracture (yes versus no).",
+        "The study received ethical review board approval at all sites, and all patients provided written informed consent.",
+        "The study was conducted in accordance with the principles stated in the Declaration of Helsinki, and was performed according to the rules of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH) Guidelines for Good Clinical Practice.",
+        "Patients enrolled in centers involved in the bone biopsy substudy were invited to participate and have one biopsy at month 2 or 12."
+      ]
+    },
+    {
+      "name": "Study population",
+      "sentences": [
+        "Ambulatory women with osteoporosis aged 55 to 90 years, were included if a T‐score measured with DXA at the total hip or femoral neck level was ≤ −2.5 SD.",
+        "Patients were excluded if their T‐score was ≤ −3.5 SD; they had a history of hip fracture; they had any severe or more than two moderate vertebral fractures on lateral spine X‐ray; they had a history of disease affecting bone metabolism other than osteoporosis; they had a history of malignancy during the past 5 years; they had a contraindication for bone biopsy (coagulation abnormality, anticoagulant medication, hip prosthesis, or severe obesity); they were intolerant or contraindicated to demeclocycline or tetracycline or its derivatives; they had current uncontrolled hypo‐ or hyperparathyroidism; they had current hypo‐ or hypercalcemia; they had vitamin D insufficiency defined as 25‐hydoxy vitamin D < 20 ng/mL; they had a history of solid organ or bone marrow transplants; or they had a history of osteonecrosis of the jaw.",
+        "The use of agents affecting bone metabolism was also exclusionary; however, for selected therapies, permissible off‐treatment periods were allowed before randomization.",
+        "A total of 7180 patients were randomized in the FRAME study and received monthly 210 mg romosozumab or placebo.",
+        "All patients were supplemented with 500 to 1000 mg elemental calcium and 600 to 800 IU vitamin D per day.",
+        "A separate informed consent was collected on 272 patients to participate in the bone biopsy substudy."
+      ]
+    },
+    {
+      "name": "Bone biopsy",
+      "sentences": [
+        "One transiliac bone biopsy was performed with a 7.5‐mm inner diameter trephine in 107 patients at either month 2 (n = 34) or at month 12 (n = 73).",
+        "For the month 2 bone biopsy, patients received oral quadruple labeling as follows: a first set before the initiation of the treatment (baseline labeling) with two 3‐day cycles of 600 mg/day demeclocycline or two 3‐day cycles of 200 mg/day doxycycline with a no‐label 10‐day interval.",
+        "Treatment was initiated immediately after the completion of the first labeling set.",
+        "It was followed by a second set before the biopsy (month 2 labeling) with two 2‐day cycles of 1 g/day tetracycline hydrochloride separated by a no‐label 10‐day interval.",
+        "For the month 12 bone biopsy, patients received oral double labeling as follows: two 3‐day cycles of 1 g/day tetracycline hydrochloride separated by a no‐label 10‐day interval.",
+        "At month 2 and month 12, biopsies were performed within 5 to 14 days of the last labeling (Fig. 1).",
+        "The bone biopsy specimens were stored and transported to the central laboratory in 70% ethanol in the dark to prevent the labels from fading (INSERM UMR 1033, Lyon, France) for the µCT analysis, histological processing, reading, and interpretation of the results."
+      ]
+    },
+    {
+      "name": "Bone histomorphometry",
+      "sentences": [
+        "After fixation in 70% ethanol and dehydration in 100% ethanol, specimens were embedded in methylmethacrylate.",
+        "Three sets of 8‐µm‐thick sections were cut, separated by 200 µm in the central part of the sample.",
+        "In each set, sections were stained with modified Goldner's trichrome, solochrome cyanin R, toluidine blue, or May‐Grünwald‐Giemsa.",
+        "Some sections were left unstained for the measurement of the fluorochrome labels by fluorescent microscopy.",
+        "Sections from each biopsy were evaluated qualitatively for assessment of mineralization, osteomalacia, or any abnormalities of bone marrow (eg, the presence of lymphoid nodules, fibrosis, or metastases), and the type of bone (ie, woven or lamellar bone).",
+        "A quantitative analysis was performed on all complete and unbroken samples.",
+        "The histomorphometry measurements were performed on whole tissue at month 2, including the cancellous (Cn), endocortical (Ec), intracortical (Ct), and periosteal (Ps) envelopes, and on Cn, Ec, and Ct envelopes at month 12 using three sections (one per set), with a total Cn bone tissue area of the three sections ≥ 20 mm2.",
+        "The Ec surface was defined according to previously published methods.",
+        "For all analyses, the investigators were blinded to treatment allocation, and only the timing of the biopsy (month 2 or 12) was known.",
+        "The parameters of bone structure were measured with an automatic image analyzer (Bone V3.5; Explora Nova, La Rochelle, France).",
+        "The static parameters reflecting resorption and formation, and the dynamic parameters of bone formation and mineralization were measured using a semiautomatic image analyzer (Tablet’Measure V1.54; Explora Nova).",
+        "The abbreviations of the bone histomorphometric parameters used were those recommended by the American Society for Bone and Mineral Research (ASBMR) Histomorphometric Nomenclature Committee.",
+        "All measured thicknesses (except cortical thickness [Ct.Th]) were multiplied by π/4 for correction of obliquity.",
+        "Structural parameters included Ct.Th (µm), cortical porosity (Ct.Po, %), and cancellous bone volume (Cn‐BV/TV, %).",
+        "The parameters of microarchitecture (trabecular thickness [Tb.Th, µm], number [Tb.N, /mm], and separation [Tb.Sp, µm]) were derived from area and perimeter measurements according to Parfitt's formulae.",
+        "Bone resorption was assessed with measurements of eroded surface (ES/BS, %), osteoclast number (Oc.N/BS, /100 mm), and osteoclast surface (Oc.S/BS, %).",
+        "Static bone formation was reflected by osteoid surface (OS/BS, %), volume (OV/BV, %), and thickness (O.Th, µm).",
+        "Osteoid seams with a minimum width of 2.5 µm were measured.",
+        "All of these parameters were measured on Goldner‐stained sections.",
+        "The mineral apposition rate (MAR, µm/day) and ratio of mineralizing surface to bone surface (MS/BS, % calculated as double plus half of single‐labeled surfaces) were analyzed on unstained sections under ultraviolet light.",
+        "Mean wall thickness (W.Th, µm) was measured on solochrome cyanin R‐stained sections under polarized light.",
+        "Bone formation rate (BFR/BS, µm3/µm2/year; = [MS/BS] × MAR × 365), adjusted apposition rate (Aj.AR, µm/day; = BFR/osteoid surface [OS]), formation period (FP, days; = W.Th/Aj.AR), mineralization lag time (Mlt, days; = O.Th/Aj.AR) and activation frequency (Ac.f, per year; = [BFR/BS]/W.Th) were calculated.",
+        "On month 2 biopsies, all parameters were measured on Cn bone.",
+        "Dynamic parameters (MAR, MS/BS, and BFR/BS) were also measured on Cn bone on baseline labeling and on Ec, Ct, and Ps bone on the baseline and month 2 labeling.",
+        "On month 12 biopsies, all parameters were measured on Cn bone; parameters of bone resorption (ES/BS, Oc.S/BS, and Oc.N/BS) were also measured on Ec bone; and dynamic parameters (MAR, MS/BS, and BFR/BS) were measured on Ec and Ct bone.",
+        "For biopsy specimens missing double labeling in the analyzed bone, the value of MS/BS was set to 0 and the parameters derived, MAR and BFR/BS, were indicated as missing.",
+        "When only single labels were present, the dynamic parameters were also derived with MAR value imputed by 0.3 µm/d."
+      ]
+    },
+    {
+      "name": "Microcomputed tomography",
+      "sentences": [
+        "Biopsies were scanned before embedding using a Bruker µCT Skyscan 1174 (Bruker, Aarteselaar, Belgium).",
+        "Scans were performed at 0.6‐degree rotations for 180 degrees (50 kV to 800 µA; 0.5‐mm aluminum filter), with a nominal isotropic voxel size of 19 µm.",
+        "The 3D analysis was performed using Skyscan CTan software using a bone threshold of 0.3457 g/cm3.",
+        "Cn and cortical bone parameters included: trabecular bone volume per tissue volume (Tb.BV/TV, %), Tb.Th (mm), Tb.Sp (mm), Tb.N (/mm), structure model index (SMI, #), trabecular bone pattern factor (TBPf, /mm), trabecular connectivity density (Conn.",
+        "D, #), trabecular BMD (Tb.BMD, mg/cm3), and trabecular tissue BMD (Tb.TMD, mg/cm3), Ct.Th (mm), Ct.Po (%), cortical BMD (Ct.BMD, mg/cm3), and cortical tissue bone mineral density (Ct.TMD, mg/cm3)."
+      ]
+    },
+    {
+      "name": "Statistical analysis",
+      "sentences": [
+        "Continuous variables were expressed as the median (quartiles 1 and 3).",
+        "Within‐subject paired comparisons between baseline and month 2 in each treatment group were assessed using the Wilcoxon signed rank test.",
+        "Between‐group comparisons at month 2 and month 12 were based on the Wilcoxon rank sum test.",
+        "All p values reported were nominal without adjusting for multiplicity.",
+        "Correlation between Cn‐W.Th and Tb.Th was assessed based on the Pearson correlation coefficient."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "Patient baseline characteristics were generally balanced between treatment groups in both the month 2 and month 12 cohorts, with the exception of prior osteoporotic fracture, where a greater proportion of the placebo‐treated patients had prior fractures (Table 1).",
+        "Overall baseline characteristics were representative of the general study population reported previously.",
+        "A transiliac biopsy was obtained in 34 patients (placebo, n = 18; romosozumab, n = 16) at month 2 and 73 patients (placebo, n = 33; romosozumab, n = 40) at month 12.",
+        "All bone samples were qualitatively analyzed, but eight biopsies were excluded from the quantitative analysis because of the poor quality of the biopsy (ie, broken or incomplete sample with a Cn bone area lower than 20 mm2)."
+      ]
+    },
+    {
+      "name": "Qualitative analysis",
+      "sentences": [
+        "Most patients had a complete biopsy specimen: 14 and 15 patients at month 2 and 31 and 39 patients at month 12 in the placebo and romosozumab groups, respectively.",
+        "All biopsy specimens had a normal lamellar texture.",
+        "There was no evidence for osteomalacia, Paget's disease, or bone marrow abnormalities in any of the biopsy specimens.",
+        "At month 2, labels were present in all biopsy specimens.",
+        "At month 12, no label was observed in one biopsy in the placebo group and two biopsies in the romosozumab group."
+      ]
+    },
+    {
+      "name": "Effects of romosozumab at month 2: comparison with baseline",
+      "sentences": [
+        "The quadruple labeling allowed the measurements of the dynamic parameters of bone formation at baseline and after 2 months of treatment on the same bone specimen.",
+        "When compared with baseline, no change was observed in the placebo group (Cn‐MS/BS: 1.60% and 2.31% at baseline and month 2, respectively).",
+        "In contrast, after 2 months of romosozumab treatment, the labeled surfaces (MS/BS) and BFR/BS were significantly increased in Cn (Cn‐MS/BS: 1.51% and 5.64% at baseline and month 2, respectively, P < 0.001) and Ec bone (Ec‐MS/BS: 6.26% and 24.59% at baseline and month 2, respectively, P < 0.001; Table 2, Fig. 2).",
+        "The percent change of these parameters between month 2 and baseline was significantly higher in the romosozumab versus the placebo group.",
+        "MS/BS increased by 325% and 247%, and BFR/BS increased by 328% and 233% in Cn and Ec bone, respectively.",
+        "In Ct bone, double‐labeled surfaces were significantly increased (P < 0.05) at month 2 when compared with baseline, and no significant change was observed on the Ps bone surface.",
+        "In the four bone compartments, MAR was not significantly modified by romosozumab."
+      ]
+    },
+    {
+      "name": "Effects of romosozumab: comparison with placebo",
+      "sentences": [
+        "At month 2 in Cn bone, the median value of osteoid surfaces was higher in the romosozumab versus the placebo group, but the difference did not reach significance (Cn‐OS/BS: 7.2% and 14.2% in the placebo and romosozumab groups, respectively, P = 0.058; Table 3).",
+        "Romosozumab induced a significant increase in osteoid volume at month 2 (P = 0.007), but at month 12, osteoid volume was significantly less (P = 0.016) when compared with placebo.",
+        "At month 2, the dynamic parameters reflecting bone formation at the tissue level, ie, when referred to BS or BV (MS/BS, BFR/BS, and BFR/BV) were significantly augmented (Cn‐MS/BS: 2.3% and 5.6%, P = 0.002; Cn‐BFR/BS: 5.175 and 12.075 µm3/µm2/year, P = 0.004 in the placebo and romosozumab groups, respectively) and the activation frequency appeared to be higher in the romosozumab versus the placebo group; however, at month 12, these parameters were significantly lower in the romosozumab group versus the placebo group.",
+        "This reduction in bone formation at month 12 was associated with an extension of the formation period (FP), a delay of the onset of mineralization (Mlt), and a reduction of the mineral apposition rate (MAR) versus placebo.",
+        "The amount of mineralized bone tissue formed at the individual structural unit (W.Th) in Cn bone was significantly higher in the romosozumab versus the placebo group at month 12 (Table 3).",
+        "In Ec bone, the dynamic parameters of bone formation were also significantly higher at month 2 (Ec‐MS/BS: 7.0% and 24.6%, p < 0.001; Ec‐BFR/BS: 15.191 and 52.260 µm3/µm2/year, P = 0.001 in the placebo and romosozumab groups, respectively), but not at month 12.",
+        "No significant effect was observed on Ct and Ps bone formation (Table 3).",
+        "When compared with the placebo, romosozumab induced significant decreases in bone resorption parameters (ES/BS, Oc.S/BS, and Oc.N/BS) at both month 2 and month 12 in Cn bone (Cn‐ES/BS month 2: 3.4% and 1.8%, P = 0.002; month 12: 2.9% and 1.1%, P < 0.001 in the placebo and romosozumab groups, respectively).",
+        "In Ec bone, ES/BS was significantly lower than placebo at both month 2 and month 12 (Ec‐ES/BS month 2: 6.3% and 1.6%, P = 0.003; month 12: 4.1% and 0.5%, P < 0.001 in the placebo and romosozumab groups, respectively) and Oc.S/BS and Oc.N/BS were decreased at month 12 (Table 4).",
+        "No significant change in bone structure parameters was observed after 2 months of romosozumab when compared with placebo.",
+        "In contrast, at month 12, romosozumab induced significant increases in Cn‐BV/TV, Tb.Th, and Ct.Th (Table 5).",
+        "A highly significant correlation was observed between Cn‐W.Th and Tb.Th (r = 0.78, P < 0.001)."
+      ]
+    },
+    {
+      "name": "Microcomputed tomography analysis",
+      "sentences": [
+        "The mean volume of interest of the biopsies analyzed by µCT was 122 ± 63 mm3 and ranged from 14 to 311 mm3.",
+        "The 3D assessment by µCT of structural parameters was consistent with the histomorphometric findings.",
+        "At month 2, in the romosozumab group, Tb.Sp was already significantly lower than in the placebo group.",
+        "At month 12, parameters reflecting the mineral density (Tb.BMD) and amount of bone (Tb.BV/TV and Tb.Th) were significantly higher (Fig. 3), and at the cortical level, Ct.Th tended to increase (P = 0.056).",
+        "At month 12, improved microarchitecture, as shown by a significant decrease in TBPf and a trend in improved connectivity as reflected by Conn.D, was observed in the romosozumab group versus the placebo group (Table 5)."
+      ]
+    },
+    {
+      "name": "Early positive effect on bone formation",
+      "sentences": [
+        "We evaluated the effects of romosozumab at the bone tissue level with quadruple fluorochrome labeling performed at baseline and after 2 months of treatment to allow for within‐subject comparisons of dynamic parameters of formation.",
+        "This technique, which can be reliably used only over a short period like 2 months, presents two advantages over paired biopsies: only one sample is collected in each patient, and each serves as her own pretreatment control, eliminating the problems caused by the interindividual variability in histomorphometric variables.",
+        "With the quadruple labeling technique, the extent of BS at baseline was unknown.",
+        "Over 2 months, the extent of BS changes was expected to be very small and the calculation error considered minor.",
+        "Thus, for the calculation it was assumed that BS at baseline and BS measured at month 2 were identical and the baseline labels were expressed using BS measured at month 2 as referent.",
+        "When compared with baseline, marked increases in some dynamic parameters of bone formation—MS/BS and BFR/BS—were observed on Cn and Ec bone surfaces at month 2 in the romosozumab group.",
+        "These early effects on bone formation were also significant when compared with the placebo group.",
+        "Accompanying the positive effects on dynamic bone formation parameters were significant increases in static bone formation parameters—OV/BV and O.Th—and a trend for OS/BS, with no effect on the mineralization rate when compared with placebo.",
+        "These observations reflected a rapid increase in bone formation at the tissue level reflected by MS/BS and BFR/BS, rather than at the individual cell level, supported by the absence of significant change of Aj.AR and MAR.",
+        "Our results showed increased surface‐based bone formation, reflecting an increased osteoblast number, but MAR and Aj.AR and the total FP did not change at month 2.",
+        "In contrast, a previous study using kinetic reconstruction, reported transient increases in osteoblast vigor (MAR) and sustained increases in osteoblast efficiency (Aj.AR) in sclerostin antibody‐ (Scl‐Ab‐) treated cynomolgus monkeys.",
+        "These differences may reflect the different time points of analysis between the studies.",
+        "At month 2, the higher amount of bone deposited during the same FP with an unchanged MAR suggests that the percentage of time osteoblast activity increases, as previously observed after kinetic reconstruction in cynomolgus monkeys.",
+        "No significant effect on the Ps and Ct iliac bone was observed in the present study, in contrast to those previously reported in long bones in aged ovariectomized cynomolgus monkeys at clinically relevant systemic exposures of romosozumab.",
+        "These apparent differences in response of the Ps surface may be related to the different mechanical function between the long bones, which are mechanically loaded, and the iliac crest."
+      ]
+    },
+    {
+      "name": "A possible modeling process",
+      "sentences": [
+        "Notably, at month 2 when compared with placebo, indices of bone formation were higher on both Cn and Ec bone surfaces, whereas indices of bone resorption were lower.",
+        "Essentially, when bone formation doubled, the bone resorption (ES/BS, Oc.S/BS, and Oc.N/BS) was halved.",
+        "Our observations on formation and resorption parameters are in agreement with the increase in serum bone formation markers, and a decrease in resorption markers, reported one week after the first injection of romosozumab in healthy and osteoporotic women,,,.",
+        "These data suggest that at month 2, increased bone formation occurred independent of resorption, consistent with modeling‐based bone formation, with formation occurring without previous resorption.",
+        "Evidence of the exact contribution of modeling‐based formation to the total increase in formation observed will require further investigation.",
+        "Transient activation of modeling‐based formation in Cn and Ec bone in response to Scl‐Ab early in the course of treatment has been demonstrated in rats and monkeys,.",
+        "Activation of modeling‐based bone formation appears to involve the reactivation of quiescent bone‐lining cells, with subsequent recruitment of osteoprogenitors to maintain bone formation.",
+        "Because modeling‐based formation is independent of resorption, the interpretation of the increased Ac.f, which assumes a coupling between bone resorption and formation, at month 2 does not reflect the true Ac.f of remodeling units; hence, it cannot be interpreted."
+      ]
+    },
+    {
+      "name": "Remodeling process at month 12",
+      "sentences": [
+        "The increase in bone formation early in the initiation of the treatment was followed by decreases in all static and dynamic parameters of formation at month 12.",
+        "MAR was lower and FP and Mlt were higher than placebo.",
+        "Although these changes suggest reduced osteoblast function, this may simply be a consequence of the reduction in Ac.f as observed after long‐term antiresorptive therapy, which results in reduced Ac.f, increased FP and Mlt, and decreased MAR.",
+        "Kinetic reconstruction reveals that FP prolongation occurs largely at the terminal phase of the FP, where forming packets normally have reduced indices of osteoblast function,, resulting in a greater contribution of these sites to mean values.",
+        "Kinetic reconstruction is currently ongoing to further characterize these effects at month 12.",
+        "These effects on bone formation were associated with a sustained decrease of bone resorption in both Cn and Ec bone in the romosozumab group compared with the placebo group.",
+        "The antiresorptive effect of romosozumab may be explained by the Wnt‐mediated increase in osteoprotegerin (OPG) expression, a known Wnt target gene.",
+        "However, in experimental studies, modifications in OPG and RANKL expressions are not always observed after Scl‐Ab administration.",
+        "In addition to OPG/RANKL, other pathways are probably involved in the antiresorptive effect of Scl‐Ab,.",
+        "These findings suggest that after an initial bone‐forming effect, which seems to involve both modeling and remodeling formation, romosozumab had an antiresorptive action through a classic remodeling process, resulting in decreased bone turnover (Ac.f), with a coupled reduction in bone resorption and bone formation.",
+        "A very similar biphasic pattern has been reported in animals.",
+        "This complex pattern of bone formation responses, with an early increase followed by an attenuation, has been suggested by the kinetics of serum bone turnover markers,,.",
+        "In patients receiving the same dose, procollagen type 1 N‐terminal propeptide (P1NP), a marker of formation, reaches a peak on day 14, then returns to baseline by month 9, whereas serum C‐telopeptide of type 1 collagen (sCTX), a marker of resorption, remains decreased up to month 12.",
+        "In animal studies, the effects of Scl‐Ab are similar, with an initial increase in the biochemical and histological parameters of formation, which returns to baseline values with long‐term administration,."
+      ]
+    },
+    {
+      "name": "Self‐regulatory mechanism of bone formation",
+      "sentences": [
+        "A so‐called self‐regulatory mechanism with long‐term administration of Scl‐Ab has been suggested.",
+        "The self‐regulatory mechanism invoked to limit bone formation in response to Scl‐Ab is not fully understood.",
+        "Recent studies in rats suggest that following the initial activation of canonical Wnt signaling, numerous downstream pathways are upregulated, notably pathways that would inhibit cell‐cycle progression and mitogenesis.",
+        "These effects ensue simultaneously with a reduction in osteoprogenitor number and proliferation, but occur before the diminution of osteoblast number and bone formation,,, suggesting that osteoprogenitor response may contribute to self‐regulation.",
+        "In addition, DKK‐1 expression in bone tissue increases in SOST knockout mice and in Scl‐Ab treated rats similar to serum DKK‐1 levels in patients with sclerosteosis.",
+        "A compensatory increase in expression of other Wnt antagonists suggests possible Wnt feedback regulation through multiple pathway components."
+      ]
+    },
+    {
+      "name": "Bone structure and microarchitecture",
+      "sentences": [
+        "Despite a major increase in bone formation, W.Th did not differ in romosozumab versus placebo at month 2, likely because most bone packets formed under the effects of romosozumab were not yet completed.",
+        "W.Th estimates would, therefore, largely reflect bone packets completed before romosozumab treatment.",
+        "Assessment of the effects of romosozumab on W.Th at this point would require kinetic reconstruction to project the completed W.Th from the currently forming sites.",
+        "The initial bone‐forming effect, followed by an antiresorptive mechanism, resulted in an increased amount of bone at month 12, as shown by the increased W.Th, BV/TV, and Tb.Th; the thickening of the trabeculae was related to the increased W.Th.",
+        "These findings suggest that a positive bone‐balance at the individual, basic multicellular unit may contribute to bone mass gain.",
+        "In addition to increasing BV/TV, Ct.Th, and Tb.Th, µCT analysis—the reference method to assess the 3D microarchitecture—indicated that romosozumab improved trabecular connectivity as evidenced by a significant decrease in TBPf.",
+        "In addition, the low bone turnover observed at month 12 contributed to the increase in the Tb.TMD estimated by the µCT analysis, as previously shown with other antiresorptive agents such as bisphosphonates.",
+        "Improvement in bone mass, trabecular microarchitecture, and degree of mineralization may all contribute to the increased BMD observed in romosozumab‐treated patients and the associated reduction in fracture risk after 12 months.",
+        "This newly formed bone had normal lamellar texture, with no evidence of mineralization defects.",
+        "Romosozumab appeared to be well‐tolerated; the adverse events previously reported were balanced between the romosozumab and placebo groups in the FRAME trial.",
+        "Recently, in the ARCH trial conducted in more than 4000 postmenopausal women at high risk for fracture, cardiovascular adverse events were observed more often with romosozumab (2.5%) than with alendronate (1.9%).",
+        "Most currently used therapeutic agents, such as bisphosphonates, inhibit bone resorption and bone turnover, increasing BMD but not stimulating new bone formation.",
+        "The anabolic bone agents teriparatide and abaloparatide stimulate both bone formation and resorption.",
+        "In contrast to romosozumab, previous histomorphometric studies with all those therapies did not show evidence of an effect on BV/TV after 18 months,.",
+        "This study presents some limitations, including a relatively small sample size at month 2, a higher number of patients with a prior osteoporotic fracture at baseline in the placebo group, and the absence of baseline biopsies.",
+        "The use of quadruple labeling in the subgroup of month 2 biopsies allowed the assessment of the within‐subject variation of some dynamic parameters of formation, but could not provide information about the changes of bone resorption between baseline and month 2.",
+        "In conclusion, the administration of romosozumab to postmenopausal women with osteoporosis produced an early, transient, and significant bone‐forming effect associated with a concomitant and sustained decrease in bone resorption.",
+        "This dual but opposite effect suggests a transient absence of coupling between resorption and formation early in the initiation of treatment, with bone formation potentially occurring without prior resorption, consistent with a modeling process.",
+        "Later in treatment, the sustained decrease in bone resorption resulted in reduced bone turnover.",
+        "These changes in bone formation and resorption were associated with increased bone mass and improved microarchitecture that would contribute to the reduced fracture risk previously reported in postmenopausal women with osteoporosis treated with romosozumab."
+      ]
+    },
+    {
+      "name": "Disclosures",
+      "sentences": [
+        "PC: Travel grant from Amgen Inc and UCB.",
+        "RC: Grants/research support from Amgen, Chugai‐Roche, and Merck; consultant for Amgen, Janssen, Radius, Sandoz, and UCB; and speaking fees from AbbVie, Amgen, Bristol‐Myers Squibb, Eli Lilly, MSD, and Pfizer.",
+        "NP‐M has no conflict of interest.",
+        "J‐PR: Travel grant from Amgen Inc.",
+        "PG: Grants/research support from Amgen, Eli Lilly, and Pfizer.",
+        "JPB: Grants/research support from Amgen and Eli Lilly; consultant for Amgen, Eli Lilly, and Merck; and speakers’ bureau for Amgen and Eli Lilly.",
+        "CL: Employee and shareholder of UCB Pharma.",
+        "RB: Former employee of Amgen Inc.",
+        "AW and AG: Employees and shareholders of Amgen Inc."
+      ]
+    },
+    {
+      "name": "Acknowledgments",
+      "sentences": [
+        "Amgen Inc., Astellas, and UCB Pharma sponsored this study (NCT01575834).",
+        "Amgen Inc. and UCB Pharma provided assistance and funded all costs associated with development of this manuscript.",
+        "James Ziobro (funded by Amgen Inc.) and Lisa Humphries (Amgen Inc.) provided medical writing assistance in the preparation of this manuscript.",
+        "AW performed the analyses according to prespecified statistical analysis plan.",
+        "The authors are grateful to Stéphane Horlait (Amgen Inc) for his helpful contributions in the study conduct, data interpretation, and draft preparation.",
+        "The authors thank the investigators who collected bone biopsy specimen samples in the FRAME study.",
+        "Authors’ roles: PC and RC had full access to the data and developed the initial and subsequent drafts of the manuscript.",
+        "PC and RC conducted the study.",
+        "PC, NP‐M, and J‐PR collected the data.",
+        "AW performed statistical analyses.",
+        "PC, RC, NP‐M, J‐PR, RB, CL, and AG interpreted the data.",
+        "AG designed and led the underlying clinical study.",
+        "PG and JPB were investigators.",
+        "All authors revised and approved the final version of the manuscript and had final responsibility for the decision to submit the manuscript for publication."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC7027577",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

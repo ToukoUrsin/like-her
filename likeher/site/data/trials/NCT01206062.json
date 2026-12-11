@@ -1,0 +1,156 @@
+{
+ "nct": "NCT01206062",
+ "acronym": "SPRINT",
+ "title": "Systolic Blood Pressure Intervention Trial",
+ "official_title": "Systolic Blood Pressure Intervention Trial",
+ "drugs": [
+  "intensive blood pressure lowering"
+ ],
+ "comparator": "Standard Control of SBP",
+ "condition": "Hypertension",
+ "enrollment": 9361,
+ "phase": [
+  "NA"
+ ],
+ "status": "COMPLETED",
+ "completed": "2019-03",
+ "sponsor": "National Heart, Lung, and Blood Institute (NHLBI)",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01206062",
+ "eligibility_text": "Inclusion Criteria:\n\n* At least 50 years old\n\nSystolic blood pressure of\n\n* 130 - 180 mm Hg on 0 or 1 medication\n* 130 - 170 mm Hg on up to 2 medications\n* 130 - 160 mm Hg on up to 3 medications\n* 130 - 150 mm Hg on up to 4 medications\n\nRisk (one or more of the following)\n\n1. Presence of clinical or subclinical cardiovascular disease other than stroke\n2. CKD, defined as eGFR 20 - 59 ml/min/1.73m2\n3. A Framingham Risk Score for 10-year CVD risk ≥ 15%\n4. Age greater than 75 years\n\nExclusion Criteria:\n\n* An indication for a specific BP lowering medication that the person is not taking and the person has not been documented to be intolerant of the medication class.\n* Known secondary cause of hypertension that causes concern regarding safety of the protocol.\n* One minute standing SBP < 110 mm Hg.\n* Proteinuria in the following ranges (based on a measurement within the past 6 months)\n\n  * 24 hour urinary protein excretion ≥1 g/day, or\n  * 24 hour urinary albumin excretion ≥ 600 mg/day, or\n  * spot urine protein/creatinine ratio ≥ 1 g/g creatinine, or\n  * spot urine albumin/creatinine ratio ≥ 600 mg/g creatinine, or\n  * urine dipstick ≥ 2+ protein\n* Arm circumference too large or small to allow accurate blood pressure measurement with available devices\n* Diabetes mellitus,\n* History of stroke (not CE or stenting)\n* Diagnosis of polycystic kidney disease\n* Glomerulonephritis treated with or likely to be treated with immunosuppressive therapy\n* eGFR < 20 ml/min /1.73m2 or end-stage renal disease (ESRD)\n* Cardiovascular event or procedure (as defined above as clinical CVD for study entry) or hospitalization for unstable angina within last 3 months\n* Symptomatic heart failure within the past 6 months or left ventricular ejection fraction (by any method) < 35%\n* A medical condition likely to limit survival to less than 3 years or a malignancy other than non-melanoma skin cancer within the last 2 years\n* Any factors judged by the clinic team to be likely to limit adherence to interventions.\n* Failure to obtain informed consent from participant\n* Currently participating in another clinical trial (intervention study). Note: Patient must wait until the completion of his/her activities or the completion of the other trial before being screened for SPRINT.\n* Living in the same household as an already randomized SPRINT participant\n* Any organ transplant\n* Unintentional weight loss > 10% in last 6 months\n* Pregnancy, currently trying to become pregnant, or of child-bearing potential and not using birth control.",
+ "registry_ages": {
+  "min": "50 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 67.9,
+  "sd": 9.4,
+  "bands": [],
+  "of": 9361,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "https://cdn.clinicaltrials.gov/large-docs/62/NCT01206062/Prot_000.pdf",
+  "rules_added": 0,
+  "kind": "protocol"
+ },
+ "rules": [
+  {
+   "quote": "At least 50 years old",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 50,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01206062",
+   "verified": true,
+   "id": "NCT01206062-r1"
+  },
+  {
+   "quote": "eGFR < 20 ml/min /1.73m2 or end-stage renal disease (ESRD)",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 20,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01206062",
+   "verified": true,
+   "id": "NCT01206062-r2",
+   "quote_short": "eGFR < 20 ml/min /1.73m2",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "eGFR < 20 ml/min /1.73m2 or end-stage renal disease (ESRD)",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "kidney_qualitative",
+   "op": "has",
+   "value": "severe",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01206062",
+   "verified": true,
+   "id": "NCT01206062-r3",
+   "quote_short": "end-stage renal disease (ESRD)",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Cardiovascular event or procedure (as defined above as clinical CVD for study entry) or hospitalization for unstable angina within last 3 months",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01206062",
+   "verified": true,
+   "id": "NCT01206062-r4"
+  },
+  {
+   "quote": "History of stroke (not CE or stenting)",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01206062",
+   "verified": true,
+   "id": "NCT01206062-r5"
+  }
+ ],
+ "paper": {
+  "kind": "protocol",
+  "label": "the trial's protocol (posted on ClinicalTrials.gov)",
+  "year": null,
+  "source_type": "protocol",
+  "pmcid": null,
+  "doi": null,
+  "title": "Trial protocol posted on ClinicalTrials.gov (Prot_000.pdf)",
+  "licence": null,
+  "open_licence": false,
+  "url": "https://cdn.clinicaltrials.gov/large-docs/62/NCT01206062/Prot_000.pdf",
+  "agent_url": null
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "hypertension",
+  "label": "high blood pressure",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people whose blood pressure reading was 130 to 180 mm Hg while taking no medication or one medication",
+  "quote": "130 - 180 mm Hg on 0 or 1 medication",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01206062",
+  "verified": true
+ },
+ "finished": {
+  "year": 2016,
+  "date": "2016-07",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "the standard blood pressure target"
+}

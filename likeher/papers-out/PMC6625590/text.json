@@ -1,0 +1,245 @@
+{
+  "title": "Quality of Life Impact of an Adjuvanted Recombinant Zoster Vaccine in Adults Aged 50 Years and Older",
+  "authors": [
+    "Curran D, Oostvogels L, Heineman T, Matthews S, McElhaney J, McNeil S, Diez-Domingo J, Lal H, Andrews C, Athan E, Berglund J, Campora L, de Looze F, Korhonen T, Leung E, Levin M, Volpi A, Johnson RW, ZOE-50/70 Study Group."
+  ],
+  "journal": "The Journals of Gerontology Series A: Biological Sciences and Medical Sciences",
+  "year": "2018",
+  "ids": {
+    "pmcid": "PMC6625590",
+    "pmid": "29955836",
+    "doi": "10.1093/gerona/gly150"
+  },
+  "license": "cc by-nc",
+  "abstract": "AbstractBackgroundTo determine the efficacy of an adjuvanted recombinant zoster vaccine in reducing the herpes zoster (HZ) burden of illness, HZ burden of interference with activities of daily living, and HZ impact on quality of life.MethodsThe assessments were integrated in two Phase III trials, ZOE-50 (NCT01165177) and ZOE-70 (NCT01165229). HZ burden of illness and HZ burden of interference with activities of daily living were assessed by the Zoster Brief Pain Inventory (ZBPI) instrument and quality of life by the EuroQol-5 Dimension (EQ-5D) utility index and the SF-36 health survey. We report the ZOE-50 results and a pooled analysis of patients aged 70 years and older from the trials combined.ResultsThe estimated vaccine efficacy in reducing HZ burden of illness and HZ burden of interference was greater than 90% in both the ZOE-50 and the pooled ZOE-70 analysis. In confirmed HZ cases, adjuvanted recombinant zoster vaccine reduced the maximal ZBPI worst-pain score in the pooled ZOE-70 analysis (p = .032) and the maximal ZBPI average-pain scores in both the ZOE-50 (p = .049) and the pooled ZOE-70 analysis (p = .043). In breakthrough HZ cases, trends for diminished loss of quality of life compared with placebo-recipient HZ cases were observed, with differences up to 0.14 on the EQ-5D index at time points during the 4 weeks following HZ onset.ConclusionsAdjuvanted recombinant zoster vaccine reduced the HZ burden of illness significantly, particularly due to its very high vaccine efficacy in preventing HZ. For breakthrough HZ cases, the results suggest that the adjuvanted recombinant zoster vaccine mitigated severity of HZ-related pain, burden of interference with activities of daily living, and recipients’ utility loss.Keywords: Burden of illness, Burden of interference, Activities of daily living",
+  "sections": [
+    {
+      "name": "Background",
+      "sentences": [
+        "To determine the efficacy of an adjuvanted recombinant zoster vaccine in reducing the herpes zoster (HZ) burden of illness, HZ burden of interference with activities of daily living, and HZ impact on quality of life."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "The assessments were integrated in two Phase III trials, ZOE-50 (NCT01165177) and ZOE-70 (NCT01165229).",
+        "HZ burden of illness and HZ burden of interference with activities of daily living were assessed by the Zoster Brief Pain Inventory (ZBPI) instrument and quality of life by the EuroQol-5 Dimension (EQ-5D) utility index and the SF-36 health survey.",
+        "We report the ZOE-50 results and a pooled analysis of patients aged 70 years and older from the trials combined."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "The estimated vaccine efficacy in reducing HZ burden of illness and HZ burden of interference was greater than 90% in both the ZOE-50 and the pooled ZOE-70 analysis.",
+        "In confirmed HZ cases, adjuvanted recombinant zoster vaccine reduced the maximal ZBPI worst-pain score in the pooled ZOE-70 analysis (p =.032) and the maximal ZBPI average-pain scores in both the ZOE-50 (p =.049) and the pooled ZOE-70 analysis (p =.043).",
+        "In breakthrough HZ cases, trends for diminished loss of quality of life compared with placebo-recipient HZ cases were observed, with differences up to 0.14 on the EQ-5D index at time points during the 4 weeks following HZ onset."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "Adjuvanted recombinant zoster vaccine reduced the HZ burden of illness significantly, particularly due to its very high vaccine efficacy in preventing HZ.",
+        "For breakthrough HZ cases, the results suggest that the adjuvanted recombinant zoster vaccine mitigated severity of HZ-related pain, burden of interference with activities of daily living, and recipients’ utility loss.",
+        "Keywords: Burden of illness, Burden of interference, Activities of daily living"
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Herpes zoster (HZ) results from reactivation of the varicella-zoster virus (VZV).",
+        "HZ typically manifests as a unilateral, painful dermatomal rash.",
+        "Most cases of HZ resolve completely within about 1 month of rash onset, but 10%–20% of HZ patients develop postherpetic neuralgia, a condition of debilitating pain that may last for months or even years and is very difficult to treat.",
+        "The pain and discomfort experienced during an acute HZ episode may substantially reduce patients’ health-related quality of life (QoL) by impairing their physical, emotional, and social functioning.",
+        "The pain may interfere with patients’ ability to perform activities of daily living (ADLs), diminish vitality, and impair physical and mental health.",
+        "The incidence of HZ increases substantially from around the age of 50 years, concurrent with the natural age-related decline of cell-mediated immunity, which is considered an important risk factor for reactivation of VZV.",
+        "The lifetime risk of developing HZ is estimated at approximately 30%, increasing to 50% or more in people living beyond the age of 85 years.",
+        "The principal available treatments for HZ, analgesics, and antivirals have shown efficacy in the context of clinical trials but in clinical-practice patient satisfaction with their perceived effectiveness in alleviating symptoms was found to be low.",
+        "HZ is preventable by vaccination, and an HZ vaccine containing live attenuated VZV was licensed in the United States and Europe in 2006.",
+        "Adjuvanted recombinant zoster vaccine (RZV; Shingrix, GSK) is a two-dose adjuvanted nonlive subunit vaccine combining recombinant VZV glycoprotein E and the AS01B adjuvant system.",
+        "Two multinational Phase III randomized, observer-blinded, placebo-controlled clinical trials were conducted concurrently at the same study sites using the same methods to assess the efficacy of RZV in preventing HZ in two adult populations.",
+        "The ZOE-50 study (NCT01165177) included patients aged 50 years and older and ZOE-70 study (NCT01165229) included patients aged 70 years and older.",
+        "For patients developing HZ, the trials also collected data for assessing the burden of illness of HZ, its burden of interference with the patients’ ADLs and its impact on their QoL.",
+        "A protocol prespecified pooled analysis of all patients aged 70 years and older from the two trials (henceforth “the pooled ZOE-70 analysis”) was performed to obtain more robust estimates of the vaccine’s efficacy in people aged 70 years and older.",
+        "In both the ZOE-50 trial and the pooled ZOE-70 analysis, the overall vaccine efficacy (VE) of RZV in preventing HZ was estimated to be more than 90%.",
+        "In this article, using data from the ZOE study and the pooled ZOE-70 analysis, we present results showing the efficacy of RZV in preventing the burden of illness of HZ and the HZ burden of interference with ADLs, and its impact on the QoL of patients with HZ.",
+        "The corresponding comparative results of the ZOE-70 analysis are presented in Supplementary Material for this article."
+      ]
+    },
+    {
+      "name": "Study Design",
+      "sentences": [
+        "The study design was described in detail in the articles presenting the efficacy and safety results of the trials."
+      ]
+    },
+    {
+      "name": "Outcome Measures",
+      "sentences": [
+        "Patients with suspected HZ were asked to attend assessment visits and to complete the Zoster Brief Pain Inventory (ZBPI) daily for 28 days after rash onset and then weekly until either the patient had been pain free for four consecutive weeks or 90 days had elapsed after rash onset (whichever came last).",
+        "For all analyses of data involving HZ episodes, Day 0 was defined as the first day of HZ rash.",
+        "If the rash had started more than 24 hours before the initial assessment, patients were asked to retrospectively complete the ZBPI for the period between rash onset and 24 hours before the first assessment day.",
+        "The ZBPI asks the patients to rate four categories of pain (least, worst, average over the last 24 hours, and now) on 11-point Likert-type scales (0–10, with 10 signifying the worst imaginable pain).",
+        "The “worst pain” over the last 24 hours category is considered the most reliable indicator of pain and was used to measure the VE in reducing the burden of illness related to HZ pain.",
+        "The ZBPI questionnaire also assesses the degree to which the HZ pain interferes with seven ADLs: general activity, mood, walking ability, work, relation with others, sleep, and enjoyment of life.",
+        "These are all to be rated on 11-point Likert-type scales with 0 signifying “does not interfere” and 10 “completely interferes.” A summary ADL score is calculated by averaging the scores for the seven activities.",
+        "The EuroQol-5 Dimension (EQ-5D) is a utility instrument widely used in assessments of individuals’ health-related QoL.",
+        "Patients are asked to grade their extent of problems (no problem, some problems, and severe problems) in five dimensions: mobility, self-care, usual activities, pain/discomfort, and anxiety/depression.",
+        "The combination of answers to the five dimensions results in 243 possible health states, each of which may be translated into a utility score ranging from less than 0 (ie, a health state worse than death) to 1 (ie, best possible health state).",
+        "QoL was also assessed by the Short Form Survey (SF-36).",
+        "This assessment method and a short summary of the SF-36 results are described in Supplementary Material for this article.",
+        "All patients were asked to complete the EQ-5D and SF-36 questionnaires at baseline (ie, Day 0, before vaccination Dose 1).",
+        "Patients not developing HZ were asked to complete the questionnaires at Months 14, 26, and 38.",
+        "All patients experiencing a suspected HZ episode were to complete both the EQ-5D and SF-36 at the first visit to evaluate suspected HZ and then weekly along with the ZBPI.",
+        "For patients with suspected HZ, specimens were tested centrally by polymerase chain reaction and reviewed by an adjudication committee.",
+        "Only HZ cases confirmed by polymerase chain reaction or by the adjudication committee were included in the analyses."
+      ]
+    },
+    {
+      "name": "Statistical Analyses",
+      "sentences": [
+        "For each case of HZ, the maximal ZBPI “worst-pain” and “average-pain” scores during the HZ episode were calculated and compared between the RZV and placebo groups by means of the Wilcoxon nonparametric test.",
+        "Clinically significant pain was defined as a ZBPI “worst-pain” score greater than or equal to 3.",
+        "A combined measure of pain intensity and duration was calculated by the area under the curve method.",
+        "For each patient, the area under the curve was calculated by multiplying the average of two consecutive ZBPI worst-pain scores by the number of days between the scores and adding up these measures over a specified time period.",
+        "The modified ZBPI scale was used, which from Day 30 onwards sets ZBPI “worst-pain” scores of less than 3 equal to 0.",
+        "The ZBPI severity of illness scores were calculated as the area under the curve from the day of rash onset until Day 182.",
+        "An area under the curve value of 0 was imputed for patients without confirmed HZ.",
+        "The burden of illness due to pain was then estimated by aggregating the severity of illness scores over all the patients in a group and dividing by the total number of years of patient follow-up.",
+        "Consequently, this composite measure takes the incidence of HZ as well as the severity and duration of HZ pain into account.",
+        "VE was defined as the relative reduction in the burden of illness score in the RZV group as compared to the score in the placebo group and calculated as 1 minus the relative risk (ie, the burden of illness score in the RZV group divided by the burden of illness score in the placebo group).",
+        "The VE in reducing the burden of interference was defined and calculated in a similar way using the combined ZBPI ADL score as the measure.",
+        "These analyses were performed on the modified total vaccinated cohort, which excluded patients who did not receive two doses or who had a confirmed HZ episode within 1 month of receiving Dose 2 and included only HZ patients who completed at least one ZBPI questionnaire.",
+        "The chop-lump test was used to assess the difference in ZBPI severity of illness scores and ZBPI severity of interference scores between the RZV and placebo groups in the modified total vaccinated cohort.",
+        "In a post hoc analysis, VE for reducing severe ZBPI pain (score ≥ 7 for “worst-pain”) was estimated in patients in the modified total vaccinated cohort HZ evaluable subgroup which included confirmed HZ cases with a ZBPI questionnaire completed during the first 14 days after HZ onset.",
+        "Standardized asymptotic binomial confidence intervals (CI) for the VE were calculated using the score method of Farrington and Manning.",
+        "A repeated-measures analysis of variance model was fitted to estimate the impact of HZ on EQ-5D utility scores in the placebo group only, stratified by age.",
+        "There were too few patients in the RZV group with breakthrough HZ to apply this modeling approach.",
+        "The model included the baseline utility scores, that is, the most recent utility assessment prior to the onset of HZ and the utility scores during the first 4 weeks of the HZ episode.",
+        "The least squares mean estimates over time are presented."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "Flowcharts of the trials and demographic data of the patients enrolled in the two studies who developed confirmed HZ along with the various study populations are presented in Supplementary Figures S1 and S2.",
+        "At the end of study analysis of the ZOE-50 study, 9 HZ cases had occurred among the 7,340 patients receiving RZV compared with 254 cases among the 7,413 patients receiving placebo.",
+        "In the pooled ZOE-70 analysis, 25 HZ cases occurred among the 8,250 patients receiving RZV and 284 cases among the 8,346 patients receiving placebo (Table 1).",
+        "The mean delay between the date of rash onset and the first HZ evaluation was 4.7 and 4.8 days in the ZOE-50 and pooled ZOE-70 analysis, respectively (range 0–33 in both analyses).",
+        "Completion rates for the ZBPI questionnaire were approximately 15% on Day 0, more than 60% from Day 3 onwards, and greater than or equal to 80% from Day 6 onwards.",
+        "For the EQ-5D and SF-36 instruments during an ongoing HZ episode, the completion rates were approximately 50% on Day 0 and greater than or equal to 84% at all time points thereafter."
+      ]
+    },
+    {
+      "name": "Overall VE",
+      "sentences": [
+        "The estimated overall VE in reducing the ZBPI burden of illness was 98.4% in the ZOE-50 study and 92.1% in the pooled ZOE-70 analysis (Table 1).",
+        "The VE in reducing burden of illness was lower in patients aged 80 years and older (ie, 82.2%).",
+        "However, the absolute reduction in burden of illness score was higher in these patients compared with younger patients (ie, 1.932–0.344 ≈ 1.6 in patients aged 80 years and older compared with 1.0 in patients aged 50–69 years).",
+        "The estimated overall VE in reducing the burden of interference with ADLs was 99.1% in the ZOE-50 study and 90.3% in the pooled ZOE-70 analysis (Table 2)."
+      ]
+    },
+    {
+      "name": "Outcomes for Patients Developing HZ",
+      "sentences": [
+        "Figure 1 presents the mean ZBPI “worst-pain” scores per day during the first 28 days for all the confirmed HZ cases.",
+        "The mean “worst-pain” scores were at all times lower in the RZV group than in the placebo group, but the differences were only statistically significant for a few days spread over the period in the pooled ZOE-70 analysis.",
+        "Table 3 presents the distribution of the individual maximal ZBPI “worst-pain” and “average-pain” scores experienced over the entire HZ episode.",
+        "In the ZOE-50 study, a severe ZBPI “worst-pain” score (ie, ≥7) was reported by 50.0% in the RZV group and 65.2% in the placebo group (VE 23.3%, 95% CI = −22.4%–67.2%).",
+        "The corresponding proportions reporting severe ZBPI “average pain” were 0% and 40.7%, respectively (VE 100%, 95% CI = 19.4%–100%).",
+        "The median time to resolution of clinically significant pain (ie, ZBPI “worst pain” ≥ 3) was 14 days in the RZV group and 17 days in the placebo group (p =.600).",
+        "In the pooled ZOE-70 analysis, the proportions reporting severe “worst pain” were 43.5% in the RZV group and 68.4% in the placebo group (VE 36.5%, 95% CI = 6.5%–62.8%).",
+        "The corresponding proportions reporting severe “average pain” were 21.7% in the RZV group and 44.9% in the placebo group (VE 51.6%, 95% CI = 4.9%–78.7%).",
+        "The median time to resolution of clinically significant pain was 14 days in the RZV group versus 22 days in the placebo group (p =.409).",
+        "Figure 2 presents the mean ZBPI ADL interference scores during the first 28 days for the placebo groups only.",
+        "Sleep, mood, and general activities appear to be the most affected.",
+        "In both plots, the mean ADL interference scores appeared to peak at Days 3 and 4 after rash onset and gradually diminished over time.",
+        "Table 4 presents the utility loss of the HZ patients in the placebo groups over the first 28 days after rash onset, assessed using the EQ-5D instrument.",
+        "The estimated utility loss was highest on Day 0 and decreased over time in all age groups as the patients recovered from HZ, but a negative impact of HZ on QoL remained until the end of Week 4.",
+        "The estimated differences over time in mean EQ-5D utility scores between the RZV and placebo groups are presented in Figure 3, suggesting that they were greatest at Day 0 (up to 0.14 in ZOE-50) and decreased over time.",
+        "Using the utility assessments prior to the HZ episode as baseline, the VE in terms of reducing the patients’ utility loss due to HZ over the first 28 days after rash onset was estimated to be 63.7% in the ZOE-50 study and 21.2% in the pooled ZOE-70 analysis."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "The overall efficacy of the RZV in reducing the burden of illness and the burden of interference in ADLs of HZ was more than 90% in both the ZOE-50 study and the pooled ZOE-70 analysis.",
+        "These are mainly the results of VE in preventing HZ.",
+        "However, even with the small number of breakthrough HZ cases compared with the placebo recipients, this study demonstrated that adults who developed HZ despite vaccination with RZV were less likely to have severe pain, and there was a trend for them to have a shorter duration of pain, less burden of interference in ADLs, and higher QoL scores over the first 4 weeks following rash onset.",
+        "Therefore, RZV not only prevented HZ but also attenuated the severity of disease in individuals who developed HZ despite being vaccinated with RZV.",
+        "The corresponding comparative results of the ZOE-70 analysis are presented in Supplementary Material for this article.",
+        "The results are in line with the ZOE-70 pooled analysis presented in the main text and also with those presented by Cunningham and colleagues.",
+        "Note that the two clinical trials, ZOE-50 and ZOE-70, were conducted at the same sites, and patients aged 70 years and older were randomly assigned to the ZOE-50 or ZOE-70 study.",
+        "This ensured that the prespecified pooled analysis could be done appropriately, leading to more robust results in all patients aged 70 years and older.",
+        "It is likely that vaccine-induced VZV-specific CD4+ T cells play a role in the attenuation of breakthrough cases for both the live attenuated vaccine and for RZV (especially as such CD4+ T cells are present in the dorsal root ganglion in natural HZ).",
+        "Plausible hypotheses are that memory CD4+ T cells could have direct antiviral effects (eg, through interferon-γ) or could mobilize natural killer cells, resulting in (antibody-dependent) cytolytic responses.",
+        "Thus, memory CD4+ T cells would be capable of mounting a rapid antiviral response upon reactivation of VZV.",
+        "In some cases, this anamnestic immune response may not be able to prevent an HZ episode, but in vaccine recipients with breakthrough disease, the response may be sufficient to more rapidly control the reactivated virus, leading to reduced severity of disease.",
+        "Observations of apparent mitigation of breakthrough disease in vaccine recipients have also been reported for a number of other vaccine-preventable diseases such as influenza, rotavirus, and pertussis.",
+        "The greatest interference of HZ-related pain on ADLs occurred during the first week following rash onset.",
+        "Sleep was the most impacted activity in the placebo recipients.",
+        "Another study also found that some 65% of HZ patients did not get sufficient sleep most of the time.",
+        "As both the ZBPI pain and ADL interference scores on the day of rash onset were high, it may be hypothesized that pain started during the prodromal period.",
+        "Previous studies showing that prodromal pain may last for 1–5 days or even longer before rash onset suggest that the overall duration of clinically relevant HZ pain and utility loss was greater than we estimated.",
+        "In the placebo groups, based on the mean utility values estimated for the HZ patients during the first 4 weeks after HZ onset (Table 4) and the pre-HZ scores, the monthly values for the utility loss may be estimated at 0.140 and 0.132 (ie, 4.3 and 4.0 days of perfect health lost for each month of HZ) for the ZOE-50 and pooled ZOE-70 analysis, respectively.",
+        "These values are in line with Pellissier and colleagues, who also reported quality-adjusted life-years losses for postherpetic neuralgia patients, in unvaccinated patients of 0.106 and 0.156 (ie, 38.7 and 56.9 days of perfect health lost during a year).",
+        "Kawai and colleagues, in a literature review, estimated, based on the values from Pellissier and colleagues, that the overall quality-adjusted life-years lost due to HZ including postherpetic neuralgia was 0.021, 0.049, and 0.058 for patients aged 60–69, 70–79, and 80 years and older, respectively.",
+        "Much higher values were reported by Moore and colleagues based on data from Oster and colleagues.",
+        "Using these estimates and incidence estimates from Leung and colleagues, between 25,000 and 100,000 years of perfect health are lost annually in the United States in patients aged 60 years and older due to HZ.",
+        "As a consequence of the high VE against HZ, and the low number of breakthrough cases, the statistical power to identify statistically significant differences between the groups is low.",
+        "We calculated, using Cohen’s “d” effect size measure, that at the p =.05 level, power was only 29% for the ZOE-50 study and 63% for the pooled ZOE-70 analysis.",
+        "To conclude, this study provided evidence that the RZV vaccine, in addition to its very high efficacy in preventing HZ, has an effect of attenuating the severity of HZ disease in breakthrough cases.",
+        "This mitigation was most clearly quantified with the HZ-specific ZBPI instrument to assess the severity of pain but was also discernible as trends with the less sensitive, generic QoL instruments.",
+        "Vaccination with RZV could prevent loss of quality of life associated with both HZ and postherpetic neuralgia."
+      ]
+    },
+    {
+      "name": "Funding",
+      "sentences": [
+        "GlaxoSmithKline Biologicals SA was the funding source and was involved in all study (NCT01165177 and NCT01165229) activities and overall data management (collection, analysis, and interpretation).",
+        "GlaxoSmithKline Biologicals SA also funded all costs associated with the development and the publishing of the present manuscript.",
+        "All authors had full access to the data, and the corresponding author was responsible for the submission of the manuscript."
+      ]
+    },
+    {
+      "name": "Compliance With Ethics Guidelines",
+      "sentences": [
+        "All procedures performed in studies involving human participants were in accordance with the ethical standards of the institutional and/or national research committee and with the 1964 Helsinki declaration and its later amendments or comparable ethical standards.",
+        "Informed consent was obtained from all individual participants included in the study."
+      ]
+    },
+    {
+      "name": "Conflict of Interest",
+      "sentences": [
+        "J.E.M. received honoraria and fees paid to her institution from GSK, Sanofi Pasteur, Merck Sharp & Dohme, and Pfizer, as well as travel support from Sanofi Pasteur, Merck Sharp & Dohme, and Pfizer outside the submitted work.",
+        "A.V. reports personal fees from Sanofi Pasteur MSD outside the submitted work.",
+        "J.D.D. reports personal fees from GSK (advisory board: pharmacoeconomic study with Synflorix in Spain), grants from Sanofi Pasteur MSD (epidemiological study on herpes zoster), and personal fees from Sanofi Pasteur MSD (advisory board: Zostavax) outside the submitted work.",
+        "M.J.L. received fees for serving on advisory boards from Merck Sharp & Dohme and GSK, grant support from Merck Sharp & Dohme and GSK, and royalties from a patent related to a zoster vaccine held with Merck.",
+        "E.A., C.A., B.J., T.K., and E.L. have nothing to disclose.",
+        "F.D.L. reports grants from GSK and Novartis outside the submitted work.",
+        "He is the medical director of a company that conducts clinical trials for a large number of pharmaceutical companies in many different therapeutic areas.",
+        "S.McN. reports grants and personal fees from Pfizer (continuing professional development talks on adult immunization; research grant; consulting fees), grants from GSK, personal fees from Merck Sharp & Dohme (continuing professional development talks on adult immunization and consulting fees) outside the submitted work.",
+        "R.J. reports personal fees from GSK.",
+        "During the conduct of the study, he also reports personal fees from Sanofi Pasteur MSD and Merck Sharp & Dohme.",
+        "Outside the submitted work, he reports personal fees from Merck Sharp & Dohme and Sanofi Pasteur MSD.",
+        "H.L. is a current employee of Pfizer and receives stock options as part of his employee remuneration.",
+        "D.C. and L.C. are employees of the GSK group of companies.",
+        "D.C. hold shares in the GSK group of companies.",
+        "T.C.H., H.L., and L.O. are former employees of the GSK group of companies.",
+        "T.C.H., H.L., and L.O. hold shares or stock options from GSK as part of their current or former employee remuneration.",
+        "T.C.H. is a consultant for GSK and is the coinventor of a patent application related to the vaccine used in this study.",
+        "S.M. is a freelance consultant working on behalf of GSK."
+      ]
+    },
+    {
+      "name": "Acknowledgments",
+      "sentences": [
+        "The authors thank all study participants, as well as clinical investigators and study nurses, involved in the ZOE-50/70 trials; Toufik Zahaf and Andrea Callegaro from the statistical team; Christophe Sauboin from the health economic team; and Melanie Drolet and Robbert van der Most for their participation to the study.",
+        "The authors thank Business & Decision Life Sciences platform for editorial assistance and publications coordination, on behalf of GSK.",
+        "Writing support was provided by Niels Neymark, and editorial assistance and publication coordination was provided by Gregory Collet."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC6625590",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

@@ -1,0 +1,81 @@
+{
+ "nct": "NCT01492361",
+ "acronym": "REDUCE-IT",
+ "title": "A Study of AMR101 to Evaluate Its Ability to Reduce Cardiovascular Events in High-Risk Patients With Hypertriglyceridemia and on Statin",
+ "official_title": "Evaluation of the Effect of AMR101 on Cardiovascular Health and Mortality in Hypertriglyceridemic Patients With Cardiovascular Disease or at High Risk for Cardiovascular Disease: REDUCE-IT (Reduction of Cardiovascular Events With EPA - Intervention Trial)",
+ "drugs": [
+  "icosapent ethyl"
+ ],
+ "comparator": "Placebo",
+ "condition": "Cardiovascular Diseases",
+ "enrollment": 8179,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2018-05",
+ "sponsor": "Amarin Pharma Inc.",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01492361",
+ "eligibility_text": "Inclusion Criteria:\n\n* Men and non-pregnant or sterile women ages 45 and older\n* Hypertriglyceridemia\n* On statin therapy for at least four weeks\n* Either having established cardiovascular disease or at high risk for cardiovascular disease\n\nExclusion Criteria:\n\n* Severe heart failure\n* Any life-threatening disease other than cardiovascular disease\n* Active severe liver disease\n* Hemoglobin A1c >10.0%\n* Poorly controlled hypertension\n* Planned coronary intervention (such as stent placement or heart bypass) or any non-cardiac major surgical procedure\n* Known familial lipoprotein lipase deficiency (Fredrickson Type I), apolipoprotein C-II deficiency, or familial dysbetalipoproteinemia (Fredrickson Type III)\n* Known hypersensitivity to the study product, fish and/or shellfish, or placebo\n* History of acute or chronic pancreatitis\n* Patients are excluded if using the following medications:\n\n  * PCSK9 inhibitors\n  * niacin >200 mg/day or fibrates;\n  * any omega-3 fatty acid medications ;\n  * dietary supplements containing omega-3 fatty acids (e.g., flaxseed oil, fish oil, krill oil, or algal oil);\n  * bile acid sequestrants",
+ "registry_ages": {
+  "min": "45 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": null,
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC12132757, PMC7752247, PMC8051397",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Men and non-pregnant or sterile women ages 45 and older",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 45,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01492361",
+   "verified": true,
+   "id": "NCT01492361-r1",
+   "quote_short": "ages 45 and older",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:12Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "ascvd",
+  "label": "cardiovascular disease or high risk, high triglycerides",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who already had cardiovascular disease or were at high risk for it",
+  "quote": "Either having established cardiovascular disease or at high risk for cardiovascular disease",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01492361",
+  "verified": true
+ },
+ "finished": {
+  "year": 2018,
+  "date": "2018-05",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

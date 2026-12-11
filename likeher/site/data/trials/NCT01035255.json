@@ -1,0 +1,128 @@
+{
+ "nct": "NCT01035255",
+ "acronym": "PARADIGM-HF",
+ "title": "This Study Will Evaluate the Efficacy and Safety of LCZ696 Compared to Enalapril on Morbidity and Mortality of Patients With Chronic Heart Failure",
+ "official_title": "A Multicenter, Randomized, Double-blind, Parallel Group, Active-controlled Study to Evaluate the Efficacy and Safety of LCZ696 Compared to Enalapril on Morbidity and Mortality in Patients With Chronic Heart Failure and Reduced Ejection Fraction",
+ "drugs": [
+  "sacubitril/valsartan"
+ ],
+ "comparator": "Enalapril",
+ "condition": "Heart Failure With Reduced Ejection Fraction",
+ "enrollment": 8442,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "TERMINATED",
+ "completed": "2014-05",
+ "sponsor": "Novartis Pharmaceuticals",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01035255",
+ "eligibility_text": "Inclusion Criteria:\n\n* Patients must give written informed consent before any assessment is performed.\n* Outpatients ≥ 18 years of age, male or female.\n* Patients with a diagnosis of CHF NYHA class II-IV and reduced ejection fraction (EF =< 35%) and elevated BNP.\n* Patients must be on an ACEI or an ARB at a stable dose of at least enalapril 10 mg/d or equivalent for at least 4 weeks.\n* Patients must be treated with a β-blocker, unless contraindicated or not tolerated, at a stable dose for at least 4 weeks.\n\nExclusion Criteria:\n\n* Use of other investigational drugs at the time of enrollment, or within 30 days or 5 half-lives of enrollment, whichever is longer.\n* History of hypersensitivity or allergy to any of the study drugs, drugs of similar chemical classes, ACEIs, ARBs, or NEP inhibitors as well as known or suspected contraindications to the study drugs.\n* Previous history of intolerance to recommended target doses of ACEIs or ARBs\n* Known history of angioedema.\n* Requirement of treatment with both ACEIs and ARBs.\n* Current acute decompensated HF (exacerbation of chronic HF manifested by signs and symptoms that may require intravenous therapy).\n* Symptomatic hypotension and/or a SBP < 100 mmHg.\n* Estimated GFR < 30 mL/min/1.73m2 as measured by the simplified MDRD formula\n* Serum potassium > 5.2 mmol/L.\n\nOther protocol-defined inclusion/exclusion criteria may apply.",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 63.8,
+  "sd": 11.385,
+  "bands": [],
+  "of": 8442,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC11255700, PMC8318968",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Outpatients ≥ 18 years of age, male or female.",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01035255",
+   "verified": true,
+   "id": "NCT01035255-r1",
+   "quote_short": "Outpatients ≥ 18 years of age",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Estimated GFR < 30 mL/min/1.73m2 as measured by the simplified MDRD formula",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01035255",
+   "verified": true,
+   "id": "NCT01035255-r2"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": {
+  "quote": "From a treatment perspective, the most important finding was that the benefit of LCZ696 over enalapril was consistent across the age categories studied, although in the analysis of age as a continuous variable there was some uncertainty about fatal outcomes in the most elderly patients because of the modest number of patients age 85 years or older (n = 121).",
+  "pmcid": "PMC4595742",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4595742/",
+  "title": "Efficacy and safety of LCZ696 (sacubitril-valsartan) according to age: insights from PARADIGM-HF",
+  "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4595742/",
+  "verified": true,
+  "note": null,
+  "kind": "own_trial_data",
+  "paper_kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2015)",
+  "year": 2015,
+  "europepmc": {
+   "pmcid": "PMC4595742",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4595742/fullTextXML",
+   "verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+   "checked_at": "2026-12-11T14:08:17Z"
+  },
+  "at": {
+   "part": "section",
+   "section_index": 20,
+   "section": "Discussion",
+   "start": 3051,
+   "end": 3411
+  },
+  "text_sha256": "b7906d668af7e61032be5caecd705acf320f6b9dff09c5839a0a7d35ee9f8b93"
+ },
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "hf",
+  "label": "heart failure with reduced ejection fraction",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with long-term heart failure, moderate to severe symptoms, a weak heart pumping function, and a raised blood level of the heart-strain marker BNP",
+  "quote": "Patients with a diagnosis of CHF NYHA class II-IV and reduced ejection fraction (EF =\\< 35%) and elevated BNP.",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01035255",
+  "verified": true
+ },
+ "finished": {
+  "year": 2014,
+  "date": "2014-05",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "enalapril"
+}

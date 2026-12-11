@@ -1,0 +1,269 @@
+{
+  "title": "Abaloparatide effects on BMD in acetabular regions corresponding to DeLee and Charnley zones in women with postmenopausal osteoporosis",
+  "authors": [
+    "Neil P. Sheth",
+    "Kelly Krohn",
+    "Jared Torkelson",
+    "Renaud Winzenrieth",
+    "Ludovic Humbert",
+    "Leny Pearman",
+    "Yamei Wang",
+    "John I. Boxberger",
+    "Mathias P. Bostrom"
+  ],
+  "journal": "Bone Reports",
+  "year": "2025",
+  "ids": {
+    "pmcid": "PMC12332864",
+    "pmid": "40786602",
+    "doi": "10.1016/j.bonr.2025.101858"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "abstract": "BackgroundAcetabular bone loss in patients with osteoporosis is associated with increased risk of acetabular fragility fractures, significant morbidity, and can increase risk of complications in patients undergoing total hip arthroplasty. The anabolic osteoporosis treatment abaloparatide increases total hip areal bone mineral density (BMD), but its effect on acetabular BMD is unknown.MethodsAnatomical landmarks were identified in DXA scans from a random subgroup of postmenopausal women with osteoporosis (PMO) treated with abaloparatide 80 μg/d or placebo (n = 250/group) from the phase 3 ACTIVE trial to virtually place a hemispherical shell model of an acetabular cup and define regions of interest corresponding to DeLee and Charnley zones 1 (R1), 2 (R2), and 3 (R3). Changes in BMD from baseline at 6 and 18 months were calculated. Statistical significance was tested using a mixed model with repeated measures. Local mean changes in BMD were depicted by alignment of DXA scans via intensity-based registration onto a reference scan.ResultsAbaloparatide significantly increased acetabular areal BMD in all three DeLee and Charnley zones at 6 and 18 months versus placebo. Mean BMD increases with abaloparatide were 8.38 % (R1), 7.25 % (R2), and 9.73 % (R3) at 18 months. BMD increases were homogenously distributed throughout the regions. With placebo, localized losses in BMD were noted after 18 months.ConclusionsAbaloparatide treatment rapidly and progressively increases BMD in acetabular zones in PMO.Clinical trial numberNCT01343004.",
+  "sections": [
+    {
+      "name": "Background",
+      "sentences": [
+        "Acetabular bone loss in patients with osteoporosis is associated with increased risk of acetabular fragility fractures, significant morbidity, and can increase risk of complications in patients undergoing total hip arthroplasty.",
+        "The anabolic osteoporosis treatment abaloparatide increases total hip areal bone mineral density (BMD), but its effect on acetabular BMD is unknown."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "Anatomical landmarks were identified in DXA scans from a random subgroup of postmenopausal women with osteoporosis (PMO) treated with abaloparatide 80 μg/d or placebo (n = 250/group) from the phase 3 ACTIVE trial to virtually place a hemispherical shell model of an acetabular cup and define regions of interest corresponding to DeLee and Charnley zones 1 (R1), 2 (R2), and 3 (R3).",
+        "Changes in BMD from baseline at 6 and 18 months were calculated.",
+        "Statistical significance was tested using a mixed model with repeated measures.",
+        "Local mean changes in BMD were depicted by alignment of DXA scans via intensity-based registration onto a reference scan."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "Abaloparatide significantly increased acetabular areal BMD in all three DeLee and Charnley zones at 6 and 18 months versus placebo.",
+        "Mean BMD increases with abaloparatide were 8.38 % (R1), 7.25 % (R2), and 9.73 % (R3) at 18 months.",
+        "BMD increases were homogenously distributed throughout the regions.",
+        "With placebo, localized losses in BMD were noted after 18 months."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "Abaloparatide treatment rapidly and progressively increases BMD in acetabular zones in PMO."
+      ]
+    },
+    {
+      "name": "Clinical trial number",
+      "sentences": [
+        "NCT01343004."
+      ]
+    },
+    {
+      "name": "Glossary",
+      "sentences": [
+        "Areal BMD",
+        "Abaloparatide Comparator Trial in Vertebral Endpoints",
+        "Bone health optimization",
+        "Bone mineral density",
+        "Body mass index",
+        "Dual-energy X-ray absorptiometry",
+        "Femoral neck",
+        "Lumbar spine",
+        "Parathyroid hormone-related protein",
+        "Receptor activator of nuclear factor-κB ligand",
+        "Total hip",
+        "Total hip arthroplasty"
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Millions of patients with osteoporosis experience fragility fractures every year.",
+        "Fifty percent of women and 25 % of men over the age of 50 will experience an osteoporotic fracture.",
+        "Though osteoporotic fractures are most commonly associated with the spine, hip, and forearm, the loss of bone mineral density (BMD) and compromised bone structure occurs throughout the skeleton.",
+        "Among sites prone to bone loss with age is the acetabulum, with downstream sequelae of reduced acetabular BMD, including fragility fracture, and complications associated with total hip arthroplasty (THA).",
+        "Decreasing BMD loss or increasing acetabular BMD are attractive goals in osteoporotic patients prone to fracture, many of whom will require THA.",
+        "Osteoporosis significantly alters bone structure and reduces BMD, resulting in compromised strength at affected skeletal sites.",
+        "Acetabular bone is not immune to the effects of osteoporosis, and failure is substantially affected by the reduction in the mechanical properties of trabecular and cortical bone.",
+        "As life expectancy continues to increase, prevalence of acetabular fractures is increasing.",
+        "There was a reported 2.4-fold increase between 1980 and 2007 in those aged ≥60 years.",
+        "The overall rate of increase since then is unclear, but is increasing with age.",
+        "Upwards of 12.4 % of all acetabular fractures are a result of a low-energy mechanism, with most occurring due to falls from a standing height.",
+        "The greater reduction in mechanical properties seen with advanced osteoporosis can be associated with more complex fracture patterns, which often require surgical intervention and rehabilitation.",
+        "Treatments which improve acetabular BMD and reduce acetabular fracture incidence would reduce clinical burden.",
+        "In addition to an increase in fragility fractures, low BMD contributes to an increased risk of implant-associated complications.",
+        "Periprosthetic acetabular BMD loss after THA is a known procedural consequence, further compromising patients with low BMD at baseline.",
+        "Several studies have connected low BMD with an increased risk of revision surgeries.",
+        "Among patients undergoing THA, patients with low versus normal BMD were at higher risk for revision by 67 % and 20 %, respectively.",
+        "Acetabular revision is a limiting factor in implant longevity; revision surgery is challenging when managing substantial acetabular bone loss.",
+        "Improved BMD and a potential reduction in THA failure and subsequent complications is critical for implant longevity.",
+        "Surgical or pharmacological approaches accomplishing this goal need to be evaluated.",
+        "Abaloparatide, a synthetic 34-amino acid peptide with homology to human parathyroid hormone-related protein (PTHrP), favors bone formation by selective activation of PTH receptor type 1.",
+        "Data from the phase 3 Abaloparatide Comparator Trial in Vertebral Endpoints (ACTIVE, NCT01343004) study in postmenopausal women with osteoporosis showed that abaloparatide significantly increased areal BMD (aBMD) versus placebo at the femoral neck, total hip, and lumbar spine after 6, 12, and 18 months of treatment.",
+        "Abaloparatide significantly increased BMD compared with open-label teriparatide at the total hip and femoral neck at all three timepoints and at the lumbar spine at 6 and 12 months.",
+        "Iliac crest bone biopsies of participants in the ACTIVE study further revealed higher cortical porosity in both the abaloparatide- and teriparatide-treated groups, as well as normal bone microarchitecture and a lower amount of eroded surface in the abaloparatide-treated group. Post hoc analysis of the ACTIVE data showed that abaloparatide increased cortical and trabecular volumetric BMD at the proximal femur versus placebo.",
+        "The effects of abaloparatide on the femur and spine are well established; however, the effect on the acetabulum remains unknown.",
+        "The current study evaluates hip DXA scans from postmenopausal women with osteoporosis to compare the effects of abaloparatide versus placebo on the BMD of acetabular zones corresponding to DeLee and Charnley regions."
+      ]
+    },
+    {
+      "name": "Study design",
+      "sentences": [
+        "The ACTIVE trial was a phase 3, double-blind, placebo-controlled trial comparing the efficacy and safety of abaloparatide versus placebo, with an additional open-label teriparatide arm.",
+        "The trial enrolled 2463 postmenopausal women, aged 49 to 86 years, with BMD T-scores ≤−2.5 and >−5.0 at the femoral neck (FN) or lumbar spine (LS) and had either ≥2 mild or 1 moderate vertebral fracture or a nonvertebral fracture within the past 5 years.",
+        "Patients aged >65 years were included with the above fracture criteria and a BMD T-score ≤−2.0 and >−5.0 at either site, or without meeting fracture criteria with a BMD T-score ≤−3.0 and >−5.0.",
+        "Full entry and exclusion criteria have been previously described.",
+        "Patients were randomized 1:1:1 to receive daily subcutaneous injections of abaloparatide (80 μg/day), teriparatide (20 μg/day), or placebo.",
+        "DXA scans were collected at the spine and hip at baseline, 6, 12, and 18 months.",
+        "For the current study, a subset of 500 patients (abaloparatide, n = 250; placebo, n = 250) from the ACTIVE trial were randomly selected with stratification by study site and patient race/ethnicity to ensure uniformity across groups for analysis of acetabular BMD.",
+        "Patient DXA scans were evaluated at baseline, 6 months, and 18 months.",
+        "The ACTIVE study was approved by the ethics committee at every participating institution and was conducted according to Good Clinical Practice recommendations and the Declaration of Helsinki.",
+        "All participating patients provided written informed consent."
+      ]
+    },
+    {
+      "name": "DeLee and Charnley zones analysis",
+      "sentences": [
+        "To quantify regional BMD changes in the acetabulum, DeLee and Charnley zones were defined within each DXA image using a semiautomated procedure (Fig. 1).",
+        "First, the contour of the femoral head and the contour of the acetabular roof were manually defined.",
+        "Next, a circle was automatically fitted to the drawn femoral head contour using the least squares method.",
+        "The center of the fit circle was taken as the rotational center of the joint.",
+        "Next, distances between the drawn acetabular roof and the rotational center were calculated and the mean distance computed.",
+        "A second circle was then created using the rotational center as the origin and the mean distance to the acetabular roof as the radius.",
+        "This circle defined the acetabular roof for modeling purposes.",
+        "Next, the most lateral point of the acetabular roof was used, and a line was passed through this point and the rotational center.",
+        "This line, along with a circle fitted to the acetabular roof, was used to define the boundary of a hemispherical cup, which was virtually placed in the DXA image, mimicking the shell of Styker's Trident PSL Acetabular Cup.",
+        "DeLee and Charnley zones were calculated based upon the original definition by DeLee and Charnley, while including adaptations for determination via hip DXA scans.",
+        "To do so, wedges were created by dividing the hemispherical acetabular cup into thirds and extending lines outward from the center of the acetabulum.",
+        "Zones were extended a distance of 2 cm from the cup periphery.",
+        "Within the defined DeLee and Charnley zones, bone region was automatically identified using thresholding methods, and the mean bone density was quantified within each region."
+      ]
+    },
+    {
+      "name": "Data analyses",
+      "sentences": [
+        "Statistical analyses were performed with P values derived from contrast tests based on a mixed model with repeated measures.",
+        "The model was adjusted for body mass index (BMI), age, and BMD value at baseline.",
+        "Other covariates included DXA scanner type, treatment group, visit, and treatment group/visit interaction.",
+        "A secondary analysis was performed to enable visualization of the distribution of aBMD changes.",
+        "Intensity-based nonrigid registration methods were utilized to align and scale all DXA scans from the database onto a reference DXA image.",
+        "Differences between the aligned DXA images at 6 months and 18 months versus baseline were calculated.",
+        "Average differences at each time point were calculated.",
+        "The spatial distribution of the averages of the aBMD changes were shown for both the abaloparatide and placebo groups using a color map."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "Baseline characteristics of the subset of patients (N = 500) included in this analysis were well balanced and previously described.",
+        "Briefly, mean (SD) age was 69 (6.1) in the placebo group and 69 (6.7) in the abaloparatide group and 79 % were White in both groups.",
+        "Acetabular aBMD was matched between the two groups at baseline, except for zone 1, where it was greater in the placebo group, with aBMD baseline comparison P values of 0.041, 0.465, and 0.305 for zones 1, 2, and 3, respectively (Table 1).",
+        "Areal BMD significantly increased from baseline in all DeLee and Charnley zones with abaloparatide treatment versus placebo at months 6 and 18 (all P < 0.0001 vs placebo) (Table 2; Fig. 2).",
+        "In patients receiving placebo, a decrease in aBMD was observed in zones 1 and 2 at 18 months, with a larger decrease in zone 2.",
+        "Color maps of the spatial distribution of mean aBMD changes from baseline in the abaloparatide and placebo groups at 6 and 18 months are shown in Fig. 3.",
+        "With abaloparatide treatment, consistent gains in aBMD are well distributed within the three zones at 6 months.",
+        "In patients receiving placebo, absolute aBMD remains largely unchanged from baseline at 6 months with some local small increases and decreases noted, while at 18 months, more localized decreases in aBMD are noted, particularly in the area superior to where the acetabular cup would be placed, largely corresponding to zone 1."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "In the current study, abaloparatide significantly increased aBMD in all three DeLee and Charnley regions at both 6 and 18 months versus placebo.",
+        "The increase of BMD was well distributed throughout the regions, while with placebo, localized losses in BMD occurred after 18 months.",
+        "The finding of increased BMD in the acetabular regions at 6 and 18 months is likely clinically significant, in addition to being statistically significant.",
+        "The increase in BMD in all zones was approximately 5 % by 6 months and approaching 10 % in zone 3 by 18 months.",
+        "These results are consistent with the effects of abaloparatide in the trabecular-rich LS, where abaloparatide significantly increased aBMD by 6.6 % and 11.2 % at 6 and 18 months, respectively, for both the full ACTIVE population and the 250 patient subgroups from the current study (all P < 0.001 vs placebo).",
+        "The BMD results here in the acetabular regions exceeded BMD gains in the total hip (TH), where increases with abaloparatide treatment in TH BMD of 2.32 % at 6 months and 4.18 % at 18 months were observed.",
+        "In a previous study involving this same subset of ACTIVE patients, abaloparatide treatment resulted in a significant increase of 4.2 % in TH aBMD and approximately 9 % in trabecular volumetric BMD at the proximal femur at 18 months (both P < 0.001 vs placebo).",
+        "Increases in FN BMD of 1.72 % at 6 months and 3.60 % at 18 months were also seen with abaloparatide treatment in ACTIVE.",
+        "The BMD gains in the LS, FN, and TH are factors contributing to an observed reduction in vertebral fracture and nonvertebral fracture risk at 18 months for abaloparatide, reinforcing the clinical importance of the magnitude of BMD change.",
+        "Indeed, reduction in the mechanical properties of cortical and trabecular bone has been linked to acetabular failure previously.",
+        "Increased acetabular BMD may have beneficial implications for THA outcomes.",
+        "The scenario is akin to a BHO platform, where BMD is improved prior to THA.",
+        "The anabolic nature of abaloparatide may prove advantageous given the more rapid accrual of BMD at the hip and spine relative to antiresorptive agents.",
+        "Iliac crest biopsies for various drug mechanisms of action have demonstrated increased and accelerated bone formation with anabolics versus antiresorptives.",
+        "The 6-month time point may represent a realistic clinical scenario striking a balance between elective surgery urgency and benefit of BMD accrual, while the 18-month time point may represent the fortuitous benefit of patients treated for osteoporosis who may unknowingly require a THA in the future.",
+        "Acetabular zones have been shown to lose significant amounts of bone following THA.",
+        "Boosting the starting acetabular BMD may ultimately provide an increased buffer for losing BMD after arthroplasty.",
+        "Improvement in aBMD and trabecular bone could potentially improve the quality of the contact surface between bone and the acetabular cup, resulting in a better press-fit and distribution of the strain over the acetabular cup.",
+        "Pitto et al. observed marked periacetabular cancellous bone loss, up to −34 %, though loss in cortical bone was more moderate with various press-fit cup components after 1 year of follow-up.",
+        "Penny et al. demonstrated reduced BMD on the acetabular side of the THA from 4.9 % to 9.1 % depending on the specific zone through 2 years of study.",
+        "Pakvis et al. also found a decrease (−14 % to −35 %) in cancellous BMD, yet fairly stable cortical BMD after 2 years following implantation of an elastic press-fit cup.",
+        "A meta-analysis by Robertson et al. confirmed periacetabular bone loss after THA.",
+        "Future studies should evaluate the paradigm of peri- or postoperative abaloparatide treatment, as is being investigated currently in total knee arthroplasty (NCT04167163).",
+        "Other agents have been evaluated in studies of acetabular BMD, though treatment was given after the THA procedure, different from our modeled scenario where acetabular BMD effects of abaloparatide were evaluated in unimplanted hips as in the scenario of BHO.",
+        "Pamidronate, a bisphosphonate, was investigated for its effect on pelvic bone after THA.",
+        "While pamidronate reduced femoral bone loss in the femoral calcar region, it did not affect pelvic bone loss or acetabular cup migration.",
+        "A retrospective analysis of a US administrative claims database found that patients with a prior diagnosis of hip osteoarthritis and osteoporosis/osteopenia who were treated with oral and IV bisphosphonates for at least 1 year prior to THA were associated with higher rates of intraoperative and postoperative complications.",
+        "Conversely, a systematic review found that bisphosphonate use for up to 1 year after total joint arthroplasty may decrease postoperative BMD loss and increase the longevity of implants.",
+        "Denosumab was also evaluated for an effect on acetabular bone around an uncemented cup after THA.",
+        "After 12 months, denosumab-treated patients had higher acetabular BMD versus placebo-treated patients, though after discontinuation and by 24 months the effects declined and turnover markers returned to normal.",
+        "This is a known consequence of denosumab therapy discontinuation, and a longer treatment course or change to alternative therapy is likely required.",
+        "Regardless, the evidence suggests that an antiresorptive mechanism, in this case, receptor activator of nuclear factor-κB ligand (RANKL) inhibition, may be effective at mitigating acetabular bone loss.",
+        "This differs from the mechanism of abaloparatide, which acts to increase bone formation through increased bone remodeling and modeling, and ultimately may provide an alternative approach targeting the formation of new bone at the acetabulum.",
+        "A head-to-head trial comparing different mechanisms of action would be fruitful in furthering the understanding of preventing postoperative bone loss and reducing downstream complications.",
+        "The current study, which is suggestive of a beneficial effect of abaloparatide on acetabular BMD and a potential role in BHO, is not without limitations.",
+        "Due to the nature of the ACTIVE study, patients suffering from osteoporosis were not candidates for elective THA, and the findings reported here may not be generalizable to patients undergoing elective THA, who typically have osteoarthritis.",
+        "It is possible that the effects of abaloparatide may differ in a different demographic, though past results have suggested that abaloparatide is equally effective in patients with varying demographics (i.e., age, baseline BMD, prior fracture history).",
+        "The current study was limited to women, and it is unclear if the effects of abaloparatide on acetabular BMD would be the same in men.",
+        "Notably, BMD effects at other skeletal sites were consistent between men and women through twelve months of treatment.",
+        "Results may have been slightly different through utilization of a different modeled acetabular cup geometry or through use of three-dimensional imaging (as opposed to two-dimensional DXA), though the approach here permitted a consistent technique across all patient scans and represents the standard technique for quantifying BMD at other common skeletal sites in studies and patient care."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "The current study is suggestive of beneficial effects of abaloparatide in acetabular bone, specifically in regions surrounding a (theoretical) acetabular cup.",
+        "These findings may have implications for reducing both fragility fractures of the acetabulum and complications attributable to acetabular cup failure associated with reduced BMD in THA.",
+        "The results support the recommendation of, that anabolic therapy such as abaloparatide be considered as an option for BHO, and suggest that benefits may extend beyond the traditionally considered skeletal sites of the femur and spine.",
+        "Further studies are warranted to more deeply investigate the effects of pre-, peri-, and postoperative abaloparatide treatment on acetabular bone and acetabular cup component longevity."
+      ]
+    },
+    {
+      "name": "CRediT authorship contribution statement",
+      "sentences": [
+        "Neil P. Sheth: Writing – review & editing, Data curation, Conceptualization.",
+        "Kelly Krohn: Writing – review & editing, Data curation.",
+        "Jared Torkelson: Writing – review & editing, Data curation.",
+        "Renaud Winzenrieth: Writing – review & editing, Software, Methodology, Formal analysis, Data curation, Conceptualization.",
+        "Ludovic Humbert: Writing – review & editing, Writing – original draft, Software, Methodology, Formal analysis, Data curation, Conceptualization.",
+        "Leny Pearman: Writing – review & editing, Data curation.",
+        "Yamei Wang: Writing – review & editing, Formal analysis, Data curation, Conceptualization.",
+        "John I. Boxberger: Writing – review & editing, Writing – original draft, Data curation, Conceptualization.",
+        "Mathias P. Bostrom: Writing – review & editing, Data curation, Conceptualization."
+      ]
+    },
+    {
+      "name": "Declaration of Generative AI and AI-assisted technologies in the writing process",
+      "sentences": [
+        "Artificial intelligence (AI) technologies such as Language Learning Models, chatbots, and image creators were not used in the production of this work."
+      ]
+    },
+    {
+      "name": "Role of the funding source",
+      "sentences": [
+        "Funding for this post hoc study was provided by Radius Health Inc.",
+        "(Radius).",
+        "The sponsor provided financial support to conduct the research and prepare the article.",
+        "Authors who work for the sponsor participated in the study design, analysis and interpretation of data, in the writing of the report, and in the decision to submit the article for publication."
+      ]
+    },
+    {
+      "name": "Declaration of competing interest",
+      "sentences": [
+        "Neil P. Sheth reports being a consultant for Medacta, Smith and Nephew, and Zimmer Biomet, and a board/committee member for AAOS, Anterior Hip Foundation, Arab Health, Eastern Orthopaedic Association, and OrthoInfo, and editorial/governing board member for the Journal of Arthroplasty, JBJS-AM, CORR, JAAOS, Journal of Hip Surgery, Journal of Knee Surgery, and the Indian Arthroplasty Journal.",
+        "Renaud Winzenrieth is a former employee of 3D-Shaper, a paid consultant to Radius Health Inc.",
+        "(Radius).",
+        "Ludovic Humbert is an employee and stockholder of 3D-Shaper, a paid consultant to Radius.",
+        "Jared Torkelson received funding from Radius for travel expenses to present a related congress poster, board member/president of the American Society of Osteoporosis Providers.",
+        "Yamei Wang, Leny Pearman, and John Boxberger are employees of Radius.",
+        "Kelly D. Krohn reports being a presenter for Radius.",
+        "Mathias Bostrom reports being a consultant for Smith and Nephew, an editorial/governing board member for HSS Journal, a board member for Hip Society and American Austrian Foundation, ownership interest in nonpublic entity HS^2, and royalties from Smith and Nephew."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC12332864",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

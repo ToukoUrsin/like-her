@@ -1,0 +1,96 @@
+{
+ "nct": "NCT00403767",
+ "acronym": "ROCKET AF",
+ "title": "An Efficacy and Safety Study of Rivaroxaban With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Patients With Non-Valvular Atrial Fibrillation",
+ "drugs": [
+  "rivaroxaban"
+ ],
+ "comparator": "warfarin",
+ "condition": "atrial fibrillation",
+ "enrollment": 14269,
+ "completed": "2010-09",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00403767",
+ "eligibility_text": "Inclusion Criteria:\n\n* Patients must have documented atrial fibrillation on 2 separate occasions within 6 months before screening\n* History of a prior stroke, transient ischemic attack or non-neurologic systemic embolism believed to be cardiac in origin, or at least two of the following risk factors: heart failure, hypertension, age 75 years or greater, diabetes mellitus\n\nExclusion Criteria:\n\n* Significant mitral stenosis\n* Transient atrial fibrillation caused by a reversible disorder\n* Active internal bleeding\n* Severe disabling stroke\n* History of intracranial bleeding\n* Hemorrhagic disorders",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 71.2,
+  "sd": 9.42,
+  "bands": [
+   {
+    "label": "<=18 years",
+    "n": 0,
+    "of": 14236,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": "Between 18 and 65 years",
+    "n": 3288,
+    "of": 14236,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": ">=65 years",
+    "n": 10948,
+    "of": 14236,
+    "measure": "Age, Categorical"
+   }
+  ],
+  "source_url": "https://clinicaltrials.gov/study/NCT00403767?tab=results"
+ },
+ "abridged": true,
+ "rules": [
+  {
+   "id": "NCT00403767-1",
+   "dim": "bleeding",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "active_bleeding",
+   "unit": "",
+   "quote": "Active internal bleeding",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00403767",
+   "context": "",
+   "verified": true
+  },
+  {
+   "id": "NCT00403767-2",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min",
+   "quote": "patients were excluded from the ROCKET AF trial if their estimated creatinine clearance was <30 ml/min",
+   "source": "paper",
+   "source_url": "https://europepmc.org/article/PMC/PMC4206565",
+   "pmcid": "PMC4206565",
+   "context": "Therefore, patients were excluded from the ROCKET AF trial if their estimated creatinine clearance was <30 ml/min at the screening visit, and those included in the trial with moderate renal dysfunction (creatinine clearance 30 to 49 ml/min; n = 2,950 [20.7%]) received a reduced dose of rivaroxaban (15 mg instead of 20 mg) on the basis of extensive pharmacodynamic data and pharmacokinetic modeling (24).",
+   "verified": true
+  }
+ ],
+ "paper": {
+  "pmcid": "PMC4206565",
+  "doi": "10.1016/j.jacc.2013.11.013",
+  "title": "Factors associated with major bleeding events: insights from the ROCKET AF trial (rivaroxaban once-daily oral direct factor Xa inhibition compared with vitamin K antagonism for prevention of stroke and embolism trial in atrial fibrillation).",
+  "licence": "",
+  "agent_url": "https://ask-the-source-papers.netlify.app/library/oa_library"
+ },
+ "age_result": {
+  "quote": "In ROCKET-AF, rate differences in the composite NCB outcome (vascular death, stroke, myocardial infarction, fatal bleeding, critical organ bleeding, and non-CNS systemic embolism) favored rivaroxaban overall and by age < 65, 65–75, and > 75 years (−84, −25, −61, and −150 cases per 10,000 patient-years, respectively).",
+  "pmcid": "PMC12053352",
+  "source_url": "https://europepmc.org/article/PMC/PMC12053352",
+  "agent_url": "https://ask-the-source-papers.netlify.app/library/oa_library",
+  "verified": true,
+  "paper_title": "Benefit-Risk Assessment of Rivaroxaban in Older Patients With Nonvalvular Atrial Fibrillation or Venous Thromboembolism.",
+  "licence": "cc by-nc"
+ },
+ "extracted": {
+  "model": "hand-read (seed)",
+  "at": "2026-12-11"
+ }
+}

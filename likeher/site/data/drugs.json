@@ -1,0 +1,765 @@
+[
+ {
+  "drug": "apixaban",
+  "aliases": [
+   "Eliquis"
+  ],
+  "class": "Blood thinner (DOAC)",
+  "condition": "Atrial fibrillation (stroke prevention)",
+  "trials": [
+   "NCT00412984",
+   "NCT00643201"
+  ],
+  "indication_key": "af",
+  "trials_older": []
+ },
+ {
+  "drug": "rivaroxaban",
+  "aliases": [
+   "Xarelto"
+  ],
+  "class": "Blood thinner (DOAC)",
+  "condition": "Atrial fibrillation (stroke prevention)",
+  "trials": [
+   "NCT00403767",
+   "NCT00440193"
+  ],
+  "indication_key": "af",
+  "trials_older": []
+ },
+ {
+  "drug": "dabigatran",
+  "aliases": [
+   "Pradaxa"
+  ],
+  "class": "Blood thinner (DOAC)",
+  "condition": "Atrial fibrillation (stroke prevention)",
+  "trials": [
+   "NCT00262600",
+   "NCT00291330"
+  ],
+  "indication_key": "af",
+  "trials_older": []
+ },
+ {
+  "drug": "edoxaban",
+  "aliases": [
+   "Lixiana",
+   "Savaysa"
+  ],
+  "class": "Blood thinner (DOAC)",
+  "condition": "Atrial fibrillation (stroke prevention)",
+  "trials": [
+   "NCT00781391",
+   "NCT02801669"
+  ],
+  "indication_key": "af",
+  "trials_older": [
+   "NCT02801669"
+  ]
+ },
+ {
+  "drug": "empagliflozin",
+  "aliases": [
+   "Jardiance"
+  ],
+  "class": "SGLT2 inhibitor",
+  "condition": "Heart failure",
+  "trials": [
+   "NCT01131676",
+   "NCT03057977",
+   "NCT03057951",
+   "NCT04531462"
+  ],
+  "indication_key": "hf",
+  "trials_older": [
+   "NCT04531462"
+  ]
+ },
+ {
+  "drug": "dapagliflozin",
+  "aliases": [
+   "Farxiga",
+   "Forxiga"
+  ],
+  "class": "SGLT2 inhibitor",
+  "condition": "Heart failure",
+  "trials": [
+   "NCT03036124",
+   "NCT03619213",
+   "NCT01730534",
+   "NCT03036150"
+  ],
+  "indication_key": "hf",
+  "trials_older": []
+ },
+ {
+  "drug": "canagliflozin",
+  "aliases": [
+   "Invokana"
+  ],
+  "class": "SGLT2 inhibitor",
+  "condition": "Kidney disease",
+  "trials": [
+   "NCT02065791",
+   "NCT01032629"
+  ],
+  "indication_key": "ckd",
+  "trials_older": []
+ },
+ {
+  "drug": "ertugliflozin",
+  "aliases": [
+   "Steglatro"
+  ],
+  "class": "SGLT2 inhibitor",
+  "condition": "Type 2 diabetes",
+  "trials": [
+   "NCT01986881",
+   "NCT01958671"
+  ],
+  "indication_key": "t2d",
+  "trials_older": []
+ },
+ {
+  "drug": "rosuvastatin",
+  "aliases": [
+   "Crestor"
+  ],
+  "class": "Statin",
+  "condition": "Cholesterol and heart disease",
+  "trials": [
+   "NCT00239681"
+  ],
+  "indication_key": "ascvd",
+  "trials_older": []
+ },
+ {
+  "drug": "atorvastatin",
+  "aliases": [
+   "Lipitor"
+  ],
+  "class": "Statin",
+  "condition": "Cholesterol and heart disease",
+  "trials": [
+   "NCT00147602"
+  ],
+  "indication_key": "ascvd",
+  "trials_older": []
+ },
+ {
+  "drug": "ezetimibe",
+  "aliases": [
+   "Zetia",
+   "Ezetrol"
+  ],
+  "class": "Cholesterol absorption blocker",
+  "condition": "Cholesterol and heart disease",
+  "trials": [
+   "NCT00202878",
+   "NCT00418834"
+  ],
+  "indication_key": "ascvd",
+  "trials_older": [
+   "NCT00418834"
+  ]
+ },
+ {
+  "drug": "evolocumab",
+  "aliases": [
+   "Repatha"
+  ],
+  "class": "PCSK9 inhibitor",
+  "condition": "Cholesterol and heart disease",
+  "trials": [
+   "NCT01764633",
+   "NCT03872401"
+  ],
+  "indication_key": "ascvd",
+  "trials_older": []
+ },
+ {
+  "drug": "alirocumab",
+  "aliases": [
+   "Praluent"
+  ],
+  "class": "PCSK9 inhibitor",
+  "condition": "Cholesterol and heart disease",
+  "trials": [
+   "NCT01663402",
+   "NCT01507831"
+  ],
+  "indication_key": "ascvd",
+  "trials_older": []
+ },
+ {
+  "drug": "bempedoic acid",
+  "aliases": [
+   "Nexletol",
+   "Nilemdo"
+  ],
+  "class": "Cholesterol lowering (ACL inhibitor)",
+  "condition": "Cholesterol and heart disease",
+  "trials": [
+   "NCT02993406",
+   "NCT02666664"
+  ],
+  "indication_key": "ascvd",
+  "trials_older": []
+ },
+ {
+  "drug": "icosapent ethyl",
+  "aliases": [
+   "Vascepa",
+   "Vazkepa"
+  ],
+  "class": "Purified fish-oil (EPA)",
+  "condition": "Cholesterol and heart disease",
+  "trials": [
+   "NCT01492361"
+  ],
+  "indication_key": "ascvd",
+  "trials_older": []
+ },
+ {
+  "drug": "inclisiran",
+  "aliases": [
+   "Leqvio"
+  ],
+  "class": "PCSK9 siRNA",
+  "condition": "Cholesterol and heart disease",
+  "trials": [
+   "NCT03399370",
+   "NCT03400800"
+  ],
+  "indication_key": "ascvd",
+  "trials_older": []
+ },
+ {
+  "drug": "intensive blood pressure lowering",
+  "aliases": [
+   "SPRINT target",
+   "systolic under 120"
+  ],
+  "class": "Blood pressure target",
+  "condition": "High blood pressure",
+  "trials": [
+   "NCT01206062"
+  ],
+  "indication_key": "hypertension",
+  "trials_older": []
+ },
+ {
+  "drug": "indapamide (with perindopril)",
+  "aliases": [
+   "Natrilix",
+   "Coversyl"
+  ],
+  "class": "Diuretic (blood pressure)",
+  "condition": "High blood pressure",
+  "trials": [
+   "NCT00122811"
+  ],
+  "indication_key": "hypertension",
+  "trials_older": [
+   "NCT00122811"
+  ]
+ },
+ {
+  "drug": "olmesartan (intensive target)",
+  "aliases": [
+   "Benicar",
+   "Olmetec"
+  ],
+  "class": "ARB (blood pressure)",
+  "condition": "High blood pressure",
+  "trials": [
+   "NCT03015311"
+  ],
+  "indication_key": "hypertension",
+  "trials_older": [
+   "NCT03015311"
+  ]
+ },
+ {
+  "drug": "sacubitril/valsartan",
+  "aliases": [
+   "Entresto"
+  ],
+  "class": "ARNI (heart failure)",
+  "condition": "Heart failure",
+  "trials": [
+   "NCT01035255",
+   "NCT01615198"
+  ],
+  "indication_key": "hf",
+  "trials_older": [
+   "NCT01615198"
+  ]
+ },
+ {
+  "drug": "spironolactone",
+  "aliases": [
+   "Aldactone"
+  ],
+  "class": "MRA (heart failure)",
+  "condition": "Heart failure",
+  "trials": [
+   "NCT00094302",
+   "NCT00123955"
+  ],
+  "indication_key": "hf",
+  "trials_older": [
+   "NCT00123955"
+  ]
+ },
+ {
+  "drug": "vericiguat",
+  "aliases": [
+   "Verquvo"
+  ],
+  "class": "sGC stimulator (heart failure)",
+  "condition": "Heart failure",
+  "trials": [
+   "NCT02861534"
+  ],
+  "indication_key": "hf",
+  "trials_older": []
+ },
+ {
+  "drug": "finerenone",
+  "aliases": [
+   "Kerendia"
+  ],
+  "class": "Non-steroidal MRA",
+  "condition": "Kidney disease",
+  "trials": [
+   "NCT02540993",
+   "NCT02545049"
+  ],
+  "indication_key": "ckd",
+  "trials_older": []
+ },
+ {
+  "drug": "denosumab",
+  "aliases": [
+   "Prolia"
+  ],
+  "class": "Bone (RANKL antibody)",
+  "condition": "Osteoporosis",
+  "trials": [
+   "NCT00089791",
+   "NCT02753283"
+  ],
+  "indication_key": "osteoporosis",
+  "trials_older": [
+   "NCT02753283"
+  ]
+ },
+ {
+  "drug": "zoledronic acid",
+  "aliases": [
+   "Reclast",
+   "Aclasta"
+  ],
+  "class": "Bisphosphonate",
+  "condition": "Osteoporosis",
+  "trials": [
+   "NCT00049829",
+   "NCT02589600"
+  ],
+  "indication_key": "osteoporosis",
+  "trials_older": [
+   "NCT00049829",
+   "NCT02589600"
+  ]
+ },
+ {
+  "drug": "romosozumab",
+  "aliases": [
+   "Evenity"
+  ],
+  "class": "Bone builder (sclerostin antibody)",
+  "condition": "Osteoporosis",
+  "trials": [
+   "NCT01575834",
+   "NCT01631214"
+  ],
+  "indication_key": "osteoporosis",
+  "trials_older": []
+ },
+ {
+  "drug": "abaloparatide",
+  "aliases": [
+   "Tymlos"
+  ],
+  "class": "Bone builder (PTHrP analog)",
+  "condition": "Osteoporosis",
+  "trials": [
+   "NCT01343004"
+  ],
+  "indication_key": "osteoporosis",
+  "trials_older": []
+ },
+ {
+  "drug": "teriparatide",
+  "aliases": [
+   "Forteo",
+   "Forsteo"
+  ],
+  "class": "Bone builder (PTH analog)",
+  "condition": "Osteoporosis",
+  "trials": [
+   "NCT01709110"
+  ],
+  "indication_key": "osteoporosis",
+  "trials_older": []
+ },
+ {
+  "drug": "semaglutide",
+  "aliases": [
+   "Ozempic",
+   "Wegovy"
+  ],
+  "class": "GLP-1 agonist",
+  "condition": "Type 2 diabetes",
+  "trials": [
+   "NCT01720446",
+   "NCT03574597"
+  ],
+  "indication_key": "t2d",
+  "trials_older": []
+ },
+ {
+  "drug": "oral semaglutide",
+  "aliases": [
+   "Rybelsus"
+  ],
+  "class": "GLP-1 agonist",
+  "condition": "Type 2 diabetes",
+  "trials": [
+   "NCT02692716",
+   "NCT03914326"
+  ],
+  "indication_key": "t2d",
+  "trials_older": []
+ },
+ {
+  "drug": "liraglutide",
+  "aliases": [
+   "Victoza"
+  ],
+  "class": "GLP-1 agonist",
+  "condition": "Type 2 diabetes",
+  "trials": [
+   "NCT01179048",
+   "NCT00318461"
+  ],
+  "indication_key": "t2d",
+  "trials_older": []
+ },
+ {
+  "drug": "dulaglutide",
+  "aliases": [
+   "Trulicity"
+  ],
+  "class": "GLP-1 agonist",
+  "condition": "Type 2 diabetes",
+  "trials": [
+   "NCT01394952",
+   "NCT03495102"
+  ],
+  "indication_key": "t2d",
+  "trials_older": []
+ },
+ {
+  "drug": "tirzepatide",
+  "aliases": [
+   "Mounjaro"
+  ],
+  "class": "GIP/GLP-1 agonist",
+  "condition": "Type 2 diabetes",
+  "trials": [
+   "NCT03730662",
+   "NCT04255433"
+  ],
+  "indication_key": "t2d",
+  "trials_older": []
+ },
+ {
+  "drug": "sitagliptin",
+  "aliases": [
+   "Januvia"
+  ],
+  "class": "DPP-4 inhibitor",
+  "condition": "Type 2 diabetes",
+  "trials": [
+   "NCT00790205",
+   "NCT01189890"
+  ],
+  "indication_key": "t2d",
+  "trials_older": [
+   "NCT01189890"
+  ]
+ },
+ {
+  "drug": "linagliptin",
+  "aliases": [
+   "Trajenta",
+   "Tradjenta"
+  ],
+  "class": "DPP-4 inhibitor",
+  "condition": "Type 2 diabetes",
+  "trials": [
+   "NCT01897532",
+   "NCT01084005"
+  ],
+  "indication_key": "t2d",
+  "trials_older": [
+   "NCT01084005"
+  ]
+ },
+ {
+  "drug": "donepezil",
+  "aliases": [
+   "Aricept"
+  ],
+  "class": "Cholinesterase inhibitor",
+  "condition": "Dementia (Alzheimer's)",
+  "trials": [
+   "NCT00478205"
+  ],
+  "indication_key": "alzheimers",
+  "trials_older": []
+ },
+ {
+  "drug": "memantine",
+  "aliases": [
+   "Namenda",
+   "Ebixa"
+  ],
+  "class": "NMDA antagonist",
+  "condition": "Dementia (Alzheimer's)",
+  "trials": [
+   "NCT00322153"
+  ],
+  "indication_key": "alzheimers",
+  "trials_older": []
+ },
+ {
+  "drug": "lecanemab",
+  "aliases": [
+   "Leqembi"
+  ],
+  "class": "Amyloid antibody",
+  "condition": "Dementia (Alzheimer's)",
+  "trials": [
+   "NCT03887455"
+  ],
+  "indication_key": "alzheimers",
+  "trials_older": []
+ },
+ {
+  "drug": "donanemab",
+  "aliases": [
+   "Kisunla"
+  ],
+  "class": "Amyloid antibody",
+  "condition": "Dementia (Alzheimer's)",
+  "trials": [
+   "NCT04437511"
+  ],
+  "indication_key": "alzheimers",
+  "trials_older": []
+ },
+ {
+  "drug": "ticagrelor",
+  "aliases": [
+   "Brilinta",
+   "Brilique"
+  ],
+  "class": "Antiplatelet (P2Y12)",
+  "condition": "Heart attack and stents",
+  "trials": [
+   "NCT00391872",
+   "NCT02317198"
+  ],
+  "indication_key": "acs",
+  "trials_older": [
+   "NCT02317198"
+  ]
+ },
+ {
+  "drug": "prasugrel",
+  "aliases": [
+   "Effient",
+   "Efient"
+  ],
+  "class": "Antiplatelet (P2Y12)",
+  "condition": "Heart attack and stents",
+  "trials": [
+   "NCT00097591",
+   "NCT01538446",
+   "NCT02317198"
+  ],
+  "indication_key": "acs",
+  "trials_older": [
+   "NCT01538446",
+   "NCT02317198"
+  ]
+ },
+ {
+  "drug": "aspirin (low dose)",
+  "aliases": [
+   "ASA",
+   "acetylsalicylic acid"
+  ],
+  "class": "Antiplatelet",
+  "condition": "Heart disease prevention",
+  "trials": [
+   "NCT01038583",
+   "NCT00501059"
+  ],
+  "indication_key": "ascvd",
+  "trials_older": [
+   "NCT01038583"
+  ]
+ },
+ {
+  "drug": "colchicine (low dose)",
+  "aliases": [
+   "Lodoco"
+  ],
+  "class": "Anti-inflammatory (heart)",
+  "condition": "Heart attack and stents",
+  "trials": [
+   "NCT02551094"
+  ],
+  "indication_key": "acs",
+  "trials_older": []
+ },
+ {
+  "drug": "mirabegron",
+  "aliases": [
+   "Myrbetriq",
+   "Betmiga"
+  ],
+  "class": "Beta-3 agonist (bladder)",
+  "condition": "Overactive bladder",
+  "trials": [
+   "NCT02216214",
+   "NCT00662909"
+  ],
+  "indication_key": "oab",
+  "trials_older": [
+   "NCT02216214"
+  ]
+ },
+ {
+  "drug": "vibegron",
+  "aliases": [
+   "Gemtesa"
+  ],
+  "class": "Beta-3 agonist (bladder)",
+  "condition": "Overactive bladder",
+  "trials": [
+   "NCT03492281",
+   "NCT03902080"
+  ],
+  "indication_key": "oab",
+  "trials_older": []
+ },
+ {
+  "drug": "RSV vaccine (Arexvy)",
+  "aliases": [
+   "RSVPreF3 OA",
+   "Arexvy"
+  ],
+  "class": "Vaccine",
+  "condition": "Vaccines",
+  "trials": [
+   "NCT04886596"
+  ],
+  "indication_key": "vaccine",
+  "trials_older": []
+ },
+ {
+  "drug": "RSV vaccine (Abrysvo)",
+  "aliases": [
+   "RSVpreF",
+   "Abrysvo"
+  ],
+  "class": "Vaccine",
+  "condition": "Vaccines",
+  "trials": [
+   "NCT05035212"
+  ],
+  "indication_key": "vaccine",
+  "trials_older": []
+ },
+ {
+  "drug": "shingles vaccine (Shingrix)",
+  "aliases": [
+   "recombinant zoster vaccine",
+   "Shingrix"
+  ],
+  "class": "Vaccine",
+  "condition": "Vaccines",
+  "trials": [
+   "NCT01165229",
+   "NCT01165177"
+  ],
+  "indication_key": "vaccine",
+  "trials_older": [
+   "NCT01165229"
+  ]
+ },
+ {
+  "drug": "high-dose flu vaccine",
+  "aliases": [
+   "Fluzone High-Dose",
+   "Efluelda"
+  ],
+  "class": "Vaccine",
+  "condition": "Vaccines",
+  "trials": [
+   "NCT01427309"
+  ],
+  "indication_key": "vaccine",
+  "trials_older": [
+   "NCT01427309"
+  ]
+ },
+ {
+  "drug": "pneumococcal vaccine (PCV13)",
+  "aliases": [
+   "Prevenar 13",
+   "Prevnar 13"
+  ],
+  "class": "Vaccine",
+  "condition": "Vaccines",
+  "trials": [
+   "NCT00744263"
+  ],
+  "indication_key": "vaccine",
+  "trials_older": [
+   "NCT00744263"
+  ]
+ },
+ {
+  "drug": "levothyroxine",
+  "aliases": [
+   "Synthroid",
+   "Euthyrox"
+  ],
+  "class": "Thyroid hormone",
+  "condition": "Thyroid",
+  "trials": [
+   "NCT01660126"
+  ],
+  "indication_key": "hypothyroid",
+  "trials_older": [
+   "NCT01660126"
+  ]
+ }
+]

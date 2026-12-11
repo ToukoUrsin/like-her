@@ -1,0 +1,171 @@
+{
+ "nct": "NCT00089791",
+ "acronym": "FREEDOM",
+ "title": "A Study to Evaluate Denosumab in the Treatment of Postmenopausal Osteoporosis",
+ "official_title": "A Study to Evaluate Denosumab in the Treatment of Postmenopausal Osteoporosis FREEDOM (Fracture REduction Evaluation of Denosumab in Osteoporosis Every 6 Months)",
+ "drugs": [
+  "denosumab"
+ ],
+ "comparator": "Placebo",
+ "condition": "Osteoporosis",
+ "enrollment": 7808,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2008-06-17",
+ "sponsor": "Amgen",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00089791",
+ "eligibility_text": "Inclusion Criteria:\n\n* Women who are 60 to 90 years of age may be eligible to participate\n* Bone mineral density (BMD) T-Score at hip or spine must be less than -2.5\n\nExclusion Criteria:\n\n* BMD T-Score at the hip or the spine of less than -4.0\n* Patients with any severe or more than two moderate vertebral fractures on spinal x-ray at entry",
+ "registry_ages": {
+  "min": "60 Years",
+  "max": "90 Years"
+ },
+ "sex": "FEMALE",
+ "age_baseline": {
+  "mean": 72.3,
+  "sd": 5.2,
+  "bands": [],
+  "of": 7808,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC12808601, PMC4238810, PMC7823314",
+  "rules_added": 1,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Women who are 60 to 90 years of age may be eligible to participate",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 60,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00089791",
+   "verified": true,
+   "id": "NCT00089791-r1"
+  },
+  {
+   "quote": "Women who are 60 to 90 years of age may be eligible to participate",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<=",
+   "value": 90,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00089791",
+   "verified": true,
+   "id": "NCT00089791-r2"
+  },
+  {
+   "quote": "Women who are 60 to 90 years of age may be eligible to participate",
+   "dim": "other",
+   "kind": "include",
+   "field": "sex",
+   "op": "has",
+   "value": "female",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00089791",
+   "verified": true,
+   "id": "NCT00089791-r3"
+  },
+  {
+   "quote": "CKD requiring dialysis",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "dialysis",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7823314/",
+   "verified": true,
+   "id": "NCT00089791-r4",
+   "in_agent_text": true,
+   "pmcid": "PMC7823314",
+   "source_label": "a paper from this trial's data (secondary analysis, 2020)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7823314/",
+   "europepmc": {
+    "pmcid": "PMC7823314",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7823314/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 13,
+    "section": "Discussion",
+    "start": 7440,
+    "end": 7462
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2020)",
+  "year": 2020,
+  "source_type": "paper",
+  "pmcid": "PMC7823314",
+  "doi": "10.1210/clinem/dgaa851",
+  "title": "Denosumab Safety and Efficacy Among Participants in the FREEDOM Extension Study With Mild to Moderate Chronic Kidney Disease",
+  "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7823314/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7823314/",
+  "hop_rule": "NCT00089791-r4",
+  "hop_dim": "kidney",
+  "text_sha256": "489774adf3d011b8e5eb584849e06e43c760a2c0d5efbc04bd756132db6d9129",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7823314/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC7823314",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2020)",
+   "year": 2020,
+   "title": "Denosumab Safety and Efficacy Among Participants in the FREEDOM Extension Study With Mild to Moderate Chronic Kidney Disease",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7823314/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7823314/",
+   "text_sha256": "489774adf3d011b8e5eb584849e06e43c760a2c0d5efbc04bd756132db6d9129",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7823314/fullTextXML"
+  }
+ ],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "osteoporosis",
+  "label": "osteoporosis",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people whose bone density scores at the hip or spine were below -2.5",
+  "quote": "Bone mineral density (BMD) T-Score at hip or spine must be less than -2.5",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT00089791",
+  "verified": true
+ },
+ "finished": {
+  "year": 2008,
+  "date": "2008-06-17",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

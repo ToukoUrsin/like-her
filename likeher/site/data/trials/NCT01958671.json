@@ -1,0 +1,112 @@
+{
+ "nct": "NCT01958671",
+ "acronym": "VERTIS MONO",
+ "title": "A Study of the Efficacy and Safety of Ertugliflozin Monotherapy in the Treatment of Participants With Type 2 Diabetes Mellitus and Inadequate Glycemic Control Despite Diet and Exercise (MK-8835-003, VERTIS MONO)",
+ "official_title": "A Phase 3, Randomized, Double-blind, Placebo-controlled, 26-week Multicenter Study With a 26-Week Extension to Evaluate the Efficacy and Safety of Ertugliflozin Monotherapy in the Treatment of Subjects With Type 2 Diabetes Mellitus and Inadequate Glycemic Control Despite Diet and Exercise",
+ "drugs": [
+  "ertugliflozin"
+ ],
+ "comparator": null,
+ "condition": "Type 2 Diabetes Mellitus",
+ "enrollment": 461,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2016-07-28",
+ "sponsor": "Merck Sharp & Dohme LLC",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01958671",
+ "eligibility_text": "Inclusion Criteria:\n\n* Diagnosis of T2DM in accordance to American Diabetes Association guidelines\n* Participants with no prior allowable oral anti-hyperglycemic agents (AHA) for at least 8 weeks prior to study participation or participants on a single allowable oral AHA at the start of study participation\n* Participants on a single allowable AHA must be willing to discontinue this medication at the Screening Visit (S2) and remain off this medication for the duration of the trial. Allowable oral AHAs for discontinuation are metformin, sulfonylureas, dipeptidyl peptidase-4 (DPP-4) inhibitors, glinides or alpha-glucosidase inhibitors.\n\nExclusion Criteria:\n\n* History of myocardial infarction, unstable angina, arterial revascularization, stroke, transient ischemic attack, or New York Heart Association (NYHA) functional class III-IV heart failure within 3 months of study participation\n* A clinically significant electrocardiogram abnormality\n* A history of malignancy ≤5 years prior to study participation, except for adequately treated basal or squamous cell skin cancer or in situ cervical cancer\n* A known hypersensitivity or intolerance to any sodium-glucose co-transporter 2 (SGLT2) inhibitor or metformin\n* On a blood pressure or lipid altering medication that have not been on a stable dose for at least 4 weeks prior to study participation\n* A surgical procedure within 4 weeks prior to study participation or planned major surgery during the trial\n* Donation of blood or blood products within 6 weeks of study participation or plans to donate blood or blood products at any time during the trial\n* Pregnant or breast-feeding, or is expecting to conceive during the trial, including 14 days following the last dose of study drug",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 56.4,
+  "sd": 11,
+  "bands": [],
+  "of": 461,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": false,
+  "source": null,
+  "rules_added": 0
+ },
+ "rules": [
+  {
+   "quote": "History of myocardial infarction, unstable angina, arterial revascularization, stroke, transient ischemic attack, or New York Heart Association (NYHA) functional class III-IV heart failure within 3 months of study participation",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01958671",
+   "verified": true,
+   "id": "NCT01958671-r1"
+  },
+  {
+   "quote": "History of myocardial infarction, unstable angina, arterial revascularization, stroke, transient ischemic attack, or New York Heart Association (NYHA) functional class III-IV heart failure within 3 months of study participation",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01958671",
+   "verified": true,
+   "id": "NCT01958671-r2"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "quote": "18 Years",
+   "source": "registry",
+   "source_field": "minimumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT01958671",
+   "verified": true,
+   "id": "NCT01958671-r3"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:42Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "t2d",
+  "label": "type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people diagnosed with type 2 diabetes according to American Diabetes Association guidelines",
+  "quote": "Diagnosis of T2DM in accordance to American Diabetes Association guidelines",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01958671",
+  "verified": true
+ },
+ "finished": {
+  "year": 2016,
+  "date": "2016-07-28",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

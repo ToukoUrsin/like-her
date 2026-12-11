@@ -1,0 +1,205 @@
+{
+ "nct": "NCT03015311",
+ "acronym": "STEP",
+ "title": "Strategy of Blood Pressure Intervention in the Elderly Hypertensive Patients",
+ "official_title": "Strategy of Systolic Blood Pressure Intervention in the Elderly Hypertensive Patients: A Prospective Randomized Open-Label Blinded-Endpoint Trial",
+ "drugs": [
+  "olmesartan (intensive target)"
+ ],
+ "comparator": "Standard BP control",
+ "condition": "Primary Hypertension",
+ "enrollment": 8000,
+ "phase": [
+  "NA"
+ ],
+ "status": "UNKNOWN",
+ "completed": "2021-12-31",
+ "sponsor": "Chinese Academy of Medical Sciences, Fuwai Hospital",
+ "registry_url": "https://clinicaltrials.gov/study/NCT03015311",
+ "eligibility_text": "Inclusion Criteria:\n\n1. Systolic BP between 140-190 mm Hg in the three screening visits or currently under anti-hypertension treatment；\n2. An age of 60 - 80 years old；\n3. Signed the written informed consent.\n\nExclusion Criteria:\n\n1. Systolic BP≥190 mm Hg, or diastolic BP <60 mm Hg;\n2. Known secondary cause of hypertension;\n3. History of large atherosclerotic cerebral infarction or hemorrhagic stroke (not lacunar infarction and transient ischemic attack [TIA]);\n4. Hospitalization for myocardial infarction or unstable angina within the previous 6 months;\n5. Coronary revascularization (PCI or CABG) within the previous 12 months;\n6. Planned to perform coronary revascularization (PCI or CABG) in the future 12 months;\n7. History of sustained atrial fibrillation or Ventricular arrhythmias at entry influencing the measurement of electronic blood pressure；\n8. NYHA class III-IV heart failure at entry or hospitalization for exacerbation of chronic heart failure within the previous 6 months;\n9. Severe valvular disease or valvular disease likely to require surgery or percutaneous valve replacement during the trial;\n10. Dilated or hypertrophic cardiomyopathy, rheumatic heart disease, or congenital heart disease;\n11. Uncontrolled diabetes (serum fasting glucose ≥200 mg/dl [11.1 mmol/L], HbA1>8%);\n12. Lab tests indicating abnormal liver or kidney function (ALT more than 3 times the upper limit of normal value, or end stage renal disease (ESRD) on dialysis, or estimated glomerular filtration rate (eGFR) <30 mL/min, or serum creatine >2.5 mg/dl [>221 umol/L];\n13. Severe somatic disease such as cancer;\n14. Severe cognitive impairment or mental disorders;\n15. Participating in other clinical trials.",
+ "registry_ages": {
+  "min": "60 Years",
+  "max": "80 Years"
+ },
+ "sex": "ALL",
+ "age_baseline": null,
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC12586171, PMC7847559, PMC9930906",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "An age of 60 - 80 years old",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 60,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03015311",
+   "verified": true,
+   "id": "NCT03015311-r1"
+  },
+  {
+   "quote": "An age of 60 - 80 years old",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<=",
+   "value": 80,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03015311",
+   "verified": true,
+   "id": "NCT03015311-r2"
+  },
+  {
+   "quote": "Lab tests indicating abnormal liver or kidney function (ALT more than 3 times the upper limit of normal value, or end stage renal disease (ESRD) on dialysis, or estimated glomerular filtration rate (eGFR) <30 mL/min, or serum creatine >2.5 mg/dl [>221 umol/L]",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "dialysis",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03015311",
+   "verified": true,
+   "id": "NCT03015311-r3",
+   "quote_short": "end stage renal disease (ESRD) on dialysis",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Lab tests indicating abnormal liver or kidney function (ALT more than 3 times the upper limit of normal value, or end stage renal disease (ESRD) on dialysis, or estimated glomerular filtration rate (eGFR) <30 mL/min, or serum creatine >2.5 mg/dl [>221 umol/L]",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03015311",
+   "verified": true,
+   "id": "NCT03015311-r4",
+   "quote_short": "estimated glomerular filtration rate (eGFR) <30 mL/min",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Lab tests indicating abnormal liver or kidney function (ALT more than 3 times the upper limit of normal value, or end stage renal disease (ESRD) on dialysis, or estimated glomerular filtration rate (eGFR) <30 mL/min, or serum creatine >2.5 mg/dl [>221 umol/L]",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "creatinine",
+   "op": ">",
+   "value": 2.5,
+   "unit": "mg/dL",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03015311",
+   "verified": true,
+   "id": "NCT03015311-r5",
+   "quote_short": "serum creatine >2.5 mg/dl",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Hospitalization for myocardial infarction or unstable angina within the previous 6 months",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 180,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03015311",
+   "verified": true,
+   "id": "NCT03015311-r6"
+  },
+  {
+   "quote": "Coronary revascularization (PCI or CABG) within the previous 12 months",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 365,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03015311",
+   "verified": true,
+   "id": "NCT03015311-r7"
+  },
+  {
+   "quote": "History of large atherosclerotic cerebral infarction or hemorrhagic stroke (not lacunar infarction and transient ischemic attack [TIA])",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03015311",
+   "verified": true,
+   "id": "NCT03015311-r8",
+   "quote_short": "History of large atherosclerotic cerebral infarction or hemorrhagic stroke",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2025)",
+  "year": 2025,
+  "source_type": "paper",
+  "pmcid": "PMC12586171",
+  "doi": "10.1038/s41440-025-02349-y",
+  "title": "Evening home pulse pressure predicted cardiovascular events and mortality in older adults with hypertension: findings based on the STEP trial",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586171/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC12586171/",
+  "hop_rule": null,
+  "hop_dim": null,
+  "text_sha256": "cd611c5906c33391f5c56f94920ec066ea7f174ba4ec104b564e8b27d17511a4"
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "group": "older_adults",
+ "group_label": "made for older adults",
+ "older_adults": {
+  "why": "its registry title says it is for elderly people",
+  "min_age": 60
+ },
+ "indication": {
+  "key": "hypertension",
+  "label": "high blood pressure",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people whose top blood pressure number was between 140 and 190 at three screening visits, or who were already on blood pressure treatment",
+  "quote": "Systolic BP between 140-190 mm Hg in the three screening visits or currently under anti-hypertension treatment",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT03015311",
+  "verified": true
+ },
+ "finished": {
+  "year": 2020,
+  "date": "2020-12-31",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "the standard blood pressure target"
+}

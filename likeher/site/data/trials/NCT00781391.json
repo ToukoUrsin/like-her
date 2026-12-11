@@ -1,0 +1,343 @@
+{
+ "nct": "NCT00781391",
+ "acronym": "ENGAGE AF-TIMI 48",
+ "title": "Global Study to Assess the Safety and Effectiveness of Edoxaban (DU-176b) vs Standard Practice of Dosing With Warfarin in Patients With Atrial Fibrillation",
+ "official_title": "A Phase 3, Randomized, Double-Blind, Double-Dummy, Parallel Group, Multi-Center, Multi-National Study for Evaluation of Efficacy and Safety of Edoxaban (DU-176b) Versus Warfarin In Subjects With Atrial Fibrillation - Effective Anticoagulation With Factor Xa Next Generation in Atrial Fibrillation (ENGAGE - AF TIMI - 48)",
+ "drugs": [
+  "edoxaban"
+ ],
+ "comparator": "Warfarin/placebo edoxaban",
+ "condition": "Stroke, Atrial Fibrillation, Embolism",
+ "enrollment": 21105,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2013-05",
+ "sponsor": "Daiichi Sankyo",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00781391",
+ "eligibility_text": "Inclusion Criteria:\n\n* 21 years of age or older; male or female.\n* Able to provide written informed consent.\n* History of documented AF within the prior 12 months\n* A moderate to high risk of stroke, as defined by CHADS2 index score of at least 2\n\nExclusion Criteria:\n\n* Transient atrial fibrillation secondary to other reversible disorders\n* Subjects with moderate or severe mitral stenosis, unresected atrial myxoma, or a mechanical heart valve\n* Subjects with any contraindication for anticoagulant agents;\n* Subjects with conditions associated with high risk of bleeding or have known or suspected hereditary or acquired bleeding disorders\n* Females of childbearing potential including the following:\n\n  * Females with a history of tubal-ligation\n  * Females less than 2 years post-menopausal",
+ "registry_ages": {
+  "min": "21 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 70.6,
+  "sd": 9.42,
+  "bands": [
+   {
+    "label": "<=18 years",
+    "n": 0,
+    "of": 21026,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": "Between 18 and 65 years",
+    "n": 5483,
+    "of": 21026,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": ">=65 years",
+    "n": 15543,
+    "of": 21026,
+    "measure": "Age, Categorical"
+   }
+  ],
+  "of": 21026,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC4889207, PMC7758931",
+  "rules_added": 5,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "21 years of age or older",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 21,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00781391",
+   "verified": true,
+   "id": "NCT00781391-r1"
+  },
+  {
+   "quote": "an estimated creatinine clearance (CrCl) <30 mL/min",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4889207/",
+   "verified": true,
+   "id": "NCT00781391-r2",
+   "in_agent_text": true,
+   "pmcid": "PMC4889207",
+   "source_label": "a paper from this trial's data (secondary analysis, 2016)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4889207/",
+   "europepmc": {
+    "pmcid": "PMC4889207",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4889207/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 5,
+    "section": "Study Design and Study Population",
+    "start": 804,
+    "end": 855
+   }
+  },
+  {
+   "quote": "other indications for anticoagulation therapy",
+   "dim": "anticoagulant",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "other_anticoag_indication",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7758931/",
+   "verified": true,
+   "id": "NCT00781391-r3",
+   "pmcid": "PMC7758931",
+   "source_label": "a paper from this trial's data (secondary analysis, 2020)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7758931/",
+   "in_agent_text": true,
+   "europepmc": {
+    "pmcid": "PMC7758931",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7758931/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 9,
+    "section": "Participants",
+    "start": 711,
+    "end": 756
+   }
+  },
+  {
+   "quote": "need for dual antiplatelet therapy",
+   "dim": "antiplatelet",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": "dual_antiplatelet",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4889207/",
+   "verified": true,
+   "id": "NCT00781391-r4",
+   "in_agent_text": true,
+   "pmcid": "PMC4889207",
+   "source_label": "a paper from this trial's data (secondary analysis, 2016)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4889207/",
+   "europepmc": {
+    "pmcid": "PMC4889207",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4889207/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 5,
+    "section": "Study Design and Study Population",
+    "start": 1181,
+    "end": 1215
+   }
+  },
+  {
+   "quote": "acute coronary syndrome, stroke, or revascularization procedure within 30 days prior to enrollment",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 30,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4889207/",
+   "verified": true,
+   "id": "NCT00781391-r5",
+   "in_agent_text": true,
+   "pmcid": "PMC4889207",
+   "source_label": "a paper from this trial's data (secondary analysis, 2016)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4889207/",
+   "europepmc": {
+    "pmcid": "PMC4889207",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4889207/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 5,
+    "section": "Study Design and Study Population",
+    "start": 1224,
+    "end": 1322
+   }
+  },
+  {
+   "quote": "acute coronary syndrome, stroke, or revascularization procedure within 30 days prior to enrollment",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 30,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4889207/",
+   "verified": true,
+   "id": "NCT00781391-r6",
+   "in_agent_text": true,
+   "pmcid": "PMC4889207",
+   "source_label": "a paper from this trial's data (secondary analysis, 2016)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4889207/",
+   "europepmc": {
+    "pmcid": "PMC4889207",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4889207/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 5,
+    "section": "Study Design and Study Population",
+    "start": 1224,
+    "end": 1322
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2016)",
+  "year": 2016,
+  "source_type": "paper",
+  "pmcid": "PMC4889207",
+  "doi": "10.1161/JAHA.116.003432",
+  "title": "Efficacy and Safety of Edoxaban in Elderly Patients With Atrial Fibrillation in the ENGAGE AF–TIMI 48 Trial",
+  "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4889207/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4889207/",
+  "hop_rule": "NCT00781391-r2",
+  "hop_dim": "kidney",
+  "text_sha256": "c145214bb6142167f7925088395dad1fc5b0e19db729f09689b1f467dd5eb823",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4889207/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC4889207",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2016)",
+   "year": 2016,
+   "title": "Efficacy and Safety of Edoxaban in Elderly Patients With Atrial Fibrillation in the ENGAGE AF–TIMI 48 Trial",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4889207/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4889207/",
+   "text_sha256": "c145214bb6142167f7925088395dad1fc5b0e19db729f09689b1f467dd5eb823",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4889207/fullTextXML"
+  },
+  {
+   "pmcid": "PMC7758931",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2020)",
+   "year": 2020,
+   "title": "Clinical outcomes in patients with atrial fibrillation and frailty: insights from the ENGAGE AF-TIMI 48 trial",
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7758931/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7758931/",
+   "text_sha256": "8a4969791facb57292f86084aab6161ee0d367d0eb8cdee9d1318cd1ccbb2de6",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7758931/fullTextXML"
+  }
+ ],
+ "age_result": {
+  "quote": "In the elderly (≥75 years), the rates of stroke/systemic embolic event were similar with edoxaban versus warfarin (hazard ratio 0.83 [0.66–1.04]), while major bleeding was significantly reduced with edoxaban (hazard ratio 0.83 [0.70–0.99]).",
+  "pmcid": "PMC4889207",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4889207/",
+  "title": "Efficacy and Safety of Edoxaban in Elderly Patients With Atrial Fibrillation in the ENGAGE AF–TIMI 48 Trial",
+  "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4889207/",
+  "verified": true,
+  "note": null,
+  "kind": "own_trial_data",
+  "paper_kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2016)",
+  "year": 2016,
+  "europepmc": {
+   "pmcid": "PMC4889207",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4889207/fullTextXML",
+   "verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+   "checked_at": "2026-12-11T14:08:17Z"
+  },
+  "at": {
+   "part": "abstract",
+   "section_index": null,
+   "section": null,
+   "start": 982,
+   "end": 1222
+  },
+  "text_sha256": "c145214bb6142167f7925088395dad1fc5b0e19db729f09689b1f467dd5eb823"
+ },
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T07:33:14Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "af",
+  "label": "atrial fibrillation",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who had atrial fibrillation documented within the past 12 months",
+  "quote": "History of documented AF within the prior 12 months",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT00781391",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 21105,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 21026,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 21,026, not 21,105."
+ },
+ "finished": {
+  "year": 2013,
+  "date": "2013-04",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "warfarin"
+}

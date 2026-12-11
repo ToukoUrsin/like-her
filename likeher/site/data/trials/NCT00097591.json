@@ -1,0 +1,200 @@
+{
+ "nct": "NCT00097591",
+ "acronym": "TRITON-TIMI 38",
+ "title": "A Comparison of Prasugrel (CS-747) and Clopidogrel in Acute Coronary Syndrome Subjects Who Are to Undergo Percutaneous Coronary Intervention",
+ "official_title": "A Comparison of CS-747 and Clopidogrel in Acute Coronary Syndrome Subjects Who Are to Undergo Percutaneous Coronary Intervention",
+ "drugs": [
+  "prasugrel"
+ ],
+ "comparator": "Clopidogrel",
+ "condition": "Coronary Arteriosclerosis, Acute Coronary Syndromes",
+ "enrollment": 13619,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2007-07",
+ "sponsor": "Eli Lilly and Company",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00097591",
+ "eligibility_text": "Inclusion Criteria:\n\n* A person who has been diagnosed with acute coronary syndrome and is to undergo a percutaneous coronary intervention.\n* A person who is of the legal age of 18 and is mentally competent to provide a signed written informed consent.\n* If a woman is of childbearing potential (i.e., before menopause), she must test negative for pregnancy and agree to use a reliable method of birth control.\n\nExclusion Criteria:\n\n* A person who has had an ischemic stroke within the last 3 months or a hemorrhagic stroke at any time in the past.\n* A person who has active internal bleeding or has a history of a bleeding disorder.\n* Individuals who are at an increased risk of bleeding based on laboratory criteria evaluated by the treatment physician or on medication that can cause bleeding.\n* A person who has liver disease; for example, cirrhosis.\n* A person who has a condition such as alcoholism, mental illness, or is drug dependent.\n* A person who has cardiogenic shock, a refractory ventricular arrhythmia, or congestive heart failure (class IV).",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 60.9,
+  "sd": 11.3,
+  "bands": [],
+  "of": 13608,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC3407327, PMC4151878, PMC6507213",
+  "rules_added": 1,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "A person who is of the legal age of 18 and is mentally competent to provide a signed written informed consent.",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00097591",
+   "verified": true,
+   "id": "NCT00097591-r1",
+   "quote_short": "A person who is of the legal age of 18",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "A person who has had an ischemic stroke within the last 3 months or a hemorrhagic stroke at any time in the past",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00097591",
+   "verified": true,
+   "id": "NCT00097591-r2",
+   "quote_short": "an ischemic stroke within the last 3 months",
+   "quote_whole_clause": true,
+   "clause_fix": "whole clause; a stroke of either kind in 3 months keeps a person out, so the 90-day rule stands"
+  },
+  {
+   "quote": "A person who has had an ischemic stroke within the last 3 months or a hemorrhagic stroke at any time in the past",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00097591",
+   "verified": true,
+   "id": "NCT00097591-r3",
+   "quote_short": "a hemorrhagic stroke at any time in the past",
+   "quote_whole_clause": true,
+   "clause_fix": "whole clause"
+  },
+  {
+   "quote": "on medication that can cause bleeding",
+   "dim": "anticoagulant",
+   "kind": "exclude",
+   "field": "anticoag_qualitative",
+   "op": "has",
+   "value": "any",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00097591",
+   "verified": true,
+   "id": "NCT00097591-r4"
+  },
+  {
+   "quote": "the receipt of any thienopyridine within 5 days of randomization",
+   "dim": "antiplatelet",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": [
+    "p2y12",
+    "dual_antiplatelet"
+   ],
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4151878/",
+   "verified": true,
+   "id": "NCT00097591-r5",
+   "pmcid": "PMC4151878",
+   "source_label": "a paper from this trial's data (secondary analysis, 2012)",
+   "agent_url": null,
+   "europepmc": {
+    "pmcid": "PMC4151878",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4151878/fullTextXML",
+    "verified": false,
+    "how": "Europe PMC did not return the full text: HTTP Error 500: ",
+    "checked_at": "2026-12-11T14:08:17Z"
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2012)",
+  "year": 2012,
+  "source_type": "paper",
+  "pmcid": "PMC4151878",
+  "doi": "10.1016/j.jtcvs.2012.07.059",
+  "title": "Transfusion outcomes in patients undergoing coronary artery bypass grafting treated with prasugrel or clopidogrel: TRITON-TIMI 38 retrospective data analysis",
+  "licence": "This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.",
+  "open_licence": false,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4151878/",
+  "agent_url": null,
+  "hop_rule": "NCT00097591-r5",
+  "hop_dim": "antiplatelet",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4151878/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC4151878",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2012)",
+   "year": 2012,
+   "title": "Transfusion outcomes in patients undergoing coronary artery bypass grafting treated with prasugrel or clopidogrel: TRITON-TIMI 38 retrospective data analysis",
+   "licence": "This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.",
+   "open_licence": false,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4151878/",
+   "agent_url": null,
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4151878/fullTextXML"
+  }
+ ],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:22Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "acs",
+  "label": "acute coronary syndrome needing a stent procedure",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people diagnosed with acute coronary syndrome who were about to have a percutaneous coronary intervention",
+  "quote": "A person who has been diagnosed with acute coronary syndrome and is to undergo a percutaneous coronary intervention.",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT00097591",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 13619,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 13608,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 13,608, not 13,619."
+ },
+ "finished": {
+  "year": 2007,
+  "date": "2007-07",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "clopidogrel"
+}

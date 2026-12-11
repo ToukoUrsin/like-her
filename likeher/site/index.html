@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Like Her · was anyone like her in the trial?</title>
+<meta name="description" content="Before an older person switches to the pill her doctor offers, each pivotal trial answers in its own words: would someone like her have been let in, and what did it find for people her age? Her details never leave her browser.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/ibm-plex-serif-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#cards">Skip to the trials</a>
+<header class="top">
+  <a class="mark" href="./" aria-label="Like Her, home"><span class="dot" aria-hidden="true"></span>Like Her</a>
+  <nav aria-label="Sections"><a href="#her" data-her>Her details</a><a href="#another">Another drug</a><a href="#how">How it works</a><button type="button" class="agent-btn" data-open-agent>Ask the agent</button></nav>
+</header>
+
+<main>
+  <section class="intro" aria-labelledby="h1">
+    <h1 id="h1" data-her>Was anyone like her in the trial?</h1>
+    <p class="lede" id="lede">She is 82 and takes warfarin for atrial fibrillation. Her doctor offers one of the newer blood thinners. Four large trials tested them. Would they have let her in, and what did they find for people her age?</p>
+    <p class="verdict" id="verdict" role="status" aria-live="polite"></p>
+    <p class="proof"><span class="zero"><b data-num="sent">…</b> <span data-her>of her details sent to any AI model in our test.</span></span> In it, an AI model given the registry criteria and the patient wrongly reassured <b data-num="a-wr">…</b> people the published rules kept out. Like Her, which also reads each trial's papers or protocol: <b data-num="ours-wr">…</b>. <a href="#how">How we measured</a></p>
+    <nav class="runs" aria-label="Recorded runs"><p class="runs-h" id="run-tag">Recorded run · four newer blood thinners vs warfarin</p><div id="runs"></div></nav>
+  </section>
+
+  <div class="layout">
+    <aside class="panel" id="her" aria-labelledby="her-h">
+      <h2 id="her-h"><span data-her>Her details</span> <span class="stays">stay on this device</span></h2>
+      <p class="panel-note" data-her>Change anything and the answers update here. Nothing entered here is sent anywhere, to an AI model or to us, unless you email the questions sheet yourself. The chat's AI model is told only which word to use, her or him. In the agent chat only drug and trial names and plain question words are sent; every other word is removed first.</p>
+      <p class="kept-note fine" id="kept-note" hidden></p>
+      <p class="jump" id="jump" hidden></p>
+      <form id="her-form" autocomplete="off">
+        <div class="row2">
+          <label>Age<input name="age" type="number" inputmode="numeric" min="18" max="120" value="82"></label>
+          <label>Sex<select name="sex"><option value="female" selected>Woman</option><option value="male">Man</option></select></label>
+        </div>
+        <label>Kidney value: creatinine clearance <small>(mL/min)</small><input name="crcl" type="number" inputmode="decimal" min="1" max="200" step="0.1" value="27"></label>
+        <details class="helper"><summary>Don't know it? Work it out</summary>
+          <p data-her>Her letter or lab report may say “creatinine”. With her weight we can work out the clearance (Cockcroft-Gault), here on this device.</p>
+          <div class="row2"><label>Creatinine <small>(mg/dL)</small><input name="creatinine" type="number" inputmode="decimal" step="0.01" min="0.2" max="15" value="1.4"></label>
+          <label>Weight <small>(kg)</small><input name="weight" type="number" inputmode="decimal" min="25" max="250" value="56"></label></div>
+          <button type="button" id="cg">Work it out</button> <span id="cg-out" role="status"></span>
+        </details>
+        <label>eGFR <small>(optional, mL/min/1.73m²)</small><input name="egfr" type="number" inputmode="decimal" min="1" max="200" value="34"></label>
+        <fieldset><legend data-her>Medicines she takes</legend>
+          <label class="chk"><input type="checkbox" name="meds" value="warfarin" checked>Warfarin</label>
+          <label class="chk"><input type="checkbox" name="meds" value="doac">A newer blood thinner (apixaban, rivaroxaban…)</label>
+          <label class="chk"><input type="checkbox" name="meds" value="aspirin">Aspirin</label>
+          <label class="chk"><input type="checkbox" name="meds" value="aspirin_high">Aspirin above 165 mg a day</label>
+          <label class="chk"><input type="checkbox" name="meds" value="p2y12">Clopidogrel or similar</label>
+          <label class="chk"><input type="checkbox" name="meds" value="dual_antiplatelet">Aspirin plus clopidogrel together</label>
+        </fieldset>
+        <fieldset><legend data-her>Her conditions</legend>
+          <label class="chk"><input type="checkbox" name="conditions" value="af" checked>Atrial fibrillation</label>
+          <label class="chk"><input type="checkbox" name="conditions" value="other_anticoag_indication">Needs a blood thinner for another reason (valve, clot)</label>
+          <label class="chk"><input type="checkbox" name="conditions" value="recent_acs">Heart attack, unstable angina or stent</label>
+          <label class="days">How many days ago? <small>(optional)</small><input name="acs_days" type="number" inputmode="numeric" min="0" max="36500" step="1"></label>
+          <label class="chk"><input type="checkbox" name="conditions" value="recent_stroke">Stroke</label>
+          <label class="days">How many days ago? <small>(optional)</small><input name="stroke_days" type="number" inputmode="numeric" min="0" max="36500"></label>
+          <label class="chk"><input type="checkbox" name="conditions" value="recent_tia">Mini-stroke (TIA)</label>
+          <label class="days">How many days ago? <small>(optional)</small><input name="tia_days" type="number" inputmode="numeric" min="0" max="36500"></label>
+          <label class="chk"><input type="checkbox" name="conditions" value="dialysis">On dialysis</label>
+          <label class="chk"><input type="checkbox" name="conditions" value="liver_disease">Liver disease</label>
+          <label class="chk"><input type="checkbox" name="conditions" value="active_bleeding">Bleeding now</label>
+        </fieldset>
+      </form>
+      <div class="meter" aria-live="polite">
+        <p><b id="sent">0</b> <span data-her>of her details from this panel sent to any AI model</span></p>
+        <p class="vs">Chat messages sent to a model: <b id="chat-n">0</b>, each shown to you first <span class="fine" data-since></span></p>
+        <p class="vs">Told to the chat's model from this panel: only the pronoun (<b id="pron">her</b>)</p>
+        <p class="vs">A chatbot would need: <b id="need">…</b></p>
+        <p class="vs" id="redacted" hidden>Removed from chat messages before sending: <b>0</b></p>
+        <button type="button" class="linkish" id="show-log">See every request this page made (<span id="req-n">0</span>)</button> <span class="fine" data-since></span>
+      </div>
+    </aside>
+
+    <section class="cards-wrap" aria-labelledby="cards-h">
+      <h2 id="cards-h" class="sr">The trials</h2>
+      <div class="consent" id="consent-card" role="region" aria-labelledby="consent-h" hidden></div>
+      <p class="live-strip" id="live-strip" hidden></p>
+      <p class="progress" id="progress" role="status"></p>
+      <ol class="cards" id="cards"></ol>
+      <section class="group" id="older-group" hidden aria-labelledby="older-h"><h3 id="older-h" class="group-h">Trials made for older adults</h3><p class="fine">Smaller trials that set out to study people in their late 70s and 80s with this drug.</p><ol class="cards" id="cards-older"></ol></section>
+      <details class="group other" id="other-group" hidden><summary>Other uses of this drug (<span id="other-n">0 trials</span>)</summary><p class="fine">Trials of the same drug for a different illness. Their rules are about other patients, so they are not counted above.</p><ol class="cards" id="cards-other"></ol></details>
+      <p class="legend" data-her><span class="pill ok">Not kept out</span> no rule we could check would have kept her out (whether she meets the trial's inclusion rules is not checked) · <span class="pill no">Kept out</span> a rule, in the trial's own words, would have kept her out · <span class="pill unk">Unclear</span> a rule we could not check</p>
+
+      <section class="another" id="another" aria-labelledby="another-h">
+        <h2 id="another-h">Check another drug</h2>
+        <form id="drug-form" class="drug-form" role="search">
+          <label for="drug" class="sr">Drug name</label>
+          <input id="drug" name="drug" list="drug-list" placeholder="Type a drug, e.g. apixaban or Eliquis" autocomplete="off" spellcheck="false">
+          <datalist id="drug-list"></datalist>
+          <button type="submit">Check</button>
+        </form>
+        <p class="drug-msg" id="drug-msg" role="alert"></p>
+        <p class="chips" id="chips"></p>
+        <p class="fine" id="drug-note">For drugs in our list, the answers first come from saved copies. When you allow it on the card, each trial's rules are read live, by trial number, from ClinicalTrials.gov and from its paper's agentic site (no AI model), and each paper quote is checked in Europe PMC's own copy of the paper. A saved copy is used for a site that does not answer within 6 seconds, and the card says so. Europe PMC is often slower (10–60 s per paper when we timed it, and sometimes no answer within a minute): until it answers, each card shows Europe PMC's copy as fetched on a given date and re-checks it live in the background. Any other drug is looked up live on ClinicalTrials.gov by its name only, after its own card; an AI model reads those trials' registry text, so that check is partial.</p>
+      </section>
+
+      <section class="sheet-cta">
+        <h2 data-her>Questions for her doctor</h2>
+        <p data-her>One page, written here from the trials' own words and her details, to print or save as PDF. Nothing is sent by this site.</p>
+        <button type="button" class="primary" id="make-sheet">Make the questions sheet</button> <span class="fine" id="sheet-note" role="status"></span>
+      </section>
+    </section>
+  </div>
+
+  <section id="how" class="band">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li data-her><b>Her details stay here.</b> They live in this page's memory and in the agent runtime's private sly_data, which no model receives. Code on this page, not a model, compares them with each trial's rules. Text typed into the chat goes out only as words from a public list (drug and trial names, statistics terms, plain question words); every other word, numbers included, becomes [removed]. You see the exact text before it is sent, and the counter counts anything of hers that still reaches a model.</li>
+      <li><b>Each rule is the trial's own sentence, read live once you allow it.</b> Until you choose on the card, the page contacts no other site and shows its saved copies with the date they were read. With your consent it asks, in parallel, ClinicalTrials.gov for the trial's entry and the agentic site of the paper each rule was quoted from (another origin) for its eligibility rules, through the agentic-web action bridge with a fixed read action, no AI model. Both are asked by trial number only. Code finds every quote again, word for word, in what they return; a quote it cannot find is not used. The paper sites and their pinned hashes are ours, so each paper quote is also checked in Europe PMC's own copy of the paper (EMBL-EBI, by PMCID), which we do not control: your browser asks www.ebi.ac.uk directly (this site's relay, which keeps Europe PMC's copy for a day, if that fails or has not answered in 1.5 s), and a check with no answer in 5 s shows Europe PMC's copy as fetched when this site was built, with its date, while the live check goes on in the background (it often takes 10–60 s, sometimes longer; the cards and the strip above them change together when it answers). The page's own code (eligibility.js) then applies the rules to her details.</li>
+      <li data-her><b>Results for people her age are quoted, not estimated.</b> If no open paper reports a result for people 75 or older, the card says so.</li>
+      <li><b>Other sites are found, not hard-coded.</b> “What does this mean?” reads the community list of agentic websites (after a card) and asks a site listed there that explains trial terms, after a second card naming it. Only the term is sent.</li>
+      <li><b>Who pays for the AI model.</b> The chat runs on your own AI key: it stays in this browser and goes only to your provider. Without one, this site pays for a small free try (3 chat turns and one live paper check a day per browser, on its small model, rate-limited). One message you send is one chat turn, however many steps the agent takes; the count drops only when the message is actually sent. A drug outside our list is read by a model on this site's server (only the trial number is sent; at most 80 new readings a day for the whole site, each kept for every visitor); that never uses your free try. Recorded runs, drug checks in our list and the questions sheet use no AI model at all.</li>
+      <li data-her><b>Other sites can ask this one.</b> Agents on other sites can call its public reads (trial lists, rules, age results, quote checks) through its action bridge. None of them touches her details.</li>
+    </ol>
+    <p class="fine" id="claims">Test results load from numbers.json.</p>
+  </section>
+</main>
+
+<aside id="agent" class="agent" aria-hidden="true" aria-label="Like Her agent">
+  <div class="agent-head"><p><b>Like Her agent</b><span id="agent-status">It can check a drug, ask a trial's paper live, explain a statistics word and make the sheet. It never sees her details: page code works out the answers.</span></p><button type="button" class="close-agent" data-close-agent aria-label="Close the agent">×</button></div>
+  <div class="agent-keys" id="agent-keys"><p><b>The chat runs on your own AI key.</b> It stays in this browser and goes only to your provider.</p><p><button type="button" class="primary" data-own-key>Use my own key</button> <button type="button" data-free-try>Try it without a key</button></p><p class="fine">The free try: 3 chat turns (one message you send is one turn) and one live paper check a day on this site's small model, paid by this site. Looking up a drug outside our list does not use it. Recorded runs, drug checks and the questions sheet need no AI model at all.</p></div>
+  <div id="agent-app"><div data-ns-slot="header" hidden></div><div data-ns-slot="chat"></div><div data-ns-slot="agents"></div></div>
+</aside>
+
+<dialog id="log-dlg" aria-labelledby="log-h"><h2 id="log-h">Every request this page made</h2><p class="fine" data-her>Counted in this page's own code: each request's address and size, <span data-since></span>. A request counts as patient details sent to a model when it goes to an AI model route and its body holds any of her values next to its label, or her private record. <a href="#" id="log-dl">Download the log</a></p><ol id="log-list"></ol><form method="dialog"><button>Close</button></form></dialog>
+<dialog id="term-dlg" aria-labelledby="term-h"><h2 id="term-h"></h2><div id="term-body"></div><form method="dialog"><button>Close</button></form></dialog>
+<section id="sheet" class="sheet" hidden aria-labelledby="sheet-h"></section>
+
+<footer class="foot">
+  <p data-her><b>Not medical advice.</b> This page shows who the trials studied, in their own words. It cannot say whether she should take a medicine. Talk to her doctor or pharmacist before any change.</p>
+  <p>Built by AI agents (Claude) run by Touko Ursin. Trial texts from ClinicalTrials.gov; papers from Europe PMC under their Creative Commons licences. Runs on the agentic-web browser runtime (Apache 2.0).</p>
+</footer>
+</body>
+</html>

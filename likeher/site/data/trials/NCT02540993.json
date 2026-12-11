@@ -1,0 +1,241 @@
+{
+ "nct": "NCT02540993",
+ "acronym": "FIDELIO-DKD",
+ "title": "Efficacy and Safety of Finerenone in Subjects With Type 2 Diabetes Mellitus and Diabetic Kidney Disease",
+ "official_title": "A Randomized, Double-blind, Placebo-controlled, Parallel-group, Multicenter, Event-driven Phase 3 Study to Investigate the Safety and Efficacy of Finerenone, in Addition to Standard of Care, on the Progression of Kidney Disease in Subjects With Type 2 Diabetes Mellitus and the Clinical Diagnosis of Diabetic Kidney Disease",
+ "drugs": [
+  "finerenone"
+ ],
+ "comparator": "Placebo",
+ "condition": "Chronic Kidney Disease",
+ "enrollment": 5734,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2020-04-14",
+ "sponsor": "Bayer",
+ "registry_url": "https://clinicaltrials.gov/study/NCT02540993",
+ "eligibility_text": "Inclusion Criteria:\n\n* Men or women ≥18 years of age\n* Type 2 diabetes mellitus (T2D) as defined by the American Diabetes Association\n* Diagnosis of chronic kidney disease (CKD) with at least one of the following criteria at run-in and screening visits:\n\n  * persistent high albuminuria (UACR ≥30 to <300 mg/g in 2 out of 3 first morning void samples) and estimated glomerular filtration rate (eGFR) ≥25 but <60 mL/min/1.73 m² (CKD EPI) and presence of diabetic retinopathy or\n  * persistent very high albuminuria (UACR ≥300 mg/g in 2 out of 3 first morning void samples) and eGFR ≥25 to <75 mL/min/1.73 m² (CKD-EPI)\n* Prior treatment with angiotensin-converting enzyme inhibitors (ACEIs) and angiotensin receptor blockers (ARBs) as follows:\n\n  * For at least 4 weeks prior to the run-in visit, subjects should be treated with either an ACEI or ARB, or both\n  * Starting with the run-in visit, subjects should be treated with only an ACEI or ARB\n  * For at least 4 weeks prior to the screening visit, subjects should be treated with the maximum tolerated labeled dose (but not below the minimal labeled dose) of only an ACEI or an ARB (not both) preferably without any adjustments to dose or choice of agent or to any other antihypertensive or antiglycemic treatment\n* Serum potassium ≤4.8 mmol/L at both the run-in and the screening visit\n\nExclusion Criteria:\n\n* Known significant non-diabetic renal disease, including clinically relevant renal artery stenosis\n* Uncontrolled arterial hypertension (ie, mean sitting systolic blood pressure (SBP) ≥170 mmHg, sitting diastolic blood pressure (DBP) ≥110 mmHg at run-in visit, or mean sitting SBP ≥160 mmHg, sitting DBP ≥100 mmHg at screening)\n* Glycated hemoglobin (HbA1c) >12%\n* Mean SBP < 90 mmHg at the run-in visit or at the screening visit\n* Clinical diagnosis of chronic heart failure with reduced ejection fraction (HFrEF) and persistent symptoms (New York Heart Association [NYHA] class II - IV) at run-in visit (class 1A recommendation for mineralcorticoid receptor antagonists [MRAs])\n* Stroke, transient ischemic cerebral attack, acute coronary syndrome, or hospitalization for worsening heart failure, in the last 30 days prior to the screening visit\n* Dialysis for acute renal failure within 12 weeks of run-in visit\n* Renal allograft in place or scheduled within next 12 months from the run-in visit",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 65.56,
+  "sd": 9.05,
+  "bands": [],
+  "of": 5674,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "https://cdn.clinicaltrials.gov/large-docs/93/NCT02540993/Prot_000.pdf",
+  "rules_added": 1,
+  "kind": "protocol"
+ },
+ "rules": [
+  {
+   "quote": "Men or women ≥18 years of age",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02540993",
+   "verified": true,
+   "id": "NCT02540993-r1"
+  },
+  {
+   "quote": "persistent very high albuminuria (UACR ≥300 mg/g in 2 out of 3 first morning void samples) and eGFR ≥25 to <75 mL/min/1.73 m² (CKD-EPI)",
+   "dim": "kidney",
+   "kind": "include",
+   "field": "egfr",
+   "op": ">=",
+   "value": 25,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02540993",
+   "verified": true,
+   "id": "NCT02540993-r2",
+   "quote_short": "eGFR ≥25 to <75 mL/min/1.73 m²",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "persistent very high albuminuria (UACR ≥300 mg/g in 2 out of 3 first morning void samples) and eGFR ≥25 to <75 mL/min/1.73 m² (CKD-EPI)",
+   "dim": "kidney",
+   "kind": "include",
+   "field": "egfr",
+   "op": "<",
+   "value": 75,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02540993",
+   "verified": true,
+   "id": "NCT02540993-r3",
+   "quote_short": "eGFR ≥25 to <75 mL/min/1.73 m²",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Dialysis for acute renal failure within 12 weeks of run-in visit",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "dialysis",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02540993",
+   "verified": true,
+   "id": "NCT02540993-r4"
+  },
+  {
+   "quote": "Known significant non-diabetic renal disease, including clinically relevant renal artery stenosis",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "kidney_qualitative",
+   "op": "has",
+   "value": "moderate",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02540993",
+   "verified": true,
+   "id": "NCT02540993-r5",
+   "plain": "kept out people with known significant kidney disease not caused by diabetes; it gives no number",
+   "quote_short": "Known significant non-diabetic renal disease",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Stroke, transient ischemic cerebral attack, acute coronary syndrome, or hospitalization for worsening heart failure, in the last 30 days prior to the screening visit",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 30,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02540993",
+   "verified": true,
+   "id": "NCT02540993-r6"
+  },
+  {
+   "quote": "Stroke, transient ischemic cerebral attack, acute coronary syndrome, or hospitalization for worsening heart failure, in the last 30 days prior to the screening visit",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 30,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02540993",
+   "verified": true,
+   "id": "NCT02540993-r7"
+  },
+  {
+   "quote": "Known significant non-diabetic renal disease, including clinically relevant renal artery",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "kidney_qualitative",
+   "op": "has",
+   "value": "any",
+   "unit": null,
+   "source": "protocol",
+   "source_url": "https://cdn.clinicaltrials.gov/large-docs/93/NCT02540993/Prot_000.pdf",
+   "verified": true,
+   "id": "NCT02540993-r8",
+   "source_label": "the trial's protocol (posted on ClinicalTrials.gov)",
+   "plain": "kept out people with known significant kidney disease not caused by diabetes; it gives no number"
+  }
+ ],
+ "paper": {
+  "kind": "protocol",
+  "label": "the trial's protocol (posted on ClinicalTrials.gov)",
+  "year": null,
+  "source_type": "protocol",
+  "pmcid": null,
+  "doi": null,
+  "title": "Trial protocol posted on ClinicalTrials.gov (Prot_000.pdf)",
+  "licence": null,
+  "open_licence": false,
+  "url": "https://cdn.clinicaltrials.gov/large-docs/93/NCT02540993/Prot_000.pdf",
+  "agent_url": null
+ },
+ "papers": [],
+ "age_result": {
+  "quote": "In this study, markers of kidney damage (eGFR decline and UACR) were reduced with finerenone in age subgroups; however, no benefit on kidney outcomes was observed in the ≥75 years age group.",
+  "pmcid": "PMC10952937",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10952937/",
+  "title": "Finerenone cardiovascular and kidney outcomes by age and sex: FIDELITY post hoc analysis of two phase 3, multicentre, double-blind trials",
+  "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC10952937/",
+  "verified": true,
+  "note": "FIDELITY: pooled analysis of FIDELIO-DKD and FIGARO-DKD",
+  "kind": "own_trial_data",
+  "paper_kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2024)",
+  "year": 2024,
+  "europepmc": {
+   "pmcid": "PMC10952937",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10952937/fullTextXML",
+   "verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+   "checked_at": "2026-12-11T14:08:17Z"
+  },
+  "at": {
+   "part": "section",
+   "section_index": 23,
+   "section": "Discussion",
+   "start": 4401,
+   "end": 4591
+  },
+  "text_sha256": "56deb23e7be56689d78ef097a703106e5a1a674dc8179cbd417ca5e64a5df210"
+ },
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "ckd",
+  "label": "chronic kidney disease in type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with chronic kidney disease who also had type 2 diabetes and met certain urine protein and kidney function levels",
+  "quote": "Diagnosis of chronic kidney disease (CKD) with at least one of the following criteria at run-in and screening visits:",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT02540993",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 5734,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 5674,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 5,674, not 5,734."
+ },
+ "finished": {
+  "year": 2020,
+  "date": "2020-04-14",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

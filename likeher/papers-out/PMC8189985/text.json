@@ -1,0 +1,293 @@
+{
+  "title": "Efficacy, Safety, and Exposure of Apixaban in Patients with High Body Weight or Obesity and Venous Thromboembolism: Insights from AMPLIFY",
+  "authors": [
+    "Cohen AT, Pan S, Byon W, Ilyas BS, Taylor T, Lee TC."
+  ],
+  "journal": "Advances in Therapy",
+  "year": "2021",
+  "ids": {
+    "pmcid": "PMC8189985",
+    "pmid": "33890242",
+    "doi": "10.1007/s12325-021-01716-8"
+  },
+  "license": "cc by-nc",
+  "abstract": "AbstractIntroductionAs a result of limited clinical data, guidelines do not recommend the use of non-vitamin K antagonist oral anticoagulants in patients who weigh > 120 kg or have a body mass index (BMI) > 40 kg/m2.MethodsThis post hoc analysis of the AMPLIFY trial evaluated the efficacy (venous thromboembolism [VTE]/VTE-related death), safety (major and composite of major and clinically relevant non-major [CRNM] bleeding), and exposure of apixaban compared with enoxaparin followed by warfarin for the treatment of VTE by body weight (≤ 60, > 60 to < 100, ≥ 100 to < 120, ≥ 120 kg) and BMI (≤ 25, > 25 to 30, > 30 to 35, > 35 to 40, > 40 kg/m2).ResultsAmong the AMPLIFY safety population, 5384 and 5359 patients had recorded body weight (range 28.9 to 222.0 kg; ≥ 120 kg, n = 290) and BMI (range 12.5–71.8 kg/m2; > 40 kg/m2, n = 263), respectively. The rates of recurrent VTE/VTE-related death for apixaban versus enoxaparin/warfarin were similar across body weight subgroups: relative risks (RR; 95% confidence intervals [CI]) were 0.63 (0.23, 1.72), 0.99 (0.65, 1.50), 0.77 (0.34, 1.72), and 0.20 (0.02, 1.72) for the ≤ 60, > 60 to < 100, ≥ 100 to < 120, and ≥ 120 kg groups, respectively (Pinteraction = 0.44). The rates of major bleeding were lower with apixaban versus enoxaparin/warfarin; RRs (95% CI) were 0.15 (0.02, 1.15), 0.41 (0.21, 0.77), not estimable, and 0.34 (0.04, 3.22), respectively (Pinteraction = not estimable). The rates of major/CRNM bleeding were significantly lower for apixaban versus enoxaparin/warfarin; RRs (95% CI) were 0.46 (0.24, 0.89), 0.49 (0.38, 0.63), 0.30 (0.16, 0.58), and 0.28 (0.12, 0.66), respectively (Pinteraction = 0.36). Similar trends were seen in the BMI subgroups. There was a modest, not clinically meaningful, decrease (< 30%) in the median predicted exposure with increasing body weight (n = 281).ConclusionsThe findings of this post hoc analysis support the use of apixaban in patients with body weight ≥ 120 kg or BMI > 40 kg/m2.Trial Regis",
+  "sections": [
+    {
+      "name": "Introduction",
+      "sentences": [
+        "As a result of limited clinical data, guidelines do not recommend the use of non-vitamin K antagonist oral anticoagulants in patients who weigh > 120 kg or have a body mass index (BMI) > 40 kg/m2."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "This post hoc analysis of the AMPLIFY trial evaluated the efficacy (venous thromboembolism [VTE]/VTE-related death), safety (major and composite of major and clinically relevant non-major [CRNM] bleeding), and exposure of apixaban compared with enoxaparin followed by warfarin for the treatment of VTE by body weight (≤ 60, > 60 to < 100, ≥ 100 to < 120, ≥ 120 kg) and BMI (≤ 25, > 25 to 30, > 30 to 35, > 35 to 40, > 40 kg/m2)."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "Among the AMPLIFY safety population, 5384 and 5359 patients had recorded body weight (range 28.9 to 222.0 kg; ≥ 120 kg, n = 290) and BMI (range 12.5–71.8 kg/m2; > 40 kg/m2, n = 263), respectively.",
+        "The rates of recurrent VTE/VTE-related death for apixaban versus enoxaparin/warfarin were similar across body weight subgroups: relative risks (RR; 95% confidence intervals [CI]) were 0.63 (0.23, 1.72), 0.99 (0.65, 1.50), 0.77 (0.34, 1.72), and 0.20 (0.02, 1.72) for the ≤ 60, > 60 to < 100, ≥ 100 to < 120, and ≥ 120 kg groups, respectively (Pinteraction = 0.44).",
+        "The rates of major bleeding were lower with apixaban versus enoxaparin/warfarin; RRs (95% CI) were 0.15 (0.02, 1.15), 0.41 (0.21, 0.77), not estimable, and 0.34 (0.04, 3.22), respectively (Pinteraction = not estimable).",
+        "The rates of major/CRNM bleeding were significantly lower for apixaban versus enoxaparin/warfarin; RRs (95% CI) were 0.46 (0.24, 0.89), 0.49 (0.38, 0.63), 0.30 (0.16, 0.58), and 0.28 (0.12, 0.66), respectively (Pinteraction = 0.36).",
+        "Similar trends were seen in the BMI subgroups.",
+        "There was a modest, not clinically meaningful, decrease (< 30%) in the median predicted exposure with increasing body weight (n = 281)."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "The findings of this post hoc analysis support the use of apixaban in patients with body weight ≥ 120 kg or BMI > 40 kg/m2."
+      ]
+    },
+    {
+      "name": "Trial Registration Number",
+      "sentences": [
+        "NCT00643201"
+      ]
+    },
+    {
+      "name": "Supplementary Information",
+      "sentences": [
+        "The online version contains supplementary material available at 10.1007/s12325-021-01716-8.",
+        "Keywords: Apixaban, Body mass index, Body weight, Enoxaparin, Venous thromboembolism, Warfarin"
+      ]
+    },
+    {
+      "name": "Digital Features",
+      "sentences": [
+        "This article is published with digital features, including a summary slide and graphical plain language summary, to facilitate understanding of the article.",
+        "To view digital features for this article go to https://doi.org/10.6084/m9.figshare.13705642."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Obesity affects over 650 million adults worldwide; between 1975 and 2016, the worldwide prevalence of obesity nearly tripled and continues to increase.",
+        "Obesity is a risk factor for thrombotic disorders, including venous thromboembolism (VTE), due to disruption of the balance between prothrombotic and antithrombotic adipokines, which leads to chronic inflammation, impaired fibrinolysis, and enhanced platelet activation inducing the coagulation cascade.",
+        "Studies have reported up to a 6.2-fold increase in the risk of VTE due to obesity.",
+        "The International Society on Thrombosis and Haemostasis guidelines for the treatment of VTE do not recommend the use of non-vitamin K antagonist oral anticoagulants (NOACs) in patients who weigh > 120 kg or have a body mass index (BMI) > 40 kg/m2 because of limited clinical data in this population.",
+        "In addition, there is some concern regarding underdosing with NOACs in patients in this body weight or BMI category with VTE because of decreased drug exposures, reduced peak concentrations, and shorter half-lives with increasing weight.",
+        "Apixaban, a factor Xa (FXa) inhibitor, is approved for the treatment and secondary prevention of VTE, the prophylaxis of VTE after hip or knee surgery, and the prevention of stroke in patients with non-valvular atrial fibrillation.",
+        "It is administered in fixed doses with no dose adjustment for body weight alone.",
+        "A population pharmacokinetic (PK) analysis showed that apixaban PK characteristics in patients with VTE were generally consistent with observations in healthy subjects.",
+        "Additionally, no statistically significant relationship was found between apixaban exposure and clinical endpoints in an exposure–response analysis.",
+        "A PK study in healthy subjects, using a single dose of apixaban (10 mg), showed that apixaban exposure (AUC) was approximately 23% lower in the high body weight (≥ 120 kg) group and approximately 20% higher in the low body weight (≤ 50 kg) group compared with the reference group (65–85 kg).",
+        "These modest changes in exposure were not considered to be clinically meaningful.",
+        "The AMPLIFY trial (NCT00643201), an active-controlled, parallel-group, double-blind, triple-dummy, randomized study, showed that a 6-month treatment course of oral apixaban monotherapy was non-inferior to enoxaparin followed by warfarin in reducing the rate of recurrent VTE or VTE-related death and was associated with less major bleeding.",
+        "Consistent results were demonstrated in subgroup analyses of VTE or VTE-related death and major bleeding by body weight (≤ 60, > 60 to < 100, and ≥ 100 kg) and BMI (≤ 25, > 25 to 30, > 30 to 35, and > 35 kg/m2).",
+        "However, the efficacy and safety of apixaban in patients with body weight ≥ 120 kg and BMI > 40 kg/m2 remain unknown.",
+        "The objective of this post hoc analysis of the AMPLIFY trial was to extend the previous subgroup analyses to explore the efficacy, safety, and exposure of apixaban for the treatment of VTE in patients with a body weight ≥ 120 kg or BMI > 40 kg/m2."
+      ]
+    },
+    {
+      "name": "Study Design and Population",
+      "sentences": [
+        "The study design, methods, and primary results of the AMPLIFY trial have been published previously.",
+        "Briefly, patients were eligible for inclusion in the study if they were aged 18 years or older with an objectively confirmed, symptomatic proximal deep vein thrombosis (DVT) involving the popliteal, femoral, or iliac veins, or acute symptomatic pulmonary embolism (PE) with or without DVT.",
+        "Exclusion criteria were active bleeding, a high risk of bleeding, or other contraindications to treatment with enoxaparin and warfarin.",
+        "Patients with cancer whose VTE was to be treated for 6 months or more with low molecular weight heparin were excluded.",
+        "Patients were also excluded if their DVT or PE was provoked in the absence of a persistent risk factor for recurrence; if less than 6 months of anticoagulant treatment was planned; or if they had another indication for long-term anticoagulation therapy, dual antiplatelet therapy, treatment with aspirin at a dosage of more than 165 mg daily, or treatment with potent inhibitors of cytochrome P450 3A4.",
+        "The protocol was approved by the institutional review board of each participating study center (full list of institutional review boards that approved the study is included as supplementary material).",
+        "All patients provided written informed consent.",
+        "This study was conducted in accordance with the Declaration of Helsinki.",
+        "An independent committee unaware of study group assignments adjudicated all suspected outcomes.",
+        "No patients were involved in the design of the study or the dissemination of the results.",
+        "Randomization was stratified by the qualifying index event (DVT alone or PE with or without DVT).",
+        "Eligible patients were randomized 1:1 to apixaban (10 mg twice daily) for the first 7 days followed by 5 mg twice daily for 6 months, or to subcutaneous enoxaparin (1 mg/kg of body weight every 12 h) for at least 5 days and warfarin initiated concomitantly and continued for 6 months.",
+        "The warfarin dosage was adjusted to an international normalized ratio (INR) of 2.0–3.0.",
+        "Enoxaparin was discontinued when a blinded INR of 2.0 or more was achieved.",
+        "To measure apixaban plasma concentrations, blood samples were collected at steady state at − 2 h (ca. 2 h prior to dosing), 0 h (pre-dose), and 2 and 4 h post-dose."
+      ]
+    },
+    {
+      "name": "Outcomes",
+      "sentences": [
+        "In this post hoc analysis, patients were analyzed according to body weight (≤ 60, > 60 to < 100, ≥ 100 to < 120, and ≥ 120 kg) and BMI categories (≤ 25, > 25 to 30, > 30 to 35, > 35 to 40, and > 40 kg/m2).",
+        "The primary efficacy outcome was the incidence of the adjudicated composite of recurrent symptomatic VTE or VTE-related death.",
+        "Recurrent VTE included fatal or nonfatal PE and DVT.",
+        "Causes of death were classified as related to VTE, cardiovascular disease, bleeding, or other causes.",
+        "PE was considered the cause of death if there was objective documentation, or if death could not be attributed to another documented cause and PE could not be ruled out.",
+        "The primary safety outcome was adjudicated major bleeding and the secondary safety outcome was the composite of major bleeding and clinically relevant non-major (CRNM) bleeding.",
+        "Major bleeding was defined as overt bleeding associated with a decrease in the hemoglobin level of ≥ 2 g/dL, requiring the transfusion of ≥ 2 units of blood, occurring into a critical site (intracranial, intraspinal, intraocular, pericardial, intra-articular, intramuscular with compartment syndrome, or retroperitoneal), or contributing to death.",
+        "CRNM bleeding was defined as overt bleeding not meeting the criteria for major bleeding but associated with medical intervention, contact with a physician, interruption of the study drug, or discomfort or impairment in carrying out activities of daily life.",
+        "The criteria for the diagnosis and adjudication of all outcomes have been previously reported.",
+        "Finally, a population PK analysis was conducted to characterize apixaban exposure in patients treated for VTE as published previously."
+      ]
+    },
+    {
+      "name": "Statistical Analysis",
+      "sentences": [
+        "All efficacy analyses included data for patients in the intention-to-treat population for whom the outcome status at 6 months was documented.",
+        "Patients with missing endpoint events were excluded from the efficacy analysis.",
+        "All safety analyses included data obtained from treated patients during the study treatment period, defined as the time from the administration of the first dose until 48 h after the last dose was administered.",
+        "For each subgroup, the relative risk (RR) and 95% confidence intervals (CIs) were calculated using the Cochran–Mantel–Haenszel test, stratified by index event strata.",
+        "The 95% CIs for single event rates were calculated on the basis of the Wald asymptotic confidence limits.",
+        "P values for interaction were based on a logistic model using Wald’s chi-square test.",
+        "Using the published population PK analysis of apixaban in patients undergoing VTE treatment, steady-state daily (0–24 h) exposure was predicted for each patient using the empirical Bayes’ prediction of their oral clearance value from the final population PK model and total daily dosage of apixaban, and was summarized by body weight category."
+      ]
+    },
+    {
+      "name": "Patient Population and Baseline Characteristics",
+      "sentences": [
+        "Of the 5395 patients who were randomized and included in the safety population of AMPLIFY, 5384 and 5359 patients had recorded body weight and BMI, respectively.",
+        "The ranges of body weight and BMI for the trial were 28.9–222.0 kg and 12.5–71.8 kg/m2, respectively.",
+        "Among these patients, 290 had a body weight ≥ 120 kg and 263 had a BMI > 40 kg/m2.",
+        "The baseline demographics and clinical characteristics of patients by body weight group are shown in Table 1.",
+        "Patients in the ≥ 120 kg group were younger than those in lower body weight groups and were less likely to be female than those in the ≤ 60 and > 60 to < 100 kg body weight groups.",
+        "As expected, mean BMI increased across body weight groups.",
+        "Creatinine clearance was normal in most patients who weighed ≥ 100 to < 120 or ≥ 120 kg.",
+        "The clinical presentation of VTE did not differ by body weight group; however, patients weighing ≥ 100 to < 120 or ≥ 120 kg were more likely to have had a previous VTE than those in lower weight groups.",
+        "There was an increase in the percentage of patients with diabetes, hypercholesterolemia, and hypertension with increasing body weight.",
+        "The baseline demographic and clinical characteristics of patients by BMI category are shown in Table 2.",
+        "Similar trends were seen across BMI groups as for body weight groups with some exceptions: age was similar among BMI groups and patients were more likely to be female in higher BMI groups."
+      ]
+    },
+    {
+      "name": "Efficacy and Safety Outcomes",
+      "sentences": [
+        "The rates of recurrent VTE or VTE-related death were similar between apixaban-treated and enoxaparin/warfarin-treated patients across body weight groups (Fig. 1a).",
+        "The RRs (95% CI) for the ≤ 60, > 60 to < 100, and ≥ 100 to < 120 kg groups were 0.63 (0.23, 1.72), 0.99 (0.65, 1.50), and 0.77 (0.34, 1.72), respectively.",
+        "The ≥ 120 kg group had the lowest RR: 0.20 (95% CI 0.02, 1.72).",
+        "No treatment by body weight interaction was observed (Pinteraction = 0.44).",
+        "Major bleeding rates were numerically lower with apixaban compared with enoxaparin/warfarin across body weight groups with point estimates of RR of 0.15 to 0.41 (Fig. 1b).",
+        "The RR (95% CI) of major bleeding for the ≥ 120 kg group was 0.34 (0.04, 3.22).",
+        "No major bleeding episodes were reported in the ≥ 100 to < 120 kg group receiving apixaban; thus, the Pinteraction for treatment by body weight was not estimable.",
+        "The rates of major or CRNM bleeding were significantly lower in apixaban-treated patients compared with enoxaparin/warfarin-treated patients across all body weight groups (Fig. 1c).",
+        "The RRs (95% CI) for the ≤ 60, > 60 to < 100, ≥ 100 to < 120, and ≥ 120 kg groups were 0.46 (0.24, 0.89), 0.49 (0.38, 0.63), 0.30 (0.16, 0.58), and 0.28 (0.12, 0.66), respectively.",
+        "No treatment by body weight interaction was observed (Pinteraction = 0.36).",
+        "The efficacy and safety results by BMI group were similar to those seen across body weight groups (Fig. 2)."
+      ]
+    },
+    {
+      "name": "Exposure Outcomes",
+      "sentences": [
+        "Apixaban plasma concentrations were measured for 281 patients: 16, 199, 45, and 21 patients in the ≤ 60, > 60 to < 100, ≥ 100 to < 120, and ≥ 120 kg body weight groups, respectively.",
+        "There was a modest decrease (< 30%) in the median predicted exposure with increasing body weight (Fig. 3).",
+        "The exposure range was similar among body weight categories with overlapping quartiles."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "The presumed decrease in NOAC exposure in patients with body weight ≥ 120 kg or BMI > 40 kg/m2 has raised concern regarding potential underdosing and associated lack of efficacy in patients with VTE.",
+        "Therefore, this post hoc analysis focused on patients with body weight ≥ 120 kg or BMI of > 40 kg/m2 with VTE who participated in the AMPLIFY trial.",
+        "Compared with enoxaparin/warfarin, fixed-dose apixaban without any dose adjustments was not associated with a higher risk of recurrent VTE or VTE-related death in patients with VTE, including those with body weight ≥ 120 kg or BMI > 40 kg/m2.",
+        "Consistent with the overall results of the AMPLIFY trial, the rates of recurrent VTE or VTE-related death were similar between treatments, with lower rates of bleeding (major and composite of major and CRNM bleeding) occurring with apixaban compared with enoxaparin/warfarin across increasing body weight and BMI groups, including in those with obesity and high body weight.",
+        "Apixaban exposures by body weight category were consistent with the overall population PK analysis.",
+        "Among the subset of AMPLIFY patients in whom apixaban plasma concentrations were measured, there was a modest decrease of < 30% in apixaban exposure in the ≥ 120 kg group compared with the > 60 to < 100 kg group, which had the most patients.",
+        "The magnitude of this decrease is consistent with the results of a study of apixaban exposure in healthy subjects with extremes of body weight.",
+        "This is not considered clinically meaningful because similar magnitudes of changes have been observed in male individuals, or patients with moderate renal impairment, or patients receiving concomitant diltiazem, a moderate inhibitor of CYP3A4, without altering the benefit–risk profile of apixaban or requiring dose adjustment.",
+        "This is supported by the observed relative risk of recurrent VTE or VTE-related death in apixaban-treated patients in the ≥ 120 kg and > 40 mg/kg2 groups being no greater than that in lower body weight or BMI groups.",
+        "Additionally, an observational study in 100 patients with a median BMI of 45 kg/m2 found that obese or high body weight patients typically achieve therapeutic FXa inhibitor concentrations, with no relationship between FXa inhibitor concentrations at peak or trough and body weight or BMI.",
+        "Thus, despite the modest decrease in apixaban exposure in the ≥ 120 kg group, our analysis does not suggest that high body weight or obesity unfavorably affect the efficacy of apixaban for the treatment of VTE.",
+        "Evidence for NOAC use in patients with extremes of body weight is sparse, both for the treatment of VTE and the prevention of stroke in patients with non-valvular atrial fibrillation; however, apixaban and rivaroxaban appear to have the most favorable efficacy and safety profiles.",
+        "The EINSTEIN DVT/PE studies showed no association between body weight (≤ 50, > 50 to < 100, ≥ 100 kg) or BMI (< 25, ≥ 25 to < 30, ≥ 30 to < 35, and ≥ 35 kg/m2) and risk of recurrent VTE (Ptrend = 0.87 and 0.62, respectively), major bleeding (Ptrend = 0.24 and 0.36, respectively), or clinically relevant bleeding (Ptrend = 0.17 and 0.63, respectively) in rivaroxaban-treated patients.",
+        "Major bleeding events were numerically lower in rivaroxaban-treated patients across all body weight and BMI categories.",
+        "The pre-specified subgroup analysis of the AMPLIFY trial by body weight (≤ 60, > 60 to < 100, and ≥ 100 kg) showed no significant differences between apixaban and enoxaparin/warfarin for the outcome of recurrent VTE; furthermore, apixaban-treated patients had a lower rate of major bleeding.",
+        "Similar results were shown for BMI groups (≤ 25, > 25 to 30, > 30 to 35, and > 35 kg/m2).",
+        "The current analysis confirms and extends these results in obese patients with body weight ≥ 120 kg or BMI > 40 kg/m2.",
+        "Several observational studies have shown that NOACs have a similar effectiveness and similar rates of bleeding compared with warfarin in obese patients treated for VTE; however, most of these studies did not differentiate between individual NOACs.",
+        "A meta-analysis of five observational studies showed that the use of NOACs in obese patients with body weight > 120 kg or BMI > 40 kg/m2 was non-inferior to warfarin with regard to effectiveness (VTE recurrence) and safety (major bleeding).",
+        "Further observational studies have shown consistent results.",
+        "A retrospective cohort study in 1840 obese patients (> 100 and < 300 kg) with acute VTE treated at an integrated delivery system of 40 academic, community, and specialty hospitals in the USA found that NOACs and warfarin had similar effectiveness and safety (no significant differences in the rates of VTE recurrence or bleeding, respectively).",
+        "Another study in 366 patients with a BMI ≥ 40 kg/m2 prescribed an anticoagulant for venous thromboembolism (apixaban, n = 47; rivaroxaban, n = 152; warfarin, n = 167) found the incidences of recurrent VTE and major bleeding to be similar between each NOAC and warfarin.",
+        "An analysis of the Mayo Clinic VTE Registry consisting of 2577 patients with VTE receiving anticoagulant treatment (apixaban, n = 772; rivaroxaban, n = 502) found similar rates of recurrent VTE and major bleeding between apixaban-treated and rivaroxaban-treated patients across body weight groups (< 60, 60 to 120, and > 120 kg).",
+        "Observational data comparing rivaroxaban with warfarin are available from a propensity score-matched analysis using pooled data from two US claims databases.",
+        "Results showed that morbidly obese patients (based on ICD-9/10 codes) with VTE treated with rivaroxaban had similar risks of recurrent VTE and major bleeding compared with those treated with warfarin.",
+        "Because our analysis was performed in the setting of a randomized, double‐blind, active‐controlled clinical trial, the possibility of treatment selection bias and treatment‐related management decisions are minimized.",
+        "Other strengths of this analysis are the inclusion of patients with extremes of body weight, particularly ≥ 120 kg and BMI > 40 kg/m2; central adjudication of all VTE and bleeding events by an independent committee blinded to treatment assignment; and assessment of apixaban exposure from a representative set of study patients which spanned across all body weight and BMI categories.",
+        "However, the results of this post hoc analysis are only hypothesis-generating.",
+        "As body weight and BMI were assessed only at baseline, clinical outcomes may have been impacted by any body weight and BMI changes among patients during the trial.",
+        "In addition, because patients in a clinical trial tend to have fewer comorbidities and concomitant medications, apixaban exposure may be different in a real-world population, and this could be further pronounced in the obese population.",
+        "Other limitations of this analysis include the low numbers of patients in the ≥ 120 kg body weight and BMI > 40 kg/m2 groups, a small number of patients (approximately 5% of patients in AMPLIFY) in the population PK analysis, and a relatively short follow-up duration."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "In this post hoc analysis, the efficacy and safety of apixaban in patients with body weight ≥ 120 kg or BMI > 40 kg/m2 were consistent with the main results of the AMPLIFY trial.",
+        "Across different body weight or BMI categories, compared with enoxaparin/warfarin, apixaban had similar rates of recurrent VTE or VTE-related death and lower rates of major bleeding (significant for body weight > 60 to < 100 kg and BMI > 35 to 40 kg/m2 groups) and the composite of major or CRNM bleeding (significant for all groups).",
+        "There were no clinically meaningful differences in apixaban exposure between patients in the high and low body weight groups.",
+        "Taken together, the findings of this post hoc analysis support the use of apixaban in patients with body weight ≥ 120 kg or BMI > 40 kg/m2.",
+        "Prospective studies evaluating the efficacy and safety of apixaban for the treatment of VTE in obese patients with body weight ≥ 120 kg or BMI > 40 kg/m2 are needed to confirm these findings and inform clinical decisions."
+      ]
+    },
+    {
+      "name": "Supplementary Information",
+      "sentences": [
+        "Below is the link to the electronic supplementary material."
+      ]
+    },
+    {
+      "name": "Acknowledgments",
+      "sentences": [
+        "The authors would like to thank all study participants for their involvement in the study."
+      ]
+    },
+    {
+      "name": "Funding",
+      "sentences": [
+        "Bristol Myers Squibb and Pfizer sponsored the AMPLIFY trial and the analysis reported here.",
+        "The sponsors collected and maintained the data, and the academic authors had access to the data at all times through the sponsors.",
+        "The sponsors supported the journal’s rapid service fee."
+      ]
+    },
+    {
+      "name": "Medical Writing and Editorial Assistance",
+      "sentences": [
+        "Professional medical writing and editorial assistance were provided by Raya Mahbuba at Caudex and were funded by Bristol Myers Squibb and Pfizer."
+      ]
+    },
+    {
+      "name": "Authorship",
+      "sentences": [
+        "All named authors meet the International Committee of Medical Journal Editors (ICMJE) criteria for authorship for this article, take responsibility for the integrity of the work as a whole, and have given their approval for this version to be published."
+      ]
+    },
+    {
+      "name": "Prior Publication",
+      "sentences": [
+        "The analysis of the results by body weight group were presented at the 61st American Society of Hematology (ASH) Annual Meeting and Exposition; December 7–10, 2019; Orlando, FL, USA."
+      ]
+    },
+    {
+      "name": "Disclosures",
+      "sentences": [
+        "Alexander Cohen has received research support from Bayer, Boehringer Ingelheim, Bristol Myers Squibb, Daiichi Sankyo, GlaxoSmithKline, Merck Serono, Johnson and Johnson, Mitsubishi Pharma, Pfizer, Sanofi, and Schering Plough.",
+        "Additionally, Alexander Cohen has received consultant fees and/or honoraria from Astellas, Bayer, Boehringer Ingelheim, Bristol Myers Squibb, Daiichi Sankyo, GlaxoSmithKline, Johnson and Johnson, Merck Serono, Mitsubishi Pharma, Pfizer, Portola Pharmaceuticals, Sanofi, Schering Plough, Takeda, and XO1.",
+        "Sharon Pan is an employee of Pfizer.",
+        "Wonkyung Byon, Bushra S. Ilyas, and Theodore C. Lee are employees and hold stock options and/or bond holdings in Pfizer.",
+        "Thomas Taylor has nothing to disclose."
+      ]
+    },
+    {
+      "name": "Compliance with Ethics Guidelines",
+      "sentences": [
+        "The protocol was approved by the institutional review board of each participating study center (full list of institutional review boards that approved the study is included as supplementary material).",
+        "All patients provided written informed consent.",
+        "This study was conducted in accordance with the Declaration of Helsinki."
+      ]
+    },
+    {
+      "name": "Data Availability",
+      "sentences": [
+        "All data generated or analyzed during this study are included in this published article as supplementary information files.",
+        "The datasets generated during and/or analyzed during the current study are available from the corresponding author on reasonable request."
+      ]
+    },
+    {
+      "name": "Data Availability Statement",
+      "sentences": [
+        "All data generated or analyzed during this study are included in this published article as supplementary information files.",
+        "The datasets generated during and/or analyzed during the current study are available from the corresponding author on reasonable request."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC8189985",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

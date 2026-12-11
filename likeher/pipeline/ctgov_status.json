@@ -1,0 +1,2117 @@
+{
+ "fetched_at": "2026-12-11T17:27:38.540Z",
+ "source": "https://clinicaltrials.gov/api/v2/studies/<NCT>?fields=protocolSection.statusModule,protocolSection.armsInterventionsModule.armGroups",
+ "studies": {
+  "NCT00049829": {
+   "completion": null,
+   "primary_completion": {
+    "date": "2006-06",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": []
+  },
+  "NCT00089791": {
+   "completion": {
+    "date": "2008-06-17",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2008-06-17",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Denosumab 60 mg Q6M",
+     "Drug: Denosumab"
+    ]
+   ]
+  },
+  "NCT00094302": {
+   "completion": {
+    "date": "2013-06",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2013-06",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Spironolactone",
+     "Drug: Spironolactone"
+    ]
+   ]
+  },
+  "NCT00097591": {
+   "completion": {
+    "date": "2007-07",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2007-07",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Prasugrel",
+     "Drug: Prasugrel"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Clopidogrel",
+     "Drug: Clopidogrel"
+    ]
+   ]
+  },
+  "NCT00122811": {
+   "completion": {
+    "date": "2008-10",
+    "type": "ESTIMATED"
+   },
+   "primary_completion": null,
+   "status": "UNKNOWN",
+   "arms": []
+  },
+  "NCT00123955": {
+   "completion": {
+    "date": "2012-12",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2009-06",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "1",
+     "Drug: Spironolactone"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "2",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT00147602": {
+   "completion": {
+    "date": "2005-11"
+   },
+   "primary_completion": null,
+   "status": "COMPLETED",
+   "arms": []
+  },
+  "NCT00202878": {
+   "completion": {
+    "date": "2014-09-18",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2014-09-18",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "ezetimibe/simvastatin",
+     "Drug: ezetimibe/simvastatin + Drug: Placebo for simvastatin 40 mg"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "simvastatin",
+     "Drug: simvastatin + Drug: Placebo for simvastatin 40 mg + Drug: Placebo for ezetimibe 10 mg/simvastatin 40 mg combination"
+    ]
+   ]
+  },
+  "NCT00239681": {
+   "completion": {
+    "date": "2008-09",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2008-09",
+    "type": "ACTUAL"
+   },
+   "status": "TERMINATED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Rosuvastatin",
+     "Drug: Rosuvastatin"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Other: Placebo"
+    ]
+   ]
+  },
+  "NCT00262600": {
+   "completion": null,
+   "primary_completion": {
+    "date": "2009-04",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "ACTIVE_COMPARATOR",
+     "Dabigatran dose 2",
+     "Drug: Dabigatran dose 2"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Warfarin",
+     "Drug: warfarin"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Dabigatran dose 1",
+     "Drug: Dabigatran dose 1"
+    ]
+   ]
+  },
+  "NCT00291330": {
+   "completion": null,
+   "primary_completion": {
+    "date": "2009-05",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "dabigatran etexilate 150 mg",
+     "Drug: dabigatran etexilate 150 mg"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "warfarin (INR 2-3)",
+     "Drug: warfarin (INR 2-3)"
+    ]
+   ]
+  },
+  "NCT00318461": {
+   "completion": {
+    "date": "2008-11",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2007-05",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Lira 0.6 + Met",
+     "Drug: liraglutide + Drug: metformin + Drug: placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Lira 1.2 + Met",
+     "Drug: metformin + Drug: placebo + Drug: liraglutide"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Lira 1.8 + Met",
+     "Drug: metformin + Drug: placebo + Drug: liraglutide"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Met Mono",
+     "Drug: metformin + Drug: placebo"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Met + Glim",
+     "Drug: metformin + Drug: glimepiride + Drug: placebo"
+    ]
+   ]
+  },
+  "NCT00322153": {
+   "completion": {
+    "date": "2008-01",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2007-10",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Memantine ER",
+     "Drug: memantine ER"
+    ]
+   ]
+  },
+  "NCT00391872": {
+   "completion": {
+    "date": "2009-03",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2009-03",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "ACTIVE_COMPARATOR",
+     "Clopidogrel",
+     "Drug: Clopidogrel"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Ticagrelor",
+     "Drug: Ticagrelor"
+    ]
+   ]
+  },
+  "NCT00403767": {
+   "completion": {
+    "date": "2010-09",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2010-09",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Rivaroxaban",
+     "Drug: Rivaroxaban + Drug: Matching placebo for Rivaroxaban arm (Warfarin placebo)"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Warfarin",
+     "Drug: Warfarin + Drug: Matching placebo for Warfarin arm (Rivaroxaban placebo)"
+    ]
+   ]
+  },
+  "NCT00412984": {
+   "completion": {
+    "date": "2011-05-25",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2011-05-25",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "ACTIVE_COMPARATOR",
+     "1",
+     "Drug: warfarin"
+    ],
+    [
+     "EXPERIMENTAL",
+     "2",
+     "Drug: apixaban"
+    ]
+   ]
+  },
+  "NCT00418834": {
+   "completion": {
+    "date": "2008-10",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2008-10",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "ACTIVE_COMPARATOR",
+     "1",
+     "Drug: ezetimibe and atorvastatin + Drug: Placebo (unspecified)"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "2",
+     "Drug: atorvastatin + Drug: Placebo (unspecified)"
+    ]
+   ]
+  },
+  "NCT00440193": {
+   "completion": {
+    "date": "2010-04",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2010-04",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Rivaroxaban (Xarelto, BAY59-7939)",
+     "Drug: Rivaroxaban (Xarelto, BAY59-7939)"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Enoxaparin/VKA",
+     "Drug: Enoxaparin followed by VKA"
+    ]
+   ]
+  },
+  "NCT00478205": {
+   "completion": null,
+   "primary_completion": {
+    "date": "2009-06",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "1",
+     "Drug: Aricept (donepezil SR 23 mg)"
+    ],
+    [
+     "EXPERIMENTAL",
+     "2",
+     "Drug: Aricept (donepezil IR 10 mg)"
+    ]
+   ]
+  },
+  "NCT00501059": {
+   "completion": {
+    "date": "2016-11-15",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2016-11-15",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Acetylsalicylic acid (Aspirin, BAYE4465)",
+     "Drug: Aspirin (Acetylsalicylic acid, BAYE4465)"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT00643201": {
+   "completion": {
+    "date": "2013-03",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2013-03",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "ACTIVE_COMPARATOR",
+     "Apixaban",
+     "Drug: Enoxaparin + Drug: warfarin + Drug: Placebo for apixaban"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Enoxaparin + Warfarin",
+     "Drug: Placebo for enoxaparin + Drug: Placebo for warfarin + Drug: apixaban"
+    ]
+   ]
+  },
+  "NCT00662909": {
+   "completion": {
+    "date": "2009-04-22",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2009-04-22",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Mirabegron 50 mg",
+     "Drug: Mirabegron"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Mirabegron 100 mg",
+     "Drug: Mirabegron"
+    ]
+   ]
+  },
+  "NCT00744263": {
+   "completion": {
+    "date": "2013-10",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2013-10",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Biological: VACCINE: placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "13-valent pneumococcal conjugate vaccine",
+     "Biological: VACCINE: 13-valent pneumococcal conjugate vaccine"
+    ]
+   ]
+  },
+  "NCT00781391": {
+   "completion": {
+    "date": "2013-05",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2013-04",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "ACTIVE_COMPARATOR",
+     "Warfarin/placebo edoxaban",
+     "Drug: warfarin tablets + Drug: placebo edoxaban"
+    ],
+    [
+     "EXPERIMENTAL",
+     "high dose edoxaban/placebo warfarin",
+     "Drug: Edoxaban tablets (high dose regimen-60mg) + Drug: placebo warfarin"
+    ],
+    [
+     "EXPERIMENTAL",
+     "low dose edoxaban/placebo warfarin",
+     "Drug: Edoxaban tablets (low dose regimen-30mg) + Drug: placebo warfarin"
+    ]
+   ]
+  },
+  "NCT00790205": {
+   "completion": {
+    "date": "2015-03-30",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2015-03-30",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Sitagliptin",
+     "Drug: Sitagliptin"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT01032629": {
+   "completion": {
+    "date": "2017-02-22",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2017-02-22",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Canagliflozin (JNJ-28431754) 100 mg",
+     "Drug: Canagliflozin (JNJ-28431754) 100 mg"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Canagliflozin (JNJ-28431754) 300 mg",
+     "Drug: Canagliflozin (JNJ-28431754) 300 mg"
+    ]
+   ]
+  },
+  "NCT01035255": {
+   "completion": {
+    "date": "2014-05",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2014-05",
+    "type": "ACTUAL"
+   },
+   "status": "TERMINATED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "LCZ696",
+     "Drug: LCZ696 200 mg BID"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Enalapril",
+     "Drug: Enalapril 10 mg BID"
+    ]
+   ]
+  },
+  "NCT01038583": {
+   "completion": {
+    "date": "2024-04",
+    "type": "ESTIMATED"
+   },
+   "primary_completion": {
+    "date": "2017-12",
+    "type": "ACTUAL"
+   },
+   "status": "UNKNOWN",
+   "arms": [
+    [
+     null,
+     "Aspirin",
+     "Drug: 100 mg enteric-coated aspirin"
+    ],
+    [
+     null,
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT01084005": {
+   "completion": null,
+   "primary_completion": {
+    "date": "2011-06",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "linagliptin",
+     "Drug: linagliptin"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "placebo",
+     "Drug: placebo"
+    ]
+   ]
+  },
+  "NCT01131676": {
+   "completion": {
+    "date": "2015-04",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2015-04",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "BI 10773 low dose",
+     "Drug: BI 10773 low dose + Drug: Placebo BI 10773 high dose"
+    ],
+    [
+     "EXPERIMENTAL",
+     "BI 10773 high dose",
+     "Drug: BI 10773 high dose + Drug: Placebo BI 10773 low dose"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo BI 10773 high dose + Drug: Placebo BI 10773 low dose"
+    ]
+   ]
+  },
+  "NCT01165177": {
+   "completion": {
+    "date": "2015-07-27",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2014-05-09",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "GSK1437173A group",
+     "Biological: Herpes Zoster Vaccine GSK1437173A"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo group",
+     "Biological: Placebo"
+    ]
+   ]
+  },
+  "NCT01165229": {
+   "completion": {
+    "date": "2015-07-24",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2015-07-24",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Zoster vaccine group",
+     "Biological: Herpes Zoster Vaccine GSK1437173A"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo group",
+     "Biological: Placebo"
+    ]
+   ]
+  },
+  "NCT01179048": {
+   "completion": {
+    "date": "2015-12-17",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2015-12-17",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Liraglutide",
+     "Drug: liraglutide"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: placebo"
+    ]
+   ]
+  },
+  "NCT01189890": {
+   "completion": {
+    "date": "2012-10-31",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2012-10-31",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Sitagliptin",
+     "Drug: sitagliptin phosphate + Drug: Placebo to Glimepiride"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Glimepiride",
+     "Drug: Glimepiride + Drug: Placebo to Sitagliptin"
+    ]
+   ]
+  },
+  "NCT01206062": {
+   "completion": {
+    "date": "2019-03",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2016-07",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Intensive Control of SBP",
+     "Drug: Intensive control of SBP"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Standard Control of SBP",
+     "Drug: Standard control of SBP"
+    ]
+   ]
+  },
+  "NCT01343004": {
+   "completion": {
+    "date": "2014-10",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2014-10",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "BA058 80 mcg (abaloparatide)",
+     "Drug: BA058 80 mcg"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "teriparatide",
+     "Drug: teriparatide"
+    ]
+   ]
+  },
+  "NCT01394952": {
+   "completion": {
+    "date": "2018-08-21",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2018-08-21",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "1.5 mg Dulaglutide",
+     "Drug: Dulaglutide"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT01427309": {
+   "completion": {
+    "date": "2013-11",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2013-05",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "High Dose Trivalent Inactivated Influenza Vaccine",
+     "Biological: High Dose Trivalent Inactivated Influenza Vaccine"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Trivalent Inactivated Influenza Vaccine",
+     "Biological: Trivalent Inactivated Influenza Vaccine"
+    ]
+   ]
+  },
+  "NCT01492361": {
+   "completion": {
+    "date": "2018-05",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2018-05",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "AMR101",
+     "Drug: AMR101 + Drug: Statin therapy"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo + Drug: Statin therapy"
+    ]
+   ]
+  },
+  "NCT01507831": {
+   "completion": {
+    "date": "2014-11",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2014-11",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo (for alirocumab) + Drug: Lipid-Modifying Therapy (LMT)"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Alirocumab",
+     "Drug: Alirocumab + Drug: Lipid-Modifying Therapy (LMT)"
+    ]
+   ]
+  },
+  "NCT01538446": {
+   "completion": {
+    "date": "2016-05",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2016-05",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "1: Monitoring Arm",
+     "Drug: Modification of Prasugrel based on a biological assay + Device: Verify Now"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "2: Conventional Arm",
+     "Drug: prasugrel / clopidogrel"
+    ]
+   ]
+  },
+  "NCT01575834": {
+   "completion": {
+    "date": "2016-12-28",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2015-12-14",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Romosozumab",
+     "Drug: Romosozumab + Drug: Denosumab"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo + Drug: Denosumab"
+    ]
+   ]
+  },
+  "NCT01615198": {
+   "completion": {
+    "date": "2013-07",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2013-07",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "LCZ696",
+     "Drug: Placebo + Drug: LCZ696"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Olmesartan",
+     "Drug: Olmesartan + Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT01631214": {
+   "completion": {
+    "date": "2017-06-29",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2017-02-27",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "ACTIVE_COMPARATOR",
+     "Alendronate/Alendronate",
+     "Drug: Alendronate + Drug: Placebo to Romosozumab"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Romosozumab/Alendronate",
+     "Biological: Romosozumab + Drug: Alendronate + Drug: Placebo to Alendronate"
+    ]
+   ]
+  },
+  "NCT01660126": {
+   "completion": {
+    "date": "2016-11-18",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2016-11-18",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "ACTIVE_COMPARATOR",
+     "Levothyroxine",
+     "Drug: Levothyroxine"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT01663402": {
+   "completion": {
+    "date": "2018-01-23",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2018-01-23",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo + Drug: LMT"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Alirocumab 75 mg Q2W/Up to 150 mg Q2W",
+     "Drug: Alirocumab + Drug: LMT"
+    ]
+   ]
+  },
+  "NCT01709110": {
+   "completion": {
+    "date": "2016-07",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2016-07",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Teriparatide",
+     "Drug: Teriparatide + Drug: Placebo + Drug: Calcium + Drug: Vitamin D"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Risedronate",
+     "Drug: Risedronate + Drug: Placebo + Drug: Calcium + Drug: Vitamin D"
+    ]
+   ]
+  },
+  "NCT01720446": {
+   "completion": {
+    "date": "2016-03-15",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2016-03-15",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Semaglutide 0.5 mg",
+     "Drug: semaglutide"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Semaglutide 1.0 mg",
+     "Drug: semaglutide"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Semaglutide placebo 0.5 mg",
+     "Drug: placebo"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Semaglutide placebo 1.0 mg",
+     "Drug: placebo"
+    ]
+   ]
+  },
+  "NCT01730534": {
+   "completion": {
+    "date": "2018-09-11",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2018-09-11",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Dapagliflozin",
+     "Drug: Dapagliflozin 10 mg"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo tablet"
+    ]
+   ]
+  },
+  "NCT01764633": {
+   "completion": {
+    "date": "2016-11-11",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2016-11-11",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Evolocumab",
+     "Biological: Evolocumab"
+    ]
+   ]
+  },
+  "NCT01897532": {
+   "completion": {
+    "date": "2018-01-18",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2018-01-18",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Linagliptin",
+     "Drug: Linagliptin"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT01958671": {
+   "completion": {
+    "date": "2016-07-28",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2016-07-28",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Ertugliflozin 5 mg/Ertugliflozin 5 mg",
+     "Drug: Ertugliflozin 5 mg + Drug: Placebo to Ertugliflozin + Drug: Metformin + Drug: Placebo to Metformin + Drug: Glimepiride"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Ertugliflozin 15 mg/Ertugliflozin 15 mg",
+     "Drug: Ertugliflozin 5 mg + Drug: Ertugliflozin 10 mg + Drug: Metformin + Drug: Placebo to Metformin + Drug: Glimepiride"
+    ],
+    [
+     "OTHER",
+     "Placebo/Metformin",
+     "Drug: Placebo to Ertugliflozin + Drug: Metformin + Drug: Glimepiride"
+    ]
+   ]
+  },
+  "NCT01986881": {
+   "completion": {
+    "date": "2019-12-27",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2019-12-27",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Ertugliflozin, 15 mg",
+     "Drug: Ertugliflozin + Drug: Glycemic Rescue"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Ertugliflozin, 5 mg",
+     "Drug: Ertugliflozin + Drug: Placebo + Drug: Glycemic Rescue"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo + Drug: Glycemic Rescue"
+    ]
+   ]
+  },
+  "NCT02065791": {
+   "completion": {
+    "date": "2018-10-30",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2018-10-30",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Canagliflozin 100 mg",
+     "Drug: Canagliflozin"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT02216214": {
+   "completion": {
+    "date": "2018-01-02",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2017-11-29",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Mirabegron",
+     "Drug: Mirabegron"
+    ]
+   ]
+  },
+  "NCT02317198": {
+   "completion": {
+    "date": "2019-11",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2018-11",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Intervention",
+     "Drug: Clopidogrel"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Control",
+     "Drug: Ticagrelor or Prasugrel"
+    ]
+   ]
+  },
+  "NCT02540993": {
+   "completion": {
+    "date": "2020-04-14",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2020-04-14",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Finerenone (BAY94-8862)",
+     "Drug: Finerenone (BAY94-8862)"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT02545049": {
+   "completion": {
+    "date": "2021-02-02",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2021-02-02",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "BAY94-8862",
+     "Drug: Finerenone (BAY94-8862)"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT02551094": {
+   "completion": {
+    "date": "2019-07-17",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2019-07-17",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "ACTIVE_COMPARATOR",
+     "colchicine",
+     "Drug: colchicine"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "colchicine placebo",
+     "Drug: colchicine placebo"
+    ]
+   ]
+  },
+  "NCT02589600": {
+   "completion": {
+    "date": "2022-06-22",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2022-06-22",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Active Medication Group",
+     "Drug: Zoledronic acid + Dietary Supplement: vitamin D + Dietary Supplement: calcium"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo Group",
+     "Dietary Supplement: vitamin D + Dietary Supplement: calcium + Other: Saline"
+    ]
+   ]
+  },
+  "NCT02666664": {
+   "completion": {
+    "date": "2018-03-28",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2018-02-21",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "ETC-1002",
+     "Drug: ETC-1002"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT02692716": {
+   "completion": {
+    "date": "2018-09-25",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2018-09-25",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Oral semaglutide",
+     "Drug: semaglutide"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: placebo"
+    ]
+   ]
+  },
+  "NCT02753283": {
+   "completion": {
+    "date": "2023-08",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2023-08",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Women Denosumab",
+     "Drug: denosumab + Dietary Supplement: Calcium and Vitamin D"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Women Placebo Group",
+     "Drug: Placebo + Dietary Supplement: Calcium and Vitamin D"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Men Denosumab",
+     "Drug: denosumab + Dietary Supplement: Calcium and Vitamin D"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Men Placebo Group",
+     "Drug: Placebo + Dietary Supplement: Calcium and Vitamin D"
+    ]
+   ]
+  },
+  "NCT02801669": {
+   "completion": {
+    "date": "2019-12-27",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2019-12-27",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "DU-176b 15 mg group",
+     "Drug: Du-176b"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo group",
+     "Drug: placebo"
+    ]
+   ]
+  },
+  "NCT02861534": {
+   "completion": {
+    "date": "2019-09-02",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2019-06-18",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Vericiguat",
+     "Drug: Vericiguat"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo for vericiguat"
+    ]
+   ]
+  },
+  "NCT02993406": {
+   "completion": {
+    "date": "2022-11-07",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2022-11-07",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Bempedoic Acid 180 mg",
+     "Drug: Bempedoic acid 180 mg tablet"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo Comparator",
+     "Drug: Matching placebo tablet"
+    ]
+   ]
+  },
+  "NCT03015311": {
+   "completion": {
+    "date": "2021-12-31",
+    "type": "ESTIMATED"
+   },
+   "primary_completion": {
+    "date": "2020-12-31",
+    "type": "ACTUAL"
+   },
+   "status": "UNKNOWN",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Intensive BP control",
+     "Drug: Intensive BP control"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Standard BP control",
+     "Drug: Standard BP control"
+    ]
+   ]
+  },
+  "NCT03036124": {
+   "completion": {
+    "date": "2019-07-17",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2019-07-17",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Dapagliflozin",
+     "Drug: Dapagliflozin"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT03036150": {
+   "completion": {
+    "date": "2020-06-12",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2020-06-12",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Dapagliflozin",
+     "Drug: Dapagliflozin"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT03057951": {
+   "completion": {
+    "date": "2021-04-26",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2021-04-26",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "10 mg Empagliflozin",
+     "Drug: Empagliflozin"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT03057977": {
+   "completion": {
+    "date": "2020-05-28",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2020-05-01",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Empagliflozin",
+     "Drug: Empagliflozin"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT03399370": {
+   "completion": {
+    "date": "2019-09-17",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2019-09-10",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Inclisiran",
+     "Drug: Inclisiran Sodium"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Saline Solution",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT03400800": {
+   "completion": {
+    "date": "2019-08-27",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2019-07-31",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Inclisiran",
+     "Drug: Inclisiran Sodium"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Saline Solution",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT03492281": {
+   "completion": {
+    "date": "2019-02-04",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2019-01-10",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Vibegron + Placebo to match Tolterodine",
+     "Drug: vibegron + Drug: Tolterodine placebo"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo to match vibegron + Placebo to match Tolterodine",
+     "Drug: Vibegron placebo + Drug: Tolterodine placebo"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Tolterodine + Placebo to match vibegron",
+     "Drug: Vibegron placebo + Drug: Tolterodine Tartrate ER"
+    ]
+   ]
+  },
+  "NCT03495102": {
+   "completion": {
+    "date": "2019-10-10",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2019-05-28",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "ACTIVE_COMPARATOR",
+     "Dulaglutide 1.5 mg",
+     "Drug: Dulaglutide"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Dulaglutide 3 mg",
+     "Drug: Dulaglutide"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Dulaglutide 4.5 mg",
+     "Drug: Dulaglutide"
+    ]
+   ]
+  },
+  "NCT03574597": {
+   "completion": {
+    "date": "2023-06-29",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2023-06-21",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Semaglutide",
+     "Drug: Semaglutide"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo (semaglutide)",
+     "Drug: Placebo (semaglutide)"
+    ]
+   ]
+  },
+  "NCT03619213": {
+   "completion": {
+    "date": "2022-03-27",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2022-03-27",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Dapagliflozin",
+     "Drug: Dapagliflozin"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT03730662": {
+   "completion": {
+    "date": "2021-04-22",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2021-01-22",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "5 mg Tirzepatide",
+     "Drug: Tirzepatide"
+    ],
+    [
+     "EXPERIMENTAL",
+     "10 mg Tirzepatide",
+     "Drug: Tirzepatide"
+    ],
+    [
+     "EXPERIMENTAL",
+     "15 mg Tirzepatide",
+     "Drug: Tirzepatide"
+    ],
+    [
+     "ACTIVE_COMPARATOR",
+     "Insulin Glargine",
+     "Drug: Insulin Glargine"
+    ]
+   ]
+  },
+  "NCT03872401": {
+   "completion": {
+    "date": "2025-07-25",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2025-07-25",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Evolocumab 140 mg Q2W",
+     "Drug: Evolocumab"
+    ]
+   ]
+  },
+  "NCT03887455": {
+   "completion": {
+    "date": "2026-12-31",
+    "type": "ESTIMATED"
+   },
+   "primary_completion": {
+    "date": "2026-12-31",
+    "type": "ESTIMATED"
+   },
+   "status": "ACTIVE_NOT_RECRUITING",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Core Study: Lecanemab 10 milligram per kilogram (mg/kg) biweekly",
+     "Drug: Lecanemab IV"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Core Study: Placebo",
+     "Drug: Placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Extension Phase: Lecanemab 10 mg/kg biweekly",
+     "Drug: Lecanemab IV"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Extension Phase: Lecanemab Subcutaneous (SC) Injection Dose 1",
+     "Drug: Lecanemab SC"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Extension Phase: Lecanemab SC Injection Dose 2",
+     "Drug: Lecanemab SC"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Extension Phase: Lecanemab SC Injection Dose 3",
+     "Drug: Lecanemab SC"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Extension Phase: Lecanemab SC Injection Dose 4",
+     "Drug: Lecanemab SC"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Extension Phase: Lecanemab 10 mg/kg IV Infusion Once Every 4 Weeks (Q4W)",
+     "Drug: Lecanemab IV"
+    ],
+    [
+     "EXPERIMENTAL",
+     "Extension Phase B",
+     "Drug: Lecanemab IV + Drug: Lecanemab SC"
+    ]
+   ]
+  },
+  "NCT03902080": {
+   "completion": {
+    "date": "2023-06-15",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2023-06-15",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Vibegron 75 mg",
+     "Drug: Vibegron"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT03914326": {
+   "completion": {
+    "date": "2024-08-23",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2024-08-23",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Oral semaglutide",
+     "Drug: Semaglutide"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo (semaglutide)"
+    ]
+   ]
+  },
+  "NCT04255433": {
+   "completion": {
+    "date": "2025-06-12",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2025-06-12",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Tirzepatide - Maximum Tolerated Dose (MTD)",
+     "Drug: Tirzepatide"
+    ],
+    [
+     "EXPERIMENTAL",
+     "1.5 mg Dulaglutide",
+     "Drug: Dulaglutide"
+    ]
+   ]
+  },
+  "NCT04437511": {
+   "completion": {
+    "date": "2028-11",
+    "type": "ESTIMATED"
+   },
+   "primary_completion": {
+    "date": "2023-04-14",
+    "type": "ACTUAL"
+   },
+   "status": "ACTIVE_NOT_RECRUITING",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Donanemab",
+     "Drug: Donanemab"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT04531462": {
+   "completion": {
+    "date": "2022-08-26",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2022-08-19",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Empagliflozin 10 mg",
+     "Drug: Empagliflozin"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo",
+     "Drug: Placebo"
+    ]
+   ]
+  },
+  "NCT04886596": {
+   "completion": {
+    "date": "2024-05-31",
+    "type": "ACTUAL"
+   },
+   "primary_completion": {
+    "date": "2022-04-11",
+    "type": "ACTUAL"
+   },
+   "status": "COMPLETED",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "RSVPreF3 Group",
+     "Biological: RSVPreF3 OA vaccine"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Placebo Group",
+     "Biological: Placebo"
+    ]
+   ]
+  },
+  "NCT05035212": {
+   "completion": {
+    "date": "2027-01-18",
+    "type": "ESTIMATED"
+   },
+   "primary_completion": {
+    "date": "2027-01-18",
+    "type": "ESTIMATED"
+   },
+   "status": "ACTIVE_NOT_RECRUITING",
+   "arms": [
+    [
+     "EXPERIMENTAL",
+     "Efficacy Study: RSVpreF vaccine",
+     "Biological: RSVpreF"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "Efficacy Study: Placebo dose",
+     "Biological: Placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "SSA: Vaccination of RSVpreF recipients with RSVpreF (Year 2 revaccination)",
+     "Biological: RSVpreF"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "SSA: Vaccination of RSVpreF recipients with Placebo",
+     "Biological: Placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "SSB: Vaccination of RSVpreF recipients with RSVpreF (Year 1 revaccination)",
+     "Biological: RSVpreF"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "SSB: Vaccination of RSVpreF recipients with Placebo",
+     "Biological: Placebo"
+    ],
+    [
+     "EXPERIMENTAL",
+     "SSC: Vaccination of RSVpreF recipients with RSVpreF (Year 3 revaccination)",
+     "Biological: RSVpreF"
+    ],
+    [
+     "EXPERIMENTAL",
+     "SSC: Vaccination of RSVpreF recipients with RSVpreF (Year 4 revaccination)",
+     "Biological: RSVpreF"
+    ],
+    [
+     "PLACEBO_COMPARATOR",
+     "SSC: Vaccination of RSVpreF recipients with Placebo",
+     "Biological: Placebo"
+    ]
+   ]
+  }
+ }
+}

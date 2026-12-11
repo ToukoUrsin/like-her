@@ -1,0 +1,152 @@
+{
+ "nct": "NCT00239681",
+ "acronym": "JUPITER",
+ "title": "JUPITER - Crestor 20mg Versus Placebo in Prevention of Cardiovascular (CV) Events",
+ "official_title": "A Randomized, Double-Blind, Placebo Controlled, Multicenter, Phase 3 Study of Rosuvastatin (CRESTOR®) 20 mg in the Prevention of Cardiovascular Events Among Subjects With Low Levels of Low Density Lipoprotein(LDL) Cholesterol & Elevated Levels of C-Reactive Protein",
+ "drugs": [
+  "rosuvastatin"
+ ],
+ "comparator": "Placebo",
+ "condition": "Elevated High-sensitivity C-Reactive Protein (hsCRP)",
+ "enrollment": 17802,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "TERMINATED",
+ "completed": "2008-09",
+ "sponsor": "AstraZeneca",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00239681",
+ "eligibility_text": "Inclusion Criteria:\n\n* Men 50 years or older, women 60 years or older\n* Low to normal levels of low density lipoprotein (LDL) cholesterol (< 130mg/dL)\n* Elevated levels of C-Reactive Protein (CRP) > 2.0 mg/L\n\nExclusion Criteria:\n\n* History of cardiovascular or cerebrovascular events\n* Active liver disease\n* Diabetes mellitus\n* Uncontrolled hypertension or hypothyroidism\n* History of certain malignancies\n* Chronic inflammatory conditions\n* History of alcohol or drug abuse",
+ "registry_ages": {
+  "min": "50 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 66.1,
+  "sd": 7.72,
+  "bands": [],
+  "of": 17802,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC3066250, PMC3338194, PMC4439924",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Men 50 years or older, women 60 years or older",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 50,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00239681",
+   "verified": true,
+   "id": "NCT00239681-r1",
+   "quote_short": "Men 50 years or older",
+   "quote_whole_clause": true,
+   "when": {
+    "field": "sex",
+    "value": "male"
+   },
+   "plain": "took only men aged 50 or older",
+   "clause_fix": "age floor differs by sex; the women's floor was dropped"
+  },
+  {
+   "id": "NCT00239681-r6",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 60,
+   "source": "registry",
+   "quote": "Men 50 years or older, women 60 years or older",
+   "when": {
+    "field": "sex",
+    "value": "female"
+   },
+   "plain": "took only women aged 60 or older",
+   "verified": true,
+   "clause_fix": "the women's age floor",
+   "added_by_clause_audit": true
+  },
+  {
+   "quote": "History of cardiovascular or cerebrovascular events",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00239681",
+   "verified": true,
+   "id": "NCT00239681-r2"
+  },
+  {
+   "quote": "History of cardiovascular or cerebrovascular events",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00239681",
+   "verified": true,
+   "id": "NCT00239681-r3"
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2012)",
+  "year": 2012,
+  "source_type": "paper",
+  "pmcid": "PMC3338194",
+  "doi": "10.1016/j.jacc.2011.12.035",
+  "title": "On-Treatment Non-HDL Cholesterol, Apolipoprotein B, Triglycerides, and Lipid Ratios in Relation to Residual Vascular Risk after Treatment with Potent Statin Therapy: The JUPITER Trial",
+  "licence": "This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.",
+  "open_licence": false,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3338194/",
+  "agent_url": null,
+  "hop_rule": null,
+  "hop_dim": null
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "ascvd",
+  "label": "high heart disease risk (elevated C-reactive protein)",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with high levels of C-reactive protein, a blood marker of inflammation, above 2.0 mg/L",
+  "quote": "Elevated levels of C-Reactive Protein (CRP) \\> 2.0 mg/L",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT00239681",
+  "verified": true
+ },
+ "finished": {
+  "year": 2008,
+  "date": "2008-09",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

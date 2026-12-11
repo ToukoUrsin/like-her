@@ -1,0 +1,242 @@
+{
+ "nct": "NCT01720446",
+ "acronym": "SUSTAIN-6",
+ "title": "Trial to Evaluate Cardiovascular and Other Long-term Outcomes With Semaglutide in Subjects With Type 2 Diabetes",
+ "official_title": "A Long-term, Randomised, Double-blind, Placebo-controlled, Multinational, Multi-centre Trial to Evaluate Cardiovascular and Other Long-term Outcomes With Semaglutide in Subjects With Type 2 Diabetes (SUSTAIN™ 6 - Long-term Outcomes)",
+ "drugs": [
+  "semaglutide"
+ ],
+ "comparator": "Semaglutide placebo 0.5 mg, Semaglutide placebo 1.0 mg",
+ "condition": "Diabetes, Diabetes Mellitus, Type 2",
+ "enrollment": 3297,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2016-03-15",
+ "sponsor": "Novo Nordisk A/S",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01720446",
+ "eligibility_text": "Inclusion Criteria: - Men and women with type 2 diabetes mellitus - Age above or equal to 50 years at screening and clinical evidence of cardiovascular disease or age above or equal to 60 years at screening and subclinical evidence of cardiovascular disease - Anti-diabetic drug naïve, or treated with one or two oral antidiabetic drug (OADs), or treated with human Neutral Protamin Hagedorn (NPH) insulin or long-acting insulin analogue or pre-mixed insulin, both types of insulin either alone or in combination with one or two OADs - HbA1c above or equal to 7.0% at screening Exclusion Criteria: - Type 1 diabetes mellitus - Use of glucagon-like peptide-1 (GLP-1) receptor agonist (exenatide, liraglutide, or other) or pramlintide within 90 days prior to screening - Use of any dipeptidyl peptidase 4 (DPP-IV) inhibitor within 30 days prior to screening - Treatment with insulin other than basal and pre-mixed insulin within 90 days prior to screening - except for short-term use in connection with intercurrent illness - Acute decompensation of glycaemic control requiring immediate intensification of treatment to prevent acute complications of diabetes (eg diabetes ketoacidosis) within 90 days prior to screening - History of chronic pancreatitis or idiopathic acute pancreatitis - Acute coronary or cerebro-vascular event within 90 days prior to randomisation - Currently planned coronary, carotid or peripheral artery revascularisation - Chronic heart failure New York Heart Association (NYHA) class IV - Personal or family history of multiple endocrine neoplasia type 2 (MEN2) or familial medullary thyroid carcinoma - Personal history of non-familial medullary thyroid carcinoma - Screening calcitonin above or equal to 50 ng/L",
+ "registry_ages": {
+  "min": "50 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": null,
+  "sd": null,
+  "bands": [
+   {
+    "label": "50-64 years",
+    "n": 1699,
+    "of": 3297,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "65-74 years",
+    "n": 1277,
+    "of": 3297,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "75-84 years",
+    "n": 301,
+    "of": 3297,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "85 and over",
+    "n": 20,
+    "of": 3297,
+    "measure": "Age, Customized"
+   }
+  ],
+  "of": 3297,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC10463803, PMC12409197, PMC6064581",
+  "rules_added": 2,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Age above or equal to 50 years at screening",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 50,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01720446",
+   "verified": true,
+   "id": "NCT01720446-r1"
+  },
+  {
+   "quote": "Acute coronary or cerebro-vascular event within 90 days prior to randomisation",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01720446",
+   "verified": true,
+   "id": "NCT01720446-r2"
+  },
+  {
+   "quote": "Acute coronary or cerebro-vascular event within 90 days prior to randomisation",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01720446",
+   "verified": true,
+   "id": "NCT01720446-r3"
+  },
+  {
+   "quote": "an age ≥ 18 years",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6064581/",
+   "verified": true,
+   "id": "NCT01720446-r4",
+   "pmcid": "PMC6064581",
+   "source_label": "a paper from this trial's data (secondary analysis, 2018)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC6064581/",
+   "in_agent_text": true,
+   "europepmc": {
+    "pmcid": "PMC6064581",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6064581/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 8,
+    "section": "Data Sources for the Population Pharmacokinetic Model of Semaglutide",
+    "start": 383,
+    "end": 400
+   }
+  },
+  {
+   "quote": "long-term or intermittent haemodialysis or peritoneal dialysis",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "dialysis",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10463803/",
+   "verified": true,
+   "id": "NCT01720446-r5",
+   "in_agent_text": true,
+   "pmcid": "PMC10463803",
+   "source_label": "a paper from this trial's data (secondary analysis, 2023)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC10463803/",
+   "europepmc": {
+    "pmcid": "PMC10463803",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10463803/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Trial designs and participants",
+    "start": 750,
+    "end": 812
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2023)",
+  "year": 2023,
+  "source_type": "paper",
+  "pmcid": "PMC10463803",
+  "doi": "10.1186/s12933-023-01949-7",
+  "title": "Effect of semaglutide on major adverse cardiovascular events by baseline kidney parameters in participants with type 2 diabetes and at high risk of cardiovascular disease: SUSTAIN 6 and PIONEER 6 post hoc pooled analysis",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10463803/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC10463803/",
+  "hop_rule": "NCT01720446-r5",
+  "hop_dim": "kidney",
+  "text_sha256": "fe173eb0359a6e283258f848705d6a0f6a1258e6e267e2d05828c9f32e3da2b6",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10463803/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC10463803",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2023)",
+   "year": 2023,
+   "title": "Effect of semaglutide on major adverse cardiovascular events by baseline kidney parameters in participants with type 2 diabetes and at high risk of cardiovascular disease: SUSTAIN 6 and PIONEER 6 post hoc pooled analysis",
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10463803/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC10463803/",
+   "text_sha256": "fe173eb0359a6e283258f848705d6a0f6a1258e6e267e2d05828c9f32e3da2b6",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10463803/fullTextXML"
+  },
+  {
+   "pmcid": "PMC6064581",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2018)",
+   "year": 2018,
+   "title": "Semaglutide s.c. Once-Weekly in Type 2 Diabetes: A Population Pharmacokinetic Analysis",
+   "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6064581/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC6064581/",
+   "text_sha256": "5d5b6d3f2b118ba0e1634531f2e8fe9429423b118992b8676264b3043d8dff4b",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6064581/fullTextXML"
+  }
+ ],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "t2d",
+  "label": "type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with type 2 diabetes, both men and women",
+  "quote": "Men and women with type 2 diabetes mellitus",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01720446",
+  "verified": true
+ },
+ "finished": {
+  "year": 2016,
+  "date": "2016-03-15",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

@@ -1,0 +1,296 @@
+{
+  "title": "Post Hoc Analysis of SURPASS-1 to -5: Efficacy and Safety of Tirzepatide in Adults with Type 2 Diabetes are Independent of Baseline Characteristics",
+  "authors": [
+    "De Block C, Peleshok J, Wilding JPH, Kwan AYM, Rasouli N, Maldonado JM, Wysham C, Liu M, Aleppo G, Benneyworth BD."
+  ],
+  "journal": "Diabetes Therapy",
+  "year": "2024",
+  "ids": {
+    "pmcid": "PMC11759727",
+    "pmid": "39531161",
+    "doi": "10.1007/s13300-024-01660-0"
+  },
+  "license": "cc by-nc",
+  "abstract": "AbstractIntroductionNewer incretin-based therapies for type 2 diabetes (T2D) have the potential to substantially reduce glycated hemoglobin (HbA1c) and weight with a low associated risk of hypoglycemia. This study aimed to assess the percentage of participants randomized to tirzepatide or comparator who achieved the composite endpoint of HbA1c ≤ 6.5% and weight reduction ≥ 10% without hypoglycemia across prespecified baseline characteristics: T2D duration (≤ 5, > 5–10, or > 10 years), sex, HbA1c (≤ 8.5% or > 8.5%), age (< 65 or ≥ 65 years), and body mass index (< 30, 30 to < 35, or ≥ 35 kg/m2).MethodsThis post hoc analysis of SURPASS-1 through -5 evaluated adult study participants with T2D treated with tirzepatide 5, 10, or 15 mg versus placebo or active comparator. Missing HbA1c and weight values were imputed from mixed models for repeated measures. Logistic regression was used to compare tirzepatide versus comparators for the percentage of participants reaching the composite endpoint.ResultsAcross subgroups, the composite endpoint was achieved by a median of approximately 30%, 45%, and 54% of participants who received tirzepatide 5, 10, and 15 mg, respectively; this was consistent across baseline subgroups, except that a greater percentage of women than men achieved the composite endpoint. The most common treatment-emergent adverse events were gastrointestinal in nature.ConclusionsIn this post hoc analysis, tirzepatide achieved the composite outcome of glycemic control and weight loss with no hypoglycemia, irrespective of baseline characteristics. This may help clinicians as they select suitable treatment in diverse populations.Trial RegistrationClinicalTrials.gov: NCT03954834, NCT03987919, NCT03882970. NCT03730662, and NCT04039503.Keywords: Baseline characteristics, Body weight, Composite endpoint, HbA1c, Hypoglycemia, Tirzepatide",
+  "sections": [
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Newer incretin-based therapies for type 2 diabetes (T2D) have the potential to substantially reduce glycated hemoglobin (HbA1c) and weight with a low associated risk of hypoglycemia.",
+        "This study aimed to assess the percentage of participants randomized to tirzepatide or comparator who achieved the composite endpoint of HbA1c ≤ 6.5% and weight reduction ≥ 10% without hypoglycemia across prespecified baseline characteristics: T2D duration (≤ 5, > 5–10, or > 10 years), sex, HbA1c (≤ 8.5% or > 8.5%), age (< 65 or ≥ 65 years), and body mass index (< 30, 30 to < 35, or ≥ 35 kg/m2)."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "This post hoc analysis of SURPASS-1 through -5 evaluated adult study participants with T2D treated with tirzepatide 5, 10, or 15 mg versus placebo or active comparator.",
+        "Missing HbA1c and weight values were imputed from mixed models for repeated measures.",
+        "Logistic regression was used to compare tirzepatide versus comparators for the percentage of participants reaching the composite endpoint."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "Across subgroups, the composite endpoint was achieved by a median of approximately 30%, 45%, and 54% of participants who received tirzepatide 5, 10, and 15 mg, respectively; this was consistent across baseline subgroups, except that a greater percentage of women than men achieved the composite endpoint.",
+        "The most common treatment-emergent adverse events were gastrointestinal in nature."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "In this post hoc analysis, tirzepatide achieved the composite outcome of glycemic control and weight loss with no hypoglycemia, irrespective of baseline characteristics.",
+        "This may help clinicians as they select suitable treatment in diverse populations."
+      ]
+    },
+    {
+      "name": "Trial Registration",
+      "sentences": [
+        "ClinicalTrials.gov: NCT03954834, NCT03987919, NCT03882970.",
+        "NCT03730662, and NCT04039503.",
+        "Keywords: Baseline characteristics, Body weight, Composite endpoint, HbA1c, Hypoglycemia, Tirzepatide"
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Diabetes continues to be a major public health concern and affects over 537 million adults (20–79 years old) worldwide as of 2021; its prevalence is predicted to increase to more than 780 million people by 2045.",
+        "Despite clinical guidelines and a broad range of pharmacotherapy options, in the USA, the Centers for Disease Control and Prevention estimates glycemic control to be inadequate: 47.4% of adults with T2D had glycated hemoglobin (HbA1c) values ≥ 7.0% and 67.4% had HbA1c ≥ 6.5%.",
+        "Further, weight management remains a problem in US adults with T2D, as 89.8% are classified as having overweight (body mass index [BMI] ≥ 25 kg/m2) or obesity (BMI ≥ 30 kg/m2).",
+        "Only 11.1% of US adults with T2D achieve HbA1c < 7%, blood pressure < 130/80 mmHg, and non-high-density lipoprotein < 130 mg/dL, and do not smoke.",
+        "Similarly, the DISCOVER study highlighted that the mean HbA1c was 8.3% in an international cohort of participants with T2D who initiated second-line glucose-lowering therapy, and only 17.6% achieved HbA1c < 7.0%.",
+        "The low percentage of participants achieving glycemic control is unsurprising in light of the study’s objective of evaluating second-line therapy; however, more than 50% of the participants had HbA1c ≥ 8.0%, which demonstrates a significant need to improve glycemic control.",
+        "Postulated reasons for this failure to achieve guideline-recommended targets include therapeutic inertia, suboptimal adherence, cost, and hypoglycemia avoidance.",
+        "To guide clinicians in the management of diabetes and its complications and comorbidities, the American Diabetes Association (ADA) and European Association for the Study of Diabetes (EASD) consensus report and the American Association of Clinical Endocrinology (AACE) practice guideline both emphasize engaging a multidisciplinary team in a comprehensive, holistic, person-centered approach that allows participants to achieve goals related to glycemic targets, weight reduction, and cardiovascular/chronic kidney disease mitigation, while minimizing the risk of adverse reactions and hypoglycemia.",
+        "The AACE recommends an HbA1c target of ≤ 6.5% for most nonpregnant adults, if it can be achieved safely, to diminish long-term microvascular disease.",
+        "The ADA standards of care and the ADA/EASD consensus statement emphasize that > 10% weight loss has a disease-modifying effect beyond the improved glycemic control and cardiometabolic effects seen with lower weight loss goals.",
+        "The ADA standards of care further recommend that the effect of therapy on weight should be a consideration when choosing diabetes therapy.",
+        "Diabetes treatment guidelines increasingly emphasize achieving HbA1c goals and weight reduction without increased risk of hypoglycemia, and a composite endpoint of HbA1c ≤ 6.5% with body weight reduction ≥ 10% without hypoglycemia represents a clinically meaningful endpoint to inform clinical decision-making.",
+        "In contrast to the currently available data for the composite endpoint of HbA1c < 7% without weight gain or hypoglycemia, there is a paucity of data demonstrating the ability of a glucagon-like peptide 1 (GLP-1) receptor agonist (RA) or glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 RA to help participants achieve a composite endpoint that addresses the current standard of care recommendations.",
+        "Tirzepatide, a long-acting GIP/GLP-1 RA, has been approved in the USA for the treatment of T2D and obesity.",
+        "In five phase 3 registration clinical trials (SURPASS-1 through -5), treatment with tirzepatide resulted in robust and clinically meaningful reductions in HbA1c and body weight and normalization of blood glucose in up to 62% of trial participants.",
+        "Composite outcomes of various HbA1c reduction and weight loss thresholds without hypoglycemia have previously been assessed for the participant populations of each of these studies.",
+        "The current post hoc analysis assesses a composite according to baseline characteristics to provide clinicians with information on how to manage various subpopulations reflecting differences in baseline glycemic control and weight, differences in severity/duration of disease, and biological characteristics that may affect response to therapy, consistent with comparable studies completed for GLP-1 RAs.",
+        "The ADVANCE clinical trial set a primary outcome target of HbA1c ≤ 6.5%, an endpoint associated with significant reduction in microvascular and major adverse cardiovascular events primarily driven by the reduction in microvascular outcomes.",
+        "Furthermore, significant reduction in the risk of new or worsening albuminuria was associated with attainment of a median HbA1c of 6.3% versus 7.0%.",
+        "This is a post hoc analysis of the SURPASS-1 through -5 trials to assess the percentage of participants randomized to tirzepatide or comparator who achieved the composite endpoint of HbA1c ≤ 6.5% and weight reduction ≥ 10% without hypoglycemia (blood glucose < 54 mg/dL or severe hypoglycemia, defined as an episode of hypoglycemia requiring assistance to administer therapy) in alignment with current guidelines.",
+        "This composite endpoint was assessed for five subgroups of participant characteristics at baseline that are clinically relevant when setting treatment goals: duration of T2D (≤ 5, > 5–10, or > 10 years), sex, HbA1c (≤ 8.5% or > 8.5%), age (< 65 or ≥ 65 years), and BMI (< 30, 30 to < 35, and ≥ 35 kg/m2)."
+      ]
+    },
+    {
+      "name": "Study Design",
+      "sentences": [
+        "Details of the trial designs, objectives, and endpoints of SURPASS-1 through -5 have been published previously.",
+        "Briefly, all five trials were international, multicenter, randomized, parallel-group, phase 3 trials designed to evaluate the efficacy and safety of three doses of subcutaneous weekly tirzepatide (5, 10, and 15 mg) in adult participants with T2D.",
+        "SURPASS-1 and SURPASS-5 were double-blind, placebo-controlled trials; SURPASS-2, -3, and -4 were open-label, active-controlled trials of tirzepatide versus semaglutide 1 mg, insulin degludec, and insulin glargine, respectively.",
+        "The trials included participants who were newly diagnosed with T2D treated with diet and exercise only, inadequately controlled on up to three oral antihyperglycemic medications (OAMs; including in participants with increased cardiovascular risk), or inadequately controlled on basal insulin with/without metformin.",
+        "The SURPASS trials were conducted in accordance with consensus ethical principles, including the Declaration of Helsinki and Council for International Organizations of Medical Sciences International Ethical Guidelines, applicable International Council for Harmonisation Good Clinical Practice guidelines, and applicable laws and regulations and were approved by the relevant ethics committee/review board at each site.",
+        "All participants in all primary trials provided written informed consent.",
+        "Each trial was registered with ClinicalTrials.gov: identifiers NCT03954834, NCT03987919, NCT03882970, NCT03730662, and NCT04039503."
+      ]
+    },
+    {
+      "name": "Study Population",
+      "sentences": [
+        "SURPASS-1 through -5 enrolled adults aged ≥ 18 years with inadequately controlled T2D.",
+        "Across the five trials, eligible participants had a baseline HbA1c ranging from 7.0% to 10.5%, BMI of either ≥ 23 kg/m2 (SURPASS-1, and -5) or ≥ 25 kg/m2 (SURPASS-2, -3, and -4), and stable weight (± 5%) in the previous 3 months.",
+        "Key exclusion criteria were type 1 diabetes, history of pancreatitis, and history of proliferative diabetic retinopathy, diabetic maculopathy, or nonproliferative diabetic retinopathy requiring acute treatment.",
+        "Full eligibility criteria for each of the SURPASS trials have been published previously."
+      ]
+    },
+    {
+      "name": "Statistical Analyses",
+      "sentences": [
+        "Post hoc analyses for attainment of the composite endpoint (defined as HbA1c ≤ 6.5%, weight reduction ≥ 10%, and no hypoglycemia [blood glucose < 54 mg/dL or severe hypoglycemia, defined as an episode of hypoglycemia requiring assistance to administer therapy]) at the primary endpoint (week 40 for SURPASS-1, -2, and -5 and week 52 for SURPASS-3 and -4) were performed on the following subgroups of selected baseline characteristics for each of the five SURPASS trials separately because of differences in trial design: duration of T2D (≤ 5 years, > 5 to 10 years, or > 10 years), sex, HbA1c (≤ 8.5% or > 8.5%), age (< 65 years or ≥ 65 years), and BMI (< 30, 30 to < 35, or ≥ 35 kg/m2).",
+        "To evaluate each component of the composite endpoint concurrently, events of hypoglycemia were counted up to the respective primary endpoints and did not include the protocol-specified 4-week safety follow-up period.",
+        "The analysis population included all randomized participants who took at least one dose of study drug and excluded those who discontinued study drug as a result of inadvertent enrollment.",
+        "Data collected after initiation of rescue medication or permanent discontinuation of study drug were excluded (efficacy analysis set).",
+        "The baseline is defined as the last measurement (including unscheduled visits) collected prior to or on the first dose day.",
+        "A post hoc analysis for attainment of individual endpoints (HbA1c ≤ 6.5% and weight reduction ≥ 10%) stratified by baseline subgroup across the SURPASS trials was also included.",
+        "Missing HbA1c and weight endpoint measures were imputed by predictions using observed data in the efficacy analysis set from the same treatment group through mixed models for repeated measures for post-baseline measures with the respective baseline value, pooled country, treatment, visit, and treatment-by-visit interaction as factors.",
+        "In addition, the following covariates were included: prior use of OAMs (yes/no) in SURPASS-1, baseline OAM use (metformin, metformin plus sodium-glucose co-transporter 2 inhibitor [SGLT2i]) in SURPASS-3, baseline SGLT2i use (yes/no) in SURPASS-4, and baseline metformin use (yes/no) in SURPASS-5.",
+        "For weight, baseline HbA1c stratum (≤ 8.5% or > 8.5%) was also included in the imputation model factors.",
+        "For the hypoglycemic endpoint, no imputation was done and documented hypoglycemic or severe hypoglycemic events recorded in the electronic case report form were used for the analyses.",
+        "The percentage of participants achieving the composite endpoint was assessed between each of the tirzepatide doses versus comparators using logistic regression at the primary endpoint at week 40 (SURPASS-1, -2, and -5) or week 52 (SURPASS-3 and -4) on the imputed data.",
+        "The following factors were included in the logistic regression model: respective baseline value, pooled country, and treatment.",
+        "Treatment-by-subgroup interaction was also assessed with this interaction term added to the logistic regression.",
+        "Safety endpoints of gastrointestinal treatment-emergent adverse events (TEAEs) by subgroup and incidence of hypoglycemic events (with glucose < 54 mg/dL or severe hypoglycemia) by subgroup were evaluated on the basis of the safety analysis set.",
+        "All available data from the entire trial period for each trial were included in the safety analysis: 40-week treatment plus 4-week safety follow-up period for SURPASS-1, -2, and -5; 52-week treatment plus 4-week safety follow-up period for SURPASS-3; and 52-week treatment (primary) plus variable treatment period (to 104 weeks) plus 4-week safety follow-up for SURPASS-4.",
+        "Statistical analyses for all trials were conducted using SAS version 9.4, unless otherwise noted."
+      ]
+    },
+    {
+      "name": "Baseline Demographics and Characteristics",
+      "sentences": [
+        "Overall clinical and demographic characteristics at baseline in each trial are summarized in Table 1 and were similar between treatment groups within trials.",
+        "A total of 6263 participants were randomized and received at least one dose of study drug in the five SURPASS trials, of whom 85–89% completed treatment and 90–95% completed the trials.",
+        "The differences in characteristics among participants reflect differences in eligibility criteria among the trials.",
+        "SURPASS-1 was a placebo-controlled, monotherapy trial with lower HbA1c eligibility criteria which resulted in a younger cohort (mean age 54.1 years) with a shorter duration of T2D (mean duration 4.7 years).",
+        "Correspondingly, the eligibility criteria for SURPASS-4 (a high-risk cardiovascular population) and -5 (placebo-controlled, add-on to basal insulin) resulted in an older cohort (mean age 60.6–63.6 years) with a longer duration of T2D (mean duration 11.8–13.3 years).",
+        "Baseline antihyperglycemic therapy also varied across the SURPASS trials according to enrollment criteria.",
+        "These differences in trial design limited the ability to pool populations and account for some variation in the results among individual subgroups."
+      ]
+    },
+    {
+      "name": "Composite Endpoint Achievement",
+      "sentences": [
+        "Graphical plots of the percentage of participants in each treatment arm achieving the composite endpoint (defined as HbA1c ≤ 6.5%, weight reduction ≥ 10%, and no hypoglycemia [blood glucose < 54 mg/dL or severe hypoglycemia]) stratified by subgroup (duration of T2D, baseline HbA1c, baseline BMI, age, and sex) are depicted in Figs. 1, 2, 3, 4, and 5.",
+        "Baseline HbA1c and weight for each trial–subgroup combination are presented in Table 2.",
+        "In all five SURPASS trials, across all three tirzepatide doses (5, 10, 15 mg) and within each respective participant subgroup, the percentage of participants achieving the composite endpoint was greater among participants treated with tirzepatide than among those who received placebo or an active comparator and was evident even in trials that included concomitant antihyperglycemic medications that are associated with weight gain and increased risk of hypoglycemia.",
+        "As depicted in Figs. 1, 2, 3, 4, and 5, there was generally a dose-dependent increase in the percentage of tirzepatide-treated participants who achieved the composite endpoint regardless of subgroup.",
+        "In the subgroup analysis of SURPASS-1 duration of diabetes, > 10 years, SURPASS-5 duration of diabetes ≤ 5 years, SURPASS-1 BMI 30 to < 35 kg/m2 and BMI ≥ 35 kg/m2, SURPASS-5 age ≥ 65 years, SURPASS-1 and -5 male participants, and SURPASS-4 female participants, a dose-dependent increase in the percentage of participants who achieved the composite endpoint was not observed; however, the number of participants in each of the dose groups within these subgroups also tended to be smaller.",
+        "There was no statistically significant subgroup-by-treatment interaction among participant subgroups when stratified by duration of T2D (Fig. 1), baseline HbA1c (Fig. 2), baseline BMI (Fig. 3), or age (Fig. 4).",
+        "Visual differences in the achievement of the composite endpoint based on baseline HbA1c (Fig. 2) are likely driven by a greater percentage of participants in the ≤ 8.5% subgroup who achieved the individual HbA1c and weight components.",
+        "Achievement of the individual composite components (HbA1c ≤ 6.5% and weight reduction ≥ 10%) is shown in Tables 3 and 4.",
+        "In all cases, regardless of tirzepatide dose or subgroup, composite endpoint achievement was greater for tirzepatide than for active comparator or placebo.",
+        "Notably, a statistically significant (p = 0.041) treatment-by-subgroup interaction was observed for the SURPASS-1 BMI subgroup.",
+        "In contrast, the treatment-by-sex interaction was only statistically significant for SURPASS-1 to -4 (p < 0.02 for SURPASS-1 to -4; p = 0.164 for SURPASS-5, Fig. 5).",
+        "This treatment-by-sex interaction is quantitative and not qualitative in nature because treatment effects were in the same direction (greater percentages of participants treated with tirzepatide achieved the composite target than those in the placebo/comparator arms).",
+        "Female participants assigned to either tirzepatide or semaglutide 1 mg achieved the composite endpoint more frequently than male participants (Fig. 5).",
+        "This effect is likely driven by the greater percentage of female participants who achieved the weight reduction target of ≥ 10% (Table 4), as female participants had a lower baseline weight and greater mean weight reduction than male participants."
+      ]
+    },
+    {
+      "name": "TEAEs",
+      "sentences": [
+        "Consistent with the overall SURPASS trial population and across the five reported subgroups of baseline characteristics, the most common TEAEs of the gastrointestinal system organ class were nausea, diarrhea, dyspepsia, decreased appetite, vomiting, and constipation.",
+        "Gastrointestinal TEAEs occurred in all subgroups and trials: 22.2–66.7% for all doses of tirzepatide, 7.7–27.5% for placebo, 5.3–13.5% for insulin degludec, 12.8–16.5% for insulin glargine, and 33.3–48.4% for semaglutide 1 mg (Table 5).",
+        "The number of participants with ≥ 1 gastrointestinal TEAE was consistent across participant subgroups stratified by baseline HbA1c, baseline duration of T2D, baseline age, sex, or baseline BMI."
+      ]
+    },
+    {
+      "name": "Hypoglycemia",
+      "sentences": [
+        "As noted in the primary trials, tirzepatide treatment was generally associated with low rates of hypoglycemia < 54 mg/dL or severe hypoglycemia (0–0.03 aggregated rate per year) when used on its own.",
+        "However, when tirzepatide was used in combination with agents known to increase the risk of hypoglycemia (SURPASS-4 [add-on to any combination of metformin, sulfonylurea, and/or SGLT2i] and SURPASS-5 [add-on to insulin glargine ± metformin]), the aggregated rate of hypoglycemia per year ranged from 0.14 to 0.16 and from 0.43 to 0.64, respectively.",
+        "Within each trial, the incidence of hypoglycemic events (consistent with presentation of the composite endpoint) was similar among participant subgroups stratified by baseline HbA1c, baseline duration of T2D, baseline age, sex, or baseline BMI (Table 6)."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "To minimize complications and improve overall health, ADA/EASD and AACE have identified both HbA1c reduction and weight loss as important treatment objectives for people with T2D.",
+        "Many therapies target single goals and necessitate polypharmacy, but comprehensive disease management commonly requires that multiple treatment goals be addressed simultaneously.",
+        "More participants randomized to tirzepatide than the respective comparator achieved the composite endpoint of HbA1c ≤ 6.5% and weight reduction ≥ 10% without hypoglycemia, a key holistic outcome conceptually identified by ADA/EASD and AACE guidelines, as well as the ADA standards of care.",
+        "This analysis stratified selected baseline characteristics and demonstrated the ability of tirzepatide-treated participants to consistently achieve the composite endpoint more frequently than those who received the comparator in a generally dose-dependent manner in all subgroups across all SURPASS trials.",
+        "Importantly, achieving near-normal glycemic levels while minimizing the occurrence of hypoglycemia was shown to be possible with tirzepatide.",
+        "Even in SURPASS-4 and SURPASS-5, which included concomitant use of antihyperglycemic medications known to cause weight gain and associated with higher risk of hypoglycemia, many participants treated with tirzepatide were able to achieve the composite outcome of this analysis.",
+        "Across subgroups, the composite endpoint was achieved by a median of approximately 30%, 45%, and 54% of participants receiving 5-, 10-, and 15-mg doses of tirzepatide, respectively.",
+        "In comparison, treatment with long-acting insulin and placebo rarely (e.g., ≤ 3.9%) resulted in achievement of the composite endpoint, while treatment with semaglutide 1 mg resulted in achievement of the composite endpoint in a median of 22% of participants across all subgroups.",
+        "Outlier results in some tirzepatide subgroups appeared to be largely related to small sample sizes in individual groups.",
+        "It is generally accepted that more stringent therapeutic goals can be attempted for younger people with a shorter duration of T2D, but this analysis suggests that similar composite outcome achievement may be safely possible regardless of diabetes duration or age.",
+        "This is especially relevant for older adults with T2D, who often have other comorbidities, to be able to improve glycemic outcomes without increased risk of hypoglycemia.",
+        "In addition, similar achievement of the composite endpoint was also seen in participants across a range of BMI values and baseline HbA1c.",
+        "Female participants in the five trials were consistently more likely to achieve the composite endpoint than male participants, and this treatment-by-subgroup interaction was significant, likely driven by the higher percentage of female participants than male participants who achieved a weight loss target of ≥ 10%.",
+        "In contrast, no discernible difference was observed in the percentage of male or female participants who achieved HbA1c ≤ 6.5%.",
+        "Of note, this trend was also observed in the comparator arm in SURPASS-2, where a greater percentage of female participants assigned to semaglutide 1 mg achieved both the composite endpoint and the weight loss target of ≥ 10%, a trend not observed with the other non-incretin comparators.",
+        "The effect of sex on weight loss has been reported elsewhere for participants with T2D treated with liraglutide, exenatide, dulaglutide, or semaglutide.",
+        "This effect may be explained by a higher exposure of medication among female participants than among male participants, potentially because the lower mean body weight of female participants compared to male participants may increase exposure (or plasma concentration) of treatment with known weight reduction capability; however, this hypothesis should be evaluated in future studies.",
+        "The use of composite outcome measures in addition to individual treatment targets to assess overall disease control has become common practice, particularly for T2D.",
+        "Previous studies of GLP-1 RAs in the LEAD, AWARD, and SUSTAIN clinical trial programs including liraglutide, dulaglutide and semaglutide, respectively, have analyzed the composite outcomes of HbA1c < 7.0% without weight gain or hypoglycemia versus active comparators.",
+        "In each program, the GLP-1 RA was able to help participants achieve the composite outcome more frequently than other non-GLP-1 RA comparators.",
+        "The present analysis uses a stricter composite outcome definition (HbA1c ≤ 6.5%, weight reduction ≥ 10%, and no hypoglycemia) to assess tirzepatide, a novel GIP/GLP-1 RA, which has not been reported previously, to our knowledge.",
+        "Although stricter HbA1c criteria have been proposed previously because of potential benefit to long-term outcomes, implementation has been limited because of hypoglycemia risk and the inability of those medications to attain this level of glycemic control.",
+        "Additionally, few non-surgical therapies have been able to consistently result in ≥ 10% weight reduction.",
+        "The ability of participants randomized to tirzepatide to achieve this stricter composite definition consistently across various participant subgroups highlights several intriguing questions that require additional research.",
+        "For example, what would be the relationship between this stricter composite endpoint and long-term outcomes such as mortality or cardiovascular events when the hypoglycemia risk is low?",
+        "How does this composite relate to adherence or participant-reported outcomes?",
+        "How does the risk/benefit calculation for considering stricter targets in various participant subgroups change?",
+        "This composite endpoint approach may help clinicians as they strive to make comprehensive decisions with their patients with T2D with various clinical characteristics consistent with the updated guideline recommendations.",
+        "Tirzepatide was generally well tolerated in all five SURPASS trials.",
+        "The most common TEAEs within the gastrointestinal system organ class were nausea, vomiting, and diarrhea.",
+        "No pattern of elevated hypoglycemia risk was observed with respect to body weight subgroups or tirzepatide dose even in participants with longer duration of diabetes > 10 years, or BMI < 30 kg/m2 who may have less insulin resistance.",
+        "However, a tendency toward hypoglycemia < 54 mg/dL or severe hypoglycemia was observed among participants enrolled in SURPASS-4 among whom concomitant sulfonylurea use was permitted or among participants taking insulin in SURPASS-5.",
+        "Otherwise, tirzepatide treatment was generally associated with low rates of hypoglycemia.",
+        "This analysis should be interpreted in the context of several limitations.",
+        "The SURPASS trials were neither designed nor powered to assess the differential efficacy of tirzepatide between these subgroups of participants.",
+        "This was a post hoc analysis of five different SURPASS trials and the analysis used unpooled data with several differences in trial characteristics and assessed a composite that was not controlled for multiplicity.",
+        "Moreover, in some cases, the numbers in the subgroups were small.",
+        "The analysis also does not account for social determinants of health, which may impact the glycemic and weight outcomes in this population.",
+        "However, the large percentage of participants from SURPASS-1 through -5 included in the current analysis and in previously published studies provides reassurance that the efficacy and safety of tirzepatide are consistent regardless of T2D duration, sex, HbA1c, age, or BMI at baseline.",
+        "Additionally, both ADA/EASD and AACE guidelines stress the importance of treating cardiovascular risk factors; the composite in this analysis did not focus on cardiovascular risk factors or endpoints because the completed SURPASS program was not designed to assess cardiovascular outcomes.",
+        "The potential clinical relevance of reaching and maintaining near normoglycemia with accompanying clinically relevant weight loss in the context of T2D management and the effect of tirzepatide on cardiovascular outcomes remain to be elucidated."
+      ]
+    },
+    {
+      "name": "Conclusion",
+      "sentences": [
+        "In this post hoc analysis, a higher percentage of participants randomized to tirzepatide achieved a composite outcome of glycemic control and weight loss without hypoglycemia versus comparators.",
+        "The percentage of participants randomized to tirzepatide who achieved the composite endpoint and the safety of tirzepatide were generally consistent across a broad cross-section of adults with T2D, regardless of baseline characteristics, including age and disease severity at treatment initiation."
+      ]
+    },
+    {
+      "name": "Acknowledgements",
+      "sentences": [
+        "We thank the study participants and their families for their involvement in the studies."
+      ]
+    },
+    {
+      "name": "Medical Writing, Editorial, and Other Assistance",
+      "sentences": [
+        "Medical writing support was provided by Regina E. Burris, PhD, at Syneos Health and funded by Eli Lilly and Company."
+      ]
+    },
+    {
+      "name": "Author Contributions",
+      "sentences": [
+        "Christophe De Block, Jennifer Peleshok, Anita Y.M. Kwan, Neda Rasouli, Juan M. Maldonado, and Brian D. Benneyworth contributed to the study conception and design.",
+        "Data analysis was performed by Juan M. Maldonado, Minzhi Liu, and Brian D. Benneyworth.",
+        "Data interpretation was performed by Christophe De Block, Anita Y.M. Kwan, Juan M. Maldonado, Carol Wysham, Grazia Aleppo, and Brian D. Benneyworth.",
+        "Jennifer Peleshok, Juan M. Maldonado, and Brian D. Benneyworth participated in writing the first draft of the manuscript and all authors critically revised the manuscript for important intellectual content.",
+        "All authors read and approved the final manuscript."
+      ]
+    },
+    {
+      "name": "Funding",
+      "sentences": [
+        "Sponsorship for this study and Rapid Service Fee were funded by Eli Lilly and Company."
+      ]
+    },
+    {
+      "name": "Data Availability",
+      "sentences": [
+        "Eli Lilly and Company provides access to all individual participant data collected during the trial, after anonymization, with the exception of pharmacokinetic or genetic data.",
+        "Data are available to request 6 months after the indication studied has been approved in the US and EU and after primary publication acceptance, whichever is later.",
+        "No expiration date of data requests is currently set once data are made available.",
+        "Access is provided after a proposal has been approved by an independent review committee identified for this purpose and after receipt of a signed data sharing agreement.",
+        "Data and documents, including the study protocol, statistical analysis plan, clinical study report, and blank or annotated case report forms, will be provided in a secure data sharing environment.",
+        "For details on submitting a request, see the instructions provided at www.vivli.org."
+      ]
+    },
+    {
+      "name": "Conflict of Interest",
+      "sentences": [
+        "Christophe De Block has received consulting fees and honoraria for speaking from: Abbott, A. Menarini Diagnostics, AstraZeneca, Boehringer Ingelheim, Eli Lilly and Company, Medtronic, Novo Nordisk, and Roche.",
+        "John P. H. Wilding is a consultant for AstraZeneca, Boehringer Ingelheim, Eli Lilly and Company, Napp, Novo Nordisk, Mundipharma, Rhythm Pharmaceuticals, Sanofi, and Saniona, a grant holder (University of Liverpool) for research grants for clinical trials from AstraZeneca and Novo Nordisk, and has received personal honoraria / lecture fees from AstraZeneca, Boehringer Ingelheim and Napp.",
+        "Neda Rasouli receives research funding from Eli Lilly and Company and Novo Nordisk, and a consultant for Eli Lilly and Company, Novo Nordisk and Sanofi.",
+        "Carol Wysham has received support from Novo Nordisk, Eli Lilly and Company, Biomea, Abbott, CeQur, Fractyl Health, and Abvance.",
+        "Grazia Aleppo has received research support to her employer from Fractyl Health, Insulet, MannKind, Tandem Diabetes, and Welldoc; Grazia Aleppo has received consulting fees from Medscape, Dexcom, and Insulet.",
+        "Jennifer Peleshok, Anita Y. M. Kwan, Juan M. Maldonado, and Brian D. Benneyworth are full-time employees of Eli Lilly and Company and are minority holders of company stock.",
+        "Minzhi Liu reports no commercial or financial relationships that could be construed as a potential conflict of interest."
+      ]
+    },
+    {
+      "name": "Ethical Approval",
+      "sentences": [
+        "The SURPASS trials were conducted in accordance with consensus ethical principles, including the Declaration of Helsinki and Council for International Organizations of Medical Sciences International Ethical Guidelines, applicable International Council for Harmonisation Good Clinical Practice guidelines, and applicable laws and regulations and were approved by the relevant ethics committee/review board at each site.",
+        "All participants in all primary trials provided written informed consent.",
+        "Each trial was registered with ClinicalTrials.gov: identifiers NCT03954834, NCT03987919, NCT03882970, NCT03730662, and NCT04039503."
+      ]
+    },
+    {
+      "name": "Data Availability Statement",
+      "sentences": [
+        "Eli Lilly and Company provides access to all individual participant data collected during the trial, after anonymization, with the exception of pharmacokinetic or genetic data.",
+        "Data are available to request 6 months after the indication studied has been approved in the US and EU and after primary publication acceptance, whichever is later.",
+        "No expiration date of data requests is currently set once data are made available.",
+        "Access is provided after a proposal has been approved by an independent review committee identified for this purpose and after receipt of a signed data sharing agreement.",
+        "Data and documents, including the study protocol, statistical analysis plan, clinical study report, and blank or annotated case report forms, will be provided in a secure data sharing environment.",
+        "For details on submitting a request, see the instructions provided at www.vivli.org."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC11759727",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

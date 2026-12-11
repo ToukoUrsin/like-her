@@ -1,0 +1,210 @@
+{
+ "nct": "NCT03036124",
+ "acronym": "DAPA-HF",
+ "title": "Study to Evaluate the Effect of Dapagliflozin on the Incidence of Worsening Heart Failure or Cardiovascular Death in Patients With Chronic Heart Failure",
+ "official_title": "Study to Evaluate the Effect of Dapagliflozin on the Incidence of Worsening Heart Failure or Cardiovascular Death in Patients With Chronic Heart Failure With Reduced Ejection Fraction",
+ "drugs": [
+  "dapagliflozin"
+ ],
+ "comparator": "Placebo",
+ "condition": "Chronic Heart Failure With Reduced Ejection Fraction (HFrEF)",
+ "enrollment": 4744,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2019-07-17",
+ "sponsor": "AstraZeneca",
+ "registry_url": "https://clinicaltrials.gov/study/NCT03036124",
+ "eligibility_text": "Inclusion Criteria:\n\n* Provision of signed informed consent prior to any study specific procedures\n* Male or female, aged ≥18 years\n* Established documented diagnosis of symptomatic HFrEF (NYHA functional class II-IV), which has been present for at least 2 months\n* LVEF≤40%\n* Elevated NT-proBNP levels\n* Patients should receive background standard of care for HFrEF and be treated according to locally recognized guidelines\n* eGFR ≥30 mL/min/1.73 m^2 (CKD-EPI formula) at enrolment (visit 1)\n\nExclusion Criteria:\n\n* Receiving therapy with an SGLT2 inhibitor within 8 weeks prior to enrolment or previous intolerance of an SGLT2 inhibitor\n* Type 1 diabetes mellitus\n* Symptomatic hypotension or systolic BP <95 mmHg at 2 out of 3 measurements either at visit 1 or visit 2\n* Current acute decompensated HF or hospitalization due to decompensated HF <4 weeks prior to enrolment\n* MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment\n* Coronary revascularization (percutaneous coronary intervention or coronary artery bypass grafting) or valvular repair/replacement within 12 weeks prior to enrolment or planned to undergo any of these operations after randomization\n* Implantation of a CRT within 12 weeks prior to enrolment or intent to implant a CRT device\n* Previous cardiac transplantation or implantation of a ventricular assistance device or similar device, or implantation expected after randomization\n* HF due to restrictive cardiomyopathy, active myocarditis, constrictive pericarditis, hypertrophic (obstructive) cardiomyopathy or uncorrected primary valvular disease\n* Symptomatic bradycardia or second or third degree heart block without a pacemaker\n* Severe (eGFR <30 mL/min/1.73 m^2 by CKD-EPI), unstable or rapidly progressing renal disease at the time of randomization",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": "130 Years"
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 66.3,
+  "sd": 10.9,
+  "bands": [
+   {
+    "label": "<=50",
+    "n": 396,
+    "of": 4744,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": ">50",
+    "n": 4348,
+    "of": 4744,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "<=65",
+    "n": 2030,
+    "of": 4744,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": ">65",
+    "n": 2714,
+    "of": 4744,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "<=65",
+    "n": 2030,
+    "of": 4744,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "66 - 75",
+    "n": 1711,
+    "of": 4744,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": ">75",
+    "n": 1003,
+    "of": 4744,
+    "measure": "Age, Customized"
+   }
+  ],
+  "of": 4744,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "https://cdn.clinicaltrials.gov/large-docs/24/NCT03036124/Prot_000.pdf",
+  "rules_added": 0,
+  "kind": "protocol"
+ },
+ "rules": [
+  {
+   "quote": "Male or female, aged ≥18 years",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03036124",
+   "verified": true,
+   "id": "NCT03036124-r1"
+  },
+  {
+   "quote": "eGFR ≥30 mL/min/1.73 m^2",
+   "dim": "kidney",
+   "kind": "include",
+   "field": "egfr",
+   "op": ">=",
+   "value": 30,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03036124",
+   "verified": true,
+   "id": "NCT03036124-r2"
+  },
+  {
+   "quote": "Severe (eGFR <30 mL/min/1.73 m^2 by CKD-EPI), unstable or rapidly progressing renal disease at the time of randomization",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03036124",
+   "verified": true,
+   "id": "NCT03036124-r3",
+   "quote_short": "eGFR <30 mL/min/1.73 m^2",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 84,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03036124",
+   "verified": true,
+   "id": "NCT03036124-r4"
+  },
+  {
+   "quote": "MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 84,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03036124",
+   "verified": true,
+   "id": "NCT03036124-r5"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<=",
+   "value": 130,
+   "unit": "years",
+   "quote": "130 Years",
+   "source": "registry",
+   "source_field": "maximumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT03036124",
+   "verified": true,
+   "id": "NCT03036124-r6"
+  }
+ ],
+ "paper": {
+  "kind": "protocol",
+  "label": "the trial's protocol (posted on ClinicalTrials.gov)",
+  "year": null,
+  "source_type": "protocol",
+  "pmcid": null,
+  "doi": null,
+  "title": "Trial protocol posted on ClinicalTrials.gov (Prot_000.pdf)",
+  "licence": null,
+  "open_licence": false,
+  "url": "https://cdn.clinicaltrials.gov/large-docs/24/NCT03036124/Prot_000.pdf",
+  "agent_url": null
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "hf",
+  "label": "heart failure with reduced ejection fraction",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with heart failure with symptoms, diagnosed at least 2 months earlier",
+  "quote": "Established documented diagnosis of symptomatic HFrEF (NYHA functional class II-IV), which has been present for at least 2 months",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT03036124",
+  "verified": true
+ },
+ "finished": {
+  "year": 2019,
+  "date": "2019-07-17",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

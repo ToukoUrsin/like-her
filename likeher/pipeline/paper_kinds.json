@@ -1,0 +1,63 @@
+{
+ "PMC8031078": {
+  "kind": "design",
+  "note": "EMPA-ELDERLY rationale and design (older-adult trial NCT04531462)"
+ },
+ "PMC3901347": {
+  "kind": "secondary",
+  "note": "ZETELD (NCT00418834, age 65+) guideline-target analysis"
+ },
+ "_about": "What each paper is, read by hand from its title and methods (default for any PMCID not listed: secondary = an analysis of the trial's data published after the main results). other_study = a paper about a different study; never used as a trial's source.",
+ "PMC4985288": {
+  "kind": "primary",
+  "note": "LEADER main results (NEJM 2016)"
+ },
+ "PMC3680656": {
+  "kind": "primary",
+  "note": "memantine ER 28 mg main results"
+ },
+ "PMC5870815": {
+  "kind": "design",
+  "note": "CARMELINA rationale, design and baseline characteristics"
+ },
+ "PMC8051397": {
+  "kind": "other_study",
+  "note": "protocol of a 60-person alirocumab study, not REDUCE-IT"
+ },
+ "PMC6492390": {
+  "kind": "other_study",
+  "note": "a separate donepezil 23 mg titration study, not NCT00478205"
+ },
+ "PMC3880048": {
+  "kind": "other_study",
+  "note": "CHO-CAP, a cohort study run alongside CAPiTA, not CAPiTA itself"
+ },
+ "PMC10124676": {
+  "kind": "other_study",
+  "note": "COMPOSUR, a later real-world vibegron study, not EMPOWUR"
+ },
+ "PMC12808601": {
+  "kind": "other_study",
+  "note": "emotional freedom techniques review; acronym clash with FREEDOM"
+ },
+ "PMC10012932": {
+  "kind": "other_study",
+  "note": "Vero cell COVID-19 vaccine study; name clash with VERO"
+ },
+ "PMC9299616": {
+  "kind": "other_study",
+  "note": "PIONEER 9 and 10 Japan trials, not PIONEER 6"
+ },
+ "PMC5588987": {
+  "kind": "other_study",
+  "note": "RATE-AF trial protocol, not CLEAR Outcomes"
+ },
+ "PMC6064581": {
+  "kind": "secondary",
+  "note": "pooled population-PK analysis of five SUSTAIN trials incl. SUSTAIN-6"
+ },
+ "PMC4580720": {
+  "kind": "review",
+  "note": "Dobesh & Fanikos, Drugs 2015: review of the four DOAC AF trials; states each trial's recent-stroke window (CC BY-NC 4.0)"
+ }
+}

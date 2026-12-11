@@ -1,0 +1,185 @@
+{
+  "title": "Effects of empagliflozin on cardiovascular and renal outcomes in heart failure with reduced ejection fraction according to age: a secondary analysis of EMPEROR‐Reduced",
+  "authors": [
+    "Filippatos G, Anker SD, Butler J, Farmakis D, Ferreira JP, Gollop ND, Brueckmann M, Iwata T, Pocock S, Zannad F, Packer M, EMPEROR-Reduced Trial Committees and Investigators."
+  ],
+  "journal": "European Journal of Heart Failure",
+  "year": "2022",
+  "ids": {
+    "pmcid": "PMC10092219",
+    "pmid": "36194680",
+    "doi": "10.1002/ejhf.2707"
+  },
+  "license": "cc by-nc",
+  "abstract": "AbstractAimsEmpagliflozin improves cardiovascular and renal outcomes in patients with heart failure (HF) and reduced ejection fraction (HFrEF), but its efficacy and safety across patient's age is not well established.Methods and resultsWe assessed the effects of empagliflozin (10 mg daily) versus placebo, on top of standard HF therapy, in symptomatic HFrEF patients with a left ventricular ejection fraction ≤40% and increased natriuretic peptides stratified by age (<65, 65–74, ≥75 years). The primary endpoint was a composite of cardiovascular death or HF hospitalization. Key secondary endpoints included first and recurrent HF hospitalizations and slope of change in estimated glomerular filtration rate (eGFR); the latter was supported by an analysis of a renal composite endpoint (chronic dialysis or renal transplantation or profound and sustained reduction in eGFR). Of 3730 patients, 38% were <65 years, 35% were 65–74 years and 27% were ≥75 years. Compared with placebo, empagliflozin reduced the primary endpoint consistently across the three age groups (hazard ratio 0.71 [95% confidence interval 0.57–0.89] for <65 years, 0.72 [0.57–0.93] for 65–74 years, 0.86 [0.67–1.10] for ≥75 years, interaction p‐trend test = 0.24). The effects of empagliflozin were also consistent across age groups for key secondary endpoints of first and recurrent HF hospitalization (p‐trend = 0.30), the rate of decline in eGFR (p‐trend = 0.78) and the renal composite (p‐trend = 0.94). Adverse events (AEs), serious AEs and AEs leading to drug discontinuation increased with age in both treatment arms, but empagliflozin did not increase their incidence over placebo within each age group.ConclusionThe efficacy and safety of empagliflozin in improving cardiovascular and renal outcomes in HFrEF was consistent across the spectrum of age, including older patients (aged ≥75).Keywords: Heart failure, Age, Sodium–glucose cotransporter 2 inhibitors, Empagliflozin",
+  "sections": [
+    {
+      "name": "Aims",
+      "sentences": [
+        "Empagliflozin improves cardiovascular and renal outcomes in patients with heart failure (HF) and reduced ejection fraction (HFrEF), but its efficacy and safety across patient's age is not well established."
+      ]
+    },
+    {
+      "name": "Methods and results",
+      "sentences": [
+        "We assessed the effects of empagliflozin (10 mg daily) versus placebo, on top of standard HF therapy, in symptomatic HFrEF patients with a left ventricular ejection fraction ≤40% and increased natriuretic peptides stratified by age (<65, 65–74, ≥75 years).",
+        "The primary endpoint was a composite of cardiovascular death or HF hospitalization.",
+        "Key secondary endpoints included first and recurrent HF hospitalizations and slope of change in estimated glomerular filtration rate (eGFR); the latter was supported by an analysis of a renal composite endpoint (chronic dialysis or renal transplantation or profound and sustained reduction in eGFR).",
+        "Of 3730 patients, 38% were <65 years, 35% were 65–74 years and 27% were ≥75 years.",
+        "Compared with placebo, empagliflozin reduced the primary endpoint consistently across the three age groups (hazard ratio 0.71 [95% confidence interval 0.57–0.89] for <65 years, 0.72 [0.57–0.93] for 65–74 years, 0.86 [0.67–1.10] for ≥75 years, interaction p‐trend test = 0.24).",
+        "The effects of empagliflozin were also consistent across age groups for key secondary endpoints of first and recurrent HF hospitalization (p‐trend = 0.30), the rate of decline in eGFR (p‐trend = 0.78) and the renal composite (p‐trend = 0.94).",
+        "Adverse events (AEs), serious AEs and AEs leading to drug discontinuation increased with age in both treatment arms, but empagliflozin did not increase their incidence over placebo within each age group."
+      ]
+    },
+    {
+      "name": "Conclusion",
+      "sentences": [
+        "The efficacy and safety of empagliflozin in improving cardiovascular and renal outcomes in HFrEF was consistent across the spectrum of age, including older patients (aged ≥75).",
+        "Keywords: Heart failure, Age, Sodium–glucose cotransporter 2 inhibitors, Empagliflozin"
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "The prevalence of heart failure (HF) increases with age, and HF is the most frequent cause for hospital admission in the elderly,.",
+        "Previous studies have shown that older HF patients have worse outcomes that may partly be related to the higher burden of comorbidities and the lower use of guideline‐recommended therapies,,,,,.",
+        "Lower prescription rates may in turn result from physicians' concerns about polypharmacy, lower tolerability, and reduced safety or impaired efficacy of these drugs in older patients,,.",
+        "The sodium–glucose cotransporter 2 inhibitors (SGLT2i) empagliflozin and dapagliflozin have been shown to improve cardiovascular and renal outcomes in HF patients with reduced ejection fraction (HFrEF),.",
+        "A secondary analysis of the DAPA‐HF trial showed that the benefit of dapagliflozin was consistent across the spectrum of age in HFrEF.",
+        "The EMPEROR‐Reduced trial studied the effect of empagliflozin on cardiovascular and renal outcomes in patients with more advanced disease.",
+        "In the present study, we evaluated the effect of age on the efficacy, tolerability, and safety of empagliflozin in HFrEF."
+      ]
+    },
+    {
+      "name": "Patients and methods",
+      "sentences": [
+        "The design of EMPEROR‐Reduced has been described in detail elsewhere,.",
+        "In brief, the trial randomized 3730 symptomatic HFrEF patients with a left ventricular ejection fraction (LVEF) of 40% or less and increased levels of natriuretic peptides to either empagliflozin 10 mg daily or placebo on top of all appropriate drug and device treatments for HF.",
+        "The primary endpoint was a composite of cardiovascular death or hospitalization for worsening HF, and the two secondary endpoints were first and recurrent HF hospitalizations and the rate of decline in estimated glomerular filtration rate (eGFR).",
+        "The latter was supported by an analysis of a renal composite endpoint (chronic dialysis or renal transplantation or profound and sustained reduction in eGFR of ≥40%, or a sustained eGFR <15 ml/min/1.73 m2 [if baseline eGFR ≥30] or sustained eGFR <10 ml/min/1.73 m2 [if baseline eGFR <30]).",
+        "In the present study, we analysed the efficacy and safety outcomes of empagliflozin or placebo according to three commonly used age groups (of similar size), defined as younger than 65, 65–74 and 75 or older.",
+        "We investigated the effects of empagliflozin versus placebo on the primary and key secondary endpoints along with other pre‐specified endpoints including time‐to‐first HF hospitalization, cardiovascular death, all‐cause death, renal endpoints and change in health status at week 52 as evaluated by the Kansas City Cardiomyopathy Questionnaire clinical summary score (KCCQ‐CSS).",
+        "We further analysed the effect of age on the primary endpoint and the incidence of adverse events (AEs) in the placebo arm."
+      ]
+    },
+    {
+      "name": "Statistical analysis",
+      "sentences": [
+        "Analyses were performed according to the intention‐to‐treat principle for all randomized patients.",
+        "For time‐to‐first‐event analyses, differences between the placebo and empagliflozin groups were assessed for statistical significance using a Cox proportional hazards model, with pre‐specified covariates of gender, geographical region, diabetes status at baseline, LVEF, and eGFR at baseline.",
+        "In addition, for the primary endpoint of cardiovascular death or HF hospitalization, considering age as a continuous variable was investigated and differences between age groups in placebo arm are compared separately using a same Cox model.",
+        "For the analysis of total (first and repeated) events, between‐group differences were assessed using a joint frailty model, with cardiovascular death as a competing risk.",
+        "Between‐group difference in the slope of change in eGFR was analysed using a random intercept random slope model including baseline eGFR as linear covariate and sex, region, baseline LVEF, baseline diabetes status, and baseline eGFR‐by‐time, treatment‐by‐age group, and treatment‐by‐time‐by‐age group as fixed effects; the model allows for randomly varying slope and intercept between patients.",
+        "For the analysis of changes in eGFR and KCCQ scores, treatment effects were assessed based on changes from baseline using a mixed model for repeated measures (MMRM). eGFR slope and changes in eGFR MMRM analyses were analysed using on‐treatment data.",
+        "The MMRM and the joint frailty model included the same covariates as the Cox model.",
+        "To assess the consistency of effects across subgroups, subgroup‐by‐treatment interaction terms were added in the models and trend test were performed assuming ordered age categories.",
+        "Analyses for safety were performed including all patients who had received at least one dose of empagliflozin or placebo.",
+        "All analyses were performed using SAS, version 9.4 (SAS Institute, Cary, NC, USA).",
+        "All p‐values reported are two‐sided, and p < 0.05 was considered as statistically significant.",
+        "No adjustments for multiple testing were made."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "The mean age of patients enrolled in EMPEROR‐Reduced was 67 years (empagliflozin arm, 67.2 ± 10.8 years; placebo arm, 66.5 ± 11.2 years).",
+        "The distribution of age in the study population is outlined in online supplementary Figure S1.",
+        "Out of a total of 3730 patients, 1415 (38%) were younger than 65 years, 1316 (35%) were aged 65–74, and 999 (27%) were 75 or older.",
+        "The baseline features of patients according to age are reported in Table 1.",
+        "Patients in the oldest age group were more likely to be female and to suffer from comorbidities such as arterial hypertension and atrial fibrillation.",
+        "Systolic blood pressure, LVEF and N‐terminal pro‐brain natriuretic peptide (NT‐proBNP) increased with age, while body mass index (BMI) and eGFR declined.",
+        "Functional capacity according to New York Heart Association class and health status by KCCQ‐CSS did not differ significantly among groups.",
+        "The frequency of HF hospitalization within the preceding 12 months declined with age.",
+        "Regarding HF therapies, the use of renin–angiotensin–aldosterone system inhibitors, including angiotensin‐converting enzyme inhibitors (ACEi), angiotensin receptor blockers (ARB), angiotensin receptor–neprilysin inhibitor (ARNi) and mineralocorticoid receptor antagonists (MRA), declined with age, while the use of beta‐blockers did not differ significantly among age groups.",
+        "Inversely, use of device therapies, particularly cardiac resynchronization therapy (CRT), increased with age.",
+        "In the placebo arm, the incidence rate of the primary endpoint of cardiovascular death or HF hospitalization was lower in the middle‐age group compared to the youngest group (hazard ratio [HR] 0.79, 95% confidence interval [CI] 0.63, 0.99, p = 0.04), but did not differ between the oldest and the youngest groups (HR 0.89 [95% CI 0.69,1.14], p = 0.36; Figure 1 ).",
+        "This difference was driven by a lower incidence rate of HF hospitalization in the middle‐age group (HR 0.71 [95% CI 0.54, 0.93], p = 0.01) versus the youngest group.",
+        "The effects of empagliflozin versus placebo on the primary endpoint of cardiovascular death or HF hospitalization was consistent across the three age groups (p for trend test = 0.25).",
+        "Empagliflozin also reduced the primary endpoint compared with placebo across the spectrum of patient age taken as a continuous variable (p for interaction = 0.24; online supplementary Figure S2 ).",
+        "The effects of empagliflozin compared to placebo were consistent in the three age groups also for the key secondary endpoints of first and recurrent HF hospitalization (p for trend test = 0.30) and slope of change in eGFR per year (p for trend test = 0.78).",
+        "The same was true for other pre‐specified endpoints including cardiovascular death (p for trend test = 0.88), all‐cause death (p for trend test = 0.85), time‐to‐first HF hospitalization (p for trend test = 0.40) and the renal composite outcome (p for trend test = 0.95; Figure 1 ).",
+        "Concerning renal function, eGFR exhibited an initial drop after empagliflozin initiation that was similar across age groups and this initial drop was attenuated by week 12, followed thereafter by a slower rate of decline compared with placebo in all three age groups (mean slope of change: <65 years, −0.62; 65–75 years, −0.75; ≥75 years, −0.074 ml/min/1.73 m2).",
+        "The effect of empagliflozin versus placebo on the change in the KCCQ‐CSS through week 52 was also consistent in the three age groups (+1.98 [95% CI 0, 3.95] in <65 years, +1.43 [95% CI –0.61, 3.48] in 65–74 years +1.12 [95% CI –1.30, 3.54] in ≥75 years, p for trend test = 0.57).",
+        "The incidence of AEs, serious AEs and AEs leading to drug discontinuation increased with age in both treatment arms (Table 2 ).",
+        "Within each age group, empagliflozin did not increase the incidence of AEs compared with placebo.",
+        "Regarding AEs of specific interest in patients aged 75 or older, such as hypotension, hypoglycaemia, volume depletion, urinary tract infections, hypo‐ and hyperkalaemia, empagliflozin was not associated with an increase in these AEs compared with placebo."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "In the present secondary analysis of the EMPEROR‐Reduced trial, the efficacy and safety of empagliflozin compared with placebo, on top of appropriate medical and device HF therapies, was consistent across all age groups in HFrEF patients (Graphical Abstract).",
+        "This analysis extends the findings of a similar study on dapagliflozin to a HF population with more advanced disease, and therefore, the totality of evidence on SGLT2i in HFrEF shows that these drugs are effective and safe regardless of patient age.",
+        "Knowing the impact of HF therapies across the spectrum of patient age is important for several reasons.",
+        "First, older patients have previously been underrepresented in clinical trials,, including trials studying neurohormonal inhibitors in HFrEF,.",
+        "The mean age of patients enrolled in EMPEROR‐Reduced was 67 years, with two thirds of patients being 65 years or older and one fourth of them being 75 or older.",
+        "This age distribution is consistent with that reported by recent HF registries in Europe and US,.",
+        "Two recent randomized clinical trials examining the efficacy and safety of dapagliflozin (DAPA‐HF) and vericiguat (VICTORIA) in HFrEF also enrolled patients with a mean age of 66 and 67 years, respectively,.",
+        "The previously reported age‐related differences in HF patient characteristics were also confirmed by the present study,.",
+        "Systolic blood pressure, NT‐proBNP, and LVEF increased with age along with the prevalence of arterial hypertension and atrial fibrillation.",
+        "Older patients also had lower BMI and worse renal function than younger patients.",
+        "Second, older HFrEF patients are less frequently treated with guideline‐recommended therapies compared to younger patients according to large registries,.",
+        "This was also seen in the present analysis, in which standard HF drug therapy declined with increasing age, with the exception of ARNi, the use of which was generally higher in EMPEROR‐Reduced compared to other contemporary HFrEF trials,,.",
+        "This finding is in contrast with the fact that the benefit of neurohormonal inhibitors/modulators, including ACEi, ARB, ARNi, beta‐blockers and MRA, and of ivabradine and dapagliflozin have been shown to be consistent across age and that older patients seem to benefit from these therapies as much as younger ones,,,,,,.",
+        "This was also true for empagliflozin in the present analysis.",
+        "Evidence on the benefit of HF therapies in the elderly, provided by the present and previous studies, may thus allow an improvement in prescription rates of life‐saving therapies in these patients.",
+        "Third, older HF patients have a significant burden of comorbidities.",
+        "This is particularly true for non‐cardiovascular comorbidities that seem to increase linearly with age.",
+        "Comorbidities may explain the lower prescription rates of guideline‐directed therapies as well as the higher incidence of AEs and serious AEs with age, also observed herein in both treatment arms.",
+        "It is important to stress, however, that despite the higher rates of AEs, the use of guideline‐recommended therapies and SGLT2i provide a net benefit in older patients that is consistent with that observed in younger patients.",
+        "Age has long been associated with worse outcomes in HF,,,,,, with older patients considered more vulnerable due to the effects of ageing on the cardiovascular system and the accumulation of comorbidities.",
+        "In the present study, we did not observe a graded increase in the risk of cardiovascular death or HF hospitalization with advancing age in the placebo arm; event rates were actually lower in the middle‐age group compared to younger patients but did not differ between the youngest and the oldest group.",
+        "A similar trend in cardiovascular outcomes, with lower events in the middle‐age group, was also observed in some recent clinical trials and registries,,, in which patients were receiving good background therapy and age was taken as a trichotomous variable, as was also the case herein.",
+        "Such a trend was further observed for in‐hospital mortality in two nationwide registries,.",
+        "In one of these latter registries, there was actually an inverse relationship between age and 30‐day HF readmission, with younger patients having higher readmission rates than older ones.",
+        "The lower use of guideline‐recommended therapies may theoretically account at least in part for the worse outcomes in elderly HF patients observed by previous studies.",
+        "In OPTIMIZE‐HF, older patients were characterized by both worse outcomes and a lower use of guideline‐recommended therapies, while in the V‐HeFT study, increasing age (up to 75 years) was not associated with worse survival in HF patients who received optimal therapy.",
+        "Yet in contrast, in the present study, patients in the youngest group had lower LVEF, higher rate of HF hospitalization within the preceding year and lower use of CRT and these findings may partly explain the observed higher rate of HF hospitalization in this group during follow‐up in the placebo arm compared with middle‐aged patients.",
+        "Empagliflozin improves renal outcomes in patients with diabetes, regardless of the presence of HF, and in patients with HFrEF, regardless of the presence of diabetes,.",
+        "These reno‐protective effects are particularly relevant for elderly HF patients, in whom age‐related renal function worsening may be accelerated by HF and comorbidities.",
+        "The reno‐protective effect of empagliflozin was observed both in younger and in older HFrEF patients, as the effects of the drug compared with placebo on the slope of change in eGFR and the renal composite outcome of end‐stage kidney disease or sustained profound eGFR decrease were consistent across the three age groups.",
+        "The benefits of empagliflozin did not come at the costs of worse tolerability, with AEs not being increased with empagliflozin versus placebo, even in the elderly.",
+        "Patient‐reported health status and quality of life represents an important aspect of HF and a major treatment target.",
+        "Evidence on the effect of ageing on health status in patients with HF is controversial.",
+        "In DAPA‐HF and one other observational study, KCCQ tended to improve with increasing age, as older patients seemed to have less severe symptoms,.",
+        "In PARADIGM‐HF, in contrast, age was inversely correlated with KCCQ scores in physical and social activity limitations.",
+        "In the present analysis, KCCQ‐CSS did not differ among age groups at baseline.",
+        "Regarding the effects of HF therapies on patients' self‐reported health status, in DAPA‐HF, the effect of dapagliflozin on KCCQ was consistent across age groups.",
+        "In PARADIGM‐HF, the improvement in combined KCCQ physical and social activity score seen with sacubitril/valsartan was comparable to a difference of 9 years of ageing.",
+        "In a previous analysis of the EMPEROR‐Reduced trial, empagliflozin reduced the risk of cardiovascular death or HF hospitalization regardless of patients' baseline KCCQ‐CSS, improving outcomes even in patients in the worst KCCQ‐CSS tertile.",
+        "In addition, the drug improved significantly KCCQ‐CSS, total summary score and overall summary score compared with placebo.",
+        "In the present analysis, we further expand these findings showing that the benefit of empagliflozin on KCCQ‐CSS is consistent across the spectrum of age, including patients in the oldest age group.",
+        "Taken together, the potentially impaired health status of the elderly does not affect their response to empagliflozin in cardiovascular or renal outcomes, while it is expected to improve with this treatment.",
+        "The present study represents a secondary analysis of a large randomized controlled trial and as such, its findings should be interpreted with caution.",
+        "However, it should be stressed that the results observed in the different age groups were in accordance with those in the whole study population.",
+        "In conclusion, in the present secondary analysis of a large randomized clinical trial, the efficacy and safety of empagliflozin compared to placebo in improving cardiovascular and renal outcomes in HFrEF patients are consistent across the spectrum of age, including patients aged 75 or older.",
+        "This finding is particularly important for elderly HF patients and especially those who currently receive limited prescription and titration of neurohormonal inhibitors or other guideline‐recommended therapies."
+      ]
+    },
+    {
+      "name": "Acknowledgements",
+      "sentences": [
+        "Administrative support was provided by Elevate Scientific Solutions, and graphical support was provided by 7.4 Limited and were supported financially by Boehringer Ingelheim."
+      ]
+    },
+    {
+      "name": "Funding",
+      "sentences": [
+        "The EMPEROR‐Reduced trial was funded by the Boehringer Ingelheim & Eli Lilly and Company Diabetes Alliance.",
+        "Conflict of interest: G.F. reports lecture fees and/or Committee Member contributions in trials sponsored by Bayer, Medtronic, Vifor, Servier, Novartis, Amgen and Boehringer Ingelheim and Research support from the European Union.",
+        "S.D.A. reports grants and personal fees from Vifor Int. and Abbott Vascular, and personal fees from AstraZeneca, Bayer, Brahms, Boehringer Ingelheim, Cardiac Dimensions, Novartis, Occlutech, Servier, and Vifor Int.",
+        "J.B. reports consulting fees from Boehringer Ingelheim, Cardior, CVRx, Foundry, G3 Pharma, Imbria, Impulse Dynamics, Innolife, Janssen, LivaNova, Luitpold, Medtronic, Merck, Novartis, NovoNordisk, Relypsa, Roche, Sanofi, Sequana Medical, V‐Wave Ltd., and Vifor.",
+        "D.F. reports lecture and/or advisory board fees from Abbott, Bayer, Boehringer Ingelheim, Leo, Novartis, Roche and Orion.",
+        "J.P.F. is a consultant for Boehringer Ingelheim.",
+        "N.G., M.B. and T.I. are employees of Boehringer Ingelheim.",
+        "S.P. is a consultant for Boehringer Ingelheim.",
+        "F.Z. has recently received steering committee or advisory board fees from Amgen, AstraZeneca, Bayer, Boehringer Ingelheim, Boston Scientific, Cardior, CVRx, Janssen, Livanova, Merck, Mundipharma, Novartis, Novo Nordisk, and Vifor Fresenius.",
+        "M.P. reports personal fees from Abbvie, Actavis, Amarin, Amgen, AstraZeneca, Boehringer Ingelheim, Caladrius, Casana, CSL Behring, Cytokinetics, Imara, Lilly, Moderna, Novartis, Reata, Relypsa, Salamandra."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC10092219",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

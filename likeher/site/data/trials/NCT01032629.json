@@ -1,0 +1,86 @@
+{
+ "nct": "NCT01032629",
+ "acronym": "CANVAS",
+ "title": "CANVAS - CANagliflozin cardioVascular Assessment Study",
+ "official_title": "A Randomized, Multicenter, Double-Blind, Parallel, Placebo-Controlled Study of the Effects of JNJ-28431754 on Cardiovascular Outcomes in Adult Subjects With Type 2 Diabetes Mellitus",
+ "drugs": [
+  "canagliflozin"
+ ],
+ "comparator": "Placebo",
+ "condition": "Diabetes Mellitus, Type 2, Cardiovascular Diseases, Risk Factors",
+ "enrollment": 4330,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2017-02-22",
+ "sponsor": "Janssen Research & Development, LLC",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01032629",
+ "eligibility_text": "Inclusion Criteria:\n\n* Patients must have a diagnosis of type 2 diabetes mellitus and greater than or equal to (>=) 30 yrs old with history of cardiovascular (CV) event, or >= 50 yrs old with high risk of CV events\n* Patients must have inadequate diabetes control (as defined by glycosylated hemoglobin greater than or equal to 7.0% to less than or equal to 10.5% at screening) and be either (1) not currently on diabetes drug therapy or (2) on therapy with any approved class of diabetes drugs\n\nExclusion Criteria:\n\n* A history of diabetic ketoacidosis, type 1 diabetes mellitus, pancreas or beta-cell transplantation, or diabetes secondary to pancreatitis or pancreatectomy\n* History of one or more severe hypoglycemic (ie, very low blood sugar) episode within 6 months before screening",
+ "registry_ages": {
+  "min": "30 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 62.4,
+  "sd": 8.02,
+  "bands": [],
+  "of": 4330,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": false,
+  "source": null,
+  "rules_added": 0
+ },
+ "rules": [
+  {
+   "quote": "Patients must have a diagnosis of type 2 diabetes mellitus and greater than or equal to (>=) 30 yrs old with history of cardiovascular (CV) event, or >= 50 yrs old with high risk of CV events",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 30,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01032629",
+   "verified": true,
+   "id": "NCT01032629-r1",
+   "quote_short": "30 yrs old",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:38Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "t2d",
+  "label": "type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with a diagnosis of type 2 diabetes",
+  "quote": "Patients must have a diagnosis of type 2 diabetes mellitus",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01032629",
+  "verified": true
+ },
+ "finished": {
+  "year": 2017,
+  "date": "2017-02-22",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

@@ -1,0 +1,3200 @@
+{
+ "base": "https://hk-cognizant-agenticweb.fly.dev/lh/",
+ "measured_at": "2026-12-11T15:59:23Z",
+ "where": "linux",
+ "cold": {
+  "loads": 20,
+  "ctgov_ms": {
+   "n": 100,
+   "p50": 136,
+   "p95": 154
+  },
+  "paper_site_ms": {
+   "n": 100,
+   "p50": 215,
+   "p95": 1430
+  },
+  "all_trials_live_ms": {
+   "n": 20,
+   "p50": 347,
+   "p95": 1505
+  },
+  "epmc_visible_ms": {
+   "n": 160,
+   "p50": 1648,
+   "p95": 5096,
+   "max": 5122
+  },
+  "epmc_answer_ms": {
+   "n": 149,
+   "p50": 52,
+   "p95": 15112
+  },
+  "epmc_ended": {
+   "waited": 11,
+   "kept/relay": 122,
+   "live/direct": 27
+  }
+ },
+ "warm": {
+  "loads": 20,
+  "ctgov_ms": {
+   "n": 100,
+   "p50": 114,
+   "p95": 124
+  },
+  "paper_site_ms": {
+   "n": 100,
+   "p50": 178,
+   "p95": 263
+  },
+  "all_trials_live_ms": {
+   "n": 20,
+   "p50": 360,
+   "p95": 614
+  },
+  "epmc_visible_ms": {
+   "n": 160,
+   "p50": 1662,
+   "p95": 5159,
+   "max": 5177
+  },
+  "epmc_answer_ms": {
+   "n": 156,
+   "p50": 12,
+   "p95": 15455
+  },
+  "epmc_ended": {
+   "live/relay": 5,
+   "waited": 4,
+   "live/direct": 21,
+   "kept/relay": 130
+  }
+ },
+ "runs": {
+  "cold": [
+   {
+    "all_live_ms": 523,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     133,
+     131,
+     135,
+     136,
+     146
+    ],
+    "paper_ms": [
+     181,
+     448,
+     229,
+     212,
+     196
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 5096,
+     "PMC4104493": 5096,
+     "PMC4265383": 5096,
+     "PMC4580720": 5096,
+     "PMC12053352": 5096,
+     "PMC4889207": 5096,
+     "PMC7758931": 5096,
+     "PMC9008564": 5096
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 291,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     150,
+     147,
+     146,
+     146,
+     133
+    ],
+    "paper_ms": [
+     167,
+     152,
+     198,
+     152,
+     181
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1639,
+     "PMC4265383": 1639,
+     "PMC4580720": 1639,
+     "PMC12053352": 1639,
+     "PMC4889207": 1639,
+     "PMC9008564": 1639,
+     "PMC4104493": 5070,
+     "PMC7758931": 5122
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 37,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "live",
+      "via": "direct",
+      "ms": 12046,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 40,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "live",
+      "via": "direct",
+      "ms": 11731,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 47,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "live",
+      "via": "direct",
+      "ms": 11743,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 43,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 1823,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     135,
+     134,
+     399,
+     141,
+     132
+    ],
+    "paper_ms": [
+     1675,
+     1686,
+     1703,
+     1669,
+     1656
+    ],
+    "epmc_shown_ms": {
+     "PMC9008564": 1612,
+     "PMC7726979": 1665,
+     "PMC4265383": 1665,
+     "PMC4580720": 1665,
+     "PMC12053352": 1665,
+     "PMC4889207": 1665,
+     "PMC4104493": 5093,
+     "PMC7758931": 5093
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 49,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "live",
+      "via": "direct",
+      "ms": 16456,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "live",
+      "via": "direct",
+      "ms": 16079,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "live",
+      "via": "direct",
+      "ms": 15513,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "live",
+      "via": "direct",
+      "ms": 16895,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "live",
+      "via": "direct",
+      "ms": 16855,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "live",
+      "via": "direct",
+      "ms": 18590,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 304,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     136,
+     136,
+     132,
+     134,
+     135
+    ],
+    "paper_ms": [
+     185,
+     174,
+     203,
+     215,
+     199
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1609,
+     "PMC4265383": 1661,
+     "PMC4580720": 1661,
+     "PMC12053352": 1661,
+     "PMC4889207": 1661,
+     "PMC7758931": 1661,
+     "PMC9008564": 1661,
+     "PMC4104493": 5094
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 37,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "live",
+      "via": "direct",
+      "ms": 13397,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 56,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 56,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 57,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 54,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "live",
+      "via": "direct",
+      "ms": 12701,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "live",
+      "via": "direct",
+      "ms": 13289,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 368,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     153,
+     131,
+     144,
+     152,
+     133
+    ],
+    "paper_ms": [
+     185,
+     286,
+     235,
+     218,
+     201
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1629,
+     "PMC4104493": 1629,
+     "PMC4265383": 1629,
+     "PMC4580720": 1629,
+     "PMC12053352": 1629,
+     "PMC4889207": 1629,
+     "PMC7758931": 1629,
+     "PMC9008564": 1629
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 30,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 50,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 44,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 46,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 51,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 51,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 49,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 51,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 1440,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     135,
+     134,
+     134,
+     134,
+     124
+    ],
+    "paper_ms": [
+     1317,
+     1354,
+     1337,
+     1327,
+     1350
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1602,
+     "PMC4104493": 1602,
+     "PMC4265383": 1654,
+     "PMC4580720": 1654,
+     "PMC12053352": 1654,
+     "PMC4889207": 1654,
+     "PMC7758931": 1654,
+     "PMC9008564": 1654
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 31,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 44,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 60,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 63,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 63,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 64,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 64,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 64,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 267,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     154,
+     140,
+     152,
+     137,
+     152
+    ],
+    "paper_ms": [
+     187,
+     154,
+     203,
+     170,
+     158
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1617,
+     "PMC4104493": 1617,
+     "PMC4265383": 1617,
+     "PMC4580720": 1617,
+     "PMC12053352": 1617,
+     "PMC4889207": 1617,
+     "PMC7758931": 1617,
+     "PMC9008564": 1617
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 30,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 51,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 42,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 48,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 52,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 50,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 51,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 50,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 1393,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     167,
+     130,
+     157,
+     166,
+     165
+    ],
+    "paper_ms": [
+     1265,
+     1244,
+     1281,
+     1284,
+     1253
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1657,
+     "PMC4104493": 1657,
+     "PMC4265383": 1657,
+     "PMC4580720": 1657,
+     "PMC12053352": 1657,
+     "PMC4889207": 1657,
+     "PMC7758931": 1657,
+     "PMC9008564": 1657
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 52,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 55,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 43,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 79,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 78,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 53,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 39,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 50,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 1134,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     151,
+     151,
+     150,
+     150,
+     149
+    ],
+    "paper_ms": [
+     1033,
+     1023,
+     1070,
+     1054,
+     1074
+    ],
+    "epmc_shown_ms": {
+     "PMC4104493": 1604,
+     "PMC4580720": 1604,
+     "PMC12053352": 1604,
+     "PMC7758931": 1604,
+     "PMC9008564": 1604,
+     "PMC7726979": 1656,
+     "PMC4265383": 1656,
+     "PMC4889207": 1656
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 80,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 37,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 78,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 53,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 56,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 57,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 34,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 54,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 313,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     131,
+     135,
+     131,
+     135,
+     133
+    ],
+    "paper_ms": [
+     152,
+     213,
+     166,
+     181,
+     197
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1613,
+     "PMC4265383": 1613,
+     "PMC4104493": 1665,
+     "PMC4580720": 1665,
+     "PMC12053352": 1665,
+     "PMC4889207": 1665,
+     "PMC7758931": 1665,
+     "PMC9008564": 1665
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 29,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 55,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 45,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 76,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 53,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 52,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 52,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 76,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 306,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     134,
+     133,
+     131,
+     133,
+     130
+    ],
+    "paper_ms": [
+     171,
+     189,
+     202,
+     185,
+     216
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1603,
+     "PMC4104493": 1603,
+     "PMC4889207": 1603,
+     "PMC7758931": 1603,
+     "PMC9008564": 1603,
+     "PMC4265383": 1655,
+     "PMC4580720": 5074,
+     "PMC12053352": 5074
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "live",
+      "via": "direct",
+      "ms": 15293,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 51,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "live",
+      "via": "direct",
+      "ms": 15887,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": "too many checks a minute"
+     },
+     "PMC12053352": {
+      "status": "live",
+      "via": "direct",
+      "ms": 14771,
+      "error": "too many checks a minute"
+     },
+     "PMC4889207": {
+      "status": "live",
+      "via": "direct",
+      "ms": 14840,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "live",
+      "via": "direct",
+      "ms": 14375,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "live",
+      "via": "direct",
+      "ms": 14710,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 1488,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     140,
+     139,
+     138,
+     138,
+     127
+    ],
+    "paper_ms": [
+     1372,
+     1384,
+     1418,
+     1402,
+     1389
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1599,
+     "PMC4104493": 1652,
+     "PMC4265383": 1652,
+     "PMC4580720": 1652,
+     "PMC12053352": 1652,
+     "PMC4889207": 1652,
+     "PMC7758931": 1652,
+     "PMC9008564": 1652
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 30,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 48,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 54,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 49,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 53,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 53,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 54,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 53,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 1381,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     148,
+     151,
+     148,
+     151,
+     151
+    ],
+    "paper_ms": [
+     1225,
+     1297,
+     1284,
+     1261,
+     1214
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 650,
+     "PMC4104493": 1649,
+     "PMC4265383": 1649,
+     "PMC4580720": 1649,
+     "PMC12053352": 1649,
+     "PMC4889207": 1649,
+     "PMC7758931": 1649,
+     "PMC9008564": 1649
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "live",
+      "via": "direct",
+      "ms": 582,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 30,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 54,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 51,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 52,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 51,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 53,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 53,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 262,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     134,
+     138,
+     138,
+     139,
+     137
+    ],
+    "paper_ms": [
+     150,
+     198,
+     165,
+     200,
+     182
+    ],
+    "epmc_shown_ms": {
+     "PMC4889207": 676,
+     "PMC4265383": 728,
+     "PMC7726979": 1613,
+     "PMC4104493": 1613,
+     "PMC4580720": 1613,
+     "PMC12053352": 1613,
+     "PMC7758931": 1665,
+     "PMC9008564": 1665
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 37,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 52,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "live",
+      "via": "direct",
+      "ms": 623,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 34,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 48,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "live",
+      "via": "direct",
+      "ms": 585,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 59,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 60,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 316,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     133,
+     133,
+     131,
+     134,
+     132
+    ],
+    "paper_ms": [
+     155,
+     168,
+     200,
+     214,
+     183
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1614,
+     "PMC4265383": 1614,
+     "PMC4580720": 1614,
+     "PMC12053352": 1614,
+     "PMC4889207": 1614,
+     "PMC4104493": 1666,
+     "PMC7758931": 1666,
+     "PMC9008564": 1666
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 45,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 51,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 41,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 40,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 47,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 46,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 50,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 48,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 318,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     132,
+     136,
+     134,
+     135,
+     130
+    ],
+    "paper_ms": [
+     235,
+     170,
+     200,
+     184,
+     217
+    ],
+    "epmc_shown_ms": {
+     "PMC4580720": 992,
+     "PMC4265383": 1508,
+     "PMC7726979": 1626,
+     "PMC4104493": 1626,
+     "PMC12053352": 1626,
+     "PMC4889207": 1626,
+     "PMC7758931": 1626,
+     "PMC9008564": 1626
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 30,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 49,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "live",
+      "via": "direct",
+      "ms": 1440,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "live",
+      "via": "direct",
+      "ms": 929,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 44,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 44,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 44,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 45,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 309,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     135,
+     135,
+     135,
+     135,
+     133
+    ],
+    "paper_ms": [
+     152,
+     140,
+     200,
+     216,
+     189
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1611,
+     "PMC4265383": 1611,
+     "PMC12053352": 1611,
+     "PMC7758931": 1611,
+     "PMC4104493": 1663,
+     "PMC4580720": 1663,
+     "PMC4889207": 1663,
+     "PMC9008564": 1663
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 51,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 54,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 30,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 55,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 49,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 52,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 51,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 54,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 1382,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     147,
+     139,
+     146,
+     146,
+     129
+    ],
+    "paper_ms": [
+     1265,
+     1274,
+     1296,
+     1282,
+     1303
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1648,
+     "PMC4104493": 1648,
+     "PMC4265383": 1648,
+     "PMC12053352": 1648,
+     "PMC4889207": 1648,
+     "PMC7758931": 1648,
+     "PMC9008564": 1648,
+     "PMC4580720": 5111
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 38,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 55,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 34,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "live",
+      "via": "direct",
+      "ms": 10900,
+      "error": "too many checks a minute"
+     },
+     "PMC12053352": {
+      "status": "live",
+      "via": "direct",
+      "ms": 7324,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 53,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "live",
+      "via": "direct",
+      "ms": 9382,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "live",
+      "via": "direct",
+      "ms": 9544,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 1397,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     130,
+     138,
+     130,
+     137,
+     136
+    ],
+    "paper_ms": [
+     1258,
+     1249,
+     1267,
+     1284,
+     1238
+    ],
+    "epmc_shown_ms": {
+     "PMC12053352": 1608,
+     "PMC7758931": 1608,
+     "PMC7726979": 1660,
+     "PMC4104493": 1660,
+     "PMC4265383": 1660,
+     "PMC4580720": 1660,
+     "PMC4889207": 1660,
+     "PMC9008564": 1660
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 44,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 46,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 48,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 47,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 37,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 48,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 39,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 45,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 326,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     137,
+     137,
+     135,
+     137,
+     135
+    ],
+    "paper_ms": [
+     183,
+     166,
+     215,
+     197,
+     183
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1644,
+     "PMC4104493": 1644,
+     "PMC4265383": 1644,
+     "PMC4580720": 1644,
+     "PMC12053352": 1644,
+     "PMC4889207": 1644,
+     "PMC7758931": 1644,
+     "PMC9008564": 1644
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 52,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 55,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 32,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 78,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 53,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 53,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 48,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 76,
+      "error": null
+     }
+    }
+   }
+  ],
+  "warm": [
+   {
+    "all_live_ms": 430,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     110,
+     110,
+     111,
+     111,
+     111
+    ],
+    "paper_ms": [
+     139,
+     158,
+     174,
+     257,
+     190
+    ],
+    "epmc_shown_ms": {
+     "PMC4580720": 1722,
+     "PMC9008564": 1722,
+     "PMC7726979": 5159,
+     "PMC4104493": 5159,
+     "PMC4265383": 5159,
+     "PMC12053352": 5159,
+     "PMC4889207": 5159,
+     "PMC7758931": 5159
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "live",
+      "via": "relay",
+      "ms": 9560,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "live",
+      "via": "direct",
+      "ms": 9433,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "live",
+      "via": "direct",
+      "ms": 10038,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "live",
+      "via": "relay",
+      "ms": 11364,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "live",
+      "via": "relay",
+      "ms": 9992,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "live",
+      "via": "direct",
+      "ms": 8817,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 43,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 346,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     115,
+     114,
+     127,
+     115,
+     126
+    ],
+    "paper_ms": [
+     143,
+     160,
+     176,
+     190,
+     206
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1693,
+     "PMC4265383": 1693,
+     "PMC4580720": 1693,
+     "PMC12053352": 1693,
+     "PMC4889207": 1693,
+     "PMC9008564": 1693,
+     "PMC4104493": 5177,
+     "PMC7758931": 5177
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 6,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "live",
+      "via": "direct",
+      "ms": 21516,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 7,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "live",
+      "via": "direct",
+      "ms": 20854,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "live",
+      "via": "direct",
+      "ms": 21208,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "live",
+      "via": "direct",
+      "ms": 21445,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "live",
+      "via": "direct",
+      "ms": 21364,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "live",
+      "via": "direct",
+      "ms": 21147,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 368,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     108,
+     111,
+     111,
+     120,
+     120
+    ],
+    "paper_ms": [
+     196,
+     221,
+     179,
+     207,
+     227
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1684,
+     "PMC4265383": 1684,
+     "PMC4580720": 1684,
+     "PMC12053352": 1684,
+     "PMC4889207": 1684,
+     "PMC7758931": 1684,
+     "PMC9008564": 1684,
+     "PMC4104493": 5168
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 7,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 8,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 9,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 9,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 12,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "live",
+      "via": "relay",
+      "ms": 12,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 11,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 622,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     111,
+     112,
+     112,
+     111,
+     110
+    ],
+    "paper_ms": [
+     139,
+     168,
+     443,
+     459,
+     475
+    ],
+    "epmc_shown_ms": {
+     "PMC7758931": 465,
+     "PMC9008564": 570,
+     "PMC4265383": 674,
+     "PMC4580720": 831,
+     "PMC7726979": 1659,
+     "PMC12053352": 1659,
+     "PMC4889207": 1659,
+     "PMC4104493": 5136
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 11,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "live",
+      "via": "relay",
+      "ms": 4678,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "live",
+      "via": "direct",
+      "ms": 552,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "live",
+      "via": "direct",
+      "ms": 710,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 6,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 6,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "live",
+      "via": "direct",
+      "ms": 342,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "live",
+      "via": "direct",
+      "ms": 422,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 353,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     114,
+     124,
+     112,
+     125,
+     124
+    ],
+    "paper_ms": [
+     144,
+     156,
+     173,
+     188,
+     194
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1661,
+     "PMC4104493": 1661,
+     "PMC4265383": 1661,
+     "PMC4580720": 1661,
+     "PMC12053352": 1661,
+     "PMC4889207": 1661,
+     "PMC7758931": 1661,
+     "PMC9008564": 1661
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 5,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 10,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 9,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 11,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 11,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 9,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 37,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 37,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 301,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     110,
+     109,
+     109,
+     110,
+     110
+    ],
+    "paper_ms": [
+     129,
+     164,
+     174,
+     190,
+     193
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1649,
+     "PMC4104493": 1649,
+     "PMC4265383": 1649,
+     "PMC4580720": 1649,
+     "PMC12053352": 1649,
+     "PMC4889207": 1649,
+     "PMC7758931": 1649,
+     "PMC9008564": 1649
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 5,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 9,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 6,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 8,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 8,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 10,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 10,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 11,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 367,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     110,
+     117,
+     117,
+     124,
+     124
+    ],
+    "paper_ms": [
+     129,
+     144,
+     171,
+     182,
+     193
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1665,
+     "PMC4104493": 1665,
+     "PMC4265383": 1665,
+     "PMC4580720": 1665,
+     "PMC12053352": 1665,
+     "PMC4889207": 1665,
+     "PMC7758931": 1665,
+     "PMC9008564": 1665
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 5,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 6,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 6,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 7,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 10,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 10,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 11,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 12,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 352,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     113,
+     110,
+     111,
+     110,
+     113
+    ],
+    "paper_ms": [
+     141,
+     158,
+     174,
+     190,
+     206
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1658,
+     "PMC4104493": 1658,
+     "PMC4265383": 1658,
+     "PMC4580720": 1658,
+     "PMC12053352": 1658,
+     "PMC4889207": 1658,
+     "PMC7758931": 1658,
+     "PMC9008564": 1658
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 6,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 8,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 8,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 8,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 11,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 12,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 35,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 35,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 354,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     115,
+     113,
+     111,
+     114,
+     114
+    ],
+    "paper_ms": [
+     154,
+     166,
+     176,
+     193,
+     209
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1655,
+     "PMC4104493": 1655,
+     "PMC4265383": 1655,
+     "PMC4580720": 1655,
+     "PMC12053352": 1655,
+     "PMC4889207": 1655,
+     "PMC7758931": 1655,
+     "PMC9008564": 1655
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 5,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 6,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 7,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 8,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 8,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 11,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 11,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 12,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 338,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     122,
+     122,
+     106,
+     121,
+     121
+    ],
+    "paper_ms": [
+     137,
+     151,
+     168,
+     183,
+     201
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1647,
+     "PMC4104493": 1647,
+     "PMC4265383": 1647,
+     "PMC4580720": 1647,
+     "PMC12053352": 1647,
+     "PMC4889207": 1647,
+     "PMC7758931": 1647,
+     "PMC9008564": 1647
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 5,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 4,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 22,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 23,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 23,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 22,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 41,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 41,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 380,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     122,
+     111,
+     120,
+     120,
+     120
+    ],
+    "paper_ms": [
+     183,
+     196,
+     210,
+     221,
+     237
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1676,
+     "PMC4104493": 1676,
+     "PMC4265383": 1676,
+     "PMC4889207": 1676,
+     "PMC7758931": 1676,
+     "PMC9008564": 1676,
+     "PMC4580720": 5144,
+     "PMC12053352": 5144
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 5,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "live",
+      "via": "direct",
+      "ms": 15219,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 6,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": "too many checks a minute"
+     },
+     "PMC12053352": {
+      "status": "waited",
+      "via": "",
+      "ms": 0,
+      "error": "too many checks a minute"
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 8,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "live",
+      "via": "direct",
+      "ms": 16164,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "live",
+      "via": "direct",
+      "ms": 13202,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 361,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     114,
+     115,
+     115,
+     113,
+     116
+    ],
+    "paper_ms": [
+     134,
+     160,
+     181,
+     193,
+     208
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1667,
+     "PMC4104493": 1667,
+     "PMC4265383": 1667,
+     "PMC4580720": 1667,
+     "PMC12053352": 1667,
+     "PMC4889207": 1667,
+     "PMC7758931": 1667,
+     "PMC9008564": 1667
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 6,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 7,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 7,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 8,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 11,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 11,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 11,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 12,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 357,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     110,
+     112,
+     110,
+     123,
+     111
+    ],
+    "paper_ms": [
+     148,
+     159,
+     185,
+     198,
+     209
+    ],
+    "epmc_shown_ms": {
+     "PMC12053352": 822,
+     "PMC4104493": 978,
+     "PMC7726979": 1652,
+     "PMC4265383": 1652,
+     "PMC4580720": 1652,
+     "PMC4889207": 1652,
+     "PMC7758931": 1652,
+     "PMC9008564": 1652
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 34,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "live",
+      "via": "direct",
+      "ms": 836,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 5,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 6,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "live",
+      "via": "direct",
+      "ms": 679,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 7,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 7,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 7,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 358,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     114,
+     114,
+     116,
+     110,
+     112
+    ],
+    "paper_ms": [
+     135,
+     137,
+     164,
+     178,
+     189
+    ],
+    "epmc_shown_ms": {
+     "PMC7758931": 771,
+     "PMC4889207": 1029,
+     "PMC7726979": 1662,
+     "PMC4104493": 1662,
+     "PMC4580720": 1662,
+     "PMC12053352": 1662,
+     "PMC9008564": 1662,
+     "PMC4265383": 1714
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 18,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 20,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 41,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 20,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 20,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "live",
+      "via": "direct",
+      "ms": 893,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "live",
+      "via": "direct",
+      "ms": 639,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 15,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 515,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     118,
+     117,
+     116,
+     117,
+     116
+    ],
+    "paper_ms": [
+     132,
+     150,
+     162,
+     179,
+     384
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1660,
+     "PMC4104493": 1660,
+     "PMC4265383": 1660,
+     "PMC4580720": 1660,
+     "PMC12053352": 1660,
+     "PMC4889207": 1660,
+     "PMC7758931": 1660,
+     "PMC9008564": 1660
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 9,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 10,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 12,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 13,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 14,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 14,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 14,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 14,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 344,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     109,
+     121,
+     121,
+     121,
+     121
+    ],
+    "paper_ms": [
+     137,
+     152,
+     181,
+     192,
+     203
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1649,
+     "PMC4104493": 1649,
+     "PMC12053352": 1649,
+     "PMC4889207": 1649,
+     "PMC7758931": 1649,
+     "PMC9008564": 1649,
+     "PMC4265383": 1701,
+     "PMC4580720": 1701
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 6,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 5,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 48,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 47,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 23,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 22,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 22,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 22,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 614,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     116,
+     115,
+     112,
+     113,
+     114
+    ],
+    "paper_ms": [
+     482,
+     129,
+     144,
+     160,
+     175
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1656,
+     "PMC4104493": 1656,
+     "PMC4265383": 1656,
+     "PMC4580720": 1656,
+     "PMC12053352": 1656,
+     "PMC4889207": 1656,
+     "PMC7758931": 1656,
+     "PMC9008564": 1656
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 8,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 8,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 10,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 10,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 12,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 13,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 13,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 38,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 366,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     117,
+     115,
+     113,
+     116,
+     114
+    ],
+    "paper_ms": [
+     149,
+     172,
+     183,
+     200,
+     218
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1669,
+     "PMC4104493": 1669,
+     "PMC4265383": 1669,
+     "PMC12053352": 1669,
+     "PMC4889207": 1669,
+     "PMC7758931": 1669,
+     "PMC9008564": 1669,
+     "PMC4580720": 5140
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 5,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 5,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 16,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "live",
+      "via": "direct",
+      "ms": 21615,
+      "error": "too many checks a minute"
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 21,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 21,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 21,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 40,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 368,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     113,
+     111,
+     114,
+     113,
+     108
+    ],
+    "paper_ms": [
+     151,
+     163,
+     191,
+     208,
+     212
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1667,
+     "PMC4104493": 1667,
+     "PMC4265383": 1667,
+     "PMC4580720": 1667,
+     "PMC12053352": 1667,
+     "PMC4889207": 1667,
+     "PMC7758931": 1667,
+     "PMC9008564": 1667
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 6,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 7,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 8,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 10,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 13,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 12,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 13,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 14,
+      "error": null
+     }
+    }
+   },
+   {
+    "all_live_ms": 321,
+    "paper_bridge_reused": 5,
+    "ctgov_ms": [
+     108,
+     114,
+     114,
+     114,
+     113
+    ],
+    "paper_ms": [
+     135,
+     187,
+     165,
+     198,
+     176
+    ],
+    "epmc_shown_ms": {
+     "PMC7726979": 1676,
+     "PMC4104493": 1676,
+     "PMC4265383": 1676,
+     "PMC4580720": 1676,
+     "PMC12053352": 1676,
+     "PMC4889207": 1676,
+     "PMC7758931": 1676,
+     "PMC9008564": 1676
+    },
+    "epmc": {
+     "PMC7726979": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 4,
+      "error": null
+     },
+     "PMC4104493": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 4,
+      "error": null
+     },
+     "PMC4265383": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 22,
+      "error": null
+     },
+     "PMC4580720": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 23,
+      "error": null
+     },
+     "PMC12053352": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 22,
+      "error": null
+     },
+     "PMC4889207": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 24,
+      "error": null
+     },
+     "PMC7758931": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 44,
+      "error": null
+     },
+     "PMC9008564": {
+      "status": "kept",
+      "via": "relay",
+      "ms": 44,
+      "error": null
+     }
+    }
+   }
+  ]
+ }
+}

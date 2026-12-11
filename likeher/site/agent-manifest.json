@@ -1,0 +1,96 @@
+{
+  "brand": "Like Her",
+  "networks": [
+    {
+      "name": "like_her",
+      "front_man": "like_her",
+      "hocon": "./like_her.network.json",
+      "description": "For a drug an older person is offered, each pivotal trial answers: would someone like her have been let in, and what did it find for people her age? Her details stay in her browser.",
+      "tags": [
+        "agentified-website",
+        "clinical-trials",
+        "older-adults",
+        "privacy"
+      ],
+      "sample_queries": [
+        "Check apixaban for her.",
+        "Which papers can you check live for rivaroxaban?",
+        "What does a subgroup result mean?",
+        "Make the questions sheet for her doctor."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://hk-cognizant-agenticweb.fly.dev/lh/llm-try",
+    "publisher_funded": true,
+    "mock": false,
+    "byok_router": "https://openrouter.ai/api/v1",
+    "publisher_funded_limits": {
+      "chat_free_try": "3 chat turns and 1 live paper check per browser per day, only after the visitor chooses the free try (one message the visitor sends is one chat turn, counted when it is sent; a turn's tool steps are not counted again); nginx limits 6 requests a minute per visitor and 40 a minute site-wide (route /lh/llm-try/), behind one spending cap",
+      "out_of_catalog_reader": "a model on this site's server reads a trial's public ClinicalTrials.gov text for drugs not in the catalog (route /lh/api/read-rules, body {nct} only): at most 80 new readings a day for the whole site, each cached and reused; separate from the chat free try",
+      "model": "gpt-6-luna"
+    },
+    "note": "The site pays for these model calls, with the limits above; nothing else uses a model. A visitor with their own key uses byok_router: the key stays in their browser and goes only to that provider, never to the site's route. Recorded runs, catalog drug checks and the questions sheet use no model. No model ever receives her details."
+  },
+  "allowed_peers": [
+    "https://ask-the-source-papers.netlify.app",
+    "https://endpoint-primer.pages.dev"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Nothing on another origin is contacted until the visitor chooses on a consent card. The core reads (clinicaltrials.gov: eligibility criteria by trial number; ask-the-source-papers.netlify.app: each paper site's rules by trial number, through its action bridge; www.ebi.ac.uk: Europe PMC's own copy of each paper, to check the quotes) are named on one card with Allow for this visit / Ask me each time / Use saved copies; until then the page shows its saved copies. The community list of agentic websites (raw.githubusercontent.com), the glossary site found in it, a lookup of a drug outside the catalog and every chat message each ask on their own card. No patient detail is ever sent."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "like_her",
+    "front_man": "like_her",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#2f5d50"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "like_her",
+        "front_man": "like_her",
+        "aliases": [
+          "like_her"
+        ],
+        "url": "like_her"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "find_trials",
+      "open_trial_paper",
+      "check_eligibility",
+      "explain_term",
+      "make_doctor_sheet",
+      "email_doctor_sheet",
+      "list_pivotal_trials",
+      "get_eligibility_rules",
+      "get_age_result",
+      "verify_quote"
+    ]
+  }
+}

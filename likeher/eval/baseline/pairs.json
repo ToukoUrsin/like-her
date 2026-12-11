@@ -1,0 +1,248 @@
+[
+ [
+  "apixaban",
+  "ARISTOTLE",
+  "NCT00412984",
+  "anticoagulant"
+ ],
+ [
+  "rivaroxaban",
+  "ROCKET AF",
+  "NCT00403767",
+  "anticoagulant"
+ ],
+ [
+  "dabigatran",
+  "RE-LY",
+  "NCT00262600",
+  "anticoagulant"
+ ],
+ [
+  "edoxaban",
+  "ENGAGE AF",
+  "NCT00781391",
+  "anticoagulant"
+ ],
+ [
+  "apixaban (VTE)",
+  "AMPLIFY",
+  "NCT00643201",
+  "anticoagulant"
+ ],
+ [
+  "rivaroxaban (VTE)",
+  "EINSTEIN",
+  "NCT00440193",
+  "anticoagulant"
+ ],
+ [
+  "empagliflozin",
+  "EMPA-REG OUTCOME",
+  "NCT01131676",
+  "SGLT2"
+ ],
+ [
+  "empagliflozin (HFrEF)",
+  "EMPEROR-Reduced",
+  "NCT03057977",
+  "SGLT2"
+ ],
+ [
+  "empagliflozin (HFpEF)",
+  "EMPEROR-Preserved",
+  "NCT03057951",
+  "SGLT2"
+ ],
+ [
+  "dapagliflozin (HFrEF)",
+  "DAPA-HF",
+  "NCT03036124",
+  "SGLT2"
+ ],
+ [
+  "dapagliflozin (HFpEF)",
+  "DELIVER",
+  "NCT03619213",
+  "SGLT2"
+ ],
+ [
+  "dapagliflozin (T2D)",
+  "DECLARE",
+  "NCT01730534",
+  "SGLT2"
+ ],
+ [
+  "dapagliflozin (CKD)",
+  "DAPA-CKD",
+  "NCT03036150",
+  "SGLT2"
+ ],
+ [
+  "canagliflozin",
+  "CREDENCE",
+  "NCT02065791",
+  "SGLT2"
+ ],
+ [
+  "rosuvastatin",
+  "JUPITER",
+  "NCT00239681",
+  "statin/lipid"
+ ],
+ [
+  "atorvastatin",
+  "SPARCL",
+  "NCT00147602",
+  "statin/lipid"
+ ],
+ [
+  "ezetimibe",
+  "IMPROVE-IT",
+  "NCT00202878",
+  "statin/lipid"
+ ],
+ [
+  "evolocumab",
+  "FOURIER",
+  "NCT01764633",
+  "statin/lipid"
+ ],
+ [
+  "alirocumab",
+  "ODYSSEY OUTCOMES",
+  "NCT01663402",
+  "statin/lipid"
+ ],
+ [
+  "intensive BP lowering",
+  "SPRINT",
+  "NCT01206062",
+  "antihypertensive"
+ ],
+ [
+  "indapamide+perindopril",
+  "HYVET",
+  "NCT00122811",
+  "antihypertensive"
+ ],
+ [
+  "olmesartan (intensive)",
+  "STEP",
+  "NCT03015311",
+  "antihypertensive"
+ ],
+ [
+  "sacubitril/valsartan",
+  "PARADIGM-HF",
+  "NCT01035255",
+  "heart failure"
+ ],
+ [
+  "finerenone",
+  "FIDELIO-DKD",
+  "NCT02540993",
+  "MRA"
+ ],
+ [
+  "denosumab",
+  "FREEDOM",
+  "NCT00089791",
+  "osteoporosis"
+ ],
+ [
+  "zoledronic acid",
+  "HORIZON",
+  "NCT00049829",
+  "osteoporosis"
+ ],
+ [
+  "romosozumab",
+  "FRAME",
+  "NCT01575834",
+  "osteoporosis"
+ ],
+ [
+  "romosozumab vs alendronate",
+  "ARCH",
+  "NCT01631214",
+  "osteoporosis"
+ ],
+ [
+  "abaloparatide",
+  "ACTIVE",
+  "NCT01343004",
+  "osteoporosis"
+ ],
+ [
+  "semaglutide",
+  "SUSTAIN-6",
+  "NCT01720446",
+  "GLP-1"
+ ],
+ [
+  "liraglutide",
+  "LEADER",
+  "NCT01179048",
+  "GLP-1"
+ ],
+ [
+  "dulaglutide",
+  "REWIND",
+  "NCT01394952",
+  "GLP-1"
+ ],
+ [
+  "semaglutide (obesity CV)",
+  "SELECT",
+  "NCT03574597",
+  "GLP-1"
+ ],
+ [
+  "donepezil 23 mg",
+  "donepezil 23 mg",
+  "NCT00478205",
+  "dementia"
+ ],
+ [
+  "lecanemab",
+  "Clarity AD",
+  "NCT03887455",
+  "dementia"
+ ],
+ [
+  "donanemab",
+  "TRAILBLAZER-ALZ 2",
+  "NCT04437511",
+  "dementia"
+ ],
+ [
+  "ticagrelor",
+  "PLATO",
+  "NCT00391872",
+  "antiplatelet"
+ ],
+ [
+  "vericiguat",
+  "VICTORIA",
+  "NCT02861534",
+  "heart failure"
+ ],
+ [
+  "mirabegron (older adults)",
+  "PILLAR",
+  "NCT02216214",
+  "bladder"
+ ],
+ [
+  "RSV prefusion F vaccine",
+  "AReSVi-006",
+  "NCT04886596",
+  "vaccine"
+ ],
+ [
+  "recombinant zoster vaccine",
+  "ZOE-70",
+  "NCT01165229",
+  "vaccine"
+ ]
+]

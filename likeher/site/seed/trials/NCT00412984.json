@@ -1,0 +1,141 @@
+{
+ "nct": "NCT00412984",
+ "acronym": "ARISTOTLE",
+ "title": "Apixaban for the Prevention of Stroke in Subjects With Atrial Fibrillation",
+ "drugs": [
+  "apixaban"
+ ],
+ "comparator": "warfarin",
+ "condition": "atrial fibrillation",
+ "enrollment": 20976,
+ "completed": "2011-05-25",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00412984",
+ "eligibility_text": "Inclusion Criteria:\n\n* Males and females ≥ 18 yrs with atrial fibrillation (AF) and one or more of the following risk factors for stroke:\n* Age ≥ 75, previous stroke\n* transient ischemic attack (TIA) or Systemic Embolism (SE)\n* Symptomatic congestive heart failure or left ventricular dysfunction with left ventricular ejection fraction (LVEF) ≤ 40%\n* Diabetes mellitus or hypertension requiring pharmacological treatment",
+ "registry_ages": {
+  "min": null,
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 69.1,
+  "sd": 9.68,
+  "bands": [
+   {
+    "label": "<65 years",
+    "n": 5471,
+    "of": 18201,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "Between 65 and 75 years",
+    "n": 7052,
+    "of": 18201,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": ">=75 years",
+    "n": 5678,
+    "of": 18201,
+    "measure": "Age, Customized"
+   }
+  ],
+  "source_url": "https://clinicaltrials.gov/study/NCT00412984?tab=results"
+ },
+ "abridged": true,
+ "rules": [
+  {
+   "id": "NCT00412984-1",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "quote": "Males and females ≥ 18 yrs",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00412984",
+   "context": "",
+   "verified": true
+  },
+  {
+   "id": "NCT00412984-2",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<",
+   "value": 25,
+   "unit": "mL/min",
+   "quote": "calculated creatinine clearance <25 mL/min",
+   "source": "paper",
+   "source_url": "https://europepmc.org/article/PMC/PMC7726979",
+   "pmcid": "PMC7726979",
+   "context": "reversible cause, moderate or severe mitral stenosis, conditions other than AF that required anticoagulation such as prosthetic heart valve, stroke within 7 days, need for aspirin >165 mg/d or both aspirin and clopidogrel, and severe renal insufficiency (serum creatinine >2.5 mg/dL [221 µmol/L] or calculated creatinine clearance <25 mL/min by Cockroft‐Gault).",
+   "verified": true
+  },
+  {
+   "id": "NCT00412984-3",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "creatinine",
+   "op": ">",
+   "value": 2.5,
+   "unit": "mg/dL",
+   "quote": "serum creatinine >2.5 mg/dL",
+   "source": "paper",
+   "source_url": "https://europepmc.org/article/PMC/PMC7726979",
+   "pmcid": "PMC7726979",
+   "context": "usion criteria included AF attributable to a reversible cause, moderate or severe mitral stenosis, conditions other than AF that required anticoagulation such as prosthetic heart valve, stroke within 7 days, need for aspirin >165 mg/d or both aspirin and clopidogrel, and severe renal insufficiency (serum creatinine >2.5 mg/dL [221 µmol/L] or calculated creatinine clearance <25 mL/min by Cockroft‐Gault).",
+   "verified": true
+  },
+  {
+   "id": "NCT00412984-4",
+   "dim": "anticoagulant",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "other_anticoag_indication",
+   "unit": "",
+   "quote": "conditions other than AF that required anticoagulation",
+   "source": "paper",
+   "source_url": "https://europepmc.org/article/PMC/PMC7726979",
+   "pmcid": "PMC7726979",
+   "context": "Major exclusion criteria included AF attributable to a reversible cause, moderate or severe mitral stenosis, conditions other than AF that required anticoagulation such as prosthetic heart valve, stroke within 7 days, need for aspirin >165 mg/d or both aspirin and clopidogrel, and severe renal insufficiency (serum creatinine >2.5 mg/dL [221 µmol/L] or calculated creatinine clearance <25 mL/min by Cockroft‐Gault).",
+   "verified": true
+  },
+  {
+   "id": "NCT00412984-5",
+   "dim": "antiplatelet",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": "dual_antiplatelet",
+   "unit": "",
+   "quote": "dual antiplatelet therapy with aspirin plus clopidogrel was not allowed at study entry",
+   "source": "paper",
+   "source_url": "https://europepmc.org/article/PMC/PMC4104493",
+   "pmcid": "PMC4104493",
+   "context": "Concomitant use of aspirin (≤165 mg/day) was allowed, but dual antiplatelet therapy with aspirin plus clopidogrel was not allowed at study entry.",
+   "verified": true
+  }
+ ],
+ "paper": {
+  "pmcid": "PMC7726979",
+  "doi": "10.1161/jaha.120.017155",
+  "title": "Association of Different Estimates of Renal Function With Cardiovascular Mortality and Bleeding in Atrial Fibrillation.",
+  "licence": "cc by-nc",
+  "agent_url": "https://ask-the-source-papers.netlify.app/library/oa_library"
+ },
+ "age_result": {
+  "quote": "Results were also consistent for the 13% of patients ≥80 years.",
+  "pmcid": "PMC4104493",
+  "source_url": "https://europepmc.org/article/PMC/PMC4104493",
+  "agent_url": "https://ask-the-source-papers.netlify.app/library/oa_library",
+  "verified": true,
+  "paper_title": "Efficacy and safety of apixaban compared with warfarin according to age for stroke prevention in atrial fibrillation: observations from the ARISTOTLE trial.",
+  "licence": "cc by-nc"
+ },
+ "extracted": {
+  "model": "hand-read (seed)",
+  "at": "2026-12-11"
+ }
+}

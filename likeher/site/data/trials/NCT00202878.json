@@ -1,0 +1,254 @@
+{
+ "nct": "NCT00202878",
+ "acronym": "IMPROVE-IT",
+ "title": "IMPROVE-IT: Examining Outcomes in Subjects With Acute Coronary Syndrome: Vytorin (Ezetimibe/Simvastatin) vs Simvastatin (P04103)",
+ "official_title": "A Multicenter, Double-Blind, Randomized Study to Establish the Clinical Benefit and Safety of Vytorin (Ezetimibe/Simvastatin Tablet) vs Simvastatin Monotherapy in High-Risk Subjects Presenting With Acute Coronary Syndrome (IMProved Reduction of Outcomes: Vytorin Efficacy International Trial - IMPROVE IT)",
+ "drugs": [
+  "ezetimibe"
+ ],
+ "comparator": "simvastatin",
+ "condition": "Hypercholesterolemia, Myocardial Infarction",
+ "enrollment": 18144,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2014-09-18",
+ "sponsor": "Organon and Co",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00202878",
+ "eligibility_text": "Inclusion Criteria:\n\n* Clinically stable participants may be eligible to enroll within 10 days following hospital admission with high-risk acute coronary syndrome (either ST-elevation myocardial infarction [STEMI] or Non-STEMI or unstable angina)\n* Participants not taking a statin must have an LDL-C of 125 mg/dl or less. Participants taking a statin must have an LDL-C of 100 mg/dl or less.\n\nExclusion Criteria:\n\n* Pregnant or lactating woman, or intending to become pregnant\n* Participant with active liver disease or persistent unexplained serum transaminase elevation\n* History of alcohol or drug abuse\n* History of sensitivity to statin or ezetimibe\n* A participant for whom discontinuation of existing lipid lowering regimen poses an unacceptable risk.",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 63.6,
+  "sd": 9.8,
+  "bands": [],
+  "of": 18144,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC8352126, PMC9245817",
+  "rules_added": 4,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "quote": "18 Years",
+   "source": "registry",
+   "source_field": "minimumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT00202878",
+   "verified": true,
+   "id": "NCT00202878-r1"
+  },
+  {
+   "quote": "age ≥50 years",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 50,
+   "unit": "years",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8352126/",
+   "verified": true,
+   "id": "NCT00202878-r2",
+   "pmcid": "PMC8352126",
+   "source_label": "a paper from this trial's data (secondary analysis, 2020)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC8352126/",
+   "in_agent_text": true,
+   "europepmc": {
+    "pmcid": "PMC8352126",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8352126/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 6,
+    "section": "Study population",
+    "start": 490,
+    "end": 503
+   }
+  },
+  {
+   "quote": "creatinine clearance <30 ml/min",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8352126/",
+   "verified": true,
+   "id": "NCT00202878-r3",
+   "pmcid": "PMC8352126",
+   "source_label": "a paper from this trial's data (secondary analysis, 2020)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC8352126/",
+   "in_agent_text": true,
+   "europepmc": {
+    "pmcid": "PMC8352126",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8352126/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 6,
+    "section": "Study population",
+    "start": 1418,
+    "end": 1449
+   }
+  },
+  {
+   "quote": "receiving dialysis",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "dialysis",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9245817/",
+   "verified": true,
+   "id": "NCT00202878-r4",
+   "in_agent_text": true,
+   "pmcid": "PMC9245817",
+   "source_label": "a paper from this trial's data (secondary analysis, 2022)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC9245817/",
+   "europepmc": {
+    "pmcid": "PMC9245817",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9245817/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 8,
+    "section": "Data Source",
+    "start": 1551,
+    "end": 1569
+   }
+  },
+  {
+   "quote": "stroke or transient ischemic attack",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 1,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9245817/",
+   "verified": true,
+   "id": "NCT00202878-r5",
+   "in_agent_text": true,
+   "pmcid": "PMC9245817",
+   "source_label": "a paper from this trial's data (secondary analysis, 2022)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC9245817/",
+   "plain": "kept out some people who had a stroke or a mini-stroke (TIA) (its exact words are below)",
+   "europepmc": {
+    "pmcid": "PMC9245817",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9245817/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 8,
+    "section": "Data Source",
+    "start": 1272,
+    "end": 1307
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2022)",
+  "year": 2022,
+  "source_type": "paper",
+  "pmcid": "PMC9245817",
+  "doi": "10.1161/JAHA.121.022733",
+  "title": "Cardiovascular Events and Long‐Term Risk of Sudden Death Among Stabilized Patients After Acute Coronary Syndrome: Insights From IMPROVE‐IT",
+  "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9245817/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC9245817/",
+  "hop_rule": "NCT00202878-r4",
+  "hop_dim": "kidney",
+  "text_sha256": "65909a1c988be06d852b209ce61ee64a5b5ef4ba7c6c9ae3dd8c72322305e71c",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9245817/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC9245817",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2022)",
+   "year": 2022,
+   "title": "Cardiovascular Events and Long‐Term Risk of Sudden Death Among Stabilized Patients After Acute Coronary Syndrome: Insights From IMPROVE‐IT",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9245817/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC9245817/",
+   "text_sha256": "65909a1c988be06d852b209ce61ee64a5b5ef4ba7c6c9ae3dd8c72322305e71c",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9245817/fullTextXML"
+  },
+  {
+   "pmcid": "PMC8352126",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2020)",
+   "year": 2020,
+   "title": "Prospective Evaluation of Malignancy in 17,708 Patients Randomized to Ezetimibe Versus Placebo",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8352126/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC8352126/",
+   "text_sha256": "46124859e3b581dfce5d446385a9bcd5f98dce757d76f69ca6ba7cc820e0fd62",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8352126/fullTextXML"
+  }
+ ],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "acs",
+  "label": "recent high-risk acute coronary syndrome",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who were stable within 10 days of being hospitalized for a high-risk heart attack or unstable angina",
+  "quote": "Clinically stable participants may be eligible to enroll within 10 days following hospital admission with high-risk acute coronary syndrome (either ST-elevation myocardial infarction \\[STEMI\\] or Non-STEMI or unstable angina)",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT00202878",
+  "verified": true
+ },
+ "finished": {
+  "year": 2014,
+  "date": "2014-09-18",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "simvastatin alone"
+}

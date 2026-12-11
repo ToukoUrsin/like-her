@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "oa_library",
+      "front_man": "library_agent",
+      "aliases": [
+        "oa_library",
+        "library_agent"
+      ],
+      "url": "oa_library"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

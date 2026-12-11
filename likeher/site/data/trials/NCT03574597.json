@@ -1,0 +1,195 @@
+{
+ "nct": "NCT03574597",
+ "acronym": "SELECT",
+ "title": "Semaglutide Effects on Heart Disease and Stroke in Patients With Overweight or Obesity",
+ "official_title": "SELECT - Semaglutide Effects on Cardiovascular Outcomes in People With Overweight or Obesity",
+ "drugs": [
+  "semaglutide"
+ ],
+ "comparator": "Placebo (semaglutide)",
+ "condition": "Overweight, Obesity",
+ "enrollment": 17604,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2023-06-29",
+ "sponsor": "Novo Nordisk A/S",
+ "registry_url": "https://clinicaltrials.gov/study/NCT03574597",
+ "eligibility_text": "Inclusion Criteria:\n\n* Informed consent obtained before any trial-related activities. Trial-related activities are any procedures that are carried out as part of the trial, including activities to determine suitability for the trial\n* Male or female, age greater than or equal to 45 years at the time of signing informed consent\n* Body mass index (BMI) greater than or equal to 27 kg/m^2\n* Have established cardiovascular (CV) disease as evidenced by at least one of the following: prior myocardial infarction; prior stroke (ischemic or haemorrhagic stroke); or symptomatic peripheral arterial disease (PAD), as evidenced by intermittent claudication with ankle-brachial index (ABI) less than 0.85 (at rest), or peripheral arterial revascularization procedure, or amputation due to atherosclerotic disease\n\nExclusion Criteria:\n\nCardiovascular-related:\n\n* Any of the following: myocardial infarction, stroke, hospitalisation for unstable angina pectoris or transient ischaemic attack within the past 60 days prior to the day of screening\n* Planned coronary, carotid or peripheral artery revascularisation known on the day of screening\n* Presently classified as being in New York Heart Association (NYHA) Class IV heart failure\n\nGlycaemia-related:\n\n* HbA1c greater than or equal to 48 mmol/mol (6.5 %) as measured by the central laboratory at screening\n* History of type 1 or type 2 diabetes (history of gestational diabetes is allowed)\n* Treatment with glucose-lowering agents within 90 days before screening\n* Treatment with any glucagon-like-peptide-1 receptor agonist (GLP-1 RA) within 90 days before screening\n\nGeneral safety:\n\n* History or presence of chronic pancreatitis\n* Presence of acute pancreatitis within the past 180 days prior to the day of screening\n* Personal or first degree relative(s) history of multiple endocrine neoplasia type 2 or medullary thyroid carcinoma\n* End stage renal disease or chronic or intermittent haemodialysis or peritoneal dialysis\n* Presence or history of malignant neoplasms within the past 5 years prior to the day of screening. Basal and squamous cell skin cancer and any carcinoma in-situ are allowed\n* Severe psychiatric disorder which in the investigator's opinion could compromise compliance with the protocol\n* Known or suspected hypersensitivity to trial products or related products\n* Previous participation in this trial. Participation is defined as randomisation\n* Receipt of any investigational medicinal product within 30 days before screening\n* Female who is pregnant, breast-feeding or intends to become pregnant or is of child-bearing potential and not using a highly effective contraceptive method\n* Any disorder, unwillingness or inability, which in the investigator's opinion, might jeopardise the participant's safety or compliance with the protocol",
+ "registry_ages": {
+  "min": "45 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 61.6,
+  "sd": 8.9,
+  "bands": [],
+  "of": 17604,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC11271413, PMC11282385, PMC12728728",
+  "rules_added": 1,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Male or female, age greater than or equal to 45 years at the time of signing informed consent",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 45,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03574597",
+   "verified": true,
+   "id": "NCT03574597-r1",
+   "quote_short": "age greater than or equal to 45 years",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "End stage renal disease or chronic or intermittent haemodialysis or peritoneal dialysis",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "dialysis",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03574597",
+   "verified": true,
+   "id": "NCT03574597-r2"
+  },
+  {
+   "quote": "Any of the following: myocardial infarction, stroke, hospitalisation for unstable angina pectoris or transient ischaemic attack within the past 60 days prior to the day of screening",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 60,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03574597",
+   "verified": true,
+   "id": "NCT03574597-r3",
+   "quote_short": "myocardial infarction, stroke, hospitalisation for unstable angina pectoris or transient ischaemic attack within the past 60 days",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Any of the following: myocardial infarction, stroke, hospitalisation for unstable angina pectoris or transient ischaemic attack within the past 60 days prior to the day of screening",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 60,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03574597",
+   "verified": true,
+   "id": "NCT03574597-r4",
+   "quote_short": "myocardial infarction, stroke, hospitalisation for unstable angina pectoris or transient ischaemic attack within the past 60 days",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "presence of end-stage kidney disease",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "kidney_qualitative",
+   "op": "has",
+   "value": "severe",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12728728/",
+   "verified": true,
+   "id": "NCT03574597-r5",
+   "in_agent_text": true,
+   "pmcid": "PMC12728728",
+   "source_label": "a paper from this trial's data (secondary analysis, 2025)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC12728728/",
+   "europepmc": {
+    "pmcid": "PMC12728728",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12728728/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 4,
+    "section": "Study Design and Participants",
+    "start": 871,
+    "end": 907
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2025)",
+  "year": 2025,
+  "source_type": "paper",
+  "pmcid": "PMC12728728",
+  "doi": "10.1001/jamacardio.2025.4824",
+  "title": "Semaglutide and Hospitalizations in Patients With Obesity and Established Cardiovascular Disease",
+  "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12728728/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC12728728/",
+  "hop_rule": "NCT03574597-r5",
+  "hop_dim": "kidney",
+  "text_sha256": "384ca892ea4872289ad61d8e75fe65a98f4b8cc345b32e5c376959bd92453c92",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12728728/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC12728728",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2025)",
+   "year": 2025,
+   "title": "Semaglutide and Hospitalizations in Patients With Obesity and Established Cardiovascular Disease",
+   "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12728728/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC12728728/",
+   "text_sha256": "384ca892ea4872289ad61d8e75fe65a98f4b8cc345b32e5c376959bd92453c92",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12728728/fullTextXML"
+  }
+ ],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "obesity",
+  "label": "overweight or obesity with existing heart disease",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with a body mass index (BMI) of 27 or higher",
+  "quote": "Body mass index (BMI) greater than or equal to 27 kg/m\\^2",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT03574597",
+  "verified": true
+ },
+ "finished": {
+  "year": 2023,
+  "date": "2023-06-21",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

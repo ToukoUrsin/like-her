@@ -1,0 +1,191 @@
+{
+ "nct": "NCT01165229",
+ "acronym": "ZOE-70",
+ "title": "Study to Evaluate Efficacy, Safety and Immunogenicity of GlaxoSmithKline (GSK) Biologicals' Herpes Zoster (HZ) Vaccine GSK1437173A in Adults Aged 70 Years and Older",
+ "official_title": "Efficacy, Safety and Immunogenicity Study of GSK Biologicals' Herpes Zoster Vaccine GSK1437173A in Adults Aged 70 Years or Older",
+ "drugs": [
+  "shingles vaccine (Shingrix)"
+ ],
+ "comparator": "Placebo group",
+ "condition": "Herpes Zoster, Herpes Zoster Vaccine",
+ "enrollment": 14819,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2015-07-24",
+ "sponsor": "GlaxoSmithKline",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01165229",
+ "eligibility_text": "Inclusion Criteria:\n\n* Subjects who the investigator believes will comply with the requirements of the protocol.\n* Written informed consent obtained from the subject.\n* A male or female aged 70 years or older at the time of the first vaccination.\n\nExclusion Criteria:\n\n* Use of any investigational or non-registered product other than the study vaccine within 30 days preceding the first dose of study vaccine, or planned use during the study period.\n* Concurrently participating in another clinical study, at any time during the study period, in which the subject has been or will be exposed to an investigational or a non-investigational product.\n* Any confirmed or suspected immunosuppressive or immunodeficient condition resulting from disease or immunosuppressive/cytotoxic therapy History of HZ.\n* Previous vaccination against varicella or HZ.\n* History of allergic disease or reactions likely to be exacerbated by any component of the vaccine. Additionally, consider allergic reactions to other material or equipment related to study participation.\n* Significant underlying illness that in the opinion of the investigator would be expected to prevent completion of the study.\n* Receipt of immunoglobulins and/or any blood products within the 90 days preceding the first dose of study vaccine or planned administration during the study period.\n* Administration or planned administration of any other immunizations within 30 days before the first or second study vaccination or scheduled within 30 days after study vaccination. However, licensed non-replicating vaccines may be administered up to 8 days prior to each dose and/or at least 14 days after any dose of study vaccine.\n* Any other condition that, in the opinion of the investigator, might interfere with the evaluations required by the study.\n* Acute disease and/or fever at the time of enrolment.\n* Chronic administration of immunosuppressants or other immune-modifying drugs within six months prior to the first vaccine dose.",
+ "registry_ages": {
+  "min": "70 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 75.6,
+  "sd": 4.7,
+  "bands": [],
+  "of": 13900,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC7937016, PMC8189096",
+  "rules_added": 1,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "A male or female aged 70 years or older at the time of the first vaccination.",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 70,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01165229",
+   "verified": true,
+   "id": "NCT01165229-r1"
+  },
+  {
+   "quote": "Adults aged ≥50 years",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 50,
+   "unit": "years",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8189096/",
+   "verified": true,
+   "id": "NCT01165229-r2",
+   "in_agent_text": true,
+   "pmcid": "PMC8189096",
+   "source_label": "a paper from this trial's data (secondary analysis, 2021)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC8189096/",
+   "europepmc": {
+    "pmcid": "PMC8189096",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8189096/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 2,
+    "section": "Study design and participants",
+    "start": 415,
+    "end": 436
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2021)",
+  "year": 2021,
+  "source_type": "paper",
+  "pmcid": "PMC8189096",
+  "doi": "10.1080/21645515.2020.1859321",
+  "title": "The adjuvanted recombinant zoster vaccine is efficacious and safe in Asian adults ≥ 50 years of age: a sub-cohort analysis of the ZOE-50 and ZOE-70 randomized trials",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8189096/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC8189096/",
+  "hop_rule": "NCT01165229-r2",
+  "hop_dim": "age",
+  "text_sha256": "f9169787e5837b02ba39dab0c6579099328be92b1288de4f733f07e6b23f02d9",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8189096/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC8189096",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2021)",
+   "year": 2021,
+   "title": "The adjuvanted recombinant zoster vaccine is efficacious and safe in Asian adults ≥ 50 years of age: a sub-cohort analysis of the ZOE-50 and ZOE-70 randomized trials",
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8189096/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC8189096/",
+   "text_sha256": "f9169787e5837b02ba39dab0c6579099328be92b1288de4f733f07e6b23f02d9",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8189096/fullTextXML"
+  }
+ ],
+ "age_result": {
+  "quote": "The VE in reducing burden of illness was lower in patients aged 80 years and older (ie, 82.2%).",
+  "pmcid": "PMC6625590",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6625590/",
+  "title": "Quality of Life Impact of an Adjuvanted Recombinant Zoster Vaccine in Adults Aged 50 Years and Older",
+  "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC6625590/",
+  "verified": true,
+  "note": "pooled ZOE-50 and ZOE-70",
+  "kind": "own_trial_data",
+  "paper_kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2018)",
+  "year": 2018,
+  "europepmc": {
+   "pmcid": "PMC6625590",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6625590/fullTextXML",
+   "verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+   "checked_at": "2026-12-11T14:08:17Z"
+  },
+  "at": {
+   "part": "section",
+   "section_index": 9,
+   "section": "Overall VE",
+   "start": 145,
+   "end": 240
+  },
+  "text_sha256": "a738cd146258522cdf434fde2916f5f00c44bd0414f0e8c54acd1663c5aca1da"
+ },
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "group": "older_adults",
+ "group_label": "made for older adults",
+ "older_adults": {
+  "why": "the registry's minimum age is 70",
+  "min_age": 70
+ },
+ "indication": {
+  "key": "vaccine",
+  "label": "healthy older adults (shingles vaccine)",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people aged 70 years or older when they got their first vaccination",
+  "quote": "A male or female aged 70 years or older at the time of the first vaccination.",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01165229",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 14819,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 13900,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 13,900, not 14,819."
+ },
+ "finished": {
+  "year": 2015,
+  "date": "2015-07-24",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

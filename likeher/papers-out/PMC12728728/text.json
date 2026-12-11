@@ -1,0 +1,192 @@
+{
+  "title": "Semaglutide and Hospitalizations in Patients With Obesity and Established Cardiovascular Disease",
+  "authors": [
+    "Stephen J. Nicholls",
+    "Donna H. Ryan",
+    "John Deanfield",
+    "Daniel Ferreira",
+    "Chim C. Lang",
+    "A. Michael Lincoff",
+    "Ildiko Lingvay",
+    "Christopher Lübker",
+    "Paula Pérez Terns",
+    "Søren Rasmussen",
+    "Signe Stensen",
+    "Peter E. Weeke",
+    "Steven E. Kahn"
+  ],
+  "journal": "JAMA Cardiology",
+  "year": "2025",
+  "ids": {
+    "pmcid": "PMC12728728",
+    "pmid": "41433034",
+    "doi": "10.1001/jamacardio.2025.4824"
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "abstract": "Key PointsQuestionDoes treatment with semaglutide reduce the number of total hospital admissions and duration of hospital stay in patients at high cardiovascular risk with overweight or obesity?FindingsThis prespecified exploratory analysis of the SELECT randomized clinical trial observed that treatment of patients with semaglutide was associated with a lower rate of first hospital admission for any indication, total hospitalizations, and number of days hospitalized.MeaningThis finding extends the benefits of treatment with semaglutide beyond cardiovascular prevention to reducing the burden of total hospital admissions.",
+  "sections": [
+    {
+      "name": "Question",
+      "sentences": [
+        "Does treatment with semaglutide reduce the number of total hospital admissions and duration of hospital stay in patients at high cardiovascular risk with overweight or obesity?"
+      ]
+    },
+    {
+      "name": "Findings",
+      "sentences": [
+        "This prespecified exploratory analysis of the SELECT randomized clinical trial observed that treatment of patients with semaglutide was associated with a lower rate of first hospital admission for any indication, total hospitalizations, and number of days hospitalized."
+      ]
+    },
+    {
+      "name": "Meaning",
+      "sentences": [
+        "This finding extends the benefits of treatment with semaglutide beyond cardiovascular prevention to reducing the burden of total hospital admissions."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Glucagon-like peptide-1 (GLP-1) receptor agonists are increasingly used in managing diabetes and overweight or obesity.",
+        "These agents confer a favorable effect on a range of cardiometabolic risk factors, including improvements in glycemic control, dyslipidemia, and inflammation, and promotion of weight loss.",
+        "Early stages of clinical development focused on the utility of these agents in the management of type 2 diabetes, extending their benefits to a reduction in the rate of cardiovascular (CV) events in large clinical outcomes trials.",
+        "Given the multitude of metabolic benefits observed with GLP-1 receptor agonists, there has been considerable interest in their ability not only to promote weight loss, but also to reduce CV risk in the setting of overweight or obesity.",
+        "The SELECT (Semaglutide Effects on Cardiovascular Outcomes in People With Overweight or Obesity) randomized clinical trial extended these clinical benefits beyond the setting of type 2 diabetes.",
+        "In this trial, administration of semaglutide to patients with established CV disease (CVD) and overweight or obesity, but without diabetes, demonstrated a 20% relative risk reduction compared to placebo in the rate of major adverse CV events (MACE).",
+        "The clinical benefits extended beyond CV events and risk factor improvements to include the finding that fewer patients treated with semaglutide developed diabetes or nephropathy, in addition to beneficial effects on all-cause and infection-related deaths.",
+        "The presence of overweight or obesity in patients at high CV risk is not only associated with a greater risk of atherosclerotic, heart failure, and arrhythmogenic events, but also confers a wide range of complications beyond the CV system.",
+        "This results in considerable morbidity, mortality, and hospitalization, with major health, social, and economic consequences to the community.",
+        "The ability to reduce the risk of total hospitalizations has implications for patients and their families, in addition to health services and payers.",
+        "In this prespecified analysis of the SELECT randomized clinical trial, we sought to determine whether treatment with semaglutide would favorably modulate the total number of hospital admissions and duration of hospital stay for any indication."
+      ]
+    },
+    {
+      "name": "Study Design and Participants",
+      "sentences": [
+        "The study design of the SELECT trial has been described in detail previously; the trial protocol and statistical analysis plan are available in Supplement 1.",
+        "Patients aged 45 years or older with a body mass index (BMI, calculated as weight in kilograms divided by height in meters squared) of 27 or higher and established CVD were eligible for enrollment in SELECT.",
+        "Established CVD was defined as having at least 1 of the following conditions: prior myocardial infarction (MI), prior ischemic or hemorrhagic stroke, or symptomatic peripheral artery disease.",
+        "Patients were excluded if they had any of the following criteria: prior MI, stroke, hospitalization for unstable angina pectoris, or a transient ischemic attack within 60 days of screening; glycated hemoglobin of 6.5% or higher; history of type 1 or 2 diabetes; New York Heart Association class IV heart failure; presence of end-stage kidney disease; or need for chronic or intermittent dialysis.",
+        "Patients were randomized 1:1 to escalating doses of once-weekly subcutaneous semaglutide over 16 weeks to a target dose of 2.4 mg or placebo, and the trial was continued until 1225 or more primary end point events (MACE [CV death, MI, or stroke]) were accrued.",
+        "The study protocol received approval from the institutional review boards and ethics committees in all participating countries across North America, South America, Europe, Asia, Africa, and Australia.",
+        "Before any trial-specific activity began, all patients gave written informed consent.",
+        "To meet regulatory requirements, race was recorded in this study and reported by patients.",
+        "This study is reported according to the Consolidated Standards of Reporting Trials (CONSORT) reporting guidelines for randomized clinical trials."
+      ]
+    },
+    {
+      "name": "Statistical Analysis",
+      "sentences": [
+        "This analysis explored the effect of semaglutide on hospitalization outcomes for any indication, including event rates of hospitalizations, elective hospitalizations, and hospitalizations for serious adverse events, as well as duration of hospital stay.",
+        "Statistical analyses were based on data using all randomized patients (intention-to-treat principle) and using in-trial data.",
+        "Patients were censored at the time of the earliest occurrence of death, discontinuation, or loss to follow-up.",
+        "The clinical report form recorded hospitalizations associated with serious adverse events and elective hospitalizations (unrelated to serious adverse events).",
+        "The hazard ratio (HR) for comparing incident rates of hospitalization outcomes for semaglutide vs placebo was estimated from a Cox proportional hazards model, with treatment group (semaglutide, placebo) as a fixed factor, together with the 2-sided 95% confidence intervals and 2-sided P values.",
+        "Subgroup analyses were performed by adding the interaction between the treatment group and subgroup to this model.",
+        "The adjusted cumulative incidence rate of patients with a hospitalization event was calculated using the Aalen-Johansen estimator for first hospitalization, with all-cause death as a competing risk.",
+        "The mean ratio (MR) for total (first and recurrent) hospitalizations was estimated using a Ghosh-Lin model, with treatment group as a fixed factor, considering all-cause death as a competing risk.",
+        "Subgroup analyses were also performed adding the interaction between treatment group and subgroup to this model.",
+        "The rate ratio (RR) for number of hospitalization days was estimated using a negative binomial regression model, with treatment group and in-trial observation time as an offset.",
+        "The sample size was determined based on the detection of a 17% reduction in the primary CV end point in the semaglutide group compared with the placebo group.",
+        "A 2-sided P value less than.05 was considered significant.",
+        "No adjustment for multiple testing was performed."
+      ]
+    },
+    {
+      "name": "Patient Characteristics",
+      "sentences": [
+        "The disposition of patients from screening to the end of trial is summarized in the CONSORT flow diagram (eFigure 1 in Supplement 2).",
+        "A total of 17 061 patients (96.9%) completed the trial (defined as having died or attended the final trial visit), and vital status was available for 17 495 patients (99.4%).",
+        "Patients (median [IQR] age, 61.0 [55.0-68.0] years; 4872 female patients [27.7%]; median [IQR] BMI, 32.1 [29.7-35.7]) were followed up for a median (IQR) period of 41.8 (33.0-47.0) months.",
+        "The baseline clinical characteristics of patients experiencing a first in-trial hospital admission are summarized in Table 1.",
+        "In total, 6165 patients (35.0%) were admitted to hospital during the trial; 5602 patients (31.8%) had a hospitalization recorded as being due to a serious adverse event, and 1194 (6.8%) had any elective hospitalization.",
+        "Of the 6165 patients admitted to hospital, 2580 (41.8%) were hospitalized on more than 1 occasion.",
+        "Overall, patients with hospital admissions were, on average, older (median [IQR] age, 63.0 [56.0-70.0] vs 60.0 [54.0-67.0] years; P <.001), were more likely to be male (73.8% vs 71.5%; P =.001), had a slightly greater median body weight (95.0 vs 93.8 kg; P <.001) and BMI (32.3 vs 32.0; P =.005), more central adiposity as determined by median waist circumference (111.0 vs 109.0 cm; P <.001), and were more likely to have a history of polyvascular disease (11.4% vs 6.4%; P <.001), hypertension (84.1% vs 80.5%; P <.001), atrial fibrillation (12.6% vs 6.8%; P <.001), obstructive sleep apnea (17.9% vs 12.6%; P <.001), and heart failure (27.4% vs 22.7%; P <.001) compared with patients who were not admitted to the hospital."
+      ]
+    },
+    {
+      "name": "Impact of Semaglutide on First Hospital Admission",
+      "sentences": [
+        "The comparison between the semaglutide and placebo groups for first admission to hospital is summarized in Figure 1 and Figure 2.",
+        "Patients treated with semaglutide were less likely to experience any hospital admission (33.4% vs 36.7%; HR, 0.89; 95% CI, 0.84-0.93; P <.001), a hospital admission recorded as a serious adverse event (30.3% vs 33.4%; HR, 0.88; 95% CI, 0.84-0.93; P <.001), and an elective hospitalization (6.3% vs 7.3%; HR, 0.86; 95% CI, 0.77-0.97; P =.01).",
+        "The mean number of days per hospitalization did not significantly differ between the semaglutide and placebo groups (13.0 vs 13.2 days; P =.76).",
+        "Median number of days per hospitalization were 7.0 days for both treatment groups.",
+        "In terms of admissions for serious adverse events classified according to different indications, patients treated with semaglutide were less likely to have a hospital admission for cardiac (10.4% vs 12.3%; HR, 0.83; 95% CI, 0.76-0.91; P <.001), infection (6.9% vs 8.0%; HR, 0.85; 95% CI, 0.76-0.95; P =.004), and respiratory (1.9% vs 2.9%; HR, 0.66; 95% CI, 0.54-0.80; P <.001) indications.",
+        "The difference between semaglutide and placebo groups regarding hospitalization for COVID-19 (2.5% vs 2.9%; HR, 0.87; 95% CI, 0.72-1.04; P =.12) was not statistically significant.",
+        "Patients treated with semaglutide were also less likely to be admitted for a surgical or medical procedure (4.6% vs 5.7%; HR, 0.81; 95% CI, 0.71-0.92; P =.001).",
+        "There were numerically more hospitalizations for hepatobiliary indications in the semaglutide group compared to placebo (115 vs 93); however, the difference was not statistically significant (P =.13).",
+        "After 3 years of treatment, the lower rate of first hospitalization in the semaglutide group compared with the placebo group (31.2% vs 34.4%) resulted in an absolute risk reduction of 3.2%, and the number of patients needed to treat with semaglutide to prevent a hospitalization was 31 patients.",
+        "Subgroup analyses highlighted that the benefit of semaglutide treatment on the rate of first hospital admissions did not significantly differ with clinical characteristics (Table 2; eFigure 2 in Supplement 2)."
+      ]
+    },
+    {
+      "name": "Impact of Semaglutide on Total Hospital Admissions and Days Spent in Hospital",
+      "sentences": [
+        "The total number of hospital admissions and days spent in hospital among patients treated with semaglutide or placebo are summarized in Figure 3 and in eTable 1 in Supplement 2.",
+        "A total of 11 287 hospital admissions occurred throughout the trial (5345 in the semaglutide group and 5942 in the placebo group).",
+        "Baseline clinical characteristics of patients, stratified according to the number of hospital admissions, are summarized in eTable 2 in Supplement 2.",
+        "Overall, patients experiencing more than 1 hospital admission were, on average, older (median [IQR] age, 64.0 [57.0-70.0] years vs 63.0 [56.0-69.0] years vs 60.0 [54.0-67.0] years; P <.001); were more likely to be male (75.0% vs 72.9% vs 71.5%; P =.001) and White (86.6% vs 84.6% vs 83.3%; P <.001); had higher measures of body weight (median [IQR] body weight, 95.7 [86.0-109.0] kg vs 94.5 [85.2-106.0] kg vs 93.8 [84.0-105.7] kg; P <.001), BMI (median [IQR] BMI, 32.4 [29.7-36.2] vs 32.3 [29.7-35.8] vs 32.0 [29.7-35.6]; P =.01), and waist circumference (median [IQR] circumference, 111.8 [104.0-120.0] vs 110.0 [103.0-119.0] vs 109.0 [102.0-118.0]; P <.001); and were more likely to have a history of polyvascular disease (13.4% vs 9.9% vs 6.4%; P <.001), hypertension (85.7% vs 82.8% vs 80.5%; P <.001), atrial fibrillation (15.3% vs 10.6% vs 6.8%; P <.001), obstructive sleep apnea (20.7% vs 16.0% vs 12.6%; P <.001), and heart failure (30.6% vs 25.1% vs 22.7%; P <.001) when compared with those with 1 or no hospital admissions, respectively.",
+        "The number of total hospitalizations during the trial was lower in the semaglutide group compared with the placebo group for all indications (18.3 vs 20.4 admissions per 100 patient-years; MR, 0.90; 95% CI, 0.85-0.95; P <.001) and for serious adverse events (15.2 vs 17.1 admissions per 100 patient-years; MR, 0.89; 95% CI, 0.84-0.94; P <.001).",
+        "The number of days hospitalized per 100 patient-years was lower in the semaglutide group compared with the placebo group for all hospitalizations (157.2 vs 176.2 days; RR, 0.89; 95% CI, 0.82-0.98; P =.01) and hospitalizations for serious adverse events (137.6 vs 153.9 days; RR, 0.89; 95% CI, 0.81-0.98; P =.02).",
+        "Subgroup analyses did not provide evidence of statistical heterogeneity of the benefit of semaglutide on total hospitalizations (eTable 3 and eFigure 3 in Supplement 2).",
+        "Similar MRs in support of the benefit of treatment with semaglutide on total hospitalizations were observed between patients with and without serious adverse events attributable to COVID-19 infection."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "This prespecified analysis of the SELECT randomized clinical trial reported that administration of semaglutide to patients with established CVD, overweight or obesity, and no history of diabetes was associated with an 11% lower rate of admission to hospital for any indication.",
+        "These patients are at high risk of multiple hospital admissions during a long clinical outcomes trial, and semaglutide was associated with a reduction in the total number of hospitalizations by 10% and reduction in cumulative days spent in hospital by 11%.",
+        "This translated to an absolute difference in the percentage of patients having any hospitalization of 3.3% and 4360 fewer days spent in hospital in patients treated with semaglutide compared with placebo.",
+        "Reductions in hospitalization for a range of indications, including cardiac, infection, and respiratory causes, in addition to a decrease in admission for surgical and medical procedures, were observed in the semaglutide group.",
+        "These findings extend the previously reported benefits of semaglutide on MACE to a broader range of clinical and health care system outcomes.",
+        "It is well recognized that adiposity is an important risk factor for hospitalization for a range of clinical conditions.",
+        "In the UK, obesity is cited as a factor associated with 876 000 hospital admissions annually, of which more than 11 000 are directly attributed to the presence of obesity.",
+        "With increasing rates of adiposity globally, the number of annual hospital admissions will continue to rise, adding further strain on health care systems and increasing the complexity of managing patients living with overweight or obesity.",
+        "Furthermore, considerable evidence indicates that the presence of obesity is associated with prolonged durations of hospital admissions in a range of clinical settings, such as cardiac surgery, knee and hip replacement, ischemic stroke, and transfers to intensive care units.",
+        "The presence of obesity was also cited as a prognostic factor for poor outcome during the COVID-19 pandemic.",
+        "In SELECT, we reported that there was no significant difference in COVID-19 infection rates by treatment assignment, but there were fewer deaths due to COVID-19 in the semaglutide treatment arm compared with placebo (43 vs 65; HR, 0.66; 95% CI, 0.44-0.96) and lower rates of serious adverse events due to COVID-19 (232 vs 277; P =.04).",
+        "Despite this, the rate of hospitalization for COVID-19 indications was similar in the treatment groups.",
+        "Therefore, interventions that promote weight loss in patients with a range of adverse obesity outcomes have the potential to have favorable effects on hospitalization rates, mediated by more than CV risk reduction.",
+        "The SELECT trial was not a weight management trial, but rather a trial evaluating the impact of a GLP-1 receptor agonist in patients at high CV risk with overweight or obesity on the risk of MACE.",
+        "The CV benefits reported are likely to reflect a range of metabolic mechanisms of semaglutide.",
+        "Nevertheless, semaglutide was associated with a greater mean weight loss compared with placebo (−9.39% vs −0.88%), which may confer additional benefits that could have led to a favorable effect on hospitalizations.",
+        "It is also likely that other effects of semaglutide, including reductions in inflammation and dysglycemia and improvements in immune function, in addition to direct effects of GLP-1 receptor agonists on vascular and other tissues, may have also contributed to this benefit.",
+        "Additional studies will be required to dissociate the relative contributions of weight loss and other effects on the clinical benefits of incretin hormone receptor therapeutics.",
+        "These factors may have contributed to the reduction in hospitalization for cardiac, infection, and respiratory causes, in addition to fewer admissions for surgical and medical procedures.",
+        "In contrast, it is also not surprising that hospitalization due to gastrointestinal or hepatobiliary causes did not differ between the groups, given the higher rates of gastrointestinal intolerance reported with GLP-1 receptor agonists and the known association of weight loss and GLP-1 agonist treatment with some forms of hepatobiliary disease.",
+        "These observations highlight the importance of considering the impact of interventions beyond the primary focus of clinical trials.",
+        "While the primary objective of SELECT was to determine the effect of semaglutide on MACE, it is possible that other clinical benefits may occur.",
+        "Given the age and concomitant medical history of patients enrolled in CV trials, in addition to the presence of overweight or obesity, interventions may have beneficial effects on other clinical outcomes.",
+        "Hospital admissions have additional consequences from a health, economic, and social perspective.",
+        "Given the costs incurred with any hospital admission, which are greater when the hospital stay is longer, the benefits reported in this analysis have the potential to further support the value of semaglutide in this clinical setting to health care systems, as reported in cost-effectiveness analyses.",
+        "Hospitalization has an adverse effect on a patient’s emotional and psychological well-being, with increased feelings of depression and anxiety, and a negative impact on their ability to cope and adjust.",
+        "Admissions not only incur considerable cost on health care payers, but also lead to out-of-pocket costs for patients and reductions in employability and total household income in the years following hospitalization.",
+        "Hospital admissions also have the potential to adversely impact the health of family members, with evidence that when an individual is hospitalized, their partner’s risk of death increases and remains elevated for up to 2 years.",
+        "Therefore, interventions that favorably impact hospitalizations are likely to have additional benefits.",
+        "The finding of a reduction in hospitalizations due to specific causes, such as respiratory disease, warrants further exploration of potential mechanisms that may underscore this benefit and identify new opportunities for research in these clinical fields.",
+        "The finding of a strong degree of benefit in those with severe obesity may be of utility given the clinical and economic implications of hospitalization in this group and the potential need to identify patients with the most cost-effective approach to warrant use."
+      ]
+    },
+    {
+      "name": "Limitations",
+      "sentences": [
+        "A number of limitations should be considered with regard to the presented analyses.",
+        "The findings are based on data reported by the investigator through case report forms that were specifically designed to capture elective hospitalizations and, in most cases, information related to serious adverse events, but forms were not subject to central adjudication.",
+        "The SELECT trial was conducted during the COVID-19 pandemic, and the impact of this on hospital admissions remains uncertain; however, it is important to note that the beneficial effect of semaglutide on first and total hospitalization rates did not significantly differ between patients with and without COVID-19–attributable serious adverse events.",
+        "Similarly, it remains to be determined whether other incretin-based therapies or other approaches to weight loss have similar effects on hospital admissions.",
+        "It should also be acknowledged that the long-term risk of hospitalization decreases following bariatric surgery."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "In summary, this prespecified exploratory analysis of the SELECT randomized clinical trial observed that administration of semaglutide to patients at high CV risk with overweight or obesity, but without diabetes, was associated with a reduction in the risk of hospital admissions, the rate of total hospitalizations, and the total number of days spent in hospital.",
+        "When combined with the favorable effects of semaglutide on MACE, heart failure, and other important cardiometabolic risk factors (eg, reduced progression to diabetes and increased regression to normoglycemia, improved kidney outcomes, and weight loss), these results highlight the importance of targeting the GLP-1 receptor with semaglutide in patients at high CV risk in the setting of adiposity."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC12728728",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

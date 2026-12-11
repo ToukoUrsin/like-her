@@ -1,0 +1,167 @@
+{
+ "nct": "NCT01663402",
+ "acronym": "ODYSSEY OUTCOMES",
+ "title": "ODYSSEY Outcomes: Evaluation of Cardiovascular Outcomes After an Acute Coronary Syndrome During Treatment With Alirocumab",
+ "official_title": "A Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Evaluate the Effect of Alirocumab (SAR236553/REGN727) on the Occurrence of Cardiovascular Events in Patients Who Have Recently Experienced an Acute Coronary Syndrome",
+ "drugs": [
+  "alirocumab"
+ ],
+ "comparator": "Placebo",
+ "condition": "Atherosclerotic Cardiovascular Disease",
+ "enrollment": 18924,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2018-01-23",
+ "sponsor": "Sanofi",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01663402",
+ "eligibility_text": "Inclusion criteria :\n\nRecently (< 52 weeks) hospitalized for ACS.\n\nExclusion criteria:\n\n* Age < 40 years.\n* ACS event occurring more than 52 weeks prior to randomization visit.\n* LDL-C likely to be <70 mg/dL (<1.81 mmo/L), and apolipoprotein B (ApoB) <80 mg/dL (<0.8 g/L), and non - high-density lipoprotein cholesterol (HDL-C) <100 mg/dL (<2.59 mmol/L) with evidence-based medical and dietary management of dyslipidemia.\n\nThe above information is not intended to contain all considerations relevant to a participant's potential participation in a clinical trial.",
+ "registry_ages": {
+  "min": "40 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 58.6,
+  "sd": 9.3,
+  "bands": [],
+  "of": 18924,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "https://cdn.clinicaltrials.gov/large-docs/02/NCT01663402/Prot_000.pdf",
+  "rules_added": 2,
+  "kind": "protocol"
+ },
+ "rules": [
+  {
+   "quote": "Age < 40 years.",
+   "dim": "age",
+   "kind": "exclude",
+   "field": "age",
+   "op": "<",
+   "value": 40,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01663402",
+   "verified": true,
+   "id": "NCT01663402-r1"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 40,
+   "unit": "years",
+   "quote": "40 Years",
+   "source": "registry",
+   "source_field": "minimumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT01663402",
+   "verified": true,
+   "id": "NCT01663402-r2"
+  },
+  {
+   "quote": "eGFR <30 mL/min/1.73 m²",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min/1.73m2",
+   "source": "protocol",
+   "source_url": "https://cdn.clinicaltrials.gov/large-docs/02/NCT01663402/Prot_000.pdf",
+   "verified": true,
+   "id": "NCT01663402-r3",
+   "source_label": "the trial's protocol (posted on ClinicalTrials.gov)"
+  },
+  {
+   "quote": "New ACS within 2 weeks prior to the randomization Visit (V3).",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 14,
+   "source": "protocol",
+   "source_url": "https://cdn.clinicaltrials.gov/large-docs/02/NCT01663402/Prot_000.pdf",
+   "verified": true,
+   "id": "NCT01663402-r4",
+   "source_label": "the trial's protocol (posted on ClinicalTrials.gov)"
+  }
+ ],
+ "paper": {
+  "kind": "protocol",
+  "label": "the trial's protocol (posted on ClinicalTrials.gov)",
+  "year": null,
+  "source_type": "protocol",
+  "pmcid": null,
+  "doi": null,
+  "title": "Trial protocol posted on ClinicalTrials.gov (Prot_000.pdf)",
+  "licence": null,
+  "open_licence": false,
+  "url": "https://cdn.clinicaltrials.gov/large-docs/02/NCT01663402/Prot_000.pdf",
+  "agent_url": null
+ },
+ "papers": [],
+ "age_result": {
+  "quote": "consistent for MACE when dichotomizing at age 75 years (HR 0.85, 0.64–1.13 in ≥75 vs. 0.85, 0.78–0.93 in <75, Pinteraction = 0.19).",
+  "pmcid": "PMC7308542",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7308542/",
+  "title": "Effect of alirocumab on cardiovascular outcomes after acute coronary syndromes according to age: an ODYSSEY OUTCOMES trial analysis",
+  "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7308542/",
+  "verified": true,
+  "note": null,
+  "kind": "own_trial_data",
+  "paper_kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2019)",
+  "year": 2019,
+  "europepmc": {
+   "pmcid": "PMC7308542",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7308542/fullTextXML",
+   "verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+   "checked_at": "2026-12-11T14:08:17Z"
+  },
+  "at": {
+   "part": "abstract",
+   "section_index": null,
+   "section": null,
+   "start": 917,
+   "end": 1048
+  },
+  "text_sha256": "5be22731ece29229f4e5bbe1cd8858475dcf577381b0a58ebcdd34f8305aaa02"
+ },
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "acs",
+  "label": "a recent acute coronary syndrome (heart attack or unstable angina)",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who had been in the hospital within the past year for a heart attack or unstable angina",
+  "quote": "Recently (\\< 52 weeks) hospitalized for ACS.",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01663402",
+  "verified": true
+ },
+ "finished": {
+  "year": 2018,
+  "date": "2018-01-23",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

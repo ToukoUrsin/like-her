@@ -1,0 +1,98 @@
+{
+ "code_version": "e3f4c1b",
+ "measured_at": "2026-12-11T14:12Z",
+ "how": "41 pivotal trials x 3 made-up older patients = 123 pairs. Ours: the catalog's quote-verified rules (registry + the trial's own paper or protocol) applied by eligibility.js to the patient as entered in the panel; no model sees the patient. A: one model call per trial with the ClinicalTrials.gov criteria and the patients. B: one call with the registry text, the paper/protocol text and the patients (29 trials). Gold: one AI annotator (not clinicians) reading the published criteria. Bootstrap: resample trials, 2000 reps, seed 7.",
+ "trials": 41,
+ "pairs": 123,
+ "gold_excluded": 45,
+ "gold_decided": 118,
+ "ours": {
+  "wrongly_reassured": 2,
+  "false_alarm": 2,
+  "correct": 104,
+  "accuracy_pct": 88.1,
+  "unclear": 13,
+  "unclear_on_gold_decided": 10
+ },
+ "ours_without_event_dates": {
+  "wrongly_reassured": 2,
+  "accuracy_pct": 75.4,
+  "unclear": 28,
+  "note": "Same, when the visitor ticks a heart attack or stroke but leaves 'how many days ago' empty."
+ },
+ "registry_only": {
+  "wrong_reassure": 16,
+  "false_alarm": 0,
+  "acc_gold_decided": 92,
+  "unclear_all": 13
+ },
+ "pasted_registry_model": {
+  "wrongly_reassured": 12,
+  "false_alarm": 5,
+  "correct": 99,
+  "accuracy_pct": 83.9,
+  "unclear": 3
+ },
+ "b_subset": {
+  "trials": 29,
+  "gold_excluded": 30,
+  "gold_decided": 82,
+  "ours": {
+   "wrongly_reassured": 0,
+   "accuracy_pct": 87.8,
+   "unclear": 11
+  },
+  "paper_and_patient_model": {
+   "wrongly_reassured": 0,
+   "accuracy_pct": 96.3,
+   "unclear": 2
+  }
+ },
+ "diff": {
+  "ours_A": {
+   "wrongly_reassured_pp": -22.2,
+   "wrongly_reassured_ci95_pp": [
+    -40.0,
+    -5.0
+   ],
+   "accuracy_pp": 4.2,
+   "accuracy_ci95_pp": [
+    -8.3,
+    15.6
+   ]
+  },
+  "ours_regonly": {
+   "wrongly_reassured_pp": -31.1,
+   "wrongly_reassured_ci95_pp": [
+    -47.7,
+    -14.5
+   ],
+   "accuracy_pp": 10.2,
+   "accuracy_ci95_pp": [
+    2.6,
+    18.6
+   ]
+  },
+  "ours_B": {
+   "wrongly_reassured_pp": 0.0,
+   "wrongly_reassured_ci95_pp": [
+    0.0,
+    0.0
+   ],
+   "accuracy_pp": -8.5,
+   "accuracy_ci95_pp": [
+    -20.9,
+    2.6
+   ]
+  }
+ },
+ "patient_details_sent_to_a_model": {
+  "ours": 0,
+  "pasted_registry_model_profiles": 123,
+  "paper_and_patient_model_profiles": 87
+ },
+ "labels_note": "Labels were read by one AI annotator, not by clinicians.",
+ "gold_notes": [
+  "ROCKET AF, patient 3 (aspirin plus clopidogrel): gold says let in because the open texts it used were silent on antiplatelet drugs. An open paper found later (PMC4265383, CC BY-NC) says ROCKET AF excluded 'concurrent antithrombotic drugs other than aspirin', so Like Her now says kept out; against the unchanged gold this counts as 1 false alarm."
+ ]
+}

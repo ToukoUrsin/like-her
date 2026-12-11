@@ -1,0 +1,160 @@
+{
+ "nct": "NCT02692716",
+ "acronym": "PIONEER 6",
+ "title": "A Trial Investigating the Cardiovascular Safety of Oral Semaglutide in Subjects With Type 2 Diabetes",
+ "official_title": "A Trial Investigating the Cardiovascular Safety of Oral Semaglutide in Subjects With Type 2 Diabetes",
+ "drugs": [
+  "oral semaglutide"
+ ],
+ "comparator": "Placebo",
+ "condition": "Diabetes, Diabetes Mellitus, Type 2",
+ "enrollment": 3183,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2018-09-25",
+ "sponsor": "Novo Nordisk A/S",
+ "registry_url": "https://clinicaltrials.gov/study/NCT02692716",
+ "eligibility_text": "Inclusion Criteria:\n\n* Male or female diagnosed with type 2 diabetes\n* Age at least 50 years at screening and presence of cardiovascular disease, or age at least 60 years at screening and presence of at least one cardiovascular risk factor\n\nExclusion Criteria:\n\n* Current or previous (within 90 days prior to screening) treatment with any GLP-1 (glucagon-like peptide-1) receptor agonist, DPP-4 (dipeptidyl peptidase-4) inhibitor or pramlintide\n* Family or personal history of multiple endocrine neoplasia type 2 (MEN 2) or medullary thyroid carcinoma (MTC)\n* History of pancreatitis (acute or chronic)\n* History of major surgical procedures involving the stomach potentially affecting absorption of trial product (e.g. subtotal and total gastrectomy, sleeve gastrectomy, gastric bypass surgery)\n* Subjects presently classified as being in New York Heart Association (NYHA) Class IV heart failure\n* Planned coronary, carotid or peripheral artery revascularisation known on the day of screening\n* Any of the following: myocardial infarction, stroke or hospitalisation for unstable angina or transient ischaemic attack within the past 60 days prior to screening\n* Chronic or intermittent hemodialysis or peritoneal dialysis or severe renal impairment (corresponding to eGFR (glomerular filtration rate, estimated) below 30 mL/min/1.73 m^2)\n* History or presence of malignant neoplasms within the last 5 years (except basal and squamous cell skin cancer and carcinoma in situ)",
+ "registry_ages": {
+  "min": "50 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 66,
+  "sd": 7,
+  "bands": [],
+  "of": 3183,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC10463803, PMC6587508, PMC9299616",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Age at least 50 years at screening",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 50,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02692716",
+   "verified": true,
+   "id": "NCT02692716-r1"
+  },
+  {
+   "quote": "Chronic or intermittent hemodialysis or peritoneal dialysis or severe renal impairment (corresponding to eGFR (glomerular filtration rate, estimated) below 30 mL/min/1.73 m^2)",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02692716",
+   "verified": true,
+   "id": "NCT02692716-r2",
+   "quote_short": "eGFR (glomerular filtration rate, estimated) below 30 mL/min/1.73 m^2",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Chronic or intermittent hemodialysis or peritoneal dialysis or severe renal impairment (corresponding to eGFR (glomerular filtration rate, estimated) below 30 mL/min/1.73 m^2)",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "dialysis",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02692716",
+   "verified": true,
+   "id": "NCT02692716-r3",
+   "quote_short": "Chronic or intermittent hemodialysis or peritoneal dialysis",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "myocardial infarction, stroke or hospitalisation for unstable angina or transient ischaemic attack within the past 60 days prior to screening",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 60,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02692716",
+   "verified": true,
+   "id": "NCT02692716-r4"
+  },
+  {
+   "quote": "myocardial infarction, stroke or hospitalisation for unstable angina or transient ischaemic attack within the past 60 days prior to screening",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 60,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02692716",
+   "verified": true,
+   "id": "NCT02692716-r5"
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2023)",
+  "year": 2023,
+  "source_type": "paper",
+  "pmcid": "PMC10463803",
+  "doi": "10.1186/s12933-023-01949-7",
+  "title": "Effect of semaglutide on major adverse cardiovascular events by baseline kidney parameters in participants with type 2 diabetes and at high risk of cardiovascular disease: SUSTAIN 6 and PIONEER 6 post hoc pooled analysis",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10463803/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC10463803/",
+  "hop_rule": null,
+  "hop_dim": null,
+  "text_sha256": "fe173eb0359a6e283258f848705d6a0f6a1258e6e267e2d05828c9f32e3da2b6",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10463803/fullTextXML"
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:46Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "t2d",
+  "label": "type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with type 2 diabetes",
+  "quote": "Male or female diagnosed with type 2 diabetes",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT02692716",
+  "verified": true
+ },
+ "finished": {
+  "year": 2018,
+  "date": "2018-09-25",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

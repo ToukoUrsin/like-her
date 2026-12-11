@@ -1,0 +1,181 @@
+{
+  "title": "Efficacy of teriparatide compared with risedronate on FRAX®-defined major osteoporotic fractures: results of the VERO clinical trial",
+  "authors": [
+    "J.-J. Body",
+    "F. Marin",
+    "D.L. Kendler",
+    "C.A.F. Zerbini",
+    "P. López-Romero",
+    "R. Möricke",
+    "E. Casado",
+    "A. Fahrleitner-Pammer",
+    "J.J. Stepan",
+    "E. Lespessailles",
+    "S. Minisola",
+    "P. Geusens"
+  ],
+  "journal": "Osteoporosis International",
+  "year": "2020",
+  "ids": {
+    "pmcid": "PMC7497508",
+    "pmid": "32474650",
+    "doi": "10.1007/s00198-020-05463-4"
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "abstract": "SummaryFRAX® calculates the 10-year probability of major osteoporotic fractures (MOF), which are considered to have a greater clinical impact than other fractures. Our results suggest that, in postmenopausal women with severe osteoporosis, those treated with teriparatide had a 60% lower risk of FRAX®-defined MOF compared with those treated with risedronate.IntroductionThe VERO trial was an active-controlled fracture endpoint clinical trial that enrolled postmenopausal women with severe osteoporosis. After 24 months, a 52% reduction in the hazard ratio (HR) of clinical fractures was reported in patients randomized to teriparatide compared with risedronate. We examined fracture results restricted to FRAX®-defined major osteoporotic fractures (MOF), which include clinical vertebral, hip, humerus, and forearm fractures.MethodsIn total, 1360 postmenopausal women (mean age 72.1 years) were randomized to receive subcutaneous daily teriparatide (20 μg) or oral weekly risedronate (35 mg). Patient cumulative incidence of ≥ 1 FRAX®-defined MOF and of all clinical fractures were estimated by Kaplan-Meier analyses, and the comparison between treatments was based on the stratified log-rank test. Additionally, an extended Cox model was used to estimate HRs at different time points. Incidence fracture rates were estimated at each 6-month interval.ResultsAfter 24 months, 16 (2.6%) patients in the teriparatide group had ≥ 1 low trauma FRAX®-defined MOF compared with 40 patients (6.4%) in the risedronate group (HR 0.40; 95% CI 0.23–0.68; p = 0.001). Clinical vertebral and radius fractures were the most frequent FRAX®-defined MOF sites. The largest difference in incidence rates of both FRAX®-defined MOF and all clinical fractures between treatments occurred during the 6- to 12-month period. There was a statistically significant reduction in fractures between groups as early as 7 months for both categories of clinical fractures analyzed.ConclusionIn postmenopausal women with severe oste",
+  "sections": [
+    {
+      "name": "Summary",
+      "sentences": [
+        "FRAX® calculates the 10-year probability of major osteoporotic fractures (MOF), which are considered to have a greater clinical impact than other fractures.",
+        "Our results suggest that, in postmenopausal women with severe osteoporosis, those treated with teriparatide had a 60% lower risk of FRAX®-defined MOF compared with those treated with risedronate."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "The VERO trial was an active-controlled fracture endpoint clinical trial that enrolled postmenopausal women with severe osteoporosis.",
+        "After 24 months, a 52% reduction in the hazard ratio (HR) of clinical fractures was reported in patients randomized to teriparatide compared with risedronate.",
+        "We examined fracture results restricted to FRAX®-defined major osteoporotic fractures (MOF), which include clinical vertebral, hip, humerus, and forearm fractures."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "In total, 1360 postmenopausal women (mean age 72.1 years) were randomized to receive subcutaneous daily teriparatide (20 μg) or oral weekly risedronate (35 mg).",
+        "Patient cumulative incidence of ≥ 1 FRAX®-defined MOF and of all clinical fractures were estimated by Kaplan-Meier analyses, and the comparison between treatments was based on the stratified log-rank test.",
+        "Additionally, an extended Cox model was used to estimate HRs at different time points.",
+        "Incidence fracture rates were estimated at each 6-month interval."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "After 24 months, 16 (2.6%) patients in the teriparatide group had ≥ 1 low trauma FRAX®-defined MOF compared with 40 patients (6.4%) in the risedronate group (HR 0.40; 95% CI 0.23–0.68; p = 0.001).",
+        "Clinical vertebral and radius fractures were the most frequent FRAX®-defined MOF sites.",
+        "The largest difference in incidence rates of both FRAX®-defined MOF and all clinical fractures between treatments occurred during the 6- to 12-month period.",
+        "There was a statistically significant reduction in fractures between groups as early as 7 months for both categories of clinical fractures analyzed."
+      ]
+    },
+    {
+      "name": "Conclusion",
+      "sentences": [
+        "In postmenopausal women with severe osteoporosis, treatment with teriparatide was more efficacious than risedronate, with a 60% lower risk of FRAX®-defined MOF during the 24-month treatment period.",
+        "Fracture risk was statistically significantly reduced at 7 months of treatment."
+      ]
+    },
+    {
+      "name": "Clinical trial information",
+      "sentences": [
+        "ClinicalTrials.gov Identifier: NCT01709110",
+        "EudraCT Number: 2012-000123-41"
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Osteoporotic fractures are associated with substantial social, economic, and healthcare burden.",
+        "The VERtebral fracture treatment comparison in Osteoporotic women (VERO) trial was the first active-controlled, fracture endpoint study in postmenopausal women with low bone mass and prevalent vertebral fractures.",
+        "VERO compared the effectiveness of the bone-forming drug teriparatide with that of the antiresorptive risedronate, with fractures as the primary outcome.",
+        "Previously, we reported a 52% reduction in the risk of clinical fractures (a composite of clinical vertebral and non-vertebral fragility fractures; p < 0.001), a 42% reduction in the risk of major, fragility non-vertebral fractures (p = 0.06), and a 71% reduction in the risk of clinical vertebral fractures in patients randomized to teriparatide compared with risedronate after 24 months of treatment (p = 0.002).",
+        "The development of the fracture risk assessment tool or FRAX® algorithm has led to an improvement in identifying patients at risk of fracture and provides an opportunity to identify those most likely to benefit from osteoporosis treatment using easily obtained clinical risk factors for fracture.",
+        "FRAX® computes the 10-year probability of hip fracture or of major osteoporotic fractures (MOF), which includes clinical spine, hip, forearm, and proximal humerus fractures.",
+        "These types of fractures are considered to be more related to osteoporosis, have greater clinical impact, and are associated with higher health-related costs than fractures at other sites.",
+        "Consequently, FRAX®-defined MOF have become an increasingly reported efficacy endpoint in osteoporosis trials and pharmacoeconomic evaluations.",
+        "In the pre-specified statistical analysis plan of the VERO trial, the list of non-vertebral fractures was defined according to the European Guidelines for the Evaluation of Drugs for the Treatment of Osteoporosis.",
+        "Here, we present the results of a post hoc analysis of the fracture results from the VERO trial, restricted to the MOF included in the FRAX® model.",
+        "Moreover, given the importance of early antifracture efficacy of osteoporosis drugs for patients with severe osteoporosis at high imminent fracture risk, we also analyzed the time pattern of the FRAX®-defined MOF antifracture efficacy, and how it compares with the predefined list of all clinical fractures."
+      ]
+    },
+    {
+      "name": "Study design and participants",
+      "sentences": [
+        "The VERO study design has previously been described in detail.",
+        "In summary, VERO was an international, multicenter, randomized, double-blind, active-controlled, parallel-group, 24-month trial.",
+        "In total, 1360 postmenopausal women (mean age 72.1 years) with severe osteoporosis were randomized following a 1:1 scheme to receive either subcutaneous teriparatide (20 μg daily) plus an oral weekly placebo or oral risedronate (35 mg weekly) plus a subcutaneous daily placebo for up to 24 months.",
+        "Patients were enrolled at 116 centers in 14 countries across Europe, South America, and North America.",
+        "Eligible participants were ambulatory postmenopausal women aged > 45 years with a baseline bone mineral density (BMD) T-score less than or equal to − 1.50 standard deviations (SD) at the femoral neck, total hip, or lumbar spine.",
+        "Patients had to have radiographic evidence of at least two moderate (between a 26% and 40% reduction in vertebral body height) or one severe (more than 40% reduction in vertebral body height) prevalent vertebral fragility fractures according to the classification of Genant et al..",
+        "Patients were excluded if they had (a) low serum 25-hydroxy-vitamin D levels (< 9.2 ng/mL or 23 nmol/L), (b) abnormally elevated serum intact parathyroid hormone (PTH [1-84]) at baseline (> 72 pg/mL or > 7.6 pmol/L), or (c) significantly impaired renal function as defined by a calculated endogenous creatinine clearance of < 30 mL/min/m2.",
+        "Prior use of bisphosphonates or other osteoporosis drugs was allowed.",
+        "The primary study endpoint was the incidence of new radiographic vertebral fractures (VFx).",
+        "A new VFx was defined as a vertebral body height loss of at least 20% (and 4 mm) of a vertebra that was unfractured at baseline, based on a 6-point placement of the vertebral bodies from T4 to L4, and confirmed by an increase by one or more severity grades according to the semiquantitative grading (SQ) scale by Genant et al..",
+        "All VFx were centrally adjudicated by two radiologists blinded to treatment (BioClinica, San Francisco, CA, USA).",
+        "Key secondary endpoints included the incidence of pooled new and worsened VFx, clinical fractures (a composite of clinical VFx and non-vertebral fragility fractures [NVFFx]), NVFFx (excluding pathologic fractures and fractures of the skull, face, fingers, metacarpals, and toes), and a subgroup of major NVFFx involving the hip, radius, humerus, rib, pelvis, tibia, and femur.",
+        "A clinical VFx was defined as an episode associated with signs and symptoms highly suggestive of a VFx.",
+        "These include severe back pain of acute onset; pain with little or no exertion; pain localized to a specific vertebra and associated with limited back mobility; pain relieved by bed rest; pain worsened when upright, coughing, or sneezing; limited back flexion; or paravertebral muscle tenderness secondary to spasms, confirmed with the detection of a radiographic VFx by the centralized X-ray imaging readers.",
+        "Analyses of non-vertebral and pooled clinical fractures were based on all randomized patients who received at least one dose of the investigational product (full analysis set).",
+        "Further study design, entry criteria, and methodology details are described by Kendler et al. in their article summarizing the trial’s main efficacy and safety results."
+      ]
+    },
+    {
+      "name": "Statistical analyses",
+      "sentences": [
+        "The cumulative incidence of patients with at least one FRAX®-defined MOF during the 24 months of follow-up was estimated using Kaplan-Meier analyses.",
+        "Treatment comparison was based on the stratified log-rank test adjusted for the two stratification factors used at randomization, i.e., the antecedent of a clinical vertebral fracture in the 12 months prior to study entry and recent use of bisphosphonates.",
+        "Patients who were lost to follow-up, died, or completed the study without experiencing a fracture were censored at the last date of contact.",
+        "The overall hazard ratio (HR) during the 24 months of follow-up was calculated as part of the stratified log-rank test calculations to estimate the treatment effect of teriparatide versus risedronate.",
+        "Additionally, an extended Cox regression model was used to estimate the adjusted hazard ratios between both treatment groups at different times of follow-up.",
+        "This model was adjusted by the following: treatment; antecedent of recent clinical vertebral fractures; recent use of bisphosphonate; age (years); baseline BMD at the femoral neck (gm/cm2); baseline 25-hydroxy-vitamin D concentration (ng/mL); geographical region defined as North America (US and Canada), South America (Argentina and Brazil), and Europe (all other countries).",
+        "This model included a time-varying covariate treatment-by-time interaction.",
+        "Incidence rates expressed as a number of events per 100 patients/years, and corresponding incidence rate ratios (IRRs) with corresponding 95% confidence interval (CI) and p values were also estimated at different 6-month intervals.",
+        "The incidence rate was calculated as the number of patients who experienced at least one fracture event in the respective time interval divided by the total amount of person-time contributed by the population at risk during each 6-month time period.",
+        "Patients who had a fracture in a given period were not excluded from the analyses for incident rate estimates in later periods.",
+        "Each patient contributed time at risk in each of the four time periods that were analyzed.",
+        "These analyses were conducted in the full analysis set that included all randomized patients who received ≥ 1 dose of either investigational product.",
+        "Analyses were performed under SAS 9.4."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "In total, 16 patients (cumulative incidence 2.6%) had one or more low trauma FRAX®-defined MOF in the teriparatide group compared with 40 patients (cumulative incidence 6.4%) in the risedronate group (overall HR 0.40; 95% CI 0.23–0.68; p = 0.001) (Fig. 1).",
+        "The per-protocol analysis yielded similar results with 14 (2.7%) and 36 (6.8%) of the patients treated with teriparatide and risedronate sustaining a FRAX®-defined MOF, respectively (HR 0.39; 95% CI 0.23–0.68; p = 0.002).",
+        "At 24 months, clinical vertebral fractures were the most frequent fractures occurring in seven patients in the teriparatide group (cumulative incidence 1.1%) compared with 24 patients (cumulative incidence 3.9%) in the risedronate group (overall HR 0.29; 95% CI 0.14–0.58; p = 0.002).",
+        "Refer to Table 1 for individual FRAX®-defined MOF locations.",
+        "The cumulative incidence for FRAX®-defined MOF, based on Kaplan-Meier estimates, and the adjusted HRs, estimated using the extended Cox model, is presented in Table 2.",
+        "After 7 months of treatment, the HR with respect to the occurrence of FRAX®-defined MOF became statistically significant in patients treated with teriparatide compared with patients treated with risedronate (HR at 7 months 0.50; 95% CI 0.26–0.93; p = 0.03).",
+        "Similar results were observed for the incidence of clinical fractures (i.e., clinical vertebral and NVFFx) (Table 3).",
+        "The incidence rates of FRAX®-defined MOF and clinical fractures by 6-month periods during 24 months of treatment are presented in Figs. 2 and 3, respectively.",
+        "The overall incidence rate of FRAX®-defined MOF during the 24 months of follow-up (expressed as a number of fracture events per 100 patient-years) was lower in the teriparatide group than in the risedronate group (1.33 [95% CI 0.76–2.15] and 3.35 [95% CI 2.41–4.51], respectively), with an estimated overall IRR of 0.40 (95% CI 0.22–0.71; p = 0.002).",
+        "Incidence rates of the clinical fractures, estimated overall and by 6-month periods, showed similar results, with a lower incidence rate in the teriparatide group compared with the risedronate group (2.52 [95% CI 1.71–3.55] and 5.18 [95% CI 4.00–6.57], respectively), with an estimated overall IRR of 0.49 (95% CI 0.31–0.75; p = 0.001).",
+        "The largest reduction in the fracture incidence rate in the teriparatide group, when compared with the risedronate group, occurred at the 6- to 12-month period for both types of fractures (Fig. 2)."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "In our analysis, patients treated with teriparatide had a 60% lower risk of sustaining FRAX®-defined major osteoporotic fractures during the 24-month treatment period, compared with those patients treated with risedronate.",
+        "These results support and complement previous research indicating the increased antifracture efficacy of teriparatide over risedronate, alendronate, and placebo in postmenopausal women with severe osteoporosis and in glucocorticoid-induced osteoporosis.",
+        "Our findings show similar fracture reductions using FRAX®-defined MOF compared with the predefined clinical fractures, which includes clinical vertebral and a more extended list of non-vertebral fracture sites.",
+        "Several other investigators have reported efficacy results using the FRAX®-defined MOF endpoint.",
+        "In the Abaloparatide Comparator Trial in Vertebral Endpoints (ACTIVE), Miller and colleagues reported a 70% reduction in MOF in patients treated with abaloparatide compared with those who received placebo.",
+        "This Phase 3 trial also compared abaloparatide with teriparatide for MOF, and at 18 months, the Kaplan-Meier-estimated event rate was 1.5% for the abaloparatide group versus 3.1% for the teriparatide group (HR 0.45; 95% CI 0.21–0.95; p = 0.03), with most of the MOF in this comparison being wrist fractures.",
+        "Similarly, in a large, multinational, randomized controlled trial involving postmenopausal women randomized to receive either romosozumab, an anti-sclerostin antibody, or alendronate over 12 months, Saag et al. reported FRAX®-defined MOF event rates of 3.0% and 4.2%, respectively, with a statistically nonsignificant difference between the two drugs (HR 0.72; p = 0.053).",
+        "Early antifracture efficacy has been highlighted as a major need in osteoporosis care, particularly for those patients with recent fractures who are at imminent risk of fracture.",
+        "In the current analysis, there was a statistically significant reduction in fractures between treatment groups as early as seven months for both categories of clinical fractures analyzed, with a statistically significant reduction in the IRR during the 6- to 12-month period.",
+        "These results add to the body of evidence suggesting a more rapid and greater fracture risk reduction in patients treated with anabolic therapies compared with antiresorptives.",
+        "Our data confirm previous findings from the pivotal Phase 3 Fracture Prevention Trial, where a reduction in non-vertebral fracture risk was suggested starting after eight months of treatment with 20 or 40 μg of daily teriparatide.",
+        "This progressively increased, reaching statistical significance at the end of the study (i.e., at 20 months) in the Kaplan-Meier analyses.",
+        "Further to this early response, in a post hoc analysis of the Fracture Prevention Trial, Lindsay et al. reported that increasing duration of teriparatide treatment was associated with reduced risk of NVFFx when compared with placebo.",
+        "In that analysis, the Cox model showed that the relative hazard of specified NVFFx decreased by 9.5% for each additional month of teriparatide versus placebo (HR = 0.905; 95% CI 0.895–0.931, p = 0.002).",
+        "Therefore, given its greater antifracture efficacy, early and more rapid onset of effect, teriparatide appears to be a superior clinical option to oral bisphosphonates for patients at high and imminent risk of fracture.",
+        "No equivalent data comparing teriparatide with other antiresorptives are currently available.",
+        "This early efficacy of teriparatide compared with risedronate is also of clinical interest, as it has been suggested previously, using results from the combination of the multicenter Vertebral Efficacy with Risedronate Therapy (VERT) trials, that risedronate reduces the risk of clinical vertebral fractures in postmenopausal women with osteoporosis within 6 months of starting treatment (RR = 0.08; 95% CI 0.01–0.63).",
+        "Results of that analysis suggest a 69% reduction in risk at one year (RR = 0.31; 95% CI 0.12–0.78).",
+        "The current analysis has a number of strengths and limitations.",
+        "The VERO study was the first randomized controlled trial that assessed fractures as the primary efficacy endpoint in a large subgroup of patients pretreated with bisphosphonates, thus reflecting real life, as in many countries worldwide, teriparatide use is limited to patients who develop fracture while receiving antiresorptive therapy.",
+        "The VERO study population is based on patients with high fracture risk, a population that should be considered for osteoanabolic therapy.",
+        "Furthermore, patient selection was based on strong predictors of fracture risk, given the inclusion of a combination of multiple or severe prevalent vertebral fractures with low BMD, which both are independent and additive indicators of high imminent fracture risk.",
+        "The analysis of the FRAX®-defined MOF endpoint was a post hoc analysis; however, the extended Cox regression model to assess the speed of the clinical fracture efficacy was predefined in the statistical analysis plan.",
+        "Finally, given the patient population analyzed, these results may not be generalized to men, premenopausal women, or patients with less severe osteoporosis.",
+        "In conclusion, our post hoc analysis of the VERO trial shows that, in postmenopausal women with severe osteoporosis, teriparatide treatment was more efficacious than risedronate, with a 60% lower risk of FRAX®-defined MOF occurrence during the 24-month treatment period.",
+        "Our study also detected a significant reduction of risk at seven months of treatment, confirming that this osteoanabolic treatment is particularly indicated for patients at imminent risk of fractures."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC7497508",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

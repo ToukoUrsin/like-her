@@ -1,0 +1,273 @@
+{
+  "title": "Efficacy and safety of LCZ696 (sacubitril-valsartan) according to age: insights from PARADIGM-HF",
+  "authors": [
+    "Pardeep S. Jhund",
+    "Michael Fu",
+    "Edmundo Bayram",
+    "Chen-Huan Chen",
+    "Marta Negrusz-Kawecka",
+    "Arvo Rosenthal",
+    "Akshay S. Desai",
+    "Martin P. Lefkowitz",
+    "Adel R. Rizkala",
+    "Jean L. Rouleau",
+    "Victor C. Shi",
+    "Scott D. Solomon",
+    "Karl Swedberg",
+    "Michael R. Zile",
+    "John J.V. McMurray",
+    "Milton Packer"
+  ],
+  "journal": "European Heart Journal",
+  "year": "2015",
+  "ids": {
+    "pmcid": "PMC4595742",
+    "pmid": "26231885",
+    "doi": "10.1093/eurheartj/ehv330"
+  },
+  "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+  "abstract": "BackgroundThe age at which heart failure develops varies widely between countries and drug tolerance and outcomes also vary by age. We have examined the efficacy and safety of LCZ696 according to age in the Prospective comparison of angiotensin receptor neprilysin inhibitor with angiotensin converting enzyme inhibitor to Determine Impact on Global Mortality and Morbidity in Heart Failure trial (PARADIGM-HF).MethodsIn PARADIGM-HF, 8399 patients aged 18–96 years and in New York Heart Association functional class II–IV with an LVEF ≤40% were randomized to either enalapril or LCZ696. We examined the pre-specified efficacy and safety outcomes according to age category (years): <55 (n = 1624), 55–64 (n = 2655), 65–74 (n = 2557), and ≥75 (n = 1563).FindingsThe rate (per 100 patient-years) of the primary outcome of cardiovascular (CV) death or heart failure hospitalization (HFH) increased from 13.4 to 14.8 across the age categories. The LCZ696:enalapril hazard ratio (HR) was <1.0 in all categories (P for interaction between age category and treatment = 0.94) with an overall HR of 0.80 (0.73, 0.87), P < 0.001. The findings for HFH were similar for CV and all-cause mortality and the age category by treatment interactions were not significant. The pre-specified safety outcomes of hypotension, renal impairment and hyperkalaemia increased in both treatment groups with age, although the differences between treatment (more hypotension but less renal impairment and hyperkalaemia with LCZ696) were consistent across age categories.InterpretationLCZ696 was more beneficial than enalapril across the spectrum of age in PARADIGM-HF with a favourable benefit–risk profile in all age groups.",
+  "sections": [
+    {
+      "name": "Background",
+      "sentences": [
+        "The age at which heart failure develops varies widely between countries and drug tolerance and outcomes also vary by age.",
+        "We have examined the efficacy and safety of LCZ696 according to age in the Prospective comparison of angiotensin receptor neprilysin inhibitor with angiotensin converting enzyme inhibitor to Determine Impact on Global Mortality and Morbidity in Heart Failure trial (PARADIGM-HF)."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "In PARADIGM-HF, 8399 patients aged 18–96 years and in New York Heart Association functional class II–IV with an LVEF ≤40% were randomized to either enalapril or LCZ696.",
+        "We examined the pre-specified efficacy and safety outcomes according to age category (years): <55 (n = 1624), 55–64 (n = 2655), 65–74 (n = 2557), and ≥75 (n = 1563)."
+      ]
+    },
+    {
+      "name": "Findings",
+      "sentences": [
+        "The rate (per 100 patient-years) of the primary outcome of cardiovascular (CV) death or heart failure hospitalization (HFH) increased from 13.4 to 14.8 across the age categories.",
+        "The LCZ696:enalapril hazard ratio (HR) was <1.0 in all categories (P for interaction between age category and treatment = 0.94) with an overall HR of 0.80 (0.73, 0.87), P < 0.001.",
+        "The findings for HFH were similar for CV and all-cause mortality and the age category by treatment interactions were not significant.",
+        "The pre-specified safety outcomes of hypotension, renal impairment and hyperkalaemia increased in both treatment groups with age, although the differences between treatment (more hypotension but less renal impairment and hyperkalaemia with LCZ696) were consistent across age categories."
+      ]
+    },
+    {
+      "name": "Interpretation",
+      "sentences": [
+        "LCZ696 was more beneficial than enalapril across the spectrum of age in PARADIGM-HF with a favourable benefit–risk profile in all age groups."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "The age at which heart failure develops varies widely between countries.",
+        "Although characteristically considered a condition of the elderly in Western Europe and North America, patients with heart failure in other regions of the world such as Asia and Latin America are often much younger.",
+        "This is one reason why the average age of patients with heart failure in large international trials is typically a decade or more younger than in clinical practice in the northern hemisphere.",
+        "Trial exclusion criteria based on comorbidity and other factors may also lead to fewer elderly than younger patients being enrolled in trials.",
+        "Understandably, however, physicians who treat older individuals want to know about the efficacy and tolerability of new treatments in their patients.",
+        "For this reason, we have conducted an analysis of outcomes in the Prospective comparison of angiotensin receptor neprilysin inhibitor (ARNI) with angiotensin converting enzyme inhibitor to Determine Impact on Global Mortality and morbidity in Heart Failure trial (PARADIGM-HF) according to age PARADIGM-HF randomized 8399 patients aged 18–96 years in 47 countries to treatment with enalapril 10 mg twice daily or the ARNI LCZ696 (sacubitril-valsartan) 200 mg twice daily."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "The design and primary results of the PARADIGM-HF trial have been previously described.",
+        "The Ethics Committee of each of the 1043 participating institutions (in 47 countries) approved the protocol, and all patients gave written, informed consent."
+      ]
+    },
+    {
+      "name": "Study patients",
+      "sentences": [
+        "Patients had New York Heart Association (NYHA) class II–IV symptoms, an ejection fraction ≤40% (changed to ≤35% by amendment), and a plasma B-type natriuretic peptide (BNP) ≥150 pg/mL [or N-terminal pro-BNP (NTproBNP) ≥600 pg/mL].",
+        "Patients who had been hospitalized for heart failure within 12 months were eligible with a lower natriuretic peptide concentration (BNP ≥100 pg/mL or NTproBNP ≥400 pg/mL).",
+        "Patients were required to be taking an ACE inhibitor or ARB in a dose equivalent to enalapril 10 mg daily for at least 4 weeks before screening, along with a stable dose of a β-blocker (unless contraindicated or not tolerated) and a mineralocorticoid antagonist (if indicated).",
+        "The exclusion criteria included history of intolerance of ACE inhibitors or angiotensin receptor blockers, symptomatic hypotension (or a systolic blood pressure <100 mmHg at screening/<95 mmHg at randomization), an estimated glomerular filtration rate (GFR) <30 mL/min/1.73 m2, a serum potassium concentration >5.2 mmol/L at screening (>5.4 mmol/L at randomization) and a history of angioedema."
+      ]
+    },
+    {
+      "name": "Study procedures",
+      "sentences": [
+        "On trial entry, existing treatment with an ACE inhibitor or angiotensin receptor blocker was stopped, but other treatments for heart failure were continued.",
+        "Patients first received enalapril 10 mg twice daily for 2 weeks (single-blind) and then LCZ696 (single-blind) for an additional 4–6 weeks, initially at 100 mg twice daily and then 200 mg twice daily.",
+        "Patients tolerating both drugs at target doses were randomly assigned in a 1:1 ratio to double-blind treatment with either enalapril 10 mg twice daily or LCZ696 200 mg twice daily.",
+        "LCZ696 200 mg twice daily delivers the equivalent of valsartan 160 mg twice daily and significant and sustained neprilysin inhibition."
+      ]
+    },
+    {
+      "name": "Study outcomes",
+      "sentences": [
+        "The primary outcome was a composite of death from cardiovascular (CV) causes or a first hospitalization for heart failure.",
+        "The secondary outcomes were the time to death from any cause, the change from baseline to 8 months in the clinical summary score on the Kansas City Cardiomyopathy Questionnaire (KCCQ) (on a scale from 0 to 100, with higher scores indicating fewer symptoms and physical limitations associated with heart failure), the time to a new onset of atrial fibrillation, and the time to the first occurrence of a decline in renal function (which was defined as end-stage renal disease or a decrease in eGFR of ≥50% or a decrease of >30 mL per minute per 1.73 m2 from randomization to <60 mL per minute per 1.73 m2); there were too few patients with new onset atrial fibrillation and decline in renal function for meaningful analysis by age category.",
+        "Safety outcomes included hypotension, elevation of serum creatinine, hyperkalaemia, cough and angioedema, as previously reported."
+      ]
+    },
+    {
+      "name": "Statistical analysis",
+      "sentences": [
+        "The trial was designed to recruit ∼8000 patients and continue until 2410 patients experienced either a first hospitalization for heart failure or CV death (primary outcome) during which time it was expected that 1229 patients would experience CV death.",
+        "However, an independent Data and Safety Monitoring Board recommended early termination of the study (∼50 months after the first patient was randomized) when the boundary for overwhelming benefit for both CV mortality and the primary outcome had been crossed.",
+        "In the present study, patients were divided into four arbitrary age categories: (i) <55 years, (ii) 55–64 years, (iii) 65–74 years, and (iv) ≥75 years.",
+        "The primary composite outcome, its components and all-cause mortality were analysed for each category, as was study-drug toleration and safety.",
+        "The effect of LCZ696 compared with enalapril on each outcome across the spectrum of age was examined in a Cox regression model.",
+        "Age was modelled as a continuous variable.",
+        "A fractional polynomial was constructed of age and entered into the model as an interaction term with treatment.",
+        "The results of the interaction were displayed graphically using the mfpi command in STATA.",
+        "The interaction between age and treatment on the occurrence of the pre-specified safety outcomes was tested in a logistic regression model with an interaction term between age and treatment.",
+        "We also examined a sex by treatment interaction and an age by treatment by sex interaction.",
+        "The proportion with a 5 point fall on the KCCQ questionnaire at 8 months was examined in a logistic regression model with an interaction term between age and treatment.",
+        "The effect of region and differences in baseline characteristics was examined by adjustment of the model in sensitivity analysis as well as a region by age by treatment interaction.",
+        "All analyses were conducted using STATA version 12.1 (College Station, TX, USA) and SAS version 9.4 (SAS Institute Inc., Cary, NC, USA).",
+        "A P-value of <0.05 was considered statistically significant."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "Overall, 8399 patients aged 18–96 years were validly randomized.",
+        "The mean (median) age was 63.8 (64) years.",
+        "Table 1 shows the number and proportion of patients in the different age categories analysed.",
+        "There were 1563 (18.6%) patients aged ≥75 years, 587 (7.0%) aged ≥80 years, and 121 (1.44%) aged ≥85 years."
+      ]
+    },
+    {
+      "name": "Patient characteristics",
+      "sentences": [
+        "Compared with younger patients, those that were older were more often female, white and enrolled in Western Europe and North America.",
+        "Older patients also had higher systolic blood pressure, creatinine, and natriuretic peptide levels, as well as a higher average ejection fraction (Table 1 and Supplementary material online).",
+        "Older patients were more likely to be in NYHA functional class III/IV than I/II and to have comorbidity.",
+        "Median KCCQ score was similar (81–82) in the age groups <55, 55–64, and 65–74 years but was significantly lower (75), i.e. worse in patients ≥75 years.",
+        "With respect to background treatment for heart failure, pre-trial ACE inhibitor/ARB, β-blocker and diuretic therapy was similar across age categories.",
+        "Use of a mineralocorticoid receptor antagonist and digoxin decreased with increasing age, whereas the opposite pattern was seen for oral anticoagulant therapy."
+      ]
+    },
+    {
+      "name": "Dose of study drug",
+      "sentences": [
+        "The mean daily dose of enalapril was 19.0 mg (SD 2.8 mg), 19.0 mg (2.7 mg), 18.9 mg (2.8 mg), and 18.5 mg (3.4 mg) in those aged <55, 55–64, 65–74, and ≥75 years, respectively (P for trend <0.001).",
+        "In the same age groups, the mean dose of LCZ696 was 377 mg (61 mg), 381 mg (52 mg), 371 mg (69 mg), and 367 mg (70 mg), respectively (P for trend <0.001)."
+      ]
+    },
+    {
+      "name": "Primary composite outcome",
+      "sentences": [
+        "The unadjusted incidence of the primary composite outcome of CV death or hospitalization for heart failure according to age is shown in Table 2 and Figure 1A.",
+        "The incidence of this endpoint in the enalapril (control) group did not vary greatly across the age categories up to 65–74 years but was somewhat higher in those aged 75 years or above.",
+        "The hazard ratio (HR), i.e. the effect of LCZ696 compared with enalapril on the primary outcome, was consistent across the spectrum of age (Table 2 and Figure 2A), with a P-value for interaction of 0.94."
+      ]
+    },
+    {
+      "name": "Cardiovascular death",
+      "sentences": [
+        "As shown in Table 2 and Figure 1B, the rate of CV death in the enalapril group was relatively high in the youngest age category (<55 years).",
+        "In the remainder of the patients, the rate increased stepwise with age.",
+        "The effect of LCZ696 compared with enalapril was consistent across the spectrum of age (Table 2 and Figure 2B).",
+        "Although the HR was over 1 at the oldest ages, the 95% CI was wide and the P-value for interaction was not significant (P = 0.92)."
+      ]
+    },
+    {
+      "name": "Heart failure hospitalization",
+      "sentences": [
+        "The rate of heart failure hospitalization in the enalapril group did not vary substantially across age categories (Table 2 and Figure 1C), except possibly in the oldest patients.",
+        "The effect of LCZ696 compared with enalapril was consistent across all age groups, including in the most elderly patients (Table 2 and Figure 2C) (P-value for interaction = 0.81)."
+      ]
+    },
+    {
+      "name": "All-cause mortality",
+      "sentences": [
+        "As shown in Table 2 and Figure 1D, the rate of death from any cause was relatively high in the youngest patients (aged <55 years).",
+        "In the remaining age categories, the rate of death increased with increasing age.",
+        "The effect of LCZ696 compared with enalapril was consistent across the spectrum of age (Table 2 and Figure 2D; P-value for interaction 0.99)."
+      ]
+    },
+    {
+      "name": "Effect of LCZ696 compared with enalapril with age as a continuous variable",
+      "sentences": [
+        "Figure 2 shows the effect of LCZ696 compared with enalapril graphically for the four outcomes described earlier using fractional polynomial analysis.",
+        "These graphs show the HR for LCZ696 vs. enalapril at each age, i.e. with age treated as a continuous variable.",
+        "The polynomial allows for the possibility of a non-linear effect of treatment by age to be modelled.",
+        "Consistent with the categorical analysis, risk in the LCZ696 group was lower than in the enalapril group across the age spectrum, except for CV mortality (and the composite of CV mortality or heart failure hospitalization) in the most elderly, although, as shown, the 95% confidence intervals were wide.",
+        "The relationship was also generally flat indicating that the magnitude of the effect of LCZ696 on each outcome was similar across the spectrum of age.",
+        "This finding was also observed even after adjusting for differences in baseline characteristics.",
+        "No interaction was found between treatment and sex or between treatment, age, and sex."
+      ]
+    },
+    {
+      "name": "Change in Kansas City Cardiomyopathy Questionnaire score at 8 months",
+      "sentences": [
+        "The proportion of patients with a fall in KCCQ score of five points or more (i.e. a clinically meaningful deterioration) was smaller in those treated with LCZ696 compared with patients treated with enalapril, as shown in Figure 3.",
+        "This benefit of LCZ696 over enalapril in preventing worsening of KCCQ was consistent across the age groups (P-value for interaction = 0.90).",
+        "The interaction was still not statistically significant after adjusting for differences in baseline characteristics (P for interaction = 0.67).",
+        "We also found no interaction between age, treatment, and region on KCCQ score (P for interaction = 0.44)."
+      ]
+    },
+    {
+      "name": "Pre-specified safety assessments",
+      "sentences": [
+        "Table 3 shows the occurrence of the pre-specified adverse events of interest according to age category.",
+        "Generally, adverse effects became more common with increasing age, although the absolute increase in most of these was modest across the age categories.",
+        "The most common pre-specified safety outcome was symptomatic hypotension which was reported in 7.6% of those aged <55 years and 11.9% of those aged ≥75 years in the enalapril group; the respective proportions in the LCZ696 groups were 11.5 and 17.7%.",
+        "However, few of these patients discontinued study drug because of hypotension.",
+        "There was no interaction between age and treatment on the rate of hypotension or any of the other adverse events leading to treatment discontinuation."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "A larger number of patients with a broader range of ages were included in PARADIGM-HF than in any previous trial in heart failure with reduced ejection fraction.",
+        "We found that patient characteristics varied substantially by age, as in past trials.",
+        "Although the rate of death and heart failure hospitalization increased with age, this gradient was not as pronounced in PARADIGM-HF as in prior trials.",
+        "The benefit of LCZ696, over enalapril, was similar across the age categories examined.",
+        "Older patients, as expected, differed from their younger counterparts in many ways.",
+        "As previously demonstrated, older individuals were more often women, although we did not find any interaction between treatment and sex or treatment and sex and age.",
+        "Older patients had more comorbidities, higher average ejection fraction but worse NYHA functional class.",
+        "They were also more likely to have an ischaemic aetiology.",
+        "In addition to these differences we found older patients to have higher natriuretic peptide concentrations, presumably reflecting the higher prevalence of renal dysfunction and atrial fibrillation in these individuals (and despite their higher average ejection fraction).",
+        "The large number of countries which participated in PARADIGM-HF also meant that interactions between age, geographic region, and race/ethnicity were apparent.",
+        "Non-white individuals and patients from Latin America, the Asia-Pacific region, and Central/Eastern Europe were more common in the younger age categories compared with the older ones.",
+        "These findings are consistent with the global epidemiology of heart failure which shows heart failure often occurs at a younger age in countries outside Western Europe and North America where it is a condition that afflicts mainly the elderly.",
+        "A perhaps more surprising findings of the present analyses was the relatively shallow gradient in event rates, especially heart failure hospitalization, across the age categories studied.",
+        "The gradient was most marked for death from any cause and steeper than for CV mortality, i.e. our findings showed, by inference, that the greatest age-related difference was in non-CV death.",
+        "Furthermore, although the crude event rates were somewhat higher in the ≥75 year age group than in younger patients, the difference did not seem to be as large as in prior trials.",
+        "These two observations suggest that in well-treated patients such as those in PARADIGM-HF, effective disease-modifying drugs may have attenuated the age-related gradient in CV events that was prominent in historical studies.",
+        "Despite differences in baseline characteristics and crude mortality, there was no difference in the effect of LCZ696 vs. enalapril on outcomes across the range of age after adjusting for the baseline differences.",
+        "The median KCCQ clinical summary score was only notably lower in the oldest age group (compared with the younger age categories), showing that differences in health-related quality of life, like those for hospitalization and mortality, did not become marked until the age of 75 years or older.",
+        "From a treatment perspective, the most important finding was that the benefit of LCZ696 over enalapril was consistent across the age categories studied, although in the analysis of age as a continuous variable there was some uncertainty about fatal outcomes in the most elderly patients because of the modest number of patients age 85 years or older (n = 121).",
+        "However, even in very elderly patients the effect of LCZ696 on heart failure hospitalization seemed qualitatively and quantitatively similar to its effect in younger patients.",
+        "This finding is consistent with many but not all prior analyses of treatment effect by age, although some of these have been truncated by an upper inclusion age-limit or the enrolment few elderly patients in the trials concerned.",
+        "The effect of treatment on the KCCQ according to age has not been reported previously and in PARADIGM-HF, as with other outcomes, LCZ696 was superior to enalapril across the age-range examined in preventing deterioration in this measure of health-related quality of life, even in the most elderly group.",
+        "As anticipated from prior studies, treatment intolerance increased with increasing age (with the exception of angioedema), although the gradient was modest and the difference between LCZ696 and enalapril persisted across age categories.",
+        "Overall, it is clear that the benefit–risk profile of LCZ696 compared with enalapril remained favourable across the broad spectrum of age studied.",
+        "Despite this consistent finding with multiple drug treatments in heart failure, there is ample evidence that older patients with heart failure are often under-treated with therapies that reduce mortality and morbidity.",
+        "As with any study, this one has some limitations.",
+        "This is a retrospective analysis and the age-categories are arbitrary (although commonly used and clinically meaningful).",
+        "We enrolled a relatively small number of the most elderly patients.",
+        "The number of African-American patients was also relatively small.",
+        "The safety and adverse event data must be interpreted in the light of the trial design with an enalapril and LCZ696 active run-in period.",
+        "In summary, our analyses showed that LCZ696 was more beneficial than enalapril across the broad spectrum of age studied in PARADIGM-HF and that intolerance of LCZ696 leading to treatment withdrawal was uncommon, even in elderly individuals."
+      ]
+    },
+    {
+      "name": "Supplementary material",
+      "sentences": [
+        "Supplementary material is available at European Heart Journal online."
+      ]
+    },
+    {
+      "name": "Funding",
+      "sentences": [
+        "PARADIGM-HF (ClinicalTrials.gov number NCT 01035255) was funded by Novartis.",
+        "Funding to pay the Open Access publication charges for this article was provided by the University of Glasgow.",
+        "Conflict of interest: P.S.J., M.F., E.B.L., C.-H.C., M.N.-K., A.R., A.S.D., J.L.R., S.D.S., K.S., M.R.Z. and M.P. have consulted for Novartis.",
+        "A.R.R., M.P.L. and V.C.S. are employees of Novartis.",
+        "C.-H.C. is on the speaker's bureau of Novartis.",
+        "M.R.Z. and K.S. have received honoraria from Novartis for sponsored lectures.",
+        "J.J.V.M.s. employer, the University of Glasgow, was/is being paid for his time spent as Executive Committee member/co-chair of PARADIGM-HF.",
+        "An immediate family member of M.N.-K. received research support from Novartis, and her institution received institutional fees from Novartis."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC4595742",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

@@ -1,0 +1,196 @@
+{
+  "title": "Effect of Qualifying Atherosclerotic Cardiovascular Disease Diagnosis Proximity on Cardiovascular Risk and Benefit of Empagliflozin in the EMPA-REG OUTCOME Trial",
+  "authors": [
+    "Ayodele Odutayo",
+    "Bernard Zinman",
+    "Christoph Wanner",
+    "Isabella Zwiener",
+    "Søren S. Lund",
+    "Stefan Hantel",
+    "David Fitchett",
+    "Jacob A. Udell"
+  ],
+  "journal": "CJC Open",
+  "year": "2024",
+  "ids": {
+    "pmcid": "PMC11252526",
+    "pmid": "39026628",
+    "doi": "10.1016/j.cjco.2024.01.013"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "abstract": "BackgroundIn patients with type 2 diabetes mellitus (T2DM), a history of an ischemic event is associated with increased risk for cardiovascular (CV) disease. Whether patients with T2DM and a recent atherothrombotic diagnosis benefit from early intervention with a sodium-glucose co-transporter 2 inhibitor is unknown.MethodsThis study is a secondary analysis of the Empagliflozin Cardiovascular Outcome Event Trial in Type 2 Diabetes Mellitus Patients–Removing Excess Glucose (EMPA-REG OUTCOME), which compared empagliflozin to placebo in adults with T2DM and atherosclerotic CV disease (ASCVD). Participants were categorized based on the time since their last qualifying ASCVD diagnosis (≤ 1 year vs > 1 year). Qualifying ASCVD diagnoses included ischemic or hemorrhagic stroke, myocardial infarction, coronary artery disease, and peripheral artery disease. The primary outcome was a composite of CV death, nonfatal myocardial infarction, or nonfatal stroke.ResultsA total of 6796 participants (n = 4547 empagliflozin, n = 2249 placebo) were included. Median time since the last qualifying ASCVD diagnosis was 3.8 years (quartile 1-quartile 3: 1.5-7.6), and most qualifying diagnoses occurred > 1 year before randomization (≤ 1 year, n = 1214; > 1 year, n = 5582). Empagliflozin reduced the incidence of the primary outcome irrespective of the time since the last qualifying ASCVD diagnosis (≤ 1 year: hazard ratio 0.82, 95% confidence interval: 0.57-1.16; vs > 1 year: hazard ratio 0.85, 95% confidence interval: 0.72-1.00; P for interaction = 0.84). Results were similar for the composite of CV death or hospitalization for heart failure.ConclusionsEmpagliflozin improved CV outcomes in participants with T2DM, irrespective of the time since the last qualifying ASCVD diagnosis at randomization. Prospective trials are necessary to investigate the use of sodium-glucose co-transporter 2 inhibitors at the time of an acute ASCVD event.Trial RegistrationEMPA-REG OUTCOME (Clinicaltrials.gov identifi",
+  "sections": [
+    {
+      "name": "Background",
+      "sentences": [
+        "In patients with type 2 diabetes mellitus (T2DM), a history of an ischemic event is associated with increased risk for cardiovascular (CV) disease.",
+        "Whether patients with T2DM and a recent atherothrombotic diagnosis benefit from early intervention with a sodium-glucose co-transporter 2 inhibitor is unknown."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "This study is a secondary analysis of the Empagliflozin Cardiovascular Outcome Event Trial in Type 2 Diabetes Mellitus Patients–Removing Excess Glucose (EMPA-REG OUTCOME), which compared empagliflozin to placebo in adults with T2DM and atherosclerotic CV disease (ASCVD).",
+        "Participants were categorized based on the time since their last qualifying ASCVD diagnosis (≤ 1 year vs > 1 year).",
+        "Qualifying ASCVD diagnoses included ischemic or hemorrhagic stroke, myocardial infarction, coronary artery disease, and peripheral artery disease.",
+        "The primary outcome was a composite of CV death, nonfatal myocardial infarction, or nonfatal stroke."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "A total of 6796 participants (n = 4547 empagliflozin, n = 2249 placebo) were included.",
+        "Median time since the last qualifying ASCVD diagnosis was 3.8 years (quartile 1-quartile 3: 1.5-7.6), and most qualifying diagnoses occurred > 1 year before randomization (≤ 1 year, n = 1214; > 1 year, n = 5582).",
+        "Empagliflozin reduced the incidence of the primary outcome irrespective of the time since the last qualifying ASCVD diagnosis (≤ 1 year: hazard ratio 0.82, 95% confidence interval: 0.57-1.16; vs > 1 year: hazard ratio 0.85, 95% confidence interval: 0.72-1.00; P for interaction = 0.84).",
+        "Results were similar for the composite of CV death or hospitalization for heart failure."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "Empagliflozin improved CV outcomes in participants with T2DM, irrespective of the time since the last qualifying ASCVD diagnosis at randomization.",
+        "Prospective trials are necessary to investigate the use of sodium-glucose co-transporter 2 inhibitors at the time of an acute ASCVD event."
+      ]
+    },
+    {
+      "name": "Trial Registration",
+      "sentences": [
+        "EMPA-REG OUTCOME (Clinicaltrials.gov identifier: NCT01131676)."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "In patients with type 2 diabetes mellitus (T2DM), a history of an ischemic event is associated with an increased risk for the composite 3-point major adverse cardiovascular event (3P-MACE) endpoint of recurrent myocardial infarction (MI), stroke, or cardiovascular (CV) death.",
+        "However, as patients achieve longer event-free survival from an acute MI or stroke, a progressive decrease occurs in the risk of recurrent atherothrombotic events and acute heart failure.",
+        "A similar phenomenon has been observed for patients following a diagnosis of, and intervention for, coronary artery disease (CAD).",
+        "Sodium-glucose co-transporter 2 (SGLT2) inhibitors are newly established treatments for reducing cardiovascular events in people with T2DM at high CV risk, chronic kidney disease, and heart failure,,.",
+        "Specific to adults with T2DM, with or without established atherosclerotic CV disease (ASCVD), SGLT2 inhibitors reduced the incidence of CV death or hospitalization for heart failure (HHF) by 32% and reduced the incidence of risk of 3P-MACE by 10%.",
+        "Whether identifying patients with T2DM and a recent atherothrombotic event as a target population for early intervention with an SGLT2 inhibitor will reduce recurrent CV events is unknown.",
+        "The Empagliflozin Cardiovascular Outcome Event Trial in Type 2 Diabetes Mellitus Patients–Removing Excess Glucose (EMPA-REG OUTCOME) trial was a large CV outcome study in participants with T2DM and ASCVD that demonstrated empagliflozin improved outcomes for the primary composite of 3P-MACE (defined as time to cardiovascular death, nonfatal MI, or nonfatal stroke), time to HHF, time to cardiovascular death, and time to all-cause mortality,.",
+        "The aim of the present analysis was to explore the association of time since the last qualifying ASCVD diagnosis at randomization with the risk of cardiovascular outcomes and the consistency of benefit of empagliflozin across time from last qualifying ASCVD diagnosis."
+      ]
+    },
+    {
+      "name": "Study design",
+      "sentences": [
+        "The study design has been described previously,.",
+        "In brief, EMPA-REG OUTCOME was a randomized, double-blind, placebo-controlled, multinational trial.",
+        "Participants entered a 2-week, open-label, placebo run-in prior to randomization to empagliflozin 10 mg, empagliflozin 25 mg, or placebo once-daily, in addition to standard of care, according to the discretion of the investigator for T2DM and CV risk management.",
+        "Investigators were encouraged to treat CV risk factors to achieve optimal standard of care according to local guidelines.",
+        "The trial continued until ≥ 691 participants experienced an adjudicated 3P-MACE.",
+        "CV outcome events and deaths were prospectively adjudicated by a Clinical Events Committee and have been described previously.",
+        "Participants who prematurely discontinued study medication were followed for ascertainment of CV outcomes and vital status.",
+        "An independent ethics committee or institutional review board approved the clinical protocol at each participating centre.",
+        "All participants provided their written informed consent prior to participation."
+      ]
+    },
+    {
+      "name": "Participants",
+      "sentences": [
+        "Eligible participants were adults with T2DM (treatment-naïve patients: glycated hemoglobin [HbA1c] 7%-9%; participants on stable glucose-lowering therapy: HbA1c 7%-10%), a body-mass index of ≤ 45 kg/m2, prevalent cardiovascular disease typically of atherosclerotic origin (prior history of MI, CAD, peripheral artery disease [PAD] and/or prior stroke; Supplemental Table S1), and an estimated glomerular filtration rate (eGFR) according to the Modification of Diet in Renal Disease formula of ≥ 30 mL/min per 1.73 m2.",
+        "Participants with acute coronary syndrome, stroke (either ischemic or hemorrhagic). or transient ischemic attack < 2 months prior to informed consent were excluded (Supplemental Table S1).",
+        "Participants were categorized into subgroups based on the time since their last qualifying ASCVD diagnosis (≤ 1 year vs > 1 year).",
+        "Qualifying ASCVD diagnosis included any of the following: ischemic or hemorrhagic stroke, MI, documented CAD (both single and multivessel), or documented PAD.",
+        "Documented CAD was defined as single-vessel CAD if ≥ 50% luminal narrowing was present during angiography by coronary or multi-slice computed tomography (CT) not subsequently successfully revascularized, with a positive noninvasive stress test for ischemia and/or hospital discharge for unstable angina ≤ 12 months prior to consent.",
+        "Multivessel CAD was defined as the presence of significant stenosis (≥ 50% luminal narrowing during angiography by coronary or multi-slice CT), previous revascularization (percutaneous transluminal coronary angioplasty with or without stenting or coronary artery bypass graft > 2 months prior to consent), or the combination of revascularization in one major coronary artery and significant stenosis (≥ 50% luminal narrowing) in another major coronary artery.",
+        "Documented PAD was defined as a history of limb angioplasty, stenting, or bypass surgery, limb or foot amputation due to circulatory insufficiency, evidence of significant peripheral artery stenosis (> 50% on angiography, or > 50% or hemodynamically significant via noninvasive methods) in 1 limb, or ankle brachial index < 0.9 in either or both ankles.",
+        "Important to note is that participants with a qualifying ASCVD diagnosis of multivessel CAD based on coronary angiography or CT angiography, single-vessel CAD or PAD within 2 months of consent were eligible for inclusion (Supplemental Table S1)."
+      ]
+    },
+    {
+      "name": "Outcomes and statistical analyses",
+      "sentences": [
+        "The prespecified CV outcomes included the following: (i) 3P-MACE; (ii) a composite of CV death or HHF; (iii) CV death; and (iv) HHF.",
+        "Analyses were performed in participants treated with ≥ 1 dose of study drug.",
+        "The analyses presented here on the qualifying ASCVD diagnosis were post hoc.",
+        "In all analyses, the 2 empagliflozin dose groups (10 mg and 25 mg) were pooled.",
+        "Categorical variables are summarized as absolute numbers and percentages, and continuous variables are summarized as means and standard deviations, or medians and interquartile ranges, as appropriate.",
+        "We constructed Kaplan-Meier event rates and/or curves for CV outcomes determined for participants at ≤ 1 year and > 1 year since last qualifying ASCVD diagnosis and treatment with empagliflozin or placebo.",
+        "A Cox proportional hazards model was used to examine the association between time since the last qualifying ASCVD diagnosis (≤ 1 year vs > 1 year) and the risk of CV outcomes in the placebo arm, with adjustment for age, sex, as well as stratification factors incorporated into the randomization sequence: baseline body mass index, baseline HbA1c, baseline eGFR, and geographic region.",
+        "This adjustment variable included in the multivariable Cox model is consistent with the primary report of the EMPA-REG OUTCOME trial.",
+        "These analyses were repeated in the pooled empagliflozin intervention groups.",
+        "A Cox proportional hazards model was then used to compare the effect of empagliflozin treatment vs placebo on the risk of CV events in the subgroups of participants based on the time since the qualifying ASCVD diagnosis (≤ 1 year and > 1 year), with adjustment for age, sex, baseline body mass index, baseline HbA1c, baseline eGFR, geographic region, and treatment with empagliflozin or placebo.",
+        "Heterogeneity in the effect of empagliflozin vs placebo based on the time since last qualifying ASCVD diagnosis was assessed by introducing a treatment-by-subgroup interaction term in the models.",
+        "In a sensitivity analysis, the Cox regression model included time since last qualifying ASCVD diagnosis as a continuous variable, instead of the categorical one.",
+        "A further test for interaction was conducted between treatment, time since the last qualifying ASCVD diagnosis (≤ 1 year and > 1 year), and type of qualifying ASCVD diagnosis (stroke, PAD, and MI and/or CAD)."
+      ]
+    },
+    {
+      "name": "Baseline characteristics according to the time since the last qualifying ASCVD diagnosis",
+      "sentences": [
+        "Of 7028 participants randomized to study treatment from September 2010 to April 2013, 7020 participants at 590 sites in 42 countries received ≥ 1 dose of study drug (placebo, n = 2333; empagliflozin 10 mg, n = 2345; empagliflozin 25 mg, n = 2342) and were included in the primary analysis,.",
+        "The median duration of treatment was 2.6 years, and the median follow-up time was 3.1 years, with 97% of participants completing the trial.",
+        "A total of 6796 participants (97%; n = 4547 empagliflozin, n = 2249 placebo) were able to be categorized by time since last qualifying ASCVD diagnosis and were included in this analysis (Fig. 1).",
+        "Baseline demographics and characteristics of the study population, categorized by time since last qualifying ASCVD diagnosis, are shown in Table 1.",
+        "Demographic and clinical characteristics and concomitant medication use were similar between the placebo and empagliflozin groups across the qualifying ASCVD diagnosis subgroups.",
+        "Participants in the > 1 year subgroup typically had a more adverse cardiovascular risk profile, and they were more likely to be male, were older, had a longer duration of T2DM, had a lower eGFR, and were more likely to use CV protective therapies such as antihypertensive or lipid-lowering drugs than were participants in the ≤ 1 year subgroup.",
+        "The distribution of time since last qualifying ASCVD diagnosis is shown in Supplemental Figure S1.",
+        "The median time since the last qualifying ASCVD diagnosis was 3.8 years (quartile 1-quartile 3: 1.5-7.6), and most participants had a last qualifying ASCVD diagnosis at > 1 year prior to randomization (≤ 1 year subgroup: n = 1214 [17.9%]; > 1 year subgroup: n = 5582 [82.1%]).",
+        "A total of 610 participants (9.0%; 193 placebo participants, and 417 empagliflozin participants) had a qualifying event 2-6 months prior to randomization.",
+        "The most common types of qualifying ASCVD diagnosis were PAD (33.7%), multivessel CAD (26.9%), and stroke (21.0%) in the ≤ 1 year subgroup, and multivessel CAD (41.5%), MI (18.8%), and stroke (17.6%) in the > 1 year subgroup (Table 2)."
+      ]
+    },
+    {
+      "name": "CV risk according to the time since the last qualifying ASCVD diagnosis",
+      "sentences": [
+        "Among all participants in the placebo group, the time to 3P-MACE, CV death or HHF, CV death, and HHF alone was comparable in participants with a last qualifying ASCVD diagnosis ≤ 1 year before randomization vs > 1 year before randomization, although numerical differences were present (Supplemental Figs. S2 and S3).",
+        "After multivariable adjustment, participants in the placebo arm who were enrolled with a qualifying ASCVD diagnosis ≤ 1 year from the time of randomization were not at a significantly higher risk for an outcome event during the trial, compared with participants enrolled with an older ASCVD diagnosis > 1 year before randomization (Table 3)."
+      ]
+    },
+    {
+      "name": "Effect of empagliflozin according to the time since the last qualifying ASCVD diagnosis",
+      "sentences": [
+        "For all of the assessed prespecified CV outcomes, treatment with empagliflozin was associated with a consistent and lower relative risk vs placebo, irrespective of time since last qualifying ASCVD diagnosis prior to randomization (Fig. 2 and Supplemental Fig. S4; all P for interactions ≥ 0.30).",
+        "Results in 3P-MACE and the composite of CV death and HHF were similar regardless of the type of last qualifying ASCVD diagnosis (Supplemental Fig. S3; all P for interactions ≥ 0.05).",
+        "The sensitivity analyses evaluating time since last qualifying ASCVD event as a continuous variable showed that no interaction occurred between treatment and time since last qualifying ASCVD diagnosis (all P for interactions > 0.05; otherwise, data not shown)."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "In the EMPA-REG OUTCOME trial of participants with T2DM and established ASCVD, approximately 1 in 6 participants were enrolled within a year from their last qualifying ASCVD diagnosis, and less than 10% were enrolled within 2-6 months of an ASCVD diagnosis.",
+        "Most participants who enrolled within 1 year qualified with a diagnosis of PAD, multivessel CAD, or stroke.",
+        "Relatively few participants (∼10%) were enrolled in the trial with a history of an acute MI within the prior year.",
+        "In the placebo group, no significant association was present between the proximity of the last qualifying ASCVD diagnosis and the risk of 3P-MACE, CV death or HHF, or the individual endpoints of CV death and HHF.",
+        "Moreover, empagliflozin demonstrated consistent risk reduction for these CV outcomes, irrespective of the time since the last qualifying ASCVD diagnosis.",
+        "Results were consistent across all subgroups of qualifying ASCVD diagnosis for the assessed outcomes.",
+        "Our analysis demonstrates that although participants with T2DM enrolled in the EMPA-REG OUTCOME trial qualified based on a variety of ASCVD diagnoses, overall, fewer participants were enrolled early after a qualifying ASCVD diagnosis (median time since the last qualifying ASCVD diagnosis was close to 4 years).",
+        "Participants with a relatively recent ASCVD diagnosis were not at higher risk for CV outcomes, compared with participants with a more distant ASCVD diagnosis.",
+        "Multiple explanations for this observation are possible, including that participants with a last qualifying ASCVD diagnosis within 1 year had an apparent lower CV risk at baseline, and that participants in the trial could have had more than one diagnosis of ASCVD and a history of ASCVD diagnosis prior to the last qualifying ASCVD diagnosis, which may have negated any relative risk increase of a more recent diagnosis.",
+        "Given this context, the finding of consistency in the benefit of empagliflozin across the spectrum of ASCVD diagnosis timing and last qualifying type of ASCVD diagnosis may not be surprising.",
+        "Thus, our findings both support existing guideline recommendations on the use of SGLT2 inhibitors in patients with T2DM across a spectrum of ASCVD, and suggest an opportunity for further evaluation of the efficacy and safety of SGLT2 inhibitors among patients with acute ASCVD events.",
+        "Our findings are in contrast to those from a secondary prespecified analysis of the Dapagliflozin Effect on Cardiovascular Events–Thrombolysis in Myocardial Infarction 58 (DECLARE-TIMI 58) trial, which compared the effect of dapagliflozin vs placebo in participants with a qualifying MI.",
+        "In that study, 3584 of 17,160 participants had a qualifying MI prior to randomization, representing 21% of the study population.",
+        "Within this subgroup, the magnitude of the relative and absolute risk reduction in 3P-MACE was larger among participants with a qualifying MI ≤ 12 months prior to randomization (adjusted hazard ratio [HR]: 0.66, 95% confidence interval [CI]: 0.42-1.03) or a qualifying MI that was within 12-24 months prior to randomization (HR: 0.42, 95% CI: 0.25-0.71) than in participants with a more distant qualifying MI (P for interaction = 0.0007).",
+        "An interesting finding was that the evidence of benefit was less among participants with a qualifying MI 24-36 months prior to randomization (HR: 0.83, 95% CI: 0.50-1.40) or a qualifying MI that occurred more than 36 months prior to randomization (HR: 1.01, 95% CI: 0.82-1.23).",
+        "No evidence of benefit was found of dapagliflozin vs placebo in participants with established ASCVD but no previous MI (HR: 0.98, 95% CI: 0.81-1.19).",
+        "The discordance between our results and those of the DECLARE-TIMI 58 analysis may relate to clinical and methodological differences.",
+        "First, the subgroup of participants with a previous MI in the DECLARE-TIMI 58 trial were at higher CV risk compared with participants in the EMPA-REG OUTCOME trial with a more recent ASCVD diagnosis.",
+        "Indeed, 17% of participants with a previous MI in the placebo group of the DECLARE-TIMI 58 analysis developed 3P-MACE, as compared to 12% of participants with a previous MI in the EMPA-REG OUTCOME trial.",
+        "Furthermore, the fact that the data show no significant association between the proximity of the qualifying ASCVD diagnosis to study randomization in the placebo group, along with the primary outcome, suggests that EMPA-REG OUTCOME trial participants likely had relatively stable ASCVD at the time of randomization.",
+        "Indeed, the definition of established CV disease in the EMPA-REG OUTCOME trial included imaging-based diagnoses of coronary and peripheral vascular disease without a corresponding hard CV event.",
+        "Second, whereas the DECLARE-TIMI 58 analysis examined previous MI as a single type of qualifying event, we examined multiple types of qualifying ASCVD diagnoses in our main analysis, which may have contributed to clinical heterogeneity, thereby limiting ascertainment of effect modification.",
+        "Third, the results of the secondary analysis of the DECLARE-TIMI 58 trial may be due to chance, and no association was present between the proximity of a qualifying MI and the relative risk reduction conferred by SGLT2 inhibitors.",
+        "The use of SGLT2 inhibitors in the early period after an MI is being prospectively studied in 2 randomized controlled trials (RCTs; NCT04717986 and NCT04509674), and these studies will provide important insight on the efficacy of these medications during the acute phase of a CV event.",
+        "Beyond MI, SGLT2 inhibitors have demonstrated consistent relative risk reduction in CV events vs placebo in participants with heart failure, irrespective of the timing of the last HHF before randomization.",
+        "In a meta-analysis of all available pivotal RCTs of SGLT2 inhibitors in 21,947 participants with heart failure, SGLT2 inhibitors showed a consistent relative risk reduction on the composite of CV death or first HHF in participants with an HHF within 12 months of randomization (HR 0.72, 95% CI: 0.65-0.80) vs in participants without an HHF within 12 months (HR: 0.80, 95% CI: 0.73-0.87; P for interaction = 0.52).",
+        "The findings of this meta-analysis are also particularly important given that a secondary analysis of the Dapagliflozin and Prevention of Adverse Outcomes in Heart Failure (DAPA-HF) trial published prior to the meta-analysis reported greater risk reduction in participants with an HHF within 12 months of randomization (> 1 year subgroup HR: 0.73, 95% CI: 0.54-0.99; ≤ 1 year subgroup HR: 0.64, 95% CI: 0.51-0.81).",
+        "However, when DAPA-HF was included in the meta-analysis, along with other pivotal RCTs, these findings were not substantiated in the meta-analysis.",
+        "Our study has important limitations.",
+        "First, this was a post hoc secondary analysis of the EMPA-REG OUTCOME trial, and our findings should be considered hypothesis-generating.",
+        "Second, although 97% of participants in EMPA-REG OUTCOME trial had data on the timing of their qualifying ASCVD diagnosis to be included in our analysis, we had small sample sizes within specific strata of qualifying ASCVD diagnoses, and consequently, we had to categorize participants into subgroups based on timing across all qualifying ASCVD diagnoses, and not MI alone.",
+        "Third, participants with an acute ASCVD event (acute coronary syndrome, stroke, transient ischemic attack) within 2 months of potential enrollment were excluded from the EMPA-REG OUTCOME trial.",
+        "Fourth, details on stroke subtype were not collected in the EMPA-REG OUTCOME trial, and we could not distinguish between participants with an ischemic vs hemorrhagic stroke as their last qualifying event.",
+        "Finally, few participants were studied within a year of a qualifying ASCVD diagnosis.",
+        "Taken together, empagliflozin, given in addition to standard of care, improved CV outcomes in participants with T2DM and ASCVD, irrespective of time since qualifying ASCVD diagnosis at randomization.",
+        "This finding provides assurance to clinicians that the benefits of empagliflozin in terms of CV outcomes risk reduction apply to a broad population of patients with T2DM and atherosclerotic disease across the spectrum of time periods since an ASCVD diagnosis.",
+        "Patients with acute MI may be a particularly important population in which to investigate the efficacy and safety of early initiation of an SGLT2 inhibitor."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC11252526",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

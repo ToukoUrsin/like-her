@@ -1,0 +1,380 @@
+{
+ "nct": "NCT00412984",
+ "acronym": "ARISTOTLE",
+ "title": "Apixaban for the Prevention of Stroke in Subjects With Atrial Fibrillation",
+ "official_title": "A Phase 3, Active (Warfarin) Controlled, Randomized, Double-Blind, Parallel Arm Study to Evaluate Efficacy and Safety of Apixaban in Preventing Stroke and Systemic Embolism in Subjects With Nonvalvular Atrial Fibrillation",
+ "drugs": [
+  "apixaban"
+ ],
+ "comparator": "1",
+ "condition": "Atrial Fibrillation, Atrial Flutter",
+ "enrollment": 20976,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2011-05-25",
+ "sponsor": "Bristol-Myers Squibb",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00412984",
+ "eligibility_text": "Inclusion Criteria:\n\n* Males and females ≥ 18 yrs with atrial fibrillation (AF) and one or more of the following risk factors for stroke:\n* Age ≥ 75, previous stroke\n* transient ischemic attack (TIA) or Systemic Embolism (SE)\n* Symptomatic congestive heart failure or left ventricular dysfunction with left ventricular ejection fraction (LVEF) ≤ 40%\n* Diabetes mellitus or hypertension requiring pharmacological treatment",
+ "registry_ages": {
+  "min": null,
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 69.1,
+  "sd": 9.68,
+  "bands": [
+   {
+    "label": "<65 years",
+    "n": 5471,
+    "of": 18201,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "Between 65 and 75 years",
+    "n": 7052,
+    "of": 18201,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": ">=75 years",
+    "n": 5678,
+    "of": 18201,
+    "measure": "Age, Customized"
+   }
+  ],
+  "of": 18201,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC4104493, PMC4908974, PMC7726979",
+  "rules_added": 6,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Males and females ≥ 18 yrs with atrial fibrillation (AF) and one or more of the following risk factors for stroke:",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00412984",
+   "verified": true,
+   "id": "NCT00412984-r1",
+   "quote_short": "≥ 18 yrs",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "severe renal insufficiency (serum creatinine >2.5 mg/dL [221 μmol/L] or calculated creatinine clearance <25 mL/min by Cockroft-Gault)",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "creatinine",
+   "op": ">",
+   "value": 2.5,
+   "unit": "mg/dL",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7726979/",
+   "verified": true,
+   "id": "NCT00412984-r2",
+   "in_agent_text": true,
+   "pmcid": "PMC7726979",
+   "source_label": "a paper from this trial's data (secondary analysis, 2020)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7726979/",
+   "quote_short": "serum creatinine >2.5 mg/dL",
+   "quote_whole_clause": true,
+   "clause_fix": "whole clause (two alternatives, each its own rule)",
+   "europepmc": {
+    "pmcid": "PMC7726979",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7726979/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Patient Population",
+    "start": 1060,
+    "end": 1193
+   }
+  },
+  {
+   "quote": "severe renal insufficiency (serum creatinine >2.5 mg/dL [221 μmol/L] or calculated creatinine clearance <25 mL/min by Cockroft-Gault)",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<",
+   "value": 25,
+   "unit": "mL/min",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7726979/",
+   "verified": true,
+   "id": "NCT00412984-r3",
+   "in_agent_text": true,
+   "pmcid": "PMC7726979",
+   "source_label": "a paper from this trial's data (secondary analysis, 2020)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7726979/",
+   "quote_short": "calculated creatinine clearance <25 mL/min",
+   "quote_whole_clause": true,
+   "clause_fix": "whole clause",
+   "europepmc": {
+    "pmcid": "PMC7726979",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7726979/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Patient Population",
+    "start": 1060,
+    "end": 1193
+   }
+  },
+  {
+   "quote": "conditions other than AF that required anticoagulation such as prosthetic heart valve",
+   "dim": "anticoagulant",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "other_anticoag_indication",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7726979/",
+   "verified": true,
+   "id": "NCT00412984-r4",
+   "in_agent_text": true,
+   "pmcid": "PMC7726979",
+   "source_label": "a paper from this trial's data (secondary analysis, 2020)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7726979/",
+   "quote_short": "conditions other than AF that required anticoagulation",
+   "quote_whole_clause": true,
+   "clause_fix": "whole clause",
+   "europepmc": {
+    "pmcid": "PMC7726979",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7726979/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Patient Population",
+    "start": 887,
+    "end": 972
+   }
+  },
+  {
+   "quote": "need for aspirin >165 mg/d or both aspirin and clopidogrel",
+   "dim": "antiplatelet",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": "aspirin_high",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7726979/",
+   "verified": true,
+   "id": "NCT00412984-r5",
+   "in_agent_text": true,
+   "pmcid": "PMC7726979",
+   "source_label": "a paper from this trial's data (secondary analysis, 2020)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7726979/",
+   "quote_short": "need for aspirin >165 mg/d",
+   "quote_whole_clause": true,
+   "clause_fix": "whole clause (two alternatives, each its own rule)",
+   "europepmc": {
+    "pmcid": "PMC7726979",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7726979/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Patient Population",
+    "start": 996,
+    "end": 1054
+   }
+  },
+  {
+   "quote": "need for aspirin >165 mg/d or both aspirin and clopidogrel",
+   "dim": "antiplatelet",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": "dual_antiplatelet",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7726979/",
+   "verified": true,
+   "id": "NCT00412984-r6",
+   "in_agent_text": true,
+   "pmcid": "PMC7726979",
+   "source_label": "a paper from this trial's data (secondary analysis, 2020)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7726979/",
+   "quote_short": "both aspirin and clopidogrel",
+   "quote_whole_clause": true,
+   "clause_fix": "whole clause",
+   "europepmc": {
+    "pmcid": "PMC7726979",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7726979/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Patient Population",
+    "start": 996,
+    "end": 1054
+   }
+  },
+  {
+   "quote": "stroke within 7 days",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 7,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7726979/",
+   "verified": true,
+   "id": "NCT00412984-r7",
+   "in_agent_text": true,
+   "pmcid": "PMC7726979",
+   "source_label": "a paper from this trial's data (secondary analysis, 2020)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7726979/",
+   "plain": "took no one with a stroke in the last 7 days",
+   "clause_fix": "an exact rule (any stroke within 7 days) was filed as a vague one",
+   "europepmc": {
+    "pmcid": "PMC7726979",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7726979/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Patient Population",
+    "start": 974,
+    "end": 994
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2020)",
+  "year": 2020,
+  "source_type": "paper",
+  "pmcid": "PMC7726979",
+  "doi": "10.1161/JAHA.120.017155",
+  "title": "Association of Different Estimates of Renal Function With Cardiovascular Mortality and Bleeding in Atrial Fibrillation",
+  "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7726979/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7726979/",
+  "hop_rule": "NCT00412984-r3",
+  "hop_dim": "kidney",
+  "text_sha256": "e3d41c12f097dffef1dc4e7186601baccd5f5c262b4e066ef657b69c4b4a44b1",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7726979/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC7726979",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2020)",
+   "year": 2020,
+   "title": "Association of Different Estimates of Renal Function With Cardiovascular Mortality and Bleeding in Atrial Fibrillation",
+   "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7726979/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7726979/",
+   "text_sha256": "e3d41c12f097dffef1dc4e7186601baccd5f5c262b4e066ef657b69c4b4a44b1",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7726979/fullTextXML"
+  }
+ ],
+ "age_result": {
+  "quote": "Results were also consistent for the 13% of patients ≥80 years.",
+  "pmcid": "PMC4104493",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4104493/",
+  "title": "Efficacy and safety of apixaban compared with warfarin according to age for stroke prevention in atrial fibrillation: observations from the ARISTOTLE trial",
+  "licence": "http://creativecommons.org/licenses/by-nc/3.0/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4104493/",
+  "verified": true,
+  "note": null,
+  "kind": "own_trial_data",
+  "paper_kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2014)",
+  "year": 2014,
+  "europepmc": {
+   "pmcid": "PMC4104493",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4104493/fullTextXML",
+   "verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+   "checked_at": "2026-12-11T14:08:17Z"
+  },
+  "at": {
+   "part": "abstract",
+   "section_index": null,
+   "section": null,
+   "start": 1099,
+   "end": 1162
+  },
+  "text_sha256": "a285f619e7b093b3488b783e34dd3fa3d28dbf53b1169649e3ea9ee90c84c678"
+ },
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "af",
+  "label": "atrial fibrillation",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people aged 18 or older with atrial fibrillation and at least one listed risk factor for stroke",
+  "quote": "Males and females ≥ 18 yrs with atrial fibrillation (AF) and one or more of the following risk factors for stroke:",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT00412984",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 20976,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 18201,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 18,201, not 20,976."
+ },
+ "finished": {
+  "year": 2011,
+  "date": "2011-05-25",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "warfarin"
+}

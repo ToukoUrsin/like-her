@@ -1,0 +1,349 @@
+{
+  "title": "Clinical outcomes in patients with atrial fibrillation and frailty: insights from the ENGAGE AF-TIMI 48 trial",
+  "authors": [
+    "Wilkinson C, Wu J, Searle SD, Todd O, Hall M, Kunadian V, Clegg A, Rockwood K, Gale CP."
+  ],
+  "journal": "BMC Medicine",
+  "year": "2020",
+  "ids": {
+    "pmcid": "PMC7758931",
+    "pmid": "33357217",
+    "doi": "10.1186/s12916-020-01870-w"
+  },
+  "license": "cc by",
+  "abstract": "AbstractBackgroundAtrial fibrillation (AF) is common in older people with frailty and is associated with an increased risk of stroke and systemic embolism. Whilst oral anticoagulation is associated with a reduction in this risk, there is a lack of data on the safety and efficacy of direct oral anticoagulants (DOACs) in people with frailty. This study aims to report clinical outcomes of patients with AF in the Effective Anticoagulation with Factor Xa Next Generation in Atrial Fibrillation–Thrombolysis in Myocardial Infarction 48 (ENGAGE AF-TIMI 48) trial by frailty status.MethodsPost hoc analysis of 20,867 participants in the ENGAGE AF-TIMI 48 trial, representing 98.8% of those randomised. This double-blinded double-dummy trial compared two once-daily regimens of edoxaban (a DOAC) with warfarin. Participants were categorised as fit, living with pre-frailty, mild-moderate, or severe frailty according to a standardised index, based upon the cumulative deficit model. The primary efficacy endpoint was stroke or systemic embolism and the safety endpoint was major bleeding.ResultsA fifth (19.6%) of the study population had frailty (fit: n = 4459, pre-frailty: n = 12,326, mild-moderate frailty: n = 3722, severe frailty: n = 360). On average over the follow-up period, the risk of stroke or systemic embolism increased by 37% (adjusted HR 1.37, 95% CI 1.19–1.58) and major bleeding by 42% (adjusted HR 1.42, 1.27–1.59) for each 0.1 increase in the frailty index (four additional health deficits). Edoxaban was associated with similar efficacy to warfarin in every frailty category, and a lower risk of bleeding than warfarin in all but those living with severe frailty.ConclusionsEdoxaban was similarly efficacious to warfarin across the frailty spectrum and was associated with lower rates of bleeding except in those with severe frailty. Overall, with increasing frailty, there was an increase in stroke and bleeding risk. There is a need for high-quality, frailty-specific population ra",
+  "sections": [
+    {
+      "name": "Background",
+      "sentences": [
+        "Atrial fibrillation (AF) is common in older people with frailty and is associated with an increased risk of stroke and systemic embolism.",
+        "Whilst oral anticoagulation is associated with a reduction in this risk, there is a lack of data on the safety and efficacy of direct oral anticoagulants (DOACs) in people with frailty.",
+        "This study aims to report clinical outcomes of patients with AF in the Effective Anticoagulation with Factor Xa Next Generation in Atrial Fibrillation–Thrombolysis in Myocardial Infarction 48 (ENGAGE AF-TIMI 48) trial by frailty status."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "Post hoc analysis of 20,867 participants in the ENGAGE AF-TIMI 48 trial, representing 98.8% of those randomised.",
+        "This double-blinded double-dummy trial compared two once-daily regimens of edoxaban (a DOAC) with warfarin.",
+        "Participants were categorised as fit, living with pre-frailty, mild-moderate, or severe frailty according to a standardised index, based upon the cumulative deficit model.",
+        "The primary efficacy endpoint was stroke or systemic embolism and the safety endpoint was major bleeding."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "A fifth (19.6%) of the study population had frailty (fit: n = 4459, pre-frailty: n = 12,326, mild-moderate frailty: n = 3722, severe frailty: n = 360).",
+        "On average over the follow-up period, the risk of stroke or systemic embolism increased by 37% (adjusted HR 1.37, 95% CI 1.19–1.58) and major bleeding by 42% (adjusted HR 1.42, 1.27–1.59) for each 0.1 increase in the frailty index (four additional health deficits).",
+        "Edoxaban was associated with similar efficacy to warfarin in every frailty category, and a lower risk of bleeding than warfarin in all but those living with severe frailty."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "Edoxaban was similarly efficacious to warfarin across the frailty spectrum and was associated with lower rates of bleeding except in those with severe frailty.",
+        "Overall, with increasing frailty, there was an increase in stroke and bleeding risk.",
+        "There is a need for high-quality, frailty-specific population randomised control trials to guide therapy in this vulnerable population."
+      ]
+    },
+    {
+      "name": "Trial registration",
+      "sentences": [
+        "ClinicalTrials.gov NCT00781391.",
+        "First registered on 28 October 2008"
+      ]
+    },
+    {
+      "name": "Supplementary Information",
+      "sentences": [
+        "The online version contains supplementary material available at 10.1186/s12916-020-01870-w.",
+        "Keywords: Atrial fibrillation, Frailty, Clinical trial, Anticoagulation, Stroke"
+      ]
+    },
+    {
+      "name": "Background",
+      "sentences": [
+        "Atrial fibrillation (AF) affects at least 10 million people in Europe.",
+        "The incidence and prevalence of AF increases with age and is more common in patients with frailty, a condition characterised by a decline in a person’s biological reserves and deterioration in physiological mechanisms that render them vulnerable to a range of adverse outcomes.",
+        "Frailty provides an insight into biological age and is more useful than chronological age in predicting adverse events and guiding clinical care.",
+        "Frailty is commonly identified using either a frailty index or a frailty phenotype.",
+        "The frailty index expresses the proportion of health deficits that a person has accumulated divided by all deficits measured, whereas the phenotype defines frailty as poor performance in three of five criteria (weight loss, exhaustion, weakness, slowness, lack of activity).",
+        "There is overlap between the two approaches.",
+        "Whilst AF is associated with an increased risk of stroke and mortality, an appropriate prescription of oral anticoagulation can reduce the risk of stroke by 64%.",
+        "Therefore, anticoagulation is recommended for men with AF and a CHA2DS2-VASc score of 2 or greater and in women with a score of 3 or greater.",
+        "Large randomised controlled trials have established the efficacy and safety of direct oral anticoagulant medications (DOACs) in comparison to warfarin for stroke prevention in non-valvular AF, including in people aged over 75 years, and they are associated with a per patient cost saving.",
+        "However, we lack data on the efficacy and safety of DOAC in older people with AF who are also frail.",
+        "Our three objectives for this study were to estimate the prevalence of frailty in people with AF; describe the association between AF, frailty, and clinical outcomes; and compare the efficacy and safety of edoxaban (a DOAC) to warfarin by frailty category."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "We constructed a frailty index using data from the Effective Anticoagulation with Factor Xa Next Generation in Atrial Fibrillation–Thrombolysis in Myocardial Infarction 48 (ENGAGE AF-TIMI 48) trial.",
+        "The use of a frailty index is an established and validated technique for quantifying frailty using the cumulative deficit model and results in substantially better prediction of mortality and other adverse events than age alone."
+      ]
+    },
+    {
+      "name": "Study cohort",
+      "sentences": [
+        "The design and baseline characteristics of the ENGAGE AF-TIMI 48 study are described elsewhere (NCT00781391).",
+        "In brief, this was a randomised, double-blinded, double-dummy trial, in which two once-daily regimens of edoxaban were compared with warfarin in 21,105 patients with AF and a moderate or high risk of stroke.",
+        "The trial was conducted at 1393 centres across 46 countries.",
+        "Patients were enrolled from 19 November 2008 to 22 November 2010, and the median follow-up duration was 2.8 years.",
+        "The protocol and amendments were approved by ethics committees at each participating centre, and all participants provided written informed consent.",
+        "The dataset supporting the conclusions of this article is available (subject to approval) via application at https://vivli.org.",
+        "This post hoc analysis was approved by an independent review panel.",
+        "Data were de-identified at source by the trial team, and patients that were deemed by the study team to be at high risk of identification (for example due to a rare medical history) were excluded from the supplied data set.",
+        "This left 98.8% (n = 20,867) of the randomised participants for this analysis (Fig. 1)."
+      ]
+    },
+    {
+      "name": "Participants",
+      "sentences": [
+        "Patients with AF were eligible for inclusion in the ENGAGE AF-TIMI 48 study if they had documented AF of any duration within the 12 months preceding randomisation and had a CHADS2 score of 2 or higher.",
+        "In this score, 1 point is allocated for each of congestive heart failure, hypertension, diabetes, and an age of 75 years or older.",
+        "A prior stroke or transient ischaemic attack (TIA) is assigned 2 points.",
+        "The possible range is 0 to 6, with higher scores associated with an increased stroke risk.",
+        "Exclusion criteria included AF due to a reversible disorder, an estimated creatinine clearance of less than 30 ml/min, a high risk of bleeding, use of dual antiplatelet therapy, moderate-to-severe mitral stenosis, other indications for anticoagulation therapy; acute coronary syndromes, coronary revascularization, or stroke within 30 days before randomisation; and an inability to adhere to study procedures."
+      ]
+    },
+    {
+      "name": "Interventions",
+      "sentences": [
+        "The study drugs were warfarin (dose-adjusted to achieve an international normalised ratio [INR] of 2 to 3), edoxaban 30 mg daily, or edoxaban 60 mg daily.",
+        "Patients were randomised in a 1:1:1 ratio.",
+        "The allocated dose of edoxaban was halved if the patient had or developed a creatinine clearance of 30–50 ml/min, a body weight of 60 kg or less, or the concomitant use of verapamil or quinidine (or dronedarone, after a protocol amendment on 22 December 2010).",
+        "Standard dosing was resumed if there was no other indication for dose reduction and the verapamil, quinidine, or dronedarone was stopped."
+      ]
+    },
+    {
+      "name": "Outcomes",
+      "sentences": [
+        "The primary efficacy endpoint was the time to the first adjudicated stroke (ischaemic or haemorrhagic) or systemic embolic event.",
+        "The primary safety endpoint was adjudicated major bleeding during treatment, as defined by the International Society on Thrombosis and Haemostasis.",
+        "The composite net clinical endpoints were stroke, systemic embolic event, major bleeding, or death; disabling stroke, life-threatening bleeding, or death; and stroke, systemic embolic event, life-threatening bleeding, or death.",
+        "Given the established association between frailty and mortality, we report death as a separate outcome.",
+        "For composite endpoints involving deaths, individuals were right censored at death in the analysis.",
+        "An independent clinical endpoint committee, who were blinded to study assignment, adjudicated all deaths and suspected cerebrovascular events, systemic embolic events, myocardial infarctions, bleeding events, and hepatic events.",
+        "The definitions used by the clinical endpoint committee are provided in the original study protocol."
+      ]
+    },
+    {
+      "name": "Blinding",
+      "sentences": [
+        "To maintain blinding, each patient received two sets of study drugs—with a placebo matching warfarin for patients in the edoxaban arms or edoxaban for the patients in the warfarin arms.",
+        "The INR was measured at least monthly, with sham results generated in the edoxaban groups."
+      ]
+    },
+    {
+      "name": "Frailty",
+      "sentences": [
+        "We defined frailty using the cumulative deficit model, which identifies deficits in health (such as symptoms, signs, diseases, disabilities, or abnormalities in clinical investigations) on the basis that the more deficits a person has, the more likely that the person is frail.",
+        "The cumulative deficit model enables calculation of a frailty index as an equally weighted proportion of the number of deficits present in an individual to the total possible.",
+        "For this study, we constructed a frailty index using the available trial data, calculated at the time of study entry.",
+        "In line with the established guidance for constructing a frailty index, candidate health deficit variables for inclusion were identified on the basis that they were associated with health status, their prevalence generally increases with age, they do not reach saturation too early (over 80% prevalence before the age of 80), and they cover a range of body systems.",
+        "Data needed to be available for at least 70% of items for inclusion.",
+        "The 40 items included in the construction of the frailty index are detailed in Additional file 1: Table S1.",
+        "The presence or absence of each variable was ascertained from data collected by the trial investigators as part of their protocol-specified assessment, which took place within 30 days of study randomisation.",
+        "Participants were categorised based upon the frailty index into fit (0 to < 0.12), living with pre-frailty (≥ 0.12 to < 0.24), mild-moderate (≥ 0.24 to < 0.36), and severe frailty (≥ 0.36 to 1.0), based upon thresholds that are commonly used in the literature."
+      ]
+    },
+    {
+      "name": "Statistical methods",
+      "sentences": [
+        "Baseline characteristics are reported for the frailty groups and by treatment allocation.",
+        "Continuous variables are presented as medians with interquartile range, and categorical variables as counts and proportions.",
+        "Event rates for each of the primary and secondary (composite) outcomes were calculated as the number of events per 100 person-years and reported by frailty category and treatment arm.",
+        "Cox proportional hazard models were used to (1) test whether each regimen of edoxaban was non-inferior to warfarin for each primary and secondary (composite) outcomes, stratified by frailty category, and (2) quantify the association between frailty category and the primary and secondary (composite) outcomes, with the treatment arm included as an interaction term.",
+        "The proportional hazards assumption was assessed using Schoenfeld residuals tests.",
+        "Hazard ratios with 95% confidence intervals (CIs) were reported for each.",
+        "As the trial participants were randomised by treatment allocation, but not frailty, comparisons by frailty were adjusted for age, sex, race, and region.",
+        "These limited adjustments were made to preserve the association between frailty and outcomes.",
+        "Finally, the impact of an increase of 0.1 in frailty index on each clinical outcome for the complete analytical cohort was calculated.",
+        "Hazard ratios were adjusted for the treatment group and reported alongside estimates further adjusted for age, sex, race, and region, in the whole cohort.",
+        "A sensitivity analysis was completed for the association between frailty and the clinical outcomes, where frailty index items were removed if they were related to bleeding (history of non-intracranial bleeding and peptic ulcer).",
+        "Data were analysed in Stata 15.1 and R version 3.4.1."
+      ]
+    },
+    {
+      "name": "Participants",
+      "sentences": [
+        "We include 20,867 participants in the analysis (38.1% women [n = 7940]; 86.8% 60 years or older [n = 18,119]; 25.5% with paroxysmal AF [n = 5311]; Fig. 1, Table 1).",
+        "Overall, 21.4% (n = 4459) of participants were categorised as fit; 59.1% (n = 12,326) were pre-frail; 17.8% (n = 3722) had mild-moderate frailty; and 1.7% (n = 360) had severe frailty (Additional file 1: Fig. S1).",
+        "The predicted stroke risk was higher with increased frailty (mean CHADS2 score: fit 2.39, pre-frail 2.80, mild-moderate frailty 3.37, severe 4.03).",
+        "There was a similar number of participants in each treatment arm (warfarin 33.3% [n = 6957]; edoxaban 30 mg 33.3% [n = 6956]; edoxaban 60 mg 33.3% [n = 6954]), and the distribution of frailty category was comparable between treatment arms (Fig. 1).",
+        "The characteristics of patients in each treatment group, stratified by frailty, are reported in Additional file 1: Table S2."
+      ]
+    },
+    {
+      "name": "Primary outcomes",
+      "sentences": [
+        "Across the three treatment arms, 997 patients experienced stroke or systemic embolism (rate per 100 person-years: warfarin 1.73 [95% CI 1.54–1.92]; edoxaban 30 mg 1.95 [1.76–2.15]; edoxaban 60 mg 1.47 [1.30–1.64]; Table 2).",
+        "There was no difference in stroke or systemic embolism between the treatment arms (Additional file 1: Table S3), including when stratified by frailty category (Table 3).",
+        "Across the treatment arms, in comparison to the fit group, the average adjusted risk of stroke or systemic embolism over the follow-up period was 84% higher in the group living with mild-moderate frailty and more than double in those living with severe frailty (Table 4).",
+        "On average over the follow-up period, for each increase of 0.1 in the frailty index (four additional health deficits), the risk of stroke or systemic embolism increased by 37% (adjusted HR 1.37, 1.19–1.58).",
+        "Overall, 1185 participants experienced major bleeding during treatment (rate per 100 person-years: warfarin 2.76, 95% CI 2.52–3.00; edoxaban 30 mg 1.28, 1.12–1.44; edoxaban 60 mg 2.17, 1.96–2.38; Table 2).",
+        "On average over the follow-up period, bleeding events were 53% lower in patients taking edoxaban 30 mg compared to warfarin (HR 0.47, 95% CI 0.40–0.54) and 21% lower in those taking edoxaban 60 mg (HR 0.79, 0.69–0.89, Additional file 1: Table S3).",
+        "When stratified by frailty category, edoxaban 30 mg was associated with a reduction in major bleeding compared with warfarin in all but those with severe frailty, and edoxaban 60 mg with a reduction in major bleeding in the pre-frail and mild-moderate frailty groups only (Table 3).",
+        "Across the treatment arms, the adjusted risk of major bleeding increased with the frailty category, such that for each increase of 0.1 in the frailty index (four additional health deficits), the risk of major bleeding increased by 42% on average over the follow-up period (adjusted HR 1.42, 1.27–1.59)."
+      ]
+    },
+    {
+      "name": "Composite net clinical endpoints",
+      "sentences": [
+        "Overall, 4030 participants experienced stroke, systemic embolic event, major bleeding, or death (rate per 100 person-years: warfarin 7.90, 95% CI 7.50–8.31; edoxaban 30 mg 6.58, 6.22–6.95; edoxaban 60 mg 7.06, 6.68–7.44; Table 2).",
+        "Disabling stroke, life-threatening bleeding, or death affected 2699 participants (rates: warfarin 5.07, 4.75–5.39; edoxaban 30 mg 4.26, 3.97–4.55; edoxaban 60 mg 4.52, 4.22–4.81; Table 2).",
+        "Stroke, systemic embolic event, life-threatening bleeding, or death affected 3098 participants (rates: warfarin 5.80, 5.45–6.14; edoxaban 30 mg 5.16, 4.84–5.48; edoxaban 60 mg 5.12, 4.80–5.43; Table 2).",
+        "Compared with warfarin, there was a significant reduction for each of the three composite outcomes associated with the use of edoxaban at both 30-mg and 60-mg dosages (Additional file 1: Table S3).",
+        "When stratified by frailty category, there was no difference in each of the three composite outcomes according to the treatment arm for those in the fit category (Table 3).",
+        "In those living with pre-frailty, a reduction in all three composite outcomes was associated with edoxaban 60 mg compared with warfarin.",
+        "For edoxaban 30 mg, the risk was reduced in composite outcome (1) stroke, systemic embolic event, major bleeding, or death and (2) disabling stroke, life-threatening bleeding, or death—but not for the composite outcome (3) stroke, systemic embolic event, life-threatening bleeding, or death.",
+        "For those living with mild-moderate frailty, there was a reduction in (1) and (2) with the 30-mg dose, and no difference in the composite outcomes between the use of edoxaban 60 mg and warfarin.",
+        "Finally, in those with severe frailty, there was a reduction in (2) with edoxaban 60 mg compared to warfarin, and no difference in the composite outcomes between edoxaban 30 mg and warfarin, and for the other composite outcomes for the 60-mg dosage (Table 2).",
+        "When modelling frailty index on a continuous scale, there was a significantly increased risk of all three composite outcomes with increasing frailty across all three treatment arms.",
+        "For each increase of 0.1 in the frailty index (four additional health deficits), the adjusted risks on average over the follow-up period of (1) stroke, systemic embolic event, major bleeding, or death increased by 59% (HR 1.59, 1.48–1.69); (2) disabling stroke, life-threatening bleeding, or death by 72% (1.72, 1.59–1.87); and (3) stroke, systemic embolic event, life-threatening bleeding, or death by 67% (1.67, 1.55–1.80).",
+        "The overall findings were robust to a sensitivity analysis in which the frailty index was modified to remove factors specifically associated with bleeding risk (Additional file 1: Table S4)."
+      ]
+    },
+    {
+      "name": "Mortality",
+      "sentences": [
+        "There was a stepwise association between frailty category and mortality, whereby patients with severe frailty had a hazard ratio for mortality of 4.97 (3.42–7.23) compared to the fit group (Table 4).",
+        "Mortality accounted for a greater proportion of the composite endpoints with increasing frailty category (Table 2)."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "In this analysis of a large international clinical trial, we have shown that edoxaban is non-inferior to warfarin across the frailty spectrum in stroke prevention.",
+        "Bleeding events were reduced in patients who received edoxaban except in those living with severe frailty—where standardised bleeding event rates were not statistically significantly different from warfarin.",
+        "We found that just one in five trial participants had frailty and that frailty was associated with worse clinical outcomes, regardless of treatment arm allocation.",
+        "The key finding of the ENGAGE AF-TIMI 48 trial was that edoxaban was associated with lower rates of bleeding and death from cardiovascular causes compared with warfarin, with similar efficacy in stroke and systemic embolism prophylaxis.",
+        "In our stratified analyses, however, these findings were not upheld for every frailty category.",
+        "Instead, it appeared that the effect was driven by the pre-frail group, which was the most prevalent frailty category in the trial population.",
+        "This may relate to a lack of statistical power, particularly as the trend in every subgroup is consistent with the overall trial finding.",
+        "Even so, we cannot conclude with certainty from this analysis that the overall trial findings are applicable to patients living with severe frailty.",
+        "Here, those patients were under-represented, even though they are a group at high risk of stroke, and in whom AF is common.",
+        "The distribution of the frailty scores in this trial is striking.",
+        "One in five participants was frail, and just one in 50 had severe frailty.",
+        "This is in contrast with the primary care population of older people with AF, in which over half live with moderate or severe frailty.",
+        "It is known that health problems tend to accumulate with age and therefore frailty is generally progressive, with an average rate of deficit accumulation in community-dwelling older people of 3% per year.",
+        "With population ageing, the burden of frailty is likely to grow substantially, amplifying the need for robust trial data that is specific to people with frailty who are at particular risk of treatment-related harm.",
+        "The perception of a gap between the representation of people with frailty in trials and the clinical population may explain, at least in part, the relatively low ‘real-world’ prescription rates of oral anticoagulation for eligible patients and may reflect clinicians’ fear of causing iatrogenic harm, particularly in people with frailty.",
+        "This must be considered alongside our finding that death is more common in patients with AF and also frailty—which is well known in a general population.",
+        "We have demonstrated that frailty is associated with worse clinical outcomes regardless of treatment arm allocation.",
+        "The risk of every trial endpoint was at least doubled for patients with severe frailty compared to the fit group, with the appearance of a ‘dose-response relationship’ despite therapy.",
+        "This is a population with a high baseline risk of cardiovascular events and death, and a high residual risk remains, despite therapy.",
+        "This risk is likely to be multifactorial, including non-embolic stroke and death from non-cardiovascular causes that may not be modifiable in the context of advancing multi-organ disease.",
+        "That the risk of major bleeding on treatment was substantially higher with increasing frailty category may represent a target for improvement.",
+        "Modifiable bleeding risk factors should be optimised—including a review of concomitant antiplatelet and non-steroidal anti-inflammatory medications, as well as a renewed focus on DOAC dosing, which may be complex and is commonly incorrect.",
+        "A recent randomised controlled trial found that in older Japanese patients, a daily 15-mg dose of edoxaban was superior to placebo in preventing stroke or systemic embolism, without a significantly higher incidence of major bleeding than placebo.",
+        "These findings are important, but we know that there is a graded degree of risk amongst older people of the same age, and there remains a notable lack of generalisable data concerning the outcomes associated with anticoagulation for patients with more advanced frailty.",
+        "There are many reasons why older people are historically under-represented in clinical trials, including the presence of co-morbidities, communication issues, and physical immobility that limit opportunities for participation.",
+        "Yet, in view of a high baseline risk of both stroke and iatrogenic harm, there is a strong argument for frailty-specific population randomised trials in this area.",
+        "In lieu of specific randomised evidence to quantify efficacy and safety in older people with severe frailty, future work modelling outcomes using a combination of epidemiological and trial data may yield interesting insights.",
+        "This study has strengths, which include the ENGAGE AF-TIMI 48 dataset, in which there were few missing data, a large sample size, and a long follow-up duration.",
+        "To our knowledge, this study is the first to report the outcomes of such a trial by frailty.",
+        "As the recruitment of patients with frailty into clinical trials is challenging, these analyses are necessary and important in order to guide clinicians and individualise therapy.",
+        "Frailty was identified using a conceptually robust and reproducible measure, that is increasingly used in understanding the relationship between age and outcomes in clinical trials, and allows the risk of adverse outcomes to be defined more precisely than a phenotypic approach.",
+        "We adjusted the associations between frailty and outcomes for potential confounders.",
+        "However, we recognise the limitations of our work.",
+        "In particular, the trial exclusion criteria mean that patients with more severe frailty were excluded, for example patients with a life expectancy of less than 12 months or who were unable to attend for trial visits.",
+        "This means that the results are not generalisable to the whole population of older people with frailty.",
+        "Secondly, whilst we did not have access to the complete dataset, the rates of the outcomes were similar to those in the original trial.",
+        "Thirdly, as the trial was not designed for the analyses that we have undertaken, the analyses stratified by frailty category are likely to be underpowered.",
+        "Fourthly, data were not available to evaluate phenotypically defined frailty in this dataset.",
+        "Finally, the study was conducted in the era before specific reversal agents, which may impact upon bleeding severity and associated mortality in future clinical practice."
+      ]
+    },
+    {
+      "name": "Conclusion",
+      "sentences": [
+        "Patients with AF taking anticoagulation with warfarin or edoxaban are at substantially higher risk of stroke or systemic embolism, major bleeding during treatment, and death if they also have frailty.",
+        "We showed important differences in the overall risk of adverse outcomes increasing with frailty, and efficacy was similar between warfarin and edoxaban.",
+        "Whilst a reduction in bleeding was associated with edoxaban overall, this was not substantiated across all frailty categories, and people with more advanced frailty made up a small proportion of the overall trial population.",
+        "This highlights the need for high-quality, frailty-specific population randomised controlled trials to guide therapy in this vulnerable population."
+      ]
+    },
+    {
+      "name": "Acknowledgements",
+      "sentences": [
+        "This work was made possible through the award of an Ionescu Research Fellowship to CW, hosted by Professor K Rockwood at Dalhousie University.",
+        "This publication is based on research using data from data contributors, Daiichi Sankyo, Inc. that has been made available through Vivli, Inc.",
+        "Vivli has not contributed to or approved, and is not in any way responsible for, the contents of this publication."
+      ]
+    },
+    {
+      "name": "Abbreviations",
+      "sentences": [
+        "Atrial fibrillation",
+        "One point for the history of congestive heart failure, hypertension, age ≥ 75 years, and diabetes; two points for stroke or TIA",
+        "One point for the history of congestive heart failure, hypertension, diabetes, vascular disease history (prior MI, peripheral artery disease, or aortic plaque), age 65–74 years, and female sex; two points for age ≥ 75, history of stroke, or TIA",
+        "Confidence interval",
+        "Creatinine",
+        "Direct oral anticoagulant",
+        "Effective Anticoagulation with Factor Xa Next Generation in Atrial Fibrillation–Thrombolysis in Myocardial Infarction 48",
+        "International normalised ratio",
+        "Standard deviation",
+        "Transient ischaemic attack",
+        "Vitamin K antagonist"
+      ]
+    },
+    {
+      "name": "Authors’ contributions",
+      "sentences": [
+        "CW, JW, KR, and CPG designed the study.",
+        "SS and CW prepared the frailty index.",
+        "JW cleaned and prepared the data, and CW and JW analysed the data.",
+        "CPG, KR, CW, SS, AC, OT, and VK provided expert clinical input into the design, interpretation, and direction of analyses.",
+        "MH provided critique and guidance on the statistical analyses.",
+        "All authors contributed to the preparation of the manuscript, with CW producing the first draft and co-ordinating subsequent drafts and all authors providing critical revisions in relation to methods, presentation, and interpretation.",
+        "All authors approved the final version."
+      ]
+    },
+    {
+      "name": "Funding",
+      "sentences": [
+        "CW is funded by the NIHR as an Academic Clinical Lecturer.",
+        "AC is part funded by the National Institute for Health Research Applied Research Collaboration Yorkshire & Humber (NIHR ARC YH).",
+        "The views expressed are those of the authors and not necessarily those of the NIHR or the Department of Health and Social Care."
+      ]
+    },
+    {
+      "name": "Availability of data and materials",
+      "sentences": [
+        "The dataset supporting the conclusions of this article is available (subject to approval) via application at https://vivli.org."
+      ]
+    },
+    {
+      "name": "Ethics approval and consent to participate",
+      "sentences": [
+        "The protocol and amendments for the ENGAGE AF-TIMI 48 study (NCT00781391) were approved by ethics committees at each participating centre, and all participants provided written informed consent.",
+        "This post hoc analysis was approved by an independent review panel through application to https://vivli.org."
+      ]
+    },
+    {
+      "name": "Consent for publication",
+      "sentences": [
+        "Not applicable."
+      ]
+    },
+    {
+      "name": "Competing interests",
+      "sentences": [
+        "CW and CPG hold research funding from Bristol-Myers-Squibb, unrelated to this work.",
+        "CPG has provided consultancy to Daiichi Sankyo and Bayer."
+      ]
+    },
+    {
+      "name": "Data Availability Statement",
+      "sentences": [
+        "The dataset supporting the conclusions of this article is available (subject to approval) via application at https://vivli.org."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC7758931",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

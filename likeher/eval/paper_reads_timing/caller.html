@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>caller</title></head><body>
+<script type="module">
+import { ActionBridgeClient } from "https://ask-the-source-papers.netlify.app/lh/runtime/action-transport.js";
+const BASE = "https://ask-the-source-papers.netlify.app/lh/";
+async function sha256(buf) { const h = await crypto.subtle.digest("SHA-256", buf); return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, "0")).join(""); }
+function partText(tx, at) { return at.part === "title" ? tx.title : at.part === "abstract" ? tx.abstract : tx.sections[at.section_index].sentences.join(" "); }
+window.runOne = async (job) => {
+  const t0 = performance.now();
+  const c = new ActionBridgeClient(BASE + job.pmcid + "/bridge/action-bridge.html", "paper");
+  await c.connect();
+  const t1 = performance.now();
+  const rules = await c.request("execute", { name: "get_eligibility_rules", args: { trial: job.nct }, requestId: "r" + Math.random() });
+  const t2 = performance.now();
+  const age = await c.request("execute", { name: "get_age_result", args: { trial: job.nct }, requestId: "a" + Math.random() });
+  const t3 = performance.now();
+  c.dispose();
+  const buf = await (await fetch(rules.text.url)).arrayBuffer();
+  const sha = await sha256(buf); const tx = JSON.parse(new TextDecoder().decode(buf));
+  const items = [...rules.rules, ...(age.age_result ? [age.age_result] : [])];
+  const ok = items.filter(x => partText(tx, x.at).slice(x.at.start, x.at.end) === x.exact).length;
+  const t4 = performance.now();
+  return { ...job, connect_ms: t1 - t0, rules_ms: t2 - t1, age_ms: t3 - t2, bridge_total_ms: t3 - t0, verify_ms: t4 - t3, total_ms: t4 - t0,
+    sha_ok: sha === job.sha && sha === rules.text.sha256, n_rules: rules.rules.length, n_items: items.length, n_ok: ok, found: rules.found, answered_by: rules.answered_by };
+};
+window.ready = true;
+</script></body></html>

@@ -1,0 +1,729 @@
+{
+ "trials": {
+  "NCT00412984": "ARISTOTLE",
+  "NCT00403767": "ROCKET AF",
+  "NCT00262600": "RE-LY",
+  "NCT00781391": "ENGAGE AF-TIMI 48",
+  "NCT02801669": "ELDERCARE-AF",
+  "NCT00643201": "AMPLIFY",
+  "NCT00440193": "EINSTEIN-DVT",
+  "NCT01131676": "EMPA-REG OUTCOME",
+  "NCT03057977": "EMPEROR-Reduced",
+  "NCT03057951": "EMPEROR-Preserved",
+  "NCT03036124": "DAPA-HF",
+  "NCT03619213": "DELIVER",
+  "NCT01730534": "DECLARE-TIMI 58",
+  "NCT03036150": "DAPA-CKD",
+  "NCT02065791": "CREDENCE",
+  "NCT01986881": "VERTIS CV",
+  "NCT00239681": "JUPITER",
+  "NCT00147602": "SPARCL",
+  "NCT00202878": "IMPROVE-IT",
+  "NCT01764633": "FOURIER",
+  "NCT01663402": "ODYSSEY OUTCOMES",
+  "NCT02993406": "CLEAR Outcomes",
+  "NCT01492361": "REDUCE-IT",
+  "NCT03399370": "ORION-10",
+  "NCT01206062": "SPRINT",
+  "NCT00122811": "HYVET",
+  "NCT03015311": "STEP",
+  "NCT01035255": "PARADIGM-HF",
+  "NCT00094302": "TOPCAT",
+  "NCT02861534": "VICTORIA",
+  "NCT02540993": "FIDELIO-DKD",
+  "NCT00089791": "FREEDOM",
+  "NCT00049829": "HORIZON-PFT",
+  "NCT01575834": "FRAME",
+  "NCT01631214": "ARCH",
+  "NCT01343004": "ACTIVE",
+  "NCT01709110": "VERO",
+  "NCT01720446": "SUSTAIN-6",
+  "NCT03574597": "SELECT",
+  "NCT02692716": "PIONEER 6",
+  "NCT01179048": "LEADER",
+  "NCT01394952": "REWIND",
+  "NCT03730662": "SURPASS-4",
+  "NCT00790205": "TECOS",
+  "NCT01897532": "CARMELINA",
+  "NCT00478205": "Donepezil 23 mg study",
+  "NCT00322153": "Memantine ER study",
+  "NCT03887455": "Clarity AD",
+  "NCT04437511": "TRAILBLAZER-ALZ 2",
+  "NCT00391872": "PLATO",
+  "NCT00097591": "TRITON-TIMI 38",
+  "NCT01038583": "ASPREE",
+  "NCT02551094": "COLCOT",
+  "NCT02216214": "PILLAR",
+  "NCT03492281": "EMPOWUR",
+  "NCT04886596": "AReSVi-006",
+  "NCT05035212": "RENOIR",
+  "NCT01165229": "ZOE-70",
+  "NCT01427309": "FIM12 (high-dose flu)",
+  "NCT00744263": "CAPiTA",
+  "NCT01660126": "TRUST",
+  "NCT04531462": "Empagliflozin in older adults with type 2 diabetes",
+  "NCT00418834": "Ezetimibe with atorvastatin at 65 and older",
+  "NCT01615198": "Sacubitril/valsartan vs olmesartan in older adults",
+  "NCT00123955": "PIE II",
+  "NCT02753283": "PROUD",
+  "NCT02589600": "ZEST II",
+  "NCT01189890": "Sitagliptin vs glimepiride in older adults",
+  "NCT01084005": "Linagliptin at 70 and older",
+  "NCT01538446": "ANTARCTIC",
+  "NCT02317198": "POPular AGE",
+  "NCT04255433": "SURPASS-CVOT",
+  "NCT00291330": "RE-COVER",
+  "NCT01032629": "CANVAS",
+  "NCT02545049": "FIGARO-DKD",
+  "NCT03872401": "VESALIUS-CV",
+  "NCT01507831": "ODYSSEY LONG TERM",
+  "NCT00501059": "ARRIVE",
+  "NCT00662909": "ARIES",
+  "NCT03914326": "SOUL",
+  "NCT03495102": "AWARD-11",
+  "NCT00318461": "LEAD-2",
+  "NCT01958671": "VERTIS MONO",
+  "NCT02666664": "CLEAR Harmony",
+  "NCT03400800": "ORION-11",
+  "NCT01165177": "ZOE-50",
+  "NCT03902080": "COURAGE"
+ },
+ "drugs": [
+  {
+   "drug": "apixaban",
+   "aliases": [
+    "Eliquis"
+   ],
+   "class": "Blood thinner (DOAC)",
+   "condition": "Atrial fibrillation (stroke prevention)",
+   "trials": [
+    "NCT00412984",
+    "NCT00643201"
+   ]
+  },
+  {
+   "drug": "rivaroxaban",
+   "aliases": [
+    "Xarelto"
+   ],
+   "class": "Blood thinner (DOAC)",
+   "condition": "Atrial fibrillation (stroke prevention)",
+   "trials": [
+    "NCT00403767",
+    "NCT00440193"
+   ]
+  },
+  {
+   "drug": "dabigatran",
+   "aliases": [
+    "Pradaxa"
+   ],
+   "class": "Blood thinner (DOAC)",
+   "condition": "Atrial fibrillation (stroke prevention)",
+   "trials": [
+    "NCT00262600",
+    "NCT00291330"
+   ]
+  },
+  {
+   "drug": "edoxaban",
+   "aliases": [
+    "Lixiana",
+    "Savaysa"
+   ],
+   "class": "Blood thinner (DOAC)",
+   "condition": "Atrial fibrillation (stroke prevention)",
+   "trials": [
+    "NCT00781391",
+    "NCT02801669"
+   ]
+  },
+  {
+   "drug": "empagliflozin",
+   "aliases": [
+    "Jardiance"
+   ],
+   "class": "SGLT2 inhibitor",
+   "condition": "Heart failure",
+   "trials": [
+    "NCT01131676",
+    "NCT03057977",
+    "NCT03057951",
+    "NCT04531462"
+   ]
+  },
+  {
+   "drug": "dapagliflozin",
+   "aliases": [
+    "Farxiga",
+    "Forxiga"
+   ],
+   "class": "SGLT2 inhibitor",
+   "condition": "Heart failure",
+   "trials": [
+    "NCT03036124",
+    "NCT03619213",
+    "NCT01730534",
+    "NCT03036150"
+   ]
+  },
+  {
+   "drug": "canagliflozin",
+   "aliases": [
+    "Invokana"
+   ],
+   "class": "SGLT2 inhibitor",
+   "condition": "Kidney disease",
+   "trials": [
+    "NCT02065791",
+    "NCT01032629"
+   ]
+  },
+  {
+   "drug": "ertugliflozin",
+   "aliases": [
+    "Steglatro"
+   ],
+   "class": "SGLT2 inhibitor",
+   "condition": "Type 2 diabetes",
+   "trials": [
+    "NCT01986881",
+    "NCT01958671"
+   ]
+  },
+  {
+   "drug": "rosuvastatin",
+   "aliases": [
+    "Crestor"
+   ],
+   "class": "Statin",
+   "condition": "Cholesterol and heart disease",
+   "trials": [
+    "NCT00239681"
+   ]
+  },
+  {
+   "drug": "atorvastatin",
+   "aliases": [
+    "Lipitor"
+   ],
+   "class": "Statin",
+   "condition": "Cholesterol and heart disease",
+   "trials": [
+    "NCT00147602"
+   ]
+  },
+  {
+   "drug": "ezetimibe",
+   "aliases": [
+    "Zetia",
+    "Ezetrol"
+   ],
+   "class": "Cholesterol absorption blocker",
+   "condition": "Cholesterol and heart disease",
+   "trials": [
+    "NCT00202878",
+    "NCT00418834"
+   ]
+  },
+  {
+   "drug": "evolocumab",
+   "aliases": [
+    "Repatha"
+   ],
+   "class": "PCSK9 inhibitor",
+   "condition": "Cholesterol and heart disease",
+   "trials": [
+    "NCT01764633",
+    "NCT03872401"
+   ]
+  },
+  {
+   "drug": "alirocumab",
+   "aliases": [
+    "Praluent"
+   ],
+   "class": "PCSK9 inhibitor",
+   "condition": "Cholesterol and heart disease",
+   "trials": [
+    "NCT01663402",
+    "NCT01507831"
+   ]
+  },
+  {
+   "drug": "bempedoic acid",
+   "aliases": [
+    "Nexletol",
+    "Nilemdo"
+   ],
+   "class": "Cholesterol lowering (ACL inhibitor)",
+   "condition": "Cholesterol and heart disease",
+   "trials": [
+    "NCT02993406",
+    "NCT02666664"
+   ]
+  },
+  {
+   "drug": "icosapent ethyl",
+   "aliases": [
+    "Vascepa",
+    "Vazkepa"
+   ],
+   "class": "Purified fish-oil (EPA)",
+   "condition": "Cholesterol and heart disease",
+   "trials": [
+    "NCT01492361"
+   ]
+  },
+  {
+   "drug": "inclisiran",
+   "aliases": [
+    "Leqvio"
+   ],
+   "class": "PCSK9 siRNA",
+   "condition": "Cholesterol and heart disease",
+   "trials": [
+    "NCT03399370",
+    "NCT03400800"
+   ]
+  },
+  {
+   "drug": "intensive blood pressure lowering",
+   "aliases": [
+    "SPRINT target",
+    "systolic under 120"
+   ],
+   "class": "Blood pressure target",
+   "condition": "High blood pressure",
+   "trials": [
+    "NCT01206062"
+   ]
+  },
+  {
+   "drug": "indapamide (with perindopril)",
+   "aliases": [
+    "Natrilix",
+    "Coversyl"
+   ],
+   "class": "Diuretic (blood pressure)",
+   "condition": "High blood pressure",
+   "trials": [
+    "NCT00122811"
+   ]
+  },
+  {
+   "drug": "olmesartan (intensive target)",
+   "aliases": [
+    "Benicar",
+    "Olmetec"
+   ],
+   "class": "ARB (blood pressure)",
+   "condition": "High blood pressure",
+   "trials": [
+    "NCT03015311"
+   ]
+  },
+  {
+   "drug": "sacubitril/valsartan",
+   "aliases": [
+    "Entresto"
+   ],
+   "class": "ARNI (heart failure)",
+   "condition": "Heart failure",
+   "trials": [
+    "NCT01035255",
+    "NCT01615198"
+   ]
+  },
+  {
+   "drug": "spironolactone",
+   "aliases": [
+    "Aldactone"
+   ],
+   "class": "MRA (heart failure)",
+   "condition": "Heart failure",
+   "trials": [
+    "NCT00094302",
+    "NCT00123955"
+   ]
+  },
+  {
+   "drug": "vericiguat",
+   "aliases": [
+    "Verquvo"
+   ],
+   "class": "sGC stimulator (heart failure)",
+   "condition": "Heart failure",
+   "trials": [
+    "NCT02861534"
+   ]
+  },
+  {
+   "drug": "finerenone",
+   "aliases": [
+    "Kerendia"
+   ],
+   "class": "Non-steroidal MRA",
+   "condition": "Kidney disease",
+   "trials": [
+    "NCT02540993",
+    "NCT02545049"
+   ]
+  },
+  {
+   "drug": "denosumab",
+   "aliases": [
+    "Prolia"
+   ],
+   "class": "Bone (RANKL antibody)",
+   "condition": "Osteoporosis",
+   "trials": [
+    "NCT00089791",
+    "NCT02753283"
+   ]
+  },
+  {
+   "drug": "zoledronic acid",
+   "aliases": [
+    "Reclast",
+    "Aclasta"
+   ],
+   "class": "Bisphosphonate",
+   "condition": "Osteoporosis",
+   "trials": [
+    "NCT00049829",
+    "NCT02589600"
+   ]
+  },
+  {
+   "drug": "romosozumab",
+   "aliases": [
+    "Evenity"
+   ],
+   "class": "Bone builder (sclerostin antibody)",
+   "condition": "Osteoporosis",
+   "trials": [
+    "NCT01575834",
+    "NCT01631214"
+   ]
+  },
+  {
+   "drug": "abaloparatide",
+   "aliases": [
+    "Tymlos"
+   ],
+   "class": "Bone builder (PTHrP analog)",
+   "condition": "Osteoporosis",
+   "trials": [
+    "NCT01343004"
+   ]
+  },
+  {
+   "drug": "teriparatide",
+   "aliases": [
+    "Forteo",
+    "Forsteo"
+   ],
+   "class": "Bone builder (PTH analog)",
+   "condition": "Osteoporosis",
+   "trials": [
+    "NCT01709110"
+   ]
+  },
+  {
+   "drug": "semaglutide",
+   "aliases": [
+    "Ozempic",
+    "Wegovy"
+   ],
+   "class": "GLP-1 agonist",
+   "condition": "Type 2 diabetes",
+   "trials": [
+    "NCT01720446",
+    "NCT03574597"
+   ]
+  },
+  {
+   "drug": "oral semaglutide",
+   "aliases": [
+    "Rybelsus"
+   ],
+   "class": "GLP-1 agonist",
+   "condition": "Type 2 diabetes",
+   "trials": [
+    "NCT02692716",
+    "NCT03914326"
+   ]
+  },
+  {
+   "drug": "liraglutide",
+   "aliases": [
+    "Victoza"
+   ],
+   "class": "GLP-1 agonist",
+   "condition": "Type 2 diabetes",
+   "trials": [
+    "NCT01179048",
+    "NCT00318461"
+   ]
+  },
+  {
+   "drug": "dulaglutide",
+   "aliases": [
+    "Trulicity"
+   ],
+   "class": "GLP-1 agonist",
+   "condition": "Type 2 diabetes",
+   "trials": [
+    "NCT01394952",
+    "NCT03495102"
+   ]
+  },
+  {
+   "drug": "tirzepatide",
+   "aliases": [
+    "Mounjaro"
+   ],
+   "class": "GIP/GLP-1 agonist",
+   "condition": "Type 2 diabetes",
+   "trials": [
+    "NCT03730662",
+    "NCT04255433"
+   ]
+  },
+  {
+   "drug": "sitagliptin",
+   "aliases": [
+    "Januvia"
+   ],
+   "class": "DPP-4 inhibitor",
+   "condition": "Type 2 diabetes",
+   "trials": [
+    "NCT00790205",
+    "NCT01189890"
+   ]
+  },
+  {
+   "drug": "linagliptin",
+   "aliases": [
+    "Trajenta",
+    "Tradjenta"
+   ],
+   "class": "DPP-4 inhibitor",
+   "condition": "Type 2 diabetes",
+   "trials": [
+    "NCT01897532",
+    "NCT01084005"
+   ]
+  },
+  {
+   "drug": "donepezil",
+   "aliases": [
+    "Aricept"
+   ],
+   "class": "Cholinesterase inhibitor",
+   "condition": "Dementia (Alzheimer's)",
+   "trials": [
+    "NCT00478205"
+   ]
+  },
+  {
+   "drug": "memantine",
+   "aliases": [
+    "Namenda",
+    "Ebixa"
+   ],
+   "class": "NMDA antagonist",
+   "condition": "Dementia (Alzheimer's)",
+   "trials": [
+    "NCT00322153"
+   ]
+  },
+  {
+   "drug": "lecanemab",
+   "aliases": [
+    "Leqembi"
+   ],
+   "class": "Amyloid antibody",
+   "condition": "Dementia (Alzheimer's)",
+   "trials": [
+    "NCT03887455"
+   ]
+  },
+  {
+   "drug": "donanemab",
+   "aliases": [
+    "Kisunla"
+   ],
+   "class": "Amyloid antibody",
+   "condition": "Dementia (Alzheimer's)",
+   "trials": [
+    "NCT04437511"
+   ]
+  },
+  {
+   "drug": "ticagrelor",
+   "aliases": [
+    "Brilinta",
+    "Brilique"
+   ],
+   "class": "Antiplatelet (P2Y12)",
+   "condition": "Heart attack and stents",
+   "trials": [
+    "NCT00391872",
+    "NCT02317198"
+   ]
+  },
+  {
+   "drug": "prasugrel",
+   "aliases": [
+    "Effient",
+    "Efient"
+   ],
+   "class": "Antiplatelet (P2Y12)",
+   "condition": "Heart attack and stents",
+   "trials": [
+    "NCT00097591",
+    "NCT01538446",
+    "NCT02317198"
+   ]
+  },
+  {
+   "drug": "aspirin (low dose)",
+   "aliases": [
+    "ASA",
+    "acetylsalicylic acid"
+   ],
+   "class": "Antiplatelet",
+   "condition": "Heart disease prevention",
+   "trials": [
+    "NCT01038583",
+    "NCT00501059"
+   ]
+  },
+  {
+   "drug": "colchicine (low dose)",
+   "aliases": [
+    "Lodoco"
+   ],
+   "class": "Anti-inflammatory (heart)",
+   "condition": "Heart attack and stents",
+   "trials": [
+    "NCT02551094"
+   ]
+  },
+  {
+   "drug": "mirabegron",
+   "aliases": [
+    "Myrbetriq",
+    "Betmiga"
+   ],
+   "class": "Beta-3 agonist (bladder)",
+   "condition": "Overactive bladder",
+   "trials": [
+    "NCT02216214",
+    "NCT00662909"
+   ]
+  },
+  {
+   "drug": "vibegron",
+   "aliases": [
+    "Gemtesa"
+   ],
+   "class": "Beta-3 agonist (bladder)",
+   "condition": "Overactive bladder",
+   "trials": [
+    "NCT03492281",
+    "NCT03902080"
+   ]
+  },
+  {
+   "drug": "RSV vaccine (Arexvy)",
+   "aliases": [
+    "RSVPreF3 OA",
+    "Arexvy"
+   ],
+   "class": "Vaccine",
+   "condition": "Vaccines",
+   "trials": [
+    "NCT04886596"
+   ]
+  },
+  {
+   "drug": "RSV vaccine (Abrysvo)",
+   "aliases": [
+    "RSVpreF",
+    "Abrysvo"
+   ],
+   "class": "Vaccine",
+   "condition": "Vaccines",
+   "trials": [
+    "NCT05035212"
+   ]
+  },
+  {
+   "drug": "shingles vaccine (Shingrix)",
+   "aliases": [
+    "recombinant zoster vaccine",
+    "Shingrix"
+   ],
+   "class": "Vaccine",
+   "condition": "Vaccines",
+   "trials": [
+    "NCT01165229",
+    "NCT01165177"
+   ]
+  },
+  {
+   "drug": "high-dose flu vaccine",
+   "aliases": [
+    "Fluzone High-Dose",
+    "Efluelda"
+   ],
+   "class": "Vaccine",
+   "condition": "Vaccines",
+   "trials": [
+    "NCT01427309"
+   ]
+  },
+  {
+   "drug": "pneumococcal vaccine (PCV13)",
+   "aliases": [
+    "Prevenar 13",
+    "Prevnar 13"
+   ],
+   "class": "Vaccine",
+   "condition": "Vaccines",
+   "trials": [
+    "NCT00744263"
+   ]
+  },
+  {
+   "drug": "levothyroxine",
+   "aliases": [
+    "Synthroid",
+    "Euthyrox"
+   ],
+   "class": "Thyroid hormone",
+   "condition": "Thyroid",
+   "trials": [
+    "NCT01660126"
+   ]
+  }
+ ],
+ "older_adult_search": {
+  "how": "ClinicalTrials.gov API v2, per catalog drug: intervention = drug name, status COMPLETED, (minimum age >= 65 years) or (older-adult words in the record); kept: phase 2-4, the drug in an arm, >= 50 people, posted results or a results publication, designed for older adults (minimum age >= 65, or 'elderly/older' in the title); picked by hand from likeher/pipeline/cache/oa_candidates.json",
+  "added": [
+   "NCT00123955",
+   "NCT00418834",
+   "NCT01084005",
+   "NCT01189890",
+   "NCT01538446",
+   "NCT01615198",
+   "NCT02317198",
+   "NCT02589600",
+   "NCT02753283",
+   "NCT04531462"
+  ]
+ }
+}

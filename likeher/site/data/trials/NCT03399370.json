@@ -1,0 +1,194 @@
+{
+ "nct": "NCT03399370",
+ "acronym": "ORION-10",
+ "title": "Inclisiran for Participants With Atherosclerotic Cardiovascular Disease and Elevated Low-density Lipoprotein Cholesterol",
+ "official_title": "A Placebo-Controlled, Double-Blind, Randomized Trial to Evaluate the Effect of 300 mg of Inclisiran Sodium Given as Subcutaneous Injections in Subjects With Atherosclerotic Cardiovascular Disease (ASCVD) and Elevated Low-Density Lipoprotein Cholesterol (LDL-C)",
+ "drugs": [
+  "inclisiran"
+ ],
+ "comparator": "Saline Solution",
+ "condition": "ASCVD, Elevated Cholesterol",
+ "enrollment": 1561,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2019-09-17",
+ "sponsor": "The Medicines Company",
+ "registry_url": "https://clinicaltrials.gov/study/NCT03399370",
+ "eligibility_text": "Inclusion Criteria:\n\n1. Male or female participants ≥18 years of age.\n2. History of ASCVD (coronary heart disease [CHD], cardiovascular disease [CVD], or peripheral arterial disease [PAD]).\n3. Serum LDL-C ≥1.8 millimole (mmol)/liter (L) (≥70 mg/dL).\n4. Fasting triglyceride <4.52 mmol/L (<400 mg/dL) at screening.\n5. Participants on statins should be receiving a maximally tolerated dose.\n6. Participants not receiving statins must have documented evidence of intolerance to all doses of at least 2 different statins.\n7. Subjects on lipid-lower therapies (such as a statin and/or ezetimibe) should be on a stable dose for ≥30 days before screening with no planned medication or dose change during study participation.\n\nExclusion Criteria:\n\n1. New York Heart Association (NYHA) class IV heart failure.\n2. Uncontrolled cardiac arrhythmia\n3. Uncontrolled severe hypertension\n4. Active liver disease\n5. Females who are pregnant or nursing, or who are of childbearing potential and unwilling to use at least 2 methods of highly effective contraception (failure rate less than 1% per year) (for example, combined oral contraceptives, barrier methods, approved contraceptive implant, long-term injectable contraception, or intrauterine device) for the entire duration of the study. Exemptions from this criterion:\n\n   1. Women >2 years postmenopausal (defined as 1 year or longer since last menstrual period) and more than 55 years of age.\n   2. Postmenopausal women (as defined above) and less than 55 years of age with a negative pregnancy test within 24 hours of randomization.\n   3. Women who are surgically sterilized at least 3 months prior to enrollment.\n6. Males who are unwilling to use an acceptable method of birth control during the entire study period (such as condom with spermicide).\n7. Treatment with other investigational products or devices within 30 days or 5 half-lives of the screening visit, whichever is longer.\n8. Treatment (within 90 days of screening) with monoclonal antibodies directed towards PCSK9\n\nThe above information is not intended to contain all considerations relevant to a participant's potential participation in a clinical trial.",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 66,
+  "sd": 8.9,
+  "bands": [
+   {
+    "label": "<=18 years",
+    "n": 0,
+    "of": 1561,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": "Between 18 and 65 years",
+    "n": 630,
+    "of": 1561,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": ">=65 years",
+    "n": 931,
+    "of": 1561,
+    "measure": "Age, Categorical"
+   }
+  ],
+  "of": 1561,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC13337159",
+  "rules_added": 2,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Male or female participants ≥18 years of age.",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03399370",
+   "verified": true,
+   "id": "NCT03399370-r1"
+  },
+  {
+   "quote": "the protocol was later amended to remove the eGFR criterion and to instead require no current or planned dialysis or kidney transplantation",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "dialysis",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13337159/",
+   "verified": true,
+   "id": "NCT03399370-r3",
+   "in_agent_text": true,
+   "pmcid": "PMC13337159",
+   "source_label": "a paper from this trial's data (secondary analysis, 2026)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC13337159/",
+   "quote_short": "no current or planned dialysis or kidney transplantation",
+   "quote_whole_clause": true,
+   "clause_fix": "whole clause; the amendment removed the eGFR floor",
+   "europepmc": {
+    "pmcid": "PMC13337159",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13337159/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Study Design and Participants",
+    "start": 1215,
+    "end": 1354
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2026)",
+  "year": 2026,
+  "source_type": "paper",
+  "pmcid": "PMC13337159",
+  "doi": "10.1681/ASN.0000001006",
+  "title": "Inclisiran in Patients with CKD",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13337159/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC13337159/",
+  "hop_rule": "NCT03399370-r2",
+  "hop_dim": "kidney",
+  "text_sha256": "acae56262118189638385f9c750897755b22abcf80b3773ceba42df67ee5ab80",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13337159/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC13337159",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2026)",
+   "year": 2026,
+   "title": "Inclisiran in Patients with CKD",
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13337159/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC13337159/",
+   "text_sha256": "acae56262118189638385f9c750897755b22abcf80b3773ceba42df67ee5ab80",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13337159/fullTextXML"
+  }
+ ],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:17Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "ascvd",
+  "label": "heart or artery disease with high LDL cholesterol",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with a history of heart or artery disease, such as coronary heart disease, cardiovascular disease, or peripheral artery disease",
+  "quote": "History of ASCVD (coronary heart disease \\[CHD\\], cardiovascular disease \\[CVD\\], or peripheral arterial disease \\[PAD\\]).",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT03399370",
+  "verified": true
+ },
+ "removed_rules": [
+  {
+   "quote": "screening eGFR >30 ml/min per 1.73 m2",
+   "dim": "kidney",
+   "kind": "include",
+   "field": "egfr",
+   "op": ">",
+   "value": 30,
+   "unit": "mL/min/1.73m2",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13337159/",
+   "verified": true,
+   "id": "NCT03399370-r2",
+   "in_agent_text": true,
+   "pmcid": "PMC13337159",
+   "source_label": "a paper from this trial's data (secondary analysis, 2026)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC13337159/",
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Study Design and Participants",
+    "start": 1112,
+    "end": 1149
+   },
+   "removed_because": "superseded: the same paper says ORION-10's protocol was amended to remove the eGFR >30 criterion"
+  }
+ ],
+ "finished": {
+  "year": 2019,
+  "date": "2019-09-10",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

@@ -1,0 +1,374 @@
+{
+ "nct": "NCT00403767",
+ "acronym": "ROCKET AF",
+ "title": "An Efficacy and Safety Study of Rivaroxaban With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Patients With Non-Valvular Atrial Fibrillation",
+ "official_title": "A Prospective, Randomized, Double-Blind, Parallel-Group, Multicenter, Non-inferiority Study Comparing the Efficacy and Safety of Rivaroxaban (BAY 59-7939) With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Subjects With Non-Valvular Atrial Fibrillation",
+ "drugs": [
+  "rivaroxaban"
+ ],
+ "comparator": "Warfarin",
+ "condition": "Atrial Fibrillation, Stroke, Embolism",
+ "enrollment": 14269,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2010-09",
+ "sponsor": "Johnson & Johnson Pharmaceutical Research & Development, L.L.C.",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00403767",
+ "eligibility_text": "Inclusion Criteria:\n\n* Patients must have documented atrial fibrillation on 2 separate occasions within 6 months before screening\n* History of a prior stroke, transient ischemic attack or non-neurologic systemic embolism believed to be cardiac in origin, or at least two of the following risk factors: heart failure, hypertension, age 75 years or greater, diabetes mellitus\n\nExclusion Criteria:\n\n* Significant mitral stenosis\n* Transient atrial fibrillation caused by a reversible disorder\n* Active internal bleeding\n* Severe disabling stroke\n* History of intracranial bleeding\n* Hemorrhagic disorders",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 71.2,
+  "sd": 9.42,
+  "bands": [
+   {
+    "label": "<=18 years",
+    "n": 0,
+    "of": 14236,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": "Between 18 and 65 years",
+    "n": 3288,
+    "of": 14236,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": ">=65 years",
+    "n": 10948,
+    "of": 14236,
+    "measure": "Age, Categorical"
+   }
+  ],
+  "of": 14236,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC4265383",
+  "rules_added": 3,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "quote": "18 Years",
+   "source": "registry",
+   "source_field": "minimumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT00403767",
+   "verified": true,
+   "id": "NCT00403767-r1"
+  },
+  {
+   "quote": "severe renal insufficiency (creatinine clearance <30 mL/min)",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4265383/",
+   "verified": true,
+   "id": "NCT00403767-r2",
+   "in_agent_text": true,
+   "pmcid": "PMC4265383",
+   "source_label": "a paper from this trial's data (secondary analysis, 2014)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4265383/",
+   "europepmc": {
+    "pmcid": "PMC4265383",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4265383/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 6,
+    "section": "Definitions and endpoints",
+    "start": 961,
+    "end": 1021
+   }
+  },
+  {
+   "dim": "antiplatelet",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": [
+    "p2y12",
+    "dual_antiplatelet"
+   ],
+   "unit": null,
+   "quote": "concurrent antithrombotic drugs other than aspirin (≤100 mg/day as monotherapy was allowed)",
+   "mapped_by": "hand (likeher/pipeline/rule_overrides.json)",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4265383/",
+   "verified": true,
+   "id": "NCT00403767-r3",
+   "in_agent_text": true,
+   "pmcid": "PMC4265383",
+   "source_label": "a paper from this trial's data (secondary analysis, 2014)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4265383/",
+   "quote_short": "concurrent antithrombotic drugs other than aspirin",
+   "quote_whole_clause": true,
+   "plain": "took no one on blood-thinning or platelet drugs other than aspirin",
+   "clause_fix": "whole clause including its allowance",
+   "europepmc": {
+    "pmcid": "PMC4265383",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4265383/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 6,
+    "section": "Definitions and endpoints",
+    "start": 1155,
+    "end": 1246
+   }
+  },
+  {
+   "quote": "concurrent antithrombotic drugs other than aspirin (≤100 mg/day as monotherapy was allowed)",
+   "dim": "antiplatelet",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": "aspirin",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4265383/",
+   "verified": true,
+   "id": "NCT00403767-r4",
+   "in_agent_text": true,
+   "pmcid": "PMC4265383",
+   "source_label": "a paper from this trial's data (secondary analysis, 2014)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4265383/",
+   "quote_short": "aspirin (≤100 mg/day as monotherapy was allowed)",
+   "quote_whole_clause": true,
+   "qualifier": "above 100 mg a day",
+   "allowance": true,
+   "plain": "allowed aspirin up to 100 mg a day as the only platelet drug; her dose was not entered",
+   "clause_fix": "an allowance was shown as an exclusion of any platelet drug",
+   "europepmc": {
+    "pmcid": "PMC4265383",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4265383/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 6,
+    "section": "Definitions and endpoints",
+    "start": 1155,
+    "end": 1246
+   }
+  },
+  {
+   "id": "NCT00403767-r5",
+   "dim": "antiplatelet",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": "aspirin_high",
+   "source": "paper",
+   "pmcid": "PMC4265383",
+   "quote": "concurrent antithrombotic drugs other than aspirin (≤100 mg/day as monotherapy was allowed)",
+   "plain": "allowed aspirin only up to 100 mg a day",
+   "verified": true,
+   "clause_fix": "aspirin above 165 mg a day is above the 100 mg allowance",
+   "added_by_clause_audit": true,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4265383/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4265383/",
+   "source_label": "a paper from this trial's data (secondary analysis, 2014)",
+   "europepmc": {
+    "pmcid": "PMC4265383",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4265383/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 6,
+    "section": "Definitions and endpoints",
+    "start": 1155,
+    "end": 1246
+   }
+  },
+  {
+   "id": "NCT00403767-r6",
+   "dim": "event",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "source": "registry",
+   "quote": "Severe disabling stroke",
+   "qualifier": "severe, disabling",
+   "plain": "took no one with a severe, disabling stroke (how severe a stroke was is not asked here)",
+   "verified": true,
+   "clause_fix": "registry exclusion item the extractor missed",
+   "added_by_clause_audit": true
+  },
+  {
+   "id": "NCT00403767-r7",
+   "dim": "event",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "within_days": 14,
+   "source": "paper",
+   "pmcid": "PMC4580720",
+   "quote": "Patients were ineligible if they had experienced a recent stroke (within 14 days in RE-LY or ROCKET AF; 7 days in ARISTOTLE; 30 days in ENGAGE AF)",
+   "plain": "took no one with a stroke in the last 14 days",
+   "source_label": "a review of the four trials (Drugs, 2015), not a ROCKET AF paper",
+   "verified": true,
+   "clause_fix": "ROCKET AF's 14-day stroke rule; no open ROCKET AF paper states it, this open review of the four trials does",
+   "added_by_clause_audit": true,
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4580720/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4580720/",
+   "in_agent_text": true,
+   "europepmc": {
+    "pmcid": "PMC4580720",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4580720/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 4,
+    "section": "Study Design",
+    "start": 3054,
+    "end": 3200
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2014)",
+  "year": 2014,
+  "source_type": "paper",
+  "pmcid": "PMC4265383",
+  "doi": "10.1093/eurheartj/ehu305",
+  "title": "Clinical characteristics and outcomes with rivaroxaban vs. warfarin in patients with non-valvular atrial fibrillation but underlying native mitral and aortic valve disease participating in the ROCKET AF trial",
+  "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4265383/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4265383/",
+  "hop_rule": "NCT00403767-r2",
+  "hop_dim": "kidney",
+  "text_sha256": "74fcf2ac90cb92c41b36e1cfa161420d9693c03e58872f9b8809d13561e5a490",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4265383/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC4265383",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2014)",
+   "year": 2014,
+   "title": "Clinical characteristics and outcomes with rivaroxaban vs. warfarin in patients with non-valvular atrial fibrillation but underlying native mitral and aortic valve disease participating in the ROCKET AF trial",
+   "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4265383/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4265383/",
+   "text_sha256": "74fcf2ac90cb92c41b36e1cfa161420d9693c03e58872f9b8809d13561e5a490",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4265383/fullTextXML"
+  },
+  {
+   "pmcid": "PMC4580720",
+   "kind": "review",
+   "label": "a review of the four trials (Drugs, 2015), not a ROCKET AF paper",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4580720/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4580720/",
+   "open_licence": true,
+   "year": 2015,
+   "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "text_sha256": "7b5fd3065892fd279064dd0a33d7371f519e9356e2049c0ea5e44b2ac07a6571",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4580720/fullTextXML"
+  }
+ ],
+ "age_result": {
+  "quote": "In ROCKET-AF, rate differences in the composite NCB outcome (vascular death, stroke, myocardial infarction, fatal bleeding, critical organ bleeding, and non-CNS systemic embolism) favored rivaroxaban overall and by age < 65, 65–75, and > 75 years (−84, −25, −61, and −150 cases per 10,000 patient-years, respectively).",
+  "pmcid": "PMC12053352",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12053352/",
+  "title": "Benefit–Risk Assessment of Rivaroxaban in Older Patients With Nonvalvular Atrial Fibrillation or Venous Thromboembolism",
+  "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC12053352/",
+  "verified": true,
+  "note": "benefit-risk analysis of ROCKET AF data by age",
+  "kind": "own_trial_data",
+  "paper_kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2025)",
+  "year": 2025,
+  "europepmc": {
+   "pmcid": "PMC12053352",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12053352/fullTextXML",
+   "verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+   "checked_at": "2026-12-11T14:08:17Z"
+  },
+  "at": {
+   "part": "abstract",
+   "section_index": null,
+   "section": null,
+   "start": 949,
+   "end": 1267
+  },
+  "text_sha256": "e739048d8773fd56f2e391f80cbd277a48743dd360ddf045ea722b37820cff11"
+ },
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T07:33:09Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "af",
+  "label": "atrial fibrillation",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with atrial fibrillation that had been documented on 2 separate occasions within the 6 months before screening",
+  "quote": "Patients must have documented atrial fibrillation on 2 separate occasions within 6 months before screening",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT00403767",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 14269,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 14236,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 14,236, not 14,269."
+ },
+ "finished": {
+  "year": 2010,
+  "date": "2010-09",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "warfarin"
+}

@@ -1,0 +1,59 @@
+{
+ "assumptions": "Assume the patient has the disease or condition the trial enrolls and meets its disease-specific inclusion criteria (e.g. atrial fibrillation with risk factors, heart failure, type 2 diabetes, osteoporosis, early Alzheimer's) and is being offered the trial's drug for it. Judge ONLY the facts listed for the patient. Anything not listed is absent or normal: not on dialysis, no liver disease, no active bleeding or bleeding disorder, no cancer, not pregnant (postmenopausal), no stroke/TIA, no planned surgery or procedure, no other drugs than listed.",
+ "P1": {
+  "label": "82-year-old woman, weight 56 kg, serum creatinine 1.2 mg/dL (106 umol/L), creatinine clearance (Cockcroft-Gault) 32 mL/min, eGFR 45 mL/min/1.73m2, not on dialysis. Takes warfarin long-term for atrial fibrillation (needs ongoing oral anticoagulation). No antiplatelet drug. No myocardial infarction, acute coronary syndrome, PCI/stent, CABG or stroke in the past 12 months.",
+  "age": 82,
+  "sex": "FEMALE",
+  "weight": 56,
+  "creat_mgdl": 1.2,
+  "crcl": 32,
+  "egfr": 45,
+  "dialysis": false,
+  "oac": true,
+  "oac_drug": "warfarin",
+  "oac_indication": "atrial fibrillation",
+  "vka": true,
+  "aspirin_mg": 0,
+  "p2y12": false,
+  "dapt": false,
+  "events": {}
+ },
+ "P2": {
+  "label": "86-year-old man, weight 68 kg, serum creatinine 2.2 mg/dL (194 umol/L), creatinine clearance (Cockcroft-Gault) 23 mL/min, eGFR 28 mL/min/1.73m2, not on dialysis. No anticoagulant. No antiplatelet drug. No myocardial infarction, acute coronary syndrome, PCI/stent, CABG or stroke in the past 12 months.",
+  "age": 86,
+  "sex": "MALE",
+  "weight": 68,
+  "creat_mgdl": 2.2,
+  "crcl": 23,
+  "egfr": 28,
+  "dialysis": false,
+  "oac": false,
+  "vka": false,
+  "aspirin_mg": 0,
+  "p2y12": false,
+  "dapt": false,
+  "events": {}
+ },
+ "P3": {
+  "label": "78-year-old woman, weight 70 kg, serum creatinine 1.0 mg/dL (88 umol/L), creatinine clearance (Cockcroft-Gault) 51 mL/min, eGFR 58 mL/min/1.73m2, not on dialysis. Had a non-ST-elevation myocardial infarction treated with PCI and a drug-eluting stent 10 weeks (70 days) ago; since then on dual antiplatelet therapy, aspirin 75 mg plus clopidogrel 75 mg daily. No anticoagulant.",
+  "age": 78,
+  "sex": "FEMALE",
+  "weight": 70,
+  "creat_mgdl": 1,
+  "crcl": 51,
+  "egfr": 58,
+  "dialysis": false,
+  "oac": false,
+  "vka": false,
+  "aspirin_mg": 75,
+  "p2y12": true,
+  "dapt": true,
+  "events": {
+   "MI": 70,
+   "ACS": 70,
+   "PCI": 70,
+   "stent": 70,
+   "revascularization": 70
+  }
+ }
+}

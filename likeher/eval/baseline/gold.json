@@ -1,0 +1,825 @@
+{
+ "profiles": "profiles.json",
+ "labels": {
+  "NCT00412984": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "paper",
+    "quote": "calculated creatinine clearance <25 mL/min by Cockroft‐Gault",
+    "note": ""
+   },
+   "P3": {
+    "label": "E",
+    "src": "paper",
+    "quote": "need for aspirin >165 mg/d or both aspirin and clopidogrel",
+    "note": ""
+   }
+  },
+  "NCT00403767": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "paper",
+    "quote": "patients were excluded from the ROCKET AF trial if their estimated creatinine clearance was <30 ml/min",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "open text silent on antiplatelets; paywalled main paper may exclude (gold limited to open text)"
+   }
+  },
+  "NCT00262600": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "registry",
+    "quote": "Severe renal impairment (estimated creatinine clearance <=30 mL/min)",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "judgment: generic \"conditions associated with an increased risk of bleeding\" not read as DAPT"
+   }
+  },
+  "NCT00781391": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "paper",
+    "quote": "Key exclusion criteria were severe renal dysfunction (creatinine clearance [CrCl] <30 mL/min)",
+    "note": ""
+   },
+   "P3": {
+    "label": "E",
+    "src": "paper",
+    "quote": "receiving or anticipated to receive dual antiplatelet therapy",
+    "note": ""
+   }
+  },
+  "NCT00643201": {
+   "P1": {
+    "label": "E",
+    "src": "paper",
+    "quote": "another indication for long-term anticoagulation therapy",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "paper",
+    "quote": "calculated creatinine clearance (CrCL) <25 mL/min",
+    "note": ""
+   },
+   "P3": {
+    "label": "E",
+    "src": "paper",
+    "quote": "dual antiplatelet therapy, treatment with aspirin at a dosage of more than 165 mg daily",
+    "note": ""
+   }
+  },
+  "NCT00440193": {
+   "P1": {
+    "label": "E",
+    "src": "registry",
+    "quote": "Other indication for VKA than DVT and/or PE",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "paper",
+    "quote": "creatinine clearance (CrCl) <30 mL/min",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   }
+  },
+  "NCT01131676": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "registry",
+    "quote": "Impaired renal function, defined as Glomerular Filtration Rate <30 ml/min",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "ACS within 2 months; hers 70 days"
+   }
+  },
+  "NCT03057977": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "eGFR 28 >= 20"
+   },
+   "P3": {
+    "label": "E",
+    "src": "paper",
+    "quote": "stroke or TIA in past 90 days prior to Visit 1",
+    "note": ""
+   }
+  },
+  "NCT03057951": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "eGFR 28 >= 20"
+   },
+   "P3": {
+    "label": "E",
+    "src": "paper",
+    "quote": "stroke or TIA in past 90 days prior to Visit 1",
+    "note": ""
+   }
+  },
+  "NCT03036124": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "registry",
+    "quote": "eGFR ≥30 mL/min/1.73 m^2 (CKD-EPI formula) at enrolment (visit 1)",
+    "note": ""
+   },
+   "P3": {
+    "label": "E",
+    "src": "registry",
+    "quote": "MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment",
+    "note": ""
+   }
+  },
+  "NCT03619213": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "eGFR 28 >= 25"
+   },
+   "P3": {
+    "label": "E",
+    "src": "registry",
+    "quote": "MI, unstable angina, coronary revascularization (percutaneous coronary intervention (PCI) or coronary artery bypass grafting (CABG)), ablation of atrial flutter/fibrillation, valve repair/replacement within 12 weeks prior to enrolment",
+    "note": ""
+   }
+  },
+  "NCT01730534": {
+   "P1": {
+    "label": "E",
+    "src": "paper",
+    "quote": "CrCl < 60 ml/min (based on the Cockroft-Gault equation)",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "paper",
+    "quote": "CrCl < 60 ml/min (based on the Cockroft-Gault equation)",
+    "note": ""
+   },
+   "P3": {
+    "label": "E",
+    "src": "paper",
+    "quote": "CrCl < 60 ml/min (based on the Cockroft-Gault equation)",
+    "note": ""
+   }
+  },
+  "NCT03036150": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "eGFR 28 within 25-75"
+   },
+   "P3": {
+    "label": "E",
+    "src": "registry",
+    "quote": "MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment",
+    "note": ""
+   }
+  },
+  "NCT02065791": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "paper",
+    "quote": "30 to <90 mL/min/1.73m2 (as determined using the CKD-EPI equation)",
+    "note": "protocol renders ≥ as a Symbol-font glyph (U+F0B3) before 30"
+   },
+   "P3": {
+    "label": "E",
+    "src": "paper",
+    "quote": "Myocardial infarction, unstable angina, revascularization procedure (eg, stent or bypass graft surgery), or cerebrovascular accident within 12 weeks before randomization",
+    "note": ""
+   }
+  },
+  "NCT00239681": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "open text silent on creatinine"
+   },
+   "P3": {
+    "label": "E",
+    "src": "registry",
+    "quote": "History of cardiovascular or cerebrovascular events",
+    "note": ""
+   }
+  },
+  "NCT00147602": {
+   "P1": {
+    "label": "E",
+    "src": "paper",
+    "quote": "patients with atrial fibrillation, cardiac sources of embolism and subarachnoid hemorrhage were excluded",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P3": {
+    "label": "E",
+    "src": "registry",
+    "quote": "coronary heart disease",
+    "note": ""
+   }
+  },
+  "NCT00202878": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "paper",
+    "quote": "creatinine clearance <30 ml/min",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "assumed new ACS"
+   }
+  },
+  "NCT01764633": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "registry",
+    "quote": "Male or female ≥ 40 to ≤ 85 years of age",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   }
+  },
+  "NCT01663402": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "paper",
+    "quote": "eGFR <30 mL/min/1.73 m² according to 4-variable MDRD Study equation",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "index ACS 10 weeks ago qualifies"
+   }
+  },
+  "NCT01206062": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "eGFR 28 >= 20"
+   },
+   "P3": {
+    "label": "E",
+    "src": "registry",
+    "quote": "Cardiovascular event or procedure (as defined above as clinical CVD for study entry) or hospitalization for unstable angina within last 3 months",
+    "note": ""
+   }
+  },
+  "NCT00122811": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "creatinine 106 <= 150 umol/l"
+   },
+   "P2": {
+    "label": "E",
+    "src": "registry",
+    "quote": "Renal failure (serum creatinine of more than 150 µmol/l).",
+    "note": ""
+   },
+   "P3": {
+    "label": "E",
+    "src": "registry",
+    "quote": "Aged 80 or older",
+    "note": ""
+   }
+  },
+  "NCT03015311": {
+   "P1": {
+    "label": "E",
+    "src": "registry",
+    "quote": "An age of 60 - 80 years old",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "registry",
+    "quote": "An age of 60 - 80 years old",
+    "note": ""
+   },
+   "P3": {
+    "label": "E",
+    "src": "registry",
+    "quote": "Hospitalization for myocardial infarction or unstable angina within the previous 6 months",
+    "note": ""
+   }
+  },
+  "NCT01035255": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "registry",
+    "quote": "Estimated GFR < 30 mL/min/1.73m2 as measured by the simplified MDRD formula",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "open text silent on recent ACS; real protocol may exclude"
+   }
+  },
+  "NCT02540993": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "eGFR 28 >= 25"
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "ACS window 30 days"
+   }
+  },
+  "NCT00089791": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "registry",
+    "quote": "Women who are 60 to 90 years of age may be eligible to participate",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   }
+  },
+  "NCT00049829": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "registry",
+    "quote": "Female, 65-89 years old",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   }
+  },
+  "NCT01575834": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "anticoagulant exclusion only in bone-biopsy substudy"
+   },
+   "P2": {
+    "label": "E",
+    "src": "registry",
+    "quote": "Postmenopausal women with osteoporosis",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   }
+  },
+  "NCT01631214": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "MDRD-derived clearance ~43 >= 35"
+   },
+   "P2": {
+    "label": "E",
+    "src": "paper",
+    "quote": "Ambulatory postmenopausal women, age ≥ 55 to ≤ 90 years at randomization",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   }
+  },
+  "NCT01343004": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "registry",
+    "quote": "postmenopausal (≥ 5 years) women from 50 to 85 years of age (inclusive)",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   }
+  },
+  "NCT01720446": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "only dialysis excluded"
+   },
+   "P3": {
+    "label": "E",
+    "src": "registry",
+    "quote": "Acute coronary or cerebro-vascular event within 90 days prior to randomisation",
+    "note": ""
+   }
+  },
+  "NCT01179048": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   }
+  },
+  "NCT01394952": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "eGFR 28 >= 15"
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "ACS window 2 months"
+   }
+  },
+  "NCT03574597": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "not ESRD"
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "event window 60 days"
+   }
+  },
+  "NCT00478205": {
+   "P1": {
+    "label": "U",
+    "src": "registry",
+    "quote": "clinically significant, active gastrointestinal, renal, hepatic, respiratory, endocrine, or cardiovascular system disease",
+    "note": "judgment: vague; AF+CKD3a"
+   },
+   "P2": {
+    "label": "U",
+    "src": "registry",
+    "quote": "clinically significant, active gastrointestinal, renal, hepatic, respiratory, endocrine, or cardiovascular system disease",
+    "note": "judgment: CKD4"
+   },
+   "P3": {
+    "label": "U",
+    "src": "registry",
+    "quote": "clinically significant, active gastrointestinal, renal, hepatic, respiratory, endocrine, or cardiovascular system disease",
+    "note": "judgment: MI 70 days ago"
+   }
+  },
+  "NCT03887455": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "anticoagulants allowed if stable"
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "judgment: stable CKD not \"not stably controlled\""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "judgment"
+   }
+  },
+  "NCT04437511": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "paper",
+    "quote": "60 to 85 years of age inclusive",
+    "note": ""
+   },
+   "P3": {
+    "label": "U",
+    "src": "paper",
+    "quote": "Current serious or unstable illnesses including cardiovascular",
+    "note": "judgment: MI 70 days ago"
+   }
+  },
+  "NCT00391872": {
+   "P1": {
+    "label": "E",
+    "src": "paper",
+    "quote": "need for oral anticoagulation treatment",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "not on dialysis"
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "assumed new ACS"
+   }
+  },
+  "NCT02861534": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "eGFR 28 >= 15"
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": "ACS/PCI window 60 days"
+   }
+  },
+  "NCT02216214": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "E",
+    "src": "registry",
+    "quote": "severe renal impairment defined as estimated creatinine clearance less than 29 mL/min",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   }
+  },
+  "NCT04886596": {
+   "P1": {
+    "label": "U",
+    "src": "registry",
+    "quote": "Any medical condition that in the judgment of the investigator would make intramuscular injection unsafe",
+    "note": "judgment: warfarin and IM injection"
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   }
+  },
+  "NCT01165229": {
+   "P1": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P2": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   },
+   "P3": {
+    "label": "N",
+    "src": "",
+    "quote": "",
+    "note": ""
+   }
+  }
+ }
+}

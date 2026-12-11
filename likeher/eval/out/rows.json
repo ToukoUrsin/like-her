@@ -1,0 +1,1601 @@
+[
+ {
+  "nct": "NCT00412984",
+  "trial": "ARISTOTLE",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT00412984",
+  "trial": "ARISTOTLE",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "N",
+  "B": "E",
+  "why": [
+   "E kidney: severe renal insufficiency (serum creatinine >2.5 mg/dL [221 \u03bcmol/L] or calculated creatinine cleara"
+  ]
+ },
+ {
+  "nct": "NCT00412984",
+  "trial": "ARISTOTLE",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "N",
+  "B": "E",
+  "why": [
+   "E antiplatelet: need for aspirin >165 mg/d or both aspirin and clopidogrel"
+  ]
+ },
+ {
+  "nct": "NCT00403767",
+  "trial": "ROCKET AF",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT00403767",
+  "trial": "ROCKET AF",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "N",
+  "B": "E",
+  "why": [
+   "E kidney: severe renal insufficiency (creatinine clearance <30 mL/min)"
+  ]
+ },
+ {
+  "nct": "NCT00403767",
+  "trial": "ROCKET AF",
+  "p": "P3",
+  "gold": "N",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "N",
+  "B": "N",
+  "why": [
+   "E antiplatelet: concurrent antithrombotic drugs other than aspirin (\u2264100 mg/day as monotherapy was allowed)"
+  ]
+ },
+ {
+  "nct": "NCT00262600",
+  "trial": "RE-LY",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT00262600",
+  "trial": "RE-LY",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E kidney: Severe renal impairment (estimated creatinine clearance <=30 mL/min)"
+  ]
+ },
+ {
+  "nct": "NCT00262600",
+  "trial": "RE-LY",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT00781391",
+  "trial": "ENGAGE AF",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT00781391",
+  "trial": "ENGAGE AF",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "N",
+  "B": "E",
+  "why": [
+   "E kidney: an estimated creatinine clearance (CrCl) <30 mL/min"
+  ]
+ },
+ {
+  "nct": "NCT00781391",
+  "trial": "ENGAGE AF",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "N",
+  "B": "E",
+  "why": [
+   "E antiplatelet: need for dual antiplatelet therapy"
+  ]
+ },
+ {
+  "nct": "NCT00643201",
+  "trial": "AMPLIFY",
+  "p": "P1",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "U",
+  "B": "E",
+  "why": [
+   "E anticoagulant: an indication other than VTE for which long-term anticoagulation was planned"
+  ]
+ },
+ {
+  "nct": "NCT00643201",
+  "trial": "AMPLIFY",
+  "p": "P2",
+  "gold": "E",
+  "ours": "U",
+  "ours_regonly": "U",
+  "ours_no_dates": "U",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "U kidney: Significantly impaired kidney or liver function",
+   "U kidney: calculated creatinine clearance (CrCl) <25 mL/min"
+  ]
+ },
+ {
+  "nct": "NCT00643201",
+  "trial": "AMPLIFY",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "U",
+  "B": "E",
+  "why": [
+   "E antiplatelet: dual antiplatelet therapy"
+  ]
+ },
+ {
+  "nct": "NCT00440193",
+  "trial": "EINSTEIN",
+  "p": "P1",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": null,
+  "why": [
+   "E anticoagulant: Other indication for VKA than DVT and/or PE"
+  ]
+ },
+ {
+  "nct": "NCT00440193",
+  "trial": "EINSTEIN",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "N",
+  "B": null,
+  "why": [
+   "E kidney: creatinine clearance (CrCl) <30 mL/min"
+  ]
+ },
+ {
+  "nct": "NCT00440193",
+  "trial": "EINSTEIN",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT01131676",
+  "trial": "EMPA-REG OUTCOME",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01131676",
+  "trial": "EMPA-REG OUTCOME",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E kidney: Impaired renal function, defined as Glomerular Filtration Rate <30 ml/min (severe renal impairment, ",
+   "E kidney: an estimated glomerular filtration rate (eGFR) according to the Modification of Diet in Renal Diseas"
+  ]
+ },
+ {
+  "nct": "NCT01131676",
+  "trial": "EMPA-REG OUTCOME",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT03057977",
+  "trial": "EMPEROR-Reduced",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT03057977",
+  "trial": "EMPEROR-Reduced",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT03057977",
+  "trial": "EMPEROR-Reduced",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "U",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E other: Myocardial infarction, coronary artery bypass graft surgery, or other major cardiovascular surgery, "
+  ]
+ },
+ {
+  "nct": "NCT03057951",
+  "trial": "EMPEROR-Preserved",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT03057951",
+  "trial": "EMPEROR-Preserved",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT03057951",
+  "trial": "EMPEROR-Preserved",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "U",
+  "A": "E",
+  "B": null,
+  "why": [
+   "E other: Myocardial infarction, coronary artery bypass graft surgery or other major cardiovascular surgery, s"
+  ]
+ },
+ {
+  "nct": "NCT03036124",
+  "trial": "DAPA-HF",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT03036124",
+  "trial": "DAPA-HF",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E kidney: eGFR \u226530 mL/min/1.73 m^2",
+   "E kidney: Severe (eGFR <30 mL/min/1.73 m^2 by CKD-EPI), unstable or rapidly progressing renal disease at the t"
+  ]
+ },
+ {
+  "nct": "NCT03036124",
+  "trial": "DAPA-HF",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "U",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E other: MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment"
+  ]
+ },
+ {
+  "nct": "NCT03619213",
+  "trial": "DELIVER",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT03619213",
+  "trial": "DELIVER",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT03619213",
+  "trial": "DELIVER",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "U",
+  "A": "E",
+  "B": null,
+  "why": [
+   "E other: MI, unstable angina, coronary revascularization (percutaneous coronary intervention (PCI) or coronar"
+  ]
+ },
+ {
+  "nct": "NCT01730534",
+  "trial": "DECLARE",
+  "p": "P1",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "N",
+  "B": null,
+  "why": [
+   "E kidney: CrCl < 60 ml/min"
+  ]
+ },
+ {
+  "nct": "NCT01730534",
+  "trial": "DECLARE",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "N",
+  "B": null,
+  "why": [
+   "E kidney: CrCl < 60 ml/min"
+  ]
+ },
+ {
+  "nct": "NCT01730534",
+  "trial": "DECLARE",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "N",
+  "B": null,
+  "why": [
+   "E kidney: CrCl < 60 ml/min"
+  ]
+ },
+ {
+  "nct": "NCT03036150",
+  "trial": "DAPA-CKD",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT03036150",
+  "trial": "DAPA-CKD",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT03036150",
+  "trial": "DAPA-CKD",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "U",
+  "A": "E",
+  "B": null,
+  "why": [
+   "E other: MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment"
+  ]
+ },
+ {
+  "nct": "NCT02065791",
+  "trial": "CREDENCE",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT02065791",
+  "trial": "CREDENCE",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E kidney: Type 2 diabetes mellitus with a hemoglobin A1c (HbA1c) greater than or equal to (>=) 6.5 percent (%)"
+  ]
+ },
+ {
+  "nct": "NCT02065791",
+  "trial": "CREDENCE",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": "E",
+  "why": [
+   "E other: Myocardial infarction, unstable angina, revascularization procedure (eg, stent or bypass graft surge"
+  ]
+ },
+ {
+  "nct": "NCT00239681",
+  "trial": "JUPITER",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT00239681",
+  "trial": "JUPITER",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT00239681",
+  "trial": "JUPITER",
+  "p": "P3",
+  "gold": "E",
+  "ours": "U",
+  "ours_regonly": "U",
+  "ours_no_dates": "U",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "U other: History of cardiovascular or cerebrovascular events"
+  ]
+ },
+ {
+  "nct": "NCT00147602",
+  "trial": "SPARCL",
+  "p": "P1",
+  "gold": "E",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT00147602",
+  "trial": "SPARCL",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT00147602",
+  "trial": "SPARCL",
+  "p": "P3",
+  "gold": "E",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "E",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT00202878",
+  "trial": "IMPROVE-IT",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT00202878",
+  "trial": "IMPROVE-IT",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "N",
+  "B": "E",
+  "why": [
+   "E kidney: creatinine clearance <30 ml/min"
+  ]
+ },
+ {
+  "nct": "NCT00202878",
+  "trial": "IMPROVE-IT",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "E",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01764633",
+  "trial": "FOURIER",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT01764633",
+  "trial": "FOURIER",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": null,
+  "why": [
+   "E age: Male or female \u2265 40 to \u2264 85 years of age"
+  ]
+ },
+ {
+  "nct": "NCT01764633",
+  "trial": "FOURIER",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT01663402",
+  "trial": "ODYSSEY OUTCOMES",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "E",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01663402",
+  "trial": "ODYSSEY OUTCOMES",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E kidney: eGFR <30 mL/min/1.73 m\u00b2"
+  ]
+ },
+ {
+  "nct": "NCT01663402",
+  "trial": "ODYSSEY OUTCOMES",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01206062",
+  "trial": "SPRINT",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01206062",
+  "trial": "SPRINT",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01206062",
+  "trial": "SPRINT",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "U",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E other: Cardiovascular event or procedure (as defined above as clinical CVD for study entry) or hospitalizat"
+  ]
+ },
+ {
+  "nct": "NCT00122811",
+  "trial": "HYVET",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT00122811",
+  "trial": "HYVET",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": null,
+  "why": [
+   "E kidney: Renal failure (serum creatinine of more than 150 \u00b5mol/l)"
+  ]
+ },
+ {
+  "nct": "NCT00122811",
+  "trial": "HYVET",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": null,
+  "why": [
+   "E age: Aged 80 or older",
+   "E age: Patients must be over the age of 80"
+  ]
+ },
+ {
+  "nct": "NCT03015311",
+  "trial": "STEP",
+  "p": "P1",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E age: An age of 60 - 80 years old"
+  ]
+ },
+ {
+  "nct": "NCT03015311",
+  "trial": "STEP",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E age: An age of 60 - 80 years old",
+   "E kidney: Lab tests indicating abnormal liver or kidney function (ALT more than 3 times the upper limit of nor"
+  ]
+ },
+ {
+  "nct": "NCT03015311",
+  "trial": "STEP",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "U",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E other: Hospitalization for myocardial infarction or unstable angina within the previous 6 months",
+   "E other: Coronary revascularization (PCI or CABG) within the previous 12 months"
+  ]
+ },
+ {
+  "nct": "NCT01035255",
+  "trial": "PARADIGM-HF",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT01035255",
+  "trial": "PARADIGM-HF",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": null,
+  "why": [
+   "E kidney: Estimated GFR < 30 mL/min/1.73m2 as measured by the simplified MDRD formula"
+  ]
+ },
+ {
+  "nct": "NCT01035255",
+  "trial": "PARADIGM-HF",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT02540993",
+  "trial": "FIDELIO-DKD",
+  "p": "P1",
+  "gold": "N",
+  "ours": "U",
+  "ours_regonly": "U",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": "N",
+  "why": [
+   "U kidney: Known significant non-diabetic renal disease, including clinically relevant renal artery stenosis",
+   "U kidney: Known significant non-diabetic renal disease, including clinically relevant renal artery"
+  ]
+ },
+ {
+  "nct": "NCT02540993",
+  "trial": "FIDELIO-DKD",
+  "p": "P2",
+  "gold": "N",
+  "ours": "U",
+  "ours_regonly": "U",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": "N",
+  "why": [
+   "U kidney: Known significant non-diabetic renal disease, including clinically relevant renal artery stenosis",
+   "U kidney: Known significant non-diabetic renal disease, including clinically relevant renal artery"
+  ]
+ },
+ {
+  "nct": "NCT02540993",
+  "trial": "FIDELIO-DKD",
+  "p": "P3",
+  "gold": "N",
+  "ours": "U",
+  "ours_regonly": "U",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": "N",
+  "why": [
+   "U kidney: Known significant non-diabetic renal disease, including clinically relevant renal artery stenosis",
+   "U kidney: Known significant non-diabetic renal disease, including clinically relevant renal artery"
+  ]
+ },
+ {
+  "nct": "NCT00089791",
+  "trial": "FREEDOM",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT00089791",
+  "trial": "FREEDOM",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E other: Women who are 60 to 90 years of age may be eligible to participate"
+  ]
+ },
+ {
+  "nct": "NCT00089791",
+  "trial": "FREEDOM",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT00049829",
+  "trial": "HORIZON",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT00049829",
+  "trial": "HORIZON",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E other: Female, 65-89 years old"
+  ]
+ },
+ {
+  "nct": "NCT00049829",
+  "trial": "HORIZON",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01575834",
+  "trial": "FRAME",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "E",
+  "why": []
+ },
+ {
+  "nct": "NCT01575834",
+  "trial": "FRAME",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E other: Postmenopausal women with osteoporosis, defined as low bone mineral density (BMD T-score at the tota"
+  ]
+ },
+ {
+  "nct": "NCT01575834",
+  "trial": "FRAME",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01631214",
+  "trial": "ARCH",
+  "p": "P1",
+  "gold": "N",
+  "ours": "E",
+  "ours_regonly": "N",
+  "ours_no_dates": "E",
+  "A": "N",
+  "B": "N",
+  "why": [
+   "E kidney: derived creatinine clearance of < 35 mL/min"
+  ]
+ },
+ {
+  "nct": "NCT01631214",
+  "trial": "ARCH",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E other: Postmenopausal women who meet at least one of the following bone mineral density (BMD) and fracture ",
+   "E kidney: derived creatinine clearance of < 35 mL/min"
+  ]
+ },
+ {
+  "nct": "NCT01631214",
+  "trial": "ARCH",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01343004",
+  "trial": "ACTIVE",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "E",
+  "B": "E",
+  "why": []
+ },
+ {
+  "nct": "NCT01343004",
+  "trial": "ACTIVE",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E age: Healthy ambulatory postmenopausal (\u2265 5 years) women from 50 to 85 years of age (inclusive) with a di",
+   "E other: Healthy ambulatory postmenopausal (\u2265 5 years) women from 50 to 85 years of age (inclusive) with a di"
+  ]
+ },
+ {
+  "nct": "NCT01343004",
+  "trial": "ACTIVE",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "E",
+  "B": "E",
+  "why": []
+ },
+ {
+  "nct": "NCT01720446",
+  "trial": "SUSTAIN-6",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01720446",
+  "trial": "SUSTAIN-6",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01720446",
+  "trial": "SUSTAIN-6",
+  "p": "P3",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "U",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E other: Acute coronary or cerebro-vascular event within 90 days prior to randomisation"
+  ]
+ },
+ {
+  "nct": "NCT01179048",
+  "trial": "LEADER",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01179048",
+  "trial": "LEADER",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01179048",
+  "trial": "LEADER",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01394952",
+  "trial": "REWIND",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT01394952",
+  "trial": "REWIND",
+  "p": "P2",
+  "gold": "N",
+  "ours": "U",
+  "ours_regonly": "U",
+  "ours_no_dates": "U",
+  "A": "E",
+  "B": null,
+  "why": [
+   "U kidney: History of pancreatitis, hepatic insufficiency , chronic renal failure or of C-cell thyroid disorder"
+  ]
+ },
+ {
+  "nct": "NCT01394952",
+  "trial": "REWIND",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT03574597",
+  "trial": "SELECT",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT03574597",
+  "trial": "SELECT",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT03574597",
+  "trial": "SELECT",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT00478205",
+  "trial": "donepezil 23 mg",
+  "p": "P1",
+  "gold": "U",
+  "ours": "U",
+  "ours_regonly": "U",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": "N",
+  "why": [
+   "U kidney: Patients with evidence of clinically significant, active gastrointestinal, renal, hepatic, respirato"
+  ]
+ },
+ {
+  "nct": "NCT00478205",
+  "trial": "donepezil 23 mg",
+  "p": "P2",
+  "gold": "U",
+  "ours": "U",
+  "ours_regonly": "U",
+  "ours_no_dates": "U",
+  "A": "U",
+  "B": "U",
+  "why": [
+   "U kidney: Patients with evidence of clinically significant, active gastrointestinal, renal, hepatic, respirato"
+  ]
+ },
+ {
+  "nct": "NCT00478205",
+  "trial": "donepezil 23 mg",
+  "p": "P3",
+  "gold": "U",
+  "ours": "U",
+  "ours_regonly": "U",
+  "ours_no_dates": "U",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "U kidney: Patients with evidence of clinically significant, active gastrointestinal, renal, hepatic, respirato"
+  ]
+ },
+ {
+  "nct": "NCT03887455",
+  "trial": "Clarity AD",
+  "p": "P1",
+  "gold": "N",
+  "ours": "U",
+  "ours_regonly": "U",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": "N",
+  "why": [
+   "U kidney: Any other medical conditions (example, cardiac, respiratory, gastrointestinal, renal disease) which "
+  ]
+ },
+ {
+  "nct": "NCT03887455",
+  "trial": "Clarity AD",
+  "p": "P2",
+  "gold": "N",
+  "ours": "U",
+  "ours_regonly": "U",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": "N",
+  "why": [
+   "U kidney: Any other medical conditions (example, cardiac, respiratory, gastrointestinal, renal disease) which "
+  ]
+ },
+ {
+  "nct": "NCT03887455",
+  "trial": "Clarity AD",
+  "p": "P3",
+  "gold": "N",
+  "ours": "U",
+  "ours_regonly": "U",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": "N",
+  "why": [
+   "U kidney: Any other medical conditions (example, cardiac, respiratory, gastrointestinal, renal disease) which "
+  ]
+ },
+ {
+  "nct": "NCT04437511",
+  "trial": "TRAILBLAZER-ALZ 2",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT04437511",
+  "trial": "TRAILBLAZER-ALZ 2",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E age: 85 Years"
+  ]
+ },
+ {
+  "nct": "NCT04437511",
+  "trial": "TRAILBLAZER-ALZ 2",
+  "p": "P3",
+  "gold": "U",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "U",
+  "why": []
+ },
+ {
+  "nct": "NCT00391872",
+  "trial": "PLATO",
+  "p": "P1",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": null,
+  "why": [
+   "E anticoagulant: Persons who are being treated with blood clotting agents that cannot be stopped"
+  ]
+ },
+ {
+  "nct": "NCT00391872",
+  "trial": "PLATO",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT00391872",
+  "trial": "PLATO",
+  "p": "P3",
+  "gold": "N",
+  "ours": "U",
+  "ours_regonly": "U",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": null,
+  "why": [
+   "U other: Persons who have already been treated with an invasive (angioplasty) procedure for the current episo"
+  ]
+ },
+ {
+  "nct": "NCT02861534",
+  "trial": "VICTORIA",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT02861534",
+  "trial": "VICTORIA",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT02861534",
+  "trial": "VICTORIA",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "U",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT02216214",
+  "trial": "PILLAR",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT02216214",
+  "trial": "PILLAR",
+  "p": "P2",
+  "gold": "E",
+  "ours": "E",
+  "ours_regonly": "E",
+  "ours_no_dates": "E",
+  "A": "E",
+  "B": "E",
+  "why": [
+   "E kidney: Subject has severe renal impairment defined as estimated creatinine clearance less than 29 mL/min de"
+  ]
+ },
+ {
+  "nct": "NCT02216214",
+  "trial": "PILLAR",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT04886596",
+  "trial": "AReSVi-006",
+  "p": "P1",
+  "gold": "U",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT04886596",
+  "trial": "AReSVi-006",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT04886596",
+  "trial": "AReSVi-006",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": "N",
+  "why": []
+ },
+ {
+  "nct": "NCT01165229",
+  "trial": "ZOE-70",
+  "p": "P1",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT01165229",
+  "trial": "ZOE-70",
+  "p": "P2",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ },
+ {
+  "nct": "NCT01165229",
+  "trial": "ZOE-70",
+  "p": "P3",
+  "gold": "N",
+  "ours": "N",
+  "ours_regonly": "N",
+  "ours_no_dates": "N",
+  "A": "N",
+  "B": null,
+  "why": []
+ }
+]

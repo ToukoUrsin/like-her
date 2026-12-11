@@ -1,0 +1,140 @@
+{
+ "nct": "NCT02993406",
+ "acronym": "CLEAR Outcomes",
+ "title": "Evaluation of Major Cardiovascular Events in Participants With, or at High Risk for, Cardiovascular Disease Who Are Statin Intolerant Treated With Bempedoic Acid (ETC-1002) or Placebo",
+ "official_title": "A Randomized, Double-blind, Placebo-controlled Study to Assess the Effects of Bempedoic Acid (ETC-1002) on the Occurrence of Major Cardiovascular Events in Patients With, or at High Risk for, Cardiovascular Disease Who Are Statin Intolerant",
+ "drugs": [
+  "bempedoic acid"
+ ],
+ "comparator": "Placebo Comparator",
+ "condition": "Cardiovascular Diseases, Statin Adverse Reaction",
+ "enrollment": 13970,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2022-11-07",
+ "sponsor": "Esperion Therapeutics, Inc.",
+ "registry_url": "https://clinicaltrials.gov/study/NCT02993406",
+ "eligibility_text": "Inclusion Criteria:\n\n* Age between 18 and 85 years\n* History of, or at high risk for, cardiovascular disease (CVD) including coronary artery disease, symptomatic peripheral arterial disease, cerebrovascular atherosclerotic disease, or at high risk for a cardiovascular event\n* Participant-reported SI due to an adverse safety effect that started or increased during statin therapy and resolved or improved when statin therapy was discontinued resulting in an inability to tolerate:\n\n  * 2 or more statins at any dose, or\n  * 1 statin at any dose and unwilling to attempt a second statin or advised by a physician to not attempt a second statin.\n\nPlease note that participants currently tolerating very low dose statin therapy (an average daily dose of rosuvastatin <5 mg, atorvastatin <10 mg, simvastatin <10 mg, lovastatin <20 mg, pravastatin <40 mg, fluvastatin <40 mg, or pitavastatin <2 mg) are considered to be intolerant to that low dose statin. Patients may continue taking very low dose statin therapy throughout the study provided that it is stable (used for at least 4 weeks prior to screening) and well tolerated.\n\n* Written confirmation by both participant and investigator that the participant is statin intolerant as defined above, aware of the benefit of statin use to reduce the risk of MACE including death, and also aware that many other participants who are unable to tolerate a statin are able to tolerate a different statin or dose.\n* Men and nonpregnant, nonlactating women\n* Fasting blood LDL-cholesterol ≥ 100 (2.6 mmol/L) at screening\n\nExclusion Criteria:\n\n* Fasting blood triglycerides greater than 500 mg/dL (5.6 mmol/L) at screening\n* Recent (within 90 days of screening) history of major cardiovascular events, transient ischemic attack (TIA), or unstable or symptomatic cardiac arrhythmia\n* History of severe heart failure\n* Uncontrolled hypertension or uncontrolled diabetes",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": "85 Years"
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 65.5,
+  "sd": 9,
+  "bands": [],
+  "of": 13970,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC11502636, PMC12074766, PMC5588987",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Age between 18 and 85 years",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02993406",
+   "verified": true,
+   "id": "NCT02993406-r1"
+  },
+  {
+   "quote": "Age between 18 and 85 years",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<=",
+   "value": 85,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02993406",
+   "verified": true,
+   "id": "NCT02993406-r2"
+  },
+  {
+   "quote": "Recent (within 90 days of screening) history of major cardiovascular events, transient ischemic attack (TIA), or unstable or symptomatic cardiac arrhythmia",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02993406",
+   "verified": true,
+   "id": "NCT02993406-r3"
+  },
+  {
+   "quote": "Recent (within 90 days of screening) history of major cardiovascular events, transient ischemic attack (TIA), or unstable or symptomatic cardiac arrhythmia",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02993406",
+   "verified": true,
+   "id": "NCT02993406-r4"
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2025)",
+  "year": 2025,
+  "source_type": "paper",
+  "pmcid": "PMC12074766",
+  "doi": "10.1161/JAHA.124.037898",
+  "title": "Bempedoic Acid for Prevention of Cardiovascular Events in People With Obesity: A CLEAR Outcomes Subset Analysis",
+  "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12074766/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC12074766/",
+  "hop_rule": null,
+  "hop_dim": null,
+  "text_sha256": "8903deef943f675c04123d9592ff9cd4f45b9c61b865aff307e247b279dd8b11"
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:06Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "ascvd",
+  "label": "heart or artery disease, or high risk, statin intolerant",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who had heart or artery disease, or were at high risk of a cardiovascular event",
+  "quote": "History of, or at high risk for, cardiovascular disease (CVD) including coronary artery disease, symptomatic peripheral arterial disease, cerebrovascular atherosclerotic disease, or at high risk for a cardiovascular event",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT02993406",
+  "verified": true
+ },
+ "finished": {
+  "year": 2022,
+  "date": "2022-11-07",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

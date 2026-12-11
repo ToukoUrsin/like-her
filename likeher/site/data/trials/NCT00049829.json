@@ -1,0 +1,116 @@
+{
+ "nct": "NCT00049829",
+ "acronym": "HORIZON-PFT",
+ "title": "HORIZON-PFT: Pivotal Fracture Trial",
+ "official_title": "HORIZON-PFT: Pivotal Fracture Trial",
+ "drugs": [
+  "zoledronic acid"
+ ],
+ "comparator": null,
+ "condition": "Osteoporosis",
+ "enrollment": 7700,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": null,
+ "sponsor": "Novartis Pharmaceuticals",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00049829",
+ "eligibility_text": "Inclusion Criteria:\n\n* Female, 65-89 years old\n* No history of severe liver, kidney or eye disease\n\nExclusion Criteria:\n\n* Current bisphosphonate users such as Aredia® (pamidronate), Didronel® (etidronate), Fosamax® (alendronate), Actonel® (risedronate), Skelid® (tiludronate)\n* Using hip protectors\n\nOther protocol-defined inclusion/exclusion criteria may apply.",
+ "registry_ages": {
+  "min": "65 Years",
+  "max": "89 Years"
+ },
+ "sex": "FEMALE",
+ "age_baseline": null,
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC8743584",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Female, 65-89 years old",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 65,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00049829",
+   "verified": true,
+   "id": "NCT00049829-r1"
+  },
+  {
+   "quote": "Female, 65-89 years old",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<=",
+   "value": 89,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00049829",
+   "verified": true,
+   "id": "NCT00049829-r2"
+  },
+  {
+   "quote": "Female, 65-89 years old",
+   "dim": "other",
+   "kind": "include",
+   "field": "sex",
+   "op": "has",
+   "value": "female",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00049829",
+   "verified": true,
+   "id": "NCT00049829-r3"
+  },
+  {
+   "quote": "No history of severe liver, kidney or eye disease",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "kidney_qualitative",
+   "op": "has",
+   "value": "severe",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00049829",
+   "verified": true,
+   "id": "NCT00049829-r4"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "group": "older_adults",
+ "group_label": "made for older adults",
+ "older_adults": {
+  "why": "the registry's minimum age is 65",
+  "min_age": 65
+ },
+ "indication": {
+  "key": "osteoporosis",
+  "label": "osteoporosis",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "finished": {
+  "year": 2006,
+  "date": "2006-06",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

@@ -1,0 +1,89 @@
+{
+ "_about": "rule.plain for rules whose page line (eligibility.js ruleWords) would say more than the quote (found by audit_plain.mjs). Each line says only what the trial's own words say. Keyed by NCT + the start of the quote + field.",
+ "items": [
+  {
+   "nct": "NCT00122811",
+   "quote": "no evidence of renal failure",
+   "field": "kidney_qualitative",
+   "plain": "took only people with no sign of kidney failure (it gives no number)"
+  },
+  {
+   "nct": "NCT00202878",
+   "quote": "stroke or transient ischemic attack",
+   "field": "event_qualitative",
+   "plain": "kept out some people who had a stroke or a mini-stroke (TIA) (its exact words are below)"
+  },
+  {
+   "nct": "NCT00202878",
+   "quote": "stroke or transient ischemic attack",
+   "field": "conditions",
+   "plain": "kept out some people who had a stroke or a mini-stroke (TIA) (its exact words are below)"
+  },
+  {
+   "nct": "NCT00322153",
+   "quote": "clinically significant and active pulmonary",
+   "field": "kidney_qualitative",
+   "plain": "kept out people with clinically significant, active kidney disease (or other organ disease); it gives no number"
+  },
+  {
+   "nct": "NCT00440193",
+   "quote": "Legal lower age limitations",
+   "field": "age",
+   "plain": "took only people of legal adult age in their country (no age is named)"
+  },
+  {
+   "nct": "NCT00478205",
+   "quote": "clinically significant, active gastrointestinal",
+   "field": "kidney_qualitative",
+   "plain": "kept out people with clinically significant, active kidney disease (or other organ disease); it gives no number"
+  },
+  {
+   "nct": "NCT00643201",
+   "quote": "Significantly impaired kidney or liver function",
+   "field": "kidney_qualitative",
+   "plain": "kept out people with significantly impaired kidney or liver function; it gives no number"
+  },
+  {
+   "nct": "NCT01394952",
+   "quote": "chronic renal failure",
+   "field": "kidney_qualitative",
+   "plain": "kept out people with chronic kidney failure; it gives no number"
+  },
+  {
+   "nct": "NCT01709110",
+   "quote": "Significant impairment of hepatic or renal function",
+   "field": "kidney_qualitative",
+   "plain": "kept out people with significant impairment of kidney or liver function; it gives no number"
+  },
+  {
+   "nct": "NCT02540993",
+   "quote": "Known significant non-diabetic renal disease",
+   "field": "kidney_qualitative",
+   "plain": "kept out people with known significant kidney disease not caused by diabetes; it gives no number"
+  },
+  {
+   "nct": "NCT02551094",
+   "quote": "creatinine greater than 2 times the upper limit of normal",
+   "field": "kidney_qualitative",
+   "plain": "kept out people whose blood creatinine was more than 2 times the upper limit of normal"
+  },
+  {
+   "nct": "NCT04437511",
+   "quote": "cardiovascular, hepatic, renal,",
+   "field": "kidney_qualitative",
+   "plain": "kept out some people with kidney disease (or heart or liver disease); its exact words are below and give no number"
+  },
+  {
+   "nct": "NCT00123955",
+   "quote": "",
+   "field": "kidney_qualitative",
+   "plain": null
+  },
+  {
+   "nct": "NCT02545049",
+   "quote": "Confirmed significant non-diabetic renal disease",
+   "field": "kidney_qualitative",
+   "plain": "kept out people with confirmed significant kidney disease not caused by diabetes; it gives no number"
+  }
+ ]
+}

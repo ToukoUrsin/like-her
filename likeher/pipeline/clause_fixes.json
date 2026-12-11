@@ -1,0 +1,294 @@
+{
+ "_about": "Clause audit fixes (clause_audit.py flags; hand review). Each quote is the whole clause it comes from and is verified by code against its source; quote_short keeps the old cut quote. qualifier = the rule applies only to a subset the page does not ask about (E becomes U); allowance = the quote allows something; when = the rule applies to one sex only.",
+ "auto_registry_max_len": 400,
+ "keep": {
+  "NCT02551094-r2": "the quote is a whole list item; the 'unless ... Gilbert syndrome' allowance belongs to the bilirubin item before it",
+  "NCT00097591-r4": "whole list item after 'or'; vague bleeding-risk rule stays Unclear",
+  "NCT01179048-r1": "inclusion age floor is one of two OR options (50+ with disease, or 60+ with risk factors); the 50 floor is the lowest age the trial took",
+  "NCT02692716-r1": "same as above (50+ with disease, or 60+ with a risk factor)",
+  "NCT01720446-r1": "same as above",
+  "NCT02551094-r4": "whole list item"
+ },
+ "rules": {
+  "NCT00262600-r3": {
+   "quote": "Severe, disabling stroke within the previous 6 months, or any stroke within the previous 14 days",
+   "set": {
+    "field": "conditions",
+    "op": "has",
+    "value": "recent_stroke",
+    "within_days": 180,
+    "qualifier": "severe, disabling",
+    "plain": "took no one with a severe, disabling stroke in the last 6 months (how severe a stroke was is not asked here)"
+   },
+   "why": "quote cut to the first half; the severe, disabling part was ignored, so any stroke in 6 months showed as kept out (false exclusion at 20 days)"
+  },
+  "NCT00262600-r4": {
+   "quote": "Severe, disabling stroke within the previous 6 months, or any stroke within the previous 14 days",
+   "set": {
+    "field": "conditions",
+    "op": "has",
+    "value": "recent_stroke",
+    "within_days": 14,
+    "plain": "took no one with any stroke in the last 14 days"
+   },
+   "why": "second half was a vague rule; it is exact: any stroke within 14 days"
+  },
+  "NCT00262600-r2": {
+   "quote": "Prosthetic heart valves requiring anticoagulation per se, or hemodynamically relevant valve disease that is expected to require surgical intervention during the course of the study",
+   "why": "whole list item"
+  },
+  "NCT00097591-r2": {
+   "quote": "A person who has had an ischemic stroke within the last 3 months or a hemorrhagic stroke at any time in the past",
+   "why": "whole clause; a stroke of either kind in 3 months keeps a person out, so the 90-day rule stands"
+  },
+  "NCT00097591-r3": {
+   "quote": "A person who has had an ischemic stroke within the last 3 months or a hemorrhagic stroke at any time in the past",
+   "why": "whole clause"
+  },
+  "NCT00122811-r3": {
+   "quote": "Previous documented cerebral or subarachnoid haemorrhage in the last 6 months. (Ischaemic cerebral and cardiac events do not exclude, although the patient must be neurologically and cardiologically stable.)",
+   "set": {
+    "qualifier": "a bleed in or around the brain",
+    "plain": "took no one with a bleed in or around the brain in the last 6 months; ischaemic strokes did not keep people out (which kind hers was is not asked here)"
+   },
+   "why": "the rule is about brain bleeds only and the item says ischaemic events do not exclude; it was read as any stroke"
+  },
+  "NCT00239681-r1": {
+   "quote": "Men 50 years or older, women 60 years or older",
+   "set": {
+    "when": {
+     "field": "sex",
+     "value": "male"
+    },
+    "plain": "took only men aged 50 or older"
+   },
+   "why": "age floor differs by sex; the women's floor was dropped"
+  },
+  "NCT00403767-r3": {
+   "quote": "concurrent antithrombotic drugs other than aspirin (≤100 mg/day as monotherapy was allowed)",
+   "set": {
+    "plain": "took no one on blood-thinning or platelet drugs other than aspirin"
+   },
+   "why": "whole clause including its allowance"
+  },
+  "NCT00403767-r4": {
+   "quote": "concurrent antithrombotic drugs other than aspirin (≤100 mg/day as monotherapy was allowed)",
+   "set": {
+    "field": "meds",
+    "op": "has",
+    "value": "aspirin",
+    "qualifier": "above 100 mg a day",
+    "allowance": true,
+    "plain": "allowed aspirin up to 100 mg a day as the only platelet drug; her dose was not entered"
+   },
+   "why": "an allowance was shown as an exclusion of any platelet drug"
+  },
+  "NCT00412984-r2": {
+   "quote": "severe renal insufficiency (serum creatinine >2.5 mg/dL [221 μmol/L] or calculated creatinine clearance <25 mL/min by Cockroft-Gault)",
+   "why": "whole clause (two alternatives, each its own rule)"
+  },
+  "NCT00412984-r3": {
+   "quote": "severe renal insufficiency (serum creatinine >2.5 mg/dL [221 μmol/L] or calculated creatinine clearance <25 mL/min by Cockroft-Gault)",
+   "why": "whole clause"
+  },
+  "NCT00412984-r4": {
+   "quote": "conditions other than AF that required anticoagulation such as prosthetic heart valve",
+   "why": "whole clause"
+  },
+  "NCT00412984-r5": {
+   "quote": "need for aspirin >165 mg/d or both aspirin and clopidogrel",
+   "why": "whole clause (two alternatives, each its own rule)"
+  },
+  "NCT00412984-r6": {
+   "quote": "need for aspirin >165 mg/d or both aspirin and clopidogrel",
+   "why": "whole clause"
+  },
+  "NCT00412984-r7": {
+   "set": {
+    "field": "conditions",
+    "op": "has",
+    "value": "recent_stroke",
+    "within_days": 7,
+    "plain": "took no one with a stroke in the last 7 days"
+   },
+   "why": "an exact rule (any stroke within 7 days) was filed as a vague one"
+  },
+  "NCT03399370-r3": {
+   "quote": "the protocol was later amended to remove the eGFR criterion and to instead require no current or planned dialysis or kidney transplantation",
+   "why": "whole clause; the amendment removed the eGFR floor"
+  },
+  "NCT00418834-r2": {
+   "quote": "impaired renal function (creatinine ≥2.0 mg/d or a history of nephrotic range proteinuria)",
+   "why": "whole clause"
+  },
+  "NCT01131676-r5": {
+   "quote": "an estimated glomerular filtration rate (eGFR) according to the Modification of Diet in Renal Disease formula of ≥ 30 mL/min per 1.73 m2",
+   "why": "quote started mid-clause"
+  },
+  "NCT00643201-r5": {
+   "quote": "an indication other than VTE for which long-term anticoagulation was planned",
+   "why": "quote cut at a hyphen"
+  },
+  "NCT04437511-r3": {
+   "quote": "Current serious or unstable illnesses including cardiovascular, hepatic, renal, gastroenterologic, respiratory, endocrinologic, neurologic (other than AD), psychiatric, immunologic, or hematologic disease",
+   "why": "quote cut at a line break"
+  },
+  "NCT01394952-r5": {
+   "quote": "Have known chronic renal failure (defined as a known eGFR <15 mL/minute/1.73m2) or are on chronic dialysis at screening.",
+   "why": "quote started mid-clause"
+  },
+  "NCT01394952-r6": {
+   "quote": "Have known chronic renal failure (defined as a known eGFR <15 mL/minute/1.73m2) or are on chronic dialysis at screening.",
+   "why": "whole clause"
+  },
+  "NCT02065791-r5": {
+   "quote": "Myocardial infarction, unstable angina, revascularization procedure (eg, stent or bypass graft surgery), or cerebrovascular accident within 12 weeks before randomization",
+   "why": "whole clause"
+  },
+  "NCT02065791-r6": {
+   "quote": "Myocardial infarction, unstable angina, revascularization procedure (eg, stent or bypass graft surgery), or cerebrovascular accident within 12 weeks before randomization",
+   "why": "whole clause"
+  },
+  "NCT02551094-r3": {
+   "quote": "Patient with a prior coronary artery bypass graft within the past 3 years, or planned",
+   "set": {
+    "plain": "took no one with heart bypass surgery in the last 3 years, or one planned"
+   },
+   "why": "the quote dropped \", or planned\" (a planned bypass also excludes)"
+  },
+  "NCT03887455-r4": {
+   "quote": "Any other medical conditions (example, cardiac, respiratory, gastrointestinal, renal disease) which are not stably and adequately controlled, or which in the opinion of the investigator(s) could affect the participant's safety or interfere with the study assessments",
+   "set": {
+    "qualifier": "not stably and adequately controlled"
+   },
+   "why": "the quote began mid-clause (\"renal disease) which...\"); whole item, and the rule applies only to kidney disease that is not controlled"
+  },
+  "NCT03872401-r1": {
+   "set": {
+    "when": {
+     "field": "sex",
+     "value": "male"
+    },
+    "plain": "took only men aged 50 or older"
+   },
+   "why": "age floor differs by sex; the women's floor was dropped"
+  },
+  "NCT00501059-r1": {
+   "quote": "Males aged 55 years and above with 2 to 4 risk factors",
+   "set": {
+    "when": {
+     "field": "sex",
+     "value": "male"
+    },
+    "plain": "took only men aged 55 or older"
+   },
+   "why": "age floor differs by sex; the women's floor was dropped"
+  }
+ },
+ "remove": {
+  "NCT03399370-r2": "superseded: the same paper says ORION-10's protocol was amended to remove the eGFR >30 criterion",
+  "NCT01538446-r3": "not an eligibility rule: a note on the study's aspirin dose (75 mg recommended, 75-160 mg authorised)"
+ },
+ "add": [
+  {
+   "after": "NCT00239681-r1",
+   "id": "NCT00239681-r6",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 60,
+   "source": "registry",
+   "quote": "Men 50 years or older, women 60 years or older",
+   "when": {
+    "field": "sex",
+    "value": "female"
+   },
+   "plain": "took only women aged 60 or older",
+   "why": "the women's age floor"
+  },
+  {
+   "after": "NCT00403767-r4",
+   "id": "NCT00403767-r5",
+   "dim": "antiplatelet",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": "aspirin_high",
+   "source": "paper",
+   "pmcid": "PMC4265383",
+   "quote": "concurrent antithrombotic drugs other than aspirin (≤100 mg/day as monotherapy was allowed)",
+   "plain": "allowed aspirin only up to 100 mg a day",
+   "why": "aspirin above 165 mg a day is above the 100 mg allowance"
+  },
+  {
+   "after": "NCT00403767-r5",
+   "id": "NCT00403767-r6",
+   "dim": "event",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "source": "registry",
+   "quote": "Severe disabling stroke",
+   "qualifier": "severe, disabling",
+   "plain": "took no one with a severe, disabling stroke (how severe a stroke was is not asked here)",
+   "why": "registry exclusion item the extractor missed"
+  },
+  {
+   "after": "NCT00403767-r6",
+   "id": "NCT00403767-r7",
+   "dim": "event",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "within_days": 14,
+   "source": "paper",
+   "pmcid": "PMC4580720",
+   "quote": "Patients were ineligible if they had experienced a recent stroke (within 14 days in RE-LY or ROCKET AF; 7 days in ARISTOTLE; 30 days in ENGAGE AF)",
+   "plain": "took no one with a stroke in the last 14 days",
+   "source_label": "a review of the four trials (Drugs, 2015), not a ROCKET AF paper",
+   "paper_kind": "review",
+   "why": "ROCKET AF's 14-day stroke rule; no open ROCKET AF paper states it, this open review of the four trials does"
+  },
+  {
+   "after": "NCT03872401-r1",
+   "id": "NCT03872401-r7",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 55,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03872401",
+   "quote": "Age: Adult participants ≥ 50 (men) or ≥ 55 (women) to ˂ 80 years of age (either sex) and meeting lipid criteria.",
+   "when": {
+    "field": "sex",
+    "value": "female"
+   },
+   "plain": "took only women aged 55 or older",
+   "why": "the women's age floor"
+  },
+  {
+   "after": "NCT00501059-r1",
+   "id": "NCT00501059-r7",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 60,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00501059",
+   "quote": "Females aged 60 and above with 3 or more risk factors",
+   "when": {
+    "field": "sex",
+    "value": "female"
+   },
+   "plain": "took only women aged 60 or older",
+   "why": "the women's age floor"
+  }
+ ]
+}

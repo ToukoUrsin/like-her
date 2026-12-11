@@ -1,0 +1,381 @@
+{
+ "about": "Europe PMC's own copy (fullTextXML) of each quoted paper, fetched when this site was built; per quote: found word for word (true) or not (false).",
+ "papers": {
+  "PMC10092219": {
+   "pmcid": "PMC10092219",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10092219/fullTextXML",
+   "fetched_at": "2026-12-11T15:15:33.847Z",
+   "status": "ok",
+   "quotes": {
+    "NCT03057977/age_result": true
+   }
+  },
+  "PMC10463803": {
+   "pmcid": "PMC10463803",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10463803/fullTextXML",
+   "fetched_at": "2026-12-11T15:14:50.578Z",
+   "status": "ok",
+   "quotes": {
+    "NCT01720446/NCT01720446-r5": true
+   }
+  },
+  "PMC10952937": {
+   "pmcid": "PMC10952937",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10952937/fullTextXML",
+   "fetched_at": "2026-12-11T15:14:51.754Z",
+   "status": "ok",
+   "quotes": {
+    "NCT02540993/age_result": true
+   }
+  },
+  "PMC11074069": {
+   "pmcid": "PMC11074069",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11074069/fullTextXML",
+   "fetched_at": "2026-12-11T15:14:50.490Z",
+   "status": "ok",
+   "quotes": {
+    "NCT03036150/age_result": true
+   }
+  },
+  "PMC11252526": {
+   "pmcid": "PMC11252526",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11252526/fullTextXML",
+   "fetched_at": "2026-12-11T15:15:29.769Z",
+   "status": "ok",
+   "quotes": {
+    "NCT01131676/NCT01131676-r5": true
+   }
+  },
+  "PMC12053352": {
+   "pmcid": "PMC12053352",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12053352/fullTextXML",
+   "fetched_at": "2026-12-11T15:14:36.511Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00403767/age_result": true,
+    "NCT00440193/age_result": true
+   }
+  },
+  "PMC12332864": {
+   "pmcid": "PMC12332864",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12332864/fullTextXML",
+   "fetched_at": "2026-12-11T15:14:36.919Z",
+   "status": "ok",
+   "quotes": {
+    "NCT01343004/NCT01343004-r4": true,
+    "NCT01343004/NCT01343004-r5": true
+   }
+  },
+  "PMC12728728": {
+   "pmcid": "PMC12728728",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12728728/fullTextXML",
+   "fetched_at": "2026-12-11T15:14:51.514Z",
+   "status": "ok",
+   "quotes": {
+    "NCT03574597/NCT03574597-r5": true
+   }
+  },
+  "PMC13337159": {
+   "pmcid": "PMC13337159",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13337159/fullTextXML",
+   "fetched_at": "2026-12-11T15:14:59.450Z",
+   "status": "ok",
+   "quotes": {
+    "NCT03399370/NCT03399370-r3": true
+   }
+  },
+  "PMC1769508": {
+   "pmcid": "PMC1769508",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1769508/fullTextXML",
+   "fetched_at": "2026-12-11T15:15:08.133Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00122811/NCT00122811-r4": true,
+    "NCT00122811/NCT00122811-r5": true
+   }
+  },
+  "PMC3117310": {
+   "pmcid": "PMC3117310",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3117310/fullTextXML",
+   "fetched_at": "2026-12-11T15:14:57.831Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00391872/NCT00391872-r4": true
+   }
+  },
+  "PMC3605409": {
+   "pmcid": "PMC3605409",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3605409/fullTextXML",
+   "fetched_at": "",
+   "status": "not-fetched",
+   "last_error": "HTTP 500",
+   "quotes": {}
+  },
+  "PMC3680656": {
+   "pmcid": "PMC3680656",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3680656/fullTextXML",
+   "fetched_at": "2026-12-11T15:15:11.347Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00322153/NCT00322153-r4": true
+   }
+  },
+  "PMC3896794": {
+   "pmcid": "PMC3896794",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3896794/fullTextXML",
+   "fetched_at": "2026-12-11T15:15:22.132Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00440193/NCT00440193-r3": true
+   }
+  },
+  "PMC3901347": {
+   "pmcid": "PMC3901347",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3901347/fullTextXML",
+   "fetched_at": "2026-12-11T15:15:13.965Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00418834/NCT00418834-r2": true
+   }
+  },
+  "PMC4104493": {
+   "pmcid": "PMC4104493",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4104493/fullTextXML",
+   "fetched_at": "2026-12-11T15:15:32.923Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00412984/age_result": true
+   }
+  },
+  "PMC4151878": {
+   "pmcid": "PMC4151878",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4151878/fullTextXML",
+   "fetched_at": "",
+   "status": "not-fetched",
+   "last_error": "HTTP 500",
+   "quotes": {}
+  },
+  "PMC4265383": {
+   "pmcid": "PMC4265383",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4265383/fullTextXML",
+   "fetched_at": "2026-12-11T15:15:27.455Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00403767/NCT00403767-r2": true,
+    "NCT00403767/NCT00403767-r3": true,
+    "NCT00403767/NCT00403767-r4": true,
+    "NCT00403767/NCT00403767-r5": true
+   }
+  },
+  "PMC4404571": {
+   "pmcid": "PMC4404571",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4404571/fullTextXML",
+   "fetched_at": "2026-12-11T15:15:44.049Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00122811/age_result": true
+   }
+  },
+  "PMC4580720": {
+   "pmcid": "PMC4580720",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4580720/fullTextXML",
+   "fetched_at": "2026-12-11T15:15:49.072Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00403767/NCT00403767-r7": true
+   }
+  },
+  "PMC4595742": {
+   "pmcid": "PMC4595742",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4595742/fullTextXML",
+   "fetched_at": "2026-12-11T15:15:54.950Z",
+   "status": "ok",
+   "quotes": {
+    "NCT01035255/age_result": true
+   }
+  },
+  "PMC4845271": {
+   "pmcid": "PMC4845271",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4845271/fullTextXML",
+   "fetched_at": "2026-12-11T15:15:51.219Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00643201/NCT00643201-r3": true,
+    "NCT00643201/NCT00643201-r5": true
+   }
+  },
+  "PMC4889207": {
+   "pmcid": "PMC4889207",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4889207/fullTextXML",
+   "fetched_at": "2026-12-11T15:15:57.218Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00781391/NCT00781391-r2": true,
+    "NCT00781391/NCT00781391-r4": true,
+    "NCT00781391/NCT00781391-r5": true,
+    "NCT00781391/NCT00781391-r6": true,
+    "NCT00781391/age_result": true
+   }
+  },
+  "PMC4985288": {
+   "pmcid": "PMC4985288",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4985288/fullTextXML",
+   "fetched_at": "",
+   "status": "not-fetched",
+   "last_error": "HTTP 500",
+   "quotes": {}
+  },
+  "PMC5864139": {
+   "pmcid": "PMC5864139",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5864139/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:00.606Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00790205/NCT00790205-r2": true
+   }
+  },
+  "PMC6064581": {
+   "pmcid": "PMC6064581",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6064581/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:15.219Z",
+   "status": "ok",
+   "quotes": {
+    "NCT01720446/NCT01720446-r4": true
+   }
+  },
+  "PMC6625590": {
+   "pmcid": "PMC6625590",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6625590/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:14.580Z",
+   "status": "ok",
+   "quotes": {
+    "NCT01165229/age_result": true
+   }
+  },
+  "PMC7308542": {
+   "pmcid": "PMC7308542",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7308542/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:21.410Z",
+   "status": "ok",
+   "quotes": {
+    "NCT01663402/age_result": true
+   }
+  },
+  "PMC7497508": {
+   "pmcid": "PMC7497508",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7497508/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:24.354Z",
+   "status": "ok",
+   "quotes": {
+    "NCT01709110/NCT01709110-r4": true,
+    "NCT01709110/NCT01709110-r5": true
+   }
+  },
+  "PMC7726979": {
+   "pmcid": "PMC7726979",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7726979/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:24.819Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00412984/NCT00412984-r2": true,
+    "NCT00412984/NCT00412984-r3": true,
+    "NCT00412984/NCT00412984-r4": true,
+    "NCT00412984/NCT00412984-r5": true,
+    "NCT00412984/NCT00412984-r6": true,
+    "NCT00412984/NCT00412984-r7": true
+   }
+  },
+  "PMC7758931": {
+   "pmcid": "PMC7758931",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7758931/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:28.288Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00781391/NCT00781391-r3": true
+   }
+  },
+  "PMC7823314": {
+   "pmcid": "PMC7823314",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7823314/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:15.561Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00089791/NCT00089791-r4": true
+   }
+  },
+  "PMC7882560": {
+   "pmcid": "PMC7882560",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7882560/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:45.194Z",
+   "status": "ok",
+   "quotes": {
+    "NCT03492281/age_result": true
+   }
+  },
+  "PMC7957959": {
+   "pmcid": "PMC7957959",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7957959/fullTextXML",
+   "fetched_at": "",
+   "status": "not-fetched",
+   "last_error": "HTTP 500",
+   "quotes": {}
+  },
+  "PMC8189096": {
+   "pmcid": "PMC8189096",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8189096/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:49.341Z",
+   "status": "ok",
+   "quotes": {
+    "NCT01165229/NCT01165229-r2": true
+   }
+  },
+  "PMC8189985": {
+   "pmcid": "PMC8189985",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8189985/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:25.707Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00643201/NCT00643201-r6": true,
+    "NCT00643201/NCT00643201-r7": true
+   }
+  },
+  "PMC8352126": {
+   "pmcid": "PMC8352126",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8352126/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:52.802Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00202878/NCT00202878-r2": true,
+    "NCT00202878/NCT00202878-r3": true
+   }
+  },
+  "PMC8499340": {
+   "pmcid": "PMC8499340",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8499340/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:27.097Z",
+   "status": "ok",
+   "quotes": {
+    "NCT01986881/NCT01986881-r4": true
+   }
+  },
+  "PMC9008564": {
+   "pmcid": "PMC9008564",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9008564/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:28.534Z",
+   "status": "ok",
+   "quotes": {
+    "NCT02801669/age_result": true
+   }
+  },
+  "PMC9245817": {
+   "pmcid": "PMC9245817",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9245817/fullTextXML",
+   "fetched_at": "2026-12-11T15:16:30.246Z",
+   "status": "ok",
+   "quotes": {
+    "NCT00202878/NCT00202878-r4": true,
+    "NCT00202878/NCT00202878-r5": true
+   }
+  }
+ }
+}

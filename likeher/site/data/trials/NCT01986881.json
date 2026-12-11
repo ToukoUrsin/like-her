@@ -1,0 +1,174 @@
+{
+ "nct": "NCT01986881",
+ "acronym": "VERTIS CV",
+ "title": "Cardiovascular Outcomes Following Ertugliflozin Treatment in Type 2 Diabetes Mellitus Participants With Vascular Disease, The VERTIS CV Study (MK-8835-004)",
+ "official_title": "Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Assess Cardiovascular Outcomes Following Treatment With Ertugliflozin (MK-8835/PF-04971729) in Subjects With Type 2 Diabetes Mellitus and Established Vascular Disease, The VERTIS CV Study",
+ "drugs": [
+  "ertugliflozin"
+ ],
+ "comparator": "Placebo",
+ "condition": "Type 2 Diabetes Mellitus",
+ "enrollment": 8246,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2019-12-27",
+ "sponsor": "Merck Sharp & Dohme LLC",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01986881",
+ "eligibility_text": "Inclusion Criteria (Overall Cardiovascular Study):\n\n* Diagnosis of T2DM in accordance with American Diabetes Association (ADA) guidelines\n* Hemoglobin A1c (A1C) at the start of study participation of 7.0-10.5% (53-91 mmol/mol)\n* On stable allowable anti-hyperglycemic agents (AHA) or on no background AHA for at least 8 weeks prior to the study participation\n* Body Mass Index (BMI) > or = to 18.0 kg/m^2\n* Evidence or a history of atherosclerosis involving the coronary, cerebral or peripheral vascular systems\n* There is adequate documentation of the objective evidence that the participant has established vascular disease such as investigational site's medical records, copies of such records from other institutions, or a letter from a referring physician that specifically states the diagnosis and date of the most recent occurrence of the qualifying event(s) or procedure(s).\n* Male, female not or reproductive potential, or female of reproductive potential who agrees to be abstinent from heterosexual activity or agrees to use or have their partner use 2 acceptable methods of contraception\n\nExclusion Criteria (Overall Cardiovascular Study):\n\n* Previous randomization into this trial\n* Experiencing a cardiovascular event (myocardial infarction or stroke) or undergoing coronary angioplasty or peripheral intervention procedure between the Screening Visit and randomization\n* Undergoing any cardiovascular surgery (valvular surgery) within 3 months of study participation\n* Planned revascularization or peripheral intervention procedure or other cardiovascular surgery\n* New York Heart Association (NYHA) IV heart failure at study participation\n* History of type 1 diabetes mellitus or a history of ketoacidosis\n\nKey Inclusion Criteria for the 3 Glycemic Sub-studies:\n\n1. Insulin With or Without Metformin Sub-study: Stable doses of insulin (>=20 units/day, with variations up to 10% in the daily dose permitted) with or without metformin (>=1500 mg/day) for at least 8 weeks prior to the time of the Screening Visit (V1) and during the period between the Screening Visit (V1) and randomization.\n2. Sulfonylurea (SU) Monotherapy Sub-study: Participants receiving a stable dose of SU monotherapy for at least 8 weeks prior to the time of the Screening Visit (V1) and during the period between the Screening Visit (V1) and randomization.\n3. Metformin with SU Sub-study: Participants receiving a stable dose metformin (≥1500 mg/day) with a SU for at least 8 weeks prior to the time of the Screening Visit (V1) and during the period between the Screening Visit (V1) and randomization.",
+ "registry_ages": {
+  "min": "40 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 64.4,
+  "sd": 8.1,
+  "bands": [],
+  "of": 8246,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC8099851, PMC8499340, PMC9501765",
+  "rules_added": 1,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Experiencing a cardiovascular event (myocardial infarction or stroke) or undergoing coronary angioplasty or peripheral intervention procedure between the Screening Visit and randomization",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01986881",
+   "verified": true,
+   "id": "NCT01986881-r1"
+  },
+  {
+   "quote": "Experiencing a cardiovascular event (myocardial infarction or stroke) or undergoing coronary angioplasty or peripheral intervention procedure between the Screening Visit and randomization",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01986881",
+   "verified": true,
+   "id": "NCT01986881-r2"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 40,
+   "unit": "years",
+   "quote": "40 Years",
+   "source": "registry",
+   "source_field": "minimumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT01986881",
+   "verified": true,
+   "id": "NCT01986881-r3"
+  },
+  {
+   "quote": "eGFR <30 mL/min/1.73 m2",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min/1.73m2",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8499340/",
+   "verified": true,
+   "id": "NCT01986881-r4",
+   "in_agent_text": true,
+   "pmcid": "PMC8499340",
+   "source_label": "a paper from this trial's data (secondary analysis, 2021)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC8499340/",
+   "europepmc": {
+    "pmcid": "PMC8499340",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8499340/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 10,
+    "section": "Patient population",
+    "start": 372,
+    "end": 395
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2021)",
+  "year": 2021,
+  "source_type": "paper",
+  "pmcid": "PMC8499340",
+  "doi": "10.1136/bmjdrc-2021-002484",
+  "title": "Glycemic efficacy and safety of the SGLT2 inhibitor ertugliflozin in patients with type 2 diabetes and stage 3 chronic kidney disease: an analysis from the VERTIS CV randomized trial",
+  "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8499340/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC8499340/",
+  "hop_rule": "NCT01986881-r4",
+  "hop_dim": "kidney",
+  "text_sha256": "8ee53a6925b7a59eb62af3f136a8e463dad81fdc2dfb2c2705ac8a204da5fcd6",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8499340/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC8499340",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2021)",
+   "year": 2021,
+   "title": "Glycemic efficacy and safety of the SGLT2 inhibitor ertugliflozin in patients with type 2 diabetes and stage 3 chronic kidney disease: an analysis from the VERTIS CV randomized trial",
+   "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8499340/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC8499340/",
+   "text_sha256": "8ee53a6925b7a59eb62af3f136a8e463dad81fdc2dfb2c2705ac8a204da5fcd6",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8499340/fullTextXML"
+  }
+ ],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:07:57Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "t2d",
+  "label": "type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with type 2 diabetes, diagnosed according to American Diabetes Association guidelines",
+  "quote": "Diagnosis of T2DM in accordance with American Diabetes Association (ADA) guidelines",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01986881",
+  "verified": true
+ },
+ "finished": {
+  "year": 2019,
+  "date": "2019-12-27",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

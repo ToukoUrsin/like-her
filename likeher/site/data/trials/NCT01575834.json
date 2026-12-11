@@ -1,0 +1,155 @@
+{
+ "nct": "NCT01575834",
+ "acronym": "FRAME",
+ "title": "Efficacy and Safety of Romosozumab Treatment in Postmenopausal Women With Osteoporosis",
+ "official_title": "A Multicenter, International, Randomized, Double-blind, Placebo-controlled, Parallel-group Study to Assess the Efficacy and Safety of Romosozumab Treatment in Postmenopausal Women With Osteoporosis",
+ "drugs": [
+  "romosozumab"
+ ],
+ "comparator": "Placebo",
+ "condition": "Postmenopausal Osteoporosis",
+ "enrollment": 7180,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2016-12-28",
+ "sponsor": "Amgen",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01575834",
+ "eligibility_text": "Inclusion Criteria:\n\n\\- Postmenopausal women with osteoporosis, defined as low bone mineral density (BMD T-score at the total hip or femoral neck of ≤ -2.50)\n\nExclusion Criteria:\n\n* BMD T-score of ≤ -3.50 at the total hip or femoral neck\n* History of hip fracture\n* Any severe or more than 2 moderate vertebral fractures, as assessed by the central imaging based on lateral spine x-rays\n* Use of agents affecting bone metabolism\n* History of metabolic or bone disease (except osteoporosis)\n* Vitamin D insufficiency (vitamin D repletion and rescreening is permitted)\n* Current hyper- or hypocalcemia\n* Current, uncontrolled hyper- or hypothyroidism\n* Current, uncontrolled hyper- or hypoparathyroidism",
+ "registry_ages": {
+  "min": "55 Years",
+  "max": "90 Years"
+ },
+ "sex": "FEMALE",
+ "age_baseline": {
+  "mean": 70.9,
+  "sd": 7,
+  "bands": [
+   {
+    "label": "< 65 years",
+    "n": 1525,
+    "of": 7180,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "≥ 65 years",
+    "n": 5655,
+    "of": 7180,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "< 75 years",
+    "n": 4941,
+    "of": 7180,
+    "measure": "Age Strata per Randomization"
+   },
+   {
+    "label": "≥ 75 years",
+    "n": 2239,
+    "of": 7180,
+    "measure": "Age Strata per Randomization"
+   }
+  ],
+  "of": 7180,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC12999833, PMC7027577, PMC8376732",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Postmenopausal women with osteoporosis, defined as low bone mineral density (BMD T-score at the total hip or femoral neck of ≤ -2.50)",
+   "dim": "other",
+   "kind": "include",
+   "field": "sex",
+   "op": "has",
+   "value": "female",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01575834",
+   "verified": true,
+   "id": "NCT01575834-r1",
+   "quote_short": "Postmenopausal women with osteoporosis",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 55,
+   "unit": "years",
+   "quote": "55 Years",
+   "source": "registry",
+   "source_field": "minimumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT01575834",
+   "verified": true,
+   "id": "NCT01575834-r2"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<=",
+   "value": 90,
+   "unit": "years",
+   "quote": "90 Years",
+   "source": "registry",
+   "source_field": "maximumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT01575834",
+   "verified": true,
+   "id": "NCT01575834-r3"
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2019)",
+  "year": 2019,
+  "source_type": "paper",
+  "pmcid": "PMC7027577",
+  "doi": "10.1002/jbmr.3735",
+  "title": "Bone‐Forming and Antiresorptive Effects of Romosozumab in Postmenopausal Women With Osteoporosis: Bone Histomorphometry and Microcomputed Tomography Analysis After 2 and 12 Months of Treatment",
+  "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7027577/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7027577/",
+  "hop_rule": null,
+  "hop_dim": null,
+  "text_sha256": "b293623c568a3ff13a6c34d466e12338afdaab988a2c8a5d29b873aa2b3ba6d4"
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "osteoporosis",
+  "label": "postmenopausal osteoporosis",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only women past menopause with osteoporosis, meaning low bone density at the hip or femoral neck on a bone scan",
+  "quote": "Postmenopausal women with osteoporosis, defined as low bone mineral density (BMD T-score at the total hip or femoral neck of ≤ -2.50)",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01575834",
+  "verified": true
+ },
+ "finished": {
+  "year": 2015,
+  "date": "2015-12-14",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo (then denosumab in both groups)"
+}

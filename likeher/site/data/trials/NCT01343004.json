@@ -1,0 +1,211 @@
+{
+ "nct": "NCT01343004",
+ "acronym": "ACTIVE",
+ "title": "Study to Evaluate the Safety and Efficacy of BA058 (Abaloparatide) for Prevention of Fracture in Postmenopausal Women",
+ "official_title": "A Randomized, Double-blind, Placebo-Controlled, Comparative Multicenter Phase 3 Study to Evaluate the Safety and Efficacy of BA058 (Abaloparatide) for Injection for Prevention of Fracture in Ambulatory Postmenopausal Women With Severe Osteoporosis and at Risk of Fracture",
+ "drugs": [
+  "abaloparatide"
+ ],
+ "comparator": "Placebo, teriparatide",
+ "condition": "Osteoporosis, Postmenopausal Osteoporosis",
+ "enrollment": 2463,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2014-10",
+ "sponsor": "Radius Health, Inc.",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01343004",
+ "eligibility_text": "Inclusion Criteria:\n\n* Healthy ambulatory postmenopausal (≥ 5 years) women from 50 to 85 years of age (inclusive) with a diagnosis of osteoporosis\n* The women are to have a bone mineral density (BMD) T score ≤ -2.5 and > -5.0 at the lumbar spine or hip (femoral neck) by dual energy x-ray absorptiometry (DXA) and radiological evidence of 2 or more mild or one or more moderate lumbar or thoracic vertebral fractures, or history of low trauma forearm, humerus, sacral, pelvic, hip, femoral, or tibial fracture within the past 5 years. Postmenopausal women older than 65 who meet the above fracture criteria but have a T score ≤ -2.0 and > -5.0 may be enrolled. Women older than 65 who do not meet the fracture criteria may also be enrolled if their T score is ≤ -3.0 and > -5.0\n* Normal physical exam, vital signs, electrocardiogram (ECG) and medical history\n* Laboratory tests within the normal range including serum calcium, PTH(1-84), serum phosphorus and alkaline phosphatase\n\nExclusion Criteria:\n\n* History of more than 4 mild or moderate spine fractures or any severe fracture\n* Abnormality of the spine or hip that would prohibit assessment of bone mineral density (BMD)\n* Unexplained elevation of serum alkaline phosphatase, history of bone disorders (such as Paget's disease) or a diagnosis of cancer within the last 5 years (with the exception of basal cell or squamous cancer of the skin)\n* History of thyroid, parathyroid, or adrenal disorders, or malabsorptive syndromes or any chronic or recurrent diseases or disturbances that would interfere with the interpretation of study data or compromise the safety of the patient\n* Prior treatment with parathyroid hormone (PTH) or parathyroid hormone-related peptid (PTHrP)\n* Prior treatment with bisphosphonates, fluoride, or strontium within the past five years or treatment with androgens, anabolic steroids, corticosteroids or selective estrogen receptor modulators within the past 12 months (except hormone replacement therapy)\n* Prior treatment with an investigational drug within the past 12 months\n* History of nephrolithiasis or urolithiasis within the past five years, or history of osteosarcoma at any time",
+ "registry_ages": {
+  "min": "50 Years",
+  "max": "85 Years"
+ },
+ "sex": "FEMALE",
+ "age_baseline": {
+  "mean": 68.8,
+  "sd": 6.5,
+  "bands": [],
+  "of": 2463,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC12332864, PMC13609636, PMC7345662",
+  "rules_added": 2,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Healthy ambulatory postmenopausal (≥ 5 years) women from 50 to 85 years of age (inclusive) with a diagnosis of osteoporosis",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 50,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01343004",
+   "verified": true,
+   "id": "NCT01343004-r1",
+   "quote_short": "from 50 to 85 years of age (inclusive)",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Healthy ambulatory postmenopausal (≥ 5 years) women from 50 to 85 years of age (inclusive) with a diagnosis of osteoporosis",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<=",
+   "value": 85,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01343004",
+   "verified": true,
+   "id": "NCT01343004-r2",
+   "quote_short": "from 50 to 85 years of age (inclusive)",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Healthy ambulatory postmenopausal (≥ 5 years) women from 50 to 85 years of age (inclusive) with a diagnosis of osteoporosis",
+   "dim": "other",
+   "kind": "include",
+   "field": "sex",
+   "op": "has",
+   "value": "female",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01343004",
+   "verified": true,
+   "id": "NCT01343004-r3",
+   "quote_short": "postmenopausal (≥ 5 years) women",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "aged 49 to 86 years",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 49,
+   "unit": "years",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12332864/",
+   "verified": true,
+   "id": "NCT01343004-r4",
+   "in_agent_text": true,
+   "pmcid": "PMC12332864",
+   "source_label": "a paper from this trial's data (secondary analysis, 2025)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC12332864/",
+   "europepmc": {
+    "pmcid": "PMC12332864",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12332864/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Study design",
+    "start": 232,
+    "end": 251
+   }
+  },
+  {
+   "quote": "aged 49 to 86 years",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<=",
+   "value": 86,
+   "unit": "years",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12332864/",
+   "verified": true,
+   "id": "NCT01343004-r5",
+   "in_agent_text": true,
+   "pmcid": "PMC12332864",
+   "source_label": "a paper from this trial's data (secondary analysis, 2025)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC12332864/",
+   "europepmc": {
+    "pmcid": "PMC12332864",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12332864/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Study design",
+    "start": 232,
+    "end": 251
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2025)",
+  "year": 2025,
+  "source_type": "paper",
+  "pmcid": "PMC12332864",
+  "doi": "10.1016/j.bonr.2025.101858",
+  "title": "Abaloparatide effects on BMD in acetabular regions corresponding to DeLee and Charnley zones in women with postmenopausal osteoporosis",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12332864/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC12332864/",
+  "hop_rule": "NCT01343004-r4",
+  "hop_dim": "age",
+  "text_sha256": "8038b4873e69c1bb34d5a31c3f10edc017683e595f7ec57318cfff6b4285cf38",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12332864/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC12332864",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2025)",
+   "year": 2025,
+   "title": "Abaloparatide effects on BMD in acetabular regions corresponding to DeLee and Charnley zones in women with postmenopausal osteoporosis",
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12332864/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC12332864/",
+   "text_sha256": "8038b4873e69c1bb34d5a31c3f10edc017683e595f7ec57318cfff6b4285cf38",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12332864/fullTextXML"
+  }
+ ],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "osteoporosis",
+  "label": "postmenopausal osteoporosis",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who were healthy, walking women past menopause for at least 5 years, aged 50 to 85, diagnosed with osteoporosis",
+  "quote": "Healthy ambulatory postmenopausal (≥ 5 years) women from 50 to 85 years of age (inclusive) with a diagnosis of osteoporosis",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01343004",
+  "verified": true
+ },
+ "finished": {
+  "year": 2014,
+  "date": "2014-10",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo or teriparatide"
+}

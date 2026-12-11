@@ -1,0 +1,105 @@
+{
+ "nct": "NCT00744263",
+ "acronym": "CAPiTA",
+ "title": "Study Evaluating the Effiacy of a 13-Valent Pneumococcal Conjugate Vaccine (13vPnC) in Adults",
+ "official_title": "A Phase 4, Randomized, Placebo-Controlled Clinical Trial of 13-valent Pneumococcal Conjugate Vaccine Efficacy in Prevention of Vaccine-Serotype Pneumococcal Community-Acquired Pneumonia and Invasive Pneumococcal Disease",
+ "drugs": [
+  "pneumococcal vaccine (PCV13)"
+ ],
+ "comparator": "Placebo",
+ "condition": "Pneumonia, Pneumococcal, Pneumococcal Infections, 13-valent Pneumococcal Vaccine",
+ "enrollment": 84496,
+ "phase": [
+  "PHASE4"
+ ],
+ "status": "COMPLETED",
+ "completed": "2013-10",
+ "sponsor": "Pfizer",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00744263",
+ "eligibility_text": "Inclusion Criteria:\n\n* Male or female adults aged 65 years or older on the day of vaccination and able to fulfill study requirements.\n\nExclusion Criteria:\n\n* Previous vaccination with any licensed or experimental pneumococcal vaccine\n* Residence in a nursing home, long-term care facility, or similar facility\n* Known hypersensitivity to vaccination\n* Immune deficiency or suppression",
+ "registry_ages": {
+  "min": "65 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 72.8,
+  "sd": 5.7,
+  "bands": [],
+  "of": 84492,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC10667193, PMC11019244, PMC3880048",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Male or female adults aged 65 years or older on the day of vaccination and able to fulfill study requirements.",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 65,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00744263",
+   "verified": true,
+   "id": "NCT00744263-r1",
+   "quote_short": "Male or female adults aged 65 years or older on the day of vaccination",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:10:03Z",
+  "patient_data_sent": 0
+ },
+ "group": "older_adults",
+ "group_label": "made for older adults",
+ "older_adults": {
+  "why": "the registry's minimum age is 65",
+  "min_age": 65
+ },
+ "indication": {
+  "key": "vaccine",
+  "label": "healthy older adults (pneumococcal vaccine)",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people aged 65 or older on the day of vaccination who could meet the study's requirements",
+  "quote": "Male or female adults aged 65 years or older on the day of vaccination and able to fulfill study requirements.",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT00744263",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 84496,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 84492,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 84,492, not 84,496."
+ },
+ "finished": {
+  "year": 2013,
+  "date": "2013-10",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

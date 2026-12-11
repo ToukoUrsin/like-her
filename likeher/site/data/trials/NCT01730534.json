@@ -1,0 +1,195 @@
+{
+ "nct": "NCT01730534",
+ "acronym": "DECLARE-TIMI 58",
+ "title": "Multicenter Trial to Evaluate the Effect of Dapagliflozin on the Incidence of Cardiovascular Events",
+ "official_title": "Dapagliflozin Effect on Cardiovascular Events A Multicenter, Randomized, Double-Blind, Placebo-Controlled Trial to Evaluate the Effect of Dapagliflozin 10 mg Once Daily on the Incidence of Cardiovascular Death, Myocardial Infarction or Ischemic Stroke in Patients With Type 2 Diabetes",
+ "drugs": [
+  "dapagliflozin"
+ ],
+ "comparator": "Placebo",
+ "condition": "Diabetes Mellitus, Non-Insulin-Dependent, High Risk for Cardiovascular Event",
+ "enrollment": 17190,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2018-09-11",
+ "sponsor": "AstraZeneca",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01730534",
+ "eligibility_text": "Inclusion Criteria:\n\n* Provision of informed consent prior to any study specific procedures\n* Female or male aged ≥40 years\n* Diagnosed with Type 2 Diabetes\n* High Risk for Cardiovascular events\n\nExclusion Criteria:\n\n* Diagnosis of Type 1 diabetes mellitus History of bladder cancer or history of radiation therapy to the lower abdomen or pelvis at any time\n* Chronic cystitis and/or recurrent urinary tract infections\n* Pregnant or breast-feeding patients",
+ "registry_ages": {
+  "min": "40 Years",
+  "max": "130 Years"
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 63.9,
+  "sd": 6.8,
+  "bands": [
+   {
+    "label": "<65 years",
+    "n": 9253,
+    "of": 17160,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": ">=65 years",
+    "n": 7907,
+    "of": 17160,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "<75 years",
+    "n": 16064,
+    "of": 17160,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": ">=75 years",
+    "n": 1096,
+    "of": 17160,
+    "measure": "Age, Customized"
+   }
+  ],
+  "of": 17160,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "https://cdn.clinicaltrials.gov/large-docs/34/NCT01730534/Prot_000.pdf",
+  "rules_added": 3,
+  "kind": "protocol"
+ },
+ "rules": [
+  {
+   "quote": "Female or male aged ≥40 years",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 40,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01730534",
+   "verified": true,
+   "id": "NCT01730534-r1"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<=",
+   "value": 130,
+   "unit": "years",
+   "quote": "130 Years",
+   "source": "registry",
+   "source_field": "maximumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT01730534",
+   "verified": true,
+   "id": "NCT01730534-r2"
+  },
+  {
+   "quote": "CrCl < 60 ml/min",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<",
+   "value": 60,
+   "unit": "mL/min",
+   "source": "protocol",
+   "source_url": "https://cdn.clinicaltrials.gov/large-docs/34/NCT01730534/Prot_000.pdf",
+   "verified": true,
+   "id": "NCT01730534-r3",
+   "source_label": "the trial's protocol (posted on ClinicalTrials.gov)"
+  },
+  {
+   "quote": "Acute cardiovascular event[e.g., acute coronary syndrome (ACS), transient ischemic attack (TIA), stroke, any revascularization, decompensated HF, sustained ventricular tachycardia <8 weeks prior to randomization.",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 56,
+   "source": "protocol",
+   "source_url": "https://cdn.clinicaltrials.gov/large-docs/34/NCT01730534/Prot_000.pdf",
+   "verified": true,
+   "id": "NCT01730534-r4",
+   "source_label": "the trial's protocol (posted on ClinicalTrials.gov)",
+   "quote_short": "Acute cardiovascular event[e.g., acute coronary syndrome (ACS), transient ischemic attack (TIA), stroke, any revascularization",
+   "quote_extended": true
+  },
+  {
+   "quote": "Acute cardiovascular event[e.g., acute coronary syndrome (ACS), transient ischemic attack (TIA), stroke, any revascularization, decompensated HF, sustained ventricular tachycardia <8 weeks prior to randomization.",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 56,
+   "source": "protocol",
+   "source_url": "https://cdn.clinicaltrials.gov/large-docs/34/NCT01730534/Prot_000.pdf",
+   "verified": true,
+   "id": "NCT01730534-r5",
+   "source_label": "the trial's protocol (posted on ClinicalTrials.gov)",
+   "quote_short": "Acute cardiovascular event[e.g., acute coronary syndrome (ACS), transient ischemic attack (TIA), stroke, any revascularization",
+   "quote_extended": true
+  }
+ ],
+ "paper": {
+  "kind": "protocol",
+  "label": "the trial's protocol (posted on ClinicalTrials.gov)",
+  "year": null,
+  "source_type": "protocol",
+  "pmcid": null,
+  "doi": null,
+  "title": "Trial protocol posted on ClinicalTrials.gov (Prot_000.pdf)",
+  "licence": null,
+  "open_licence": false,
+  "url": "https://cdn.clinicaltrials.gov/large-docs/34/NCT01730534/Prot_000.pdf",
+  "agent_url": null
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "t2d",
+  "label": "type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who had been diagnosed with type 2 diabetes",
+  "quote": "Diagnosed with Type 2 Diabetes",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01730534",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 17190,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 17160,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 17,160, not 17,190."
+ },
+ "finished": {
+  "year": 2018,
+  "date": "2018-09-11",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

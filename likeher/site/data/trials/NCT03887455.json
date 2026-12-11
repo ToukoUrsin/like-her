@@ -1,0 +1,143 @@
+{
+ "nct": "NCT03887455",
+ "acronym": "Clarity AD",
+ "title": "A Study to Confirm Safety and Efficacy of Lecanemab in Participants With Early Alzheimer's Disease",
+ "official_title": "A Placebo-Controlled, Double-Blind, Parallel-Group, 18-Month Study With an Open-Label Extension Phase to Confirm Safety and Efficacy of BAN2401 in Subjects With Early Alzheimer's Disease",
+ "drugs": [
+  "lecanemab"
+ ],
+ "comparator": "Core Study: Placebo",
+ "condition": "Early Alzheimer's Disease",
+ "enrollment": 1906,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "ACTIVE_NOT_RECRUITING",
+ "completed": "2026-12-31",
+ "sponsor": "Eisai Inc.",
+ "registry_url": "https://clinicaltrials.gov/study/NCT03887455",
+ "eligibility_text": "Core Study: Inclusion Criteria\n\nDiagnosis: Mild Cognitive Impairment (MCI) due to Alzheimer's disease - intermediate likelihood:\n\n* Meet the National Institute of Aging - Alzheimer's Association (NIA-AA) core clinical criteria for MCI due to Alzheimer's disease - intermediate likelihood\n* Have a global Clinical Dementia Rating (CDR) score of 0.5 and CDR Memory Box score of 0.5 or greater at Screening and Baseline\n* Report a history of subjective memory decline with gradual onset and slow progression over the last 1 year before Screening; must be corroborated by an informant\n\nMild Alzheimer's disease dementia:\n\n* Meet the NIA-AA core clinical criteria for probable Alzheimer's disease dementia\n* Have a global CDR score of 0.5 to 1.0 and a CDR Memory Box score of 0.5 or greater at Screening and Baseline\n\nKey Inclusion Criteria that must be met by all participants:\n\n* Objective impairment in episodic memory as indicated by at least 1 standard deviation below age-adjusted mean in the Wechsler Memory Scale IV-Logical Memory (subscale) II (WMS-IV LMII)\n* Positive biomarker for brain amyloid pathology\n* Male or female participants aged greater than or equal to (>=) 50 and less than or equal to (<=) 90 years, at the time of informed consent\n* Mini mental state examination (MMSE) score >=22 at Screening and Baseline and <=30 at Screening and Baseline\n* Body mass index (BMI) greater than (>)17 and less than (<) 35 at Screening\n* If receiving an approved Alzheimer's disease treatment such as acetylcholinesterase inhibitor (AChEIs) or memantine or both for Alzheimer's disease, must be on a stable dose for at least 12 weeks prior to Baseline. Treatment-naive participants for Alzheimer's disease can be entered into the study. Unless otherwise stated, participants must have been on stable doses of all other (that is, non-Alzheimer's disease-related) permitted concomitant medications for at least 4 weeks prior to Baseline. Use of memantine will not be allowed for participants in Japan\n* Have an identified study partner (defined as a person able to support the participant for the duration of the study and who spends at least 8 hours per week with the participant)\n* Provide written informed consent. If a participant lacks capacity to consent in the investigator's opinion, the participant's assent should be obtained, if required in accordance with local laws, regulations and customs, plus the written informed consent of a legal representative should be obtained (capacity to consent and definition of legal representative should be determined in accordance with applicable local laws and regulations). In countries where local laws, regulations, and customs do not permit participants who lack capacity to consent to participate in this study (example, Germany and Spain), they will not be enrolled\n\nExtension Phase: Inclusion Criteria:\n\n* Participants who have completed the Core Study (except de novo participants)\n* Must continue to have a study partner who is willing and able to provide follow-up information on the participant throughout the course of the Extension Phase\n* Provide written informed consent for the Extension Phase. If a participant lacks capacity to consent in the investigator's opinion, the participant's assent should be obtained, if required and in accordance with local laws, regulations and customs, plus the written informed consent of a legal representative should be obtained (capacity to consent and definition of legal representative should be determined in accordance with applicable local laws and regulations). In countries where local laws, regulations, and customs do not permit participants who lack capacity to consent to participate in this study (example, Germany and Spain), they will not be enrolled\n* Participants entering the SC (vial) substudy at Extension Phase Week 1, must be willing to participate, or continue participating in the amyloid positron emission tomography (PET) substudy. All participants must have an amyloid PET scan within 4 weeks before starting SC BAN2401\n* Participants enrolling into the SC autoinjector substudy must have had at least 6 months exposure to BAN2401 10 mg/kg IV biweekly or at least 12 months exposure of BAN2401 Dose 1 subcutaneously weekly.\n* Participants enrolling into the SC Dose 3 autoinjector substudy must have previously received BAN2401 by either IV administration and/or SC autoinjector administration and must have completed Visit 82 (Extension Week 79) at a minimum, regardless of previous route of administration\n\nExtension Phase Part B: Inclusion Criteria:\n\n• Must have completed Week 207 in the Extension Phase\n\nExclusion Criteria\n\n* Any neurological condition that may be contributing to cognitive impairment above and beyond that caused by the participant's Alzheimer's disease\n* History of transient ischemic attacks (TIA), stroke, or seizures within 12 months of Screening\n* Any psychiatric diagnosis or symptoms (example, hallucinations, major depression, or delusions) that could interfere with study procedures in the participant\n* Geriatric Depression Scale (GDS) score >=8 at Screening\n* Contraindications to MRI scanning, including cardiac pacemaker/defibrillator, ferromagnetic metal implants (example in skull and cardiac devices other than those approved as safe for use in MRI scanners)\n* Evidence of other clinically significant lesions on brain MRI at Screening that could indicate a dementia diagnosis other than Alzheimer's disease\n* Other significant pathological findings on brain MRI at screening, including but not limited to: more than 4 microhemorrhages (defined as 10 millimeter [mm] or less at the greatest diameter); a single macrohemorrhage >10 mm at greatest diameter; an area of superficial siderosis; evidence of vasogenic edema; evidence of cerebral contusion, encephalomalacia, aneurysms, vascular malformations, or infective lesions; evidence of multiple lacunar infarcts or stroke involving a major vascular territory, severe small vessel, or white matter disease; space occupying lesions; or brain tumors (however, lesions diagnosed as meningiomas or arachnoid cysts and <1 centimeter [cm] at their greatest diameter need not be exclusionary)\n* Any immunological disease which is not adequately controlled, or which requires treatment with immunoglobulins, systemic monoclonal antibodies (or derivatives of monoclonal antibodies), systemic immunosuppressants, or plasmapheresis during the study\n* Participants with a bleeding disorder that is not under adequate control (including a platelet count <50,000 or international normalized ratio [INR] >1.5 for participants who are not on anticoagulant treatment, example, warfarin). Participants who are on anticoagulant therapy should have their anticoagulant status optimized and be on a stable dose for 4 weeks before Screening. Participants who are on anticoagulant therapy are not permitted to participate in cerebrospinal fluid (CSF) assessments\n* Any other medical conditions (example, cardiac, respiratory, gastrointestinal, renal disease) which are not stably and adequately controlled, or which in the opinion of the investigator(s) could affect the participant's safety or interfere with the study assessments\n* Participation in a clinical study involving any therapeutic monoclonal antibody, protein derived from a monoclonal antibody, immunoglobulin therapy, or vaccine within 6 months before screening unless it can be documented that the participant was randomized to placebo\n* Participation in a clinical study involving any anti-amyloid therapies (including any monoclonal antibody therapies and any β-site amyloid precursor protein cleaving enzyme [BACE] inhibitor therapies) unless it can be documented that the participant only received placebo\n* Participants who have any known prior exposure to lecanemab\n* Participants who were dosed in a clinical study involving any new chemical entities for AD within 6 months prior to screening unless it can be documented that the participant was in a placebo treatment arm\n\nExtension Phase: Exclusion Criteria\n\n* Participants who discontinued early from the Core Study\n* Participants who develop the following conditions from the time of Screening for the Core Study to the start of the Extension Phase\n* Any neurological condition that may be contributing to cognitive impairment above and beyond that caused by the participant's AD\n* Any psychiatric diagnosis or symptoms, (example, hallucinations, major depression, or delusions) that could interfere with study procedures in the participant\n* Contraindications to MRI scanning, including cardiac pacemaker/defibrillator, ferromagnetic metal implants (example, in skull and cardiac devices other than those approved as safe for use in MRI scanners)\n* Other significant pathological findings on brain MRI during the Core Study including but not limited to: cerebral contusion, encephalomalacia, aneurysms, vascular malformations, or infective lesions; evidence of multiple lacunar infarcts or stroke involving a major vascular territory, severe small vessel, or white matter disease; space occupying lesions; or brain tumors will be exclusionary if based on the opinion of the investigator, with consultation of medical monitor, these findings may interfere with the study procedures or safety\n* Hypersensitivity to BAN2401 or any of the excipients, or to any monoclonal antibody treatment\n* Any immunological disease which is not adequately controlled, or which requires chronic treatment with immunoglobulins, systemic monoclonal antibodies (or derivatives of monoclonal antibodies), systemic immunosuppressants, or plasmapheresis during the study\n* Any other clinically significant abnormalities in physical examination, vital signs, laboratory tests, or ECG, which in the opinion of the investigator require further investigation or treatment or which may interfere with study procedures or safety\n* Malignant neoplasms (except for basal or squamous cell carcinoma in situ of the skin, or localized prostate cancer in male participants) that are not stably and adequately controlled or which, based on the opinion of the investigator, may interfere with the participant's safety or participation in the study\n* Any other medical conditions (example, cardiac, respiratory, gastrointestinal, renal disease) which are not stably and adequately controlled, or which in the opinion of the investigator(s) could affect the participant's safety or interfere with the study assessments\n* Severe visual or hearing impairment that would prevent the participant from performing psychometric tests accurately\n\nExtension Phase Part B: Exclusion Criteria\n\n-In countries where lecanemab is authorized for use in APOE4 noncarriers and heterozygous carriers only, APOE4 homozygous carriers will not be eligible for participation in Extension Phase Part B. Any APOE4 homozygous carriers that are already participating in Extension Phase Part B in such countries will be discontinued from the study.",
+ "registry_ages": {
+  "min": "50 Years",
+  "max": "90 Years"
+ },
+ "sex": "ALL",
+ "age_baseline": null,
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC11084061, PMC12576466",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Male or female participants aged greater than or equal to (>=) 50 and less than or equal to (<=) 90 years, at the time of informed consent",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 50,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03887455",
+   "verified": true,
+   "id": "NCT03887455-r1",
+   "quote_short": "aged greater than or equal to (>=) 50",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Male or female participants aged greater than or equal to (>=) 50 and less than or equal to (<=) 90 years, at the time of informed consent",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<=",
+   "value": 90,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03887455",
+   "verified": true,
+   "id": "NCT03887455-r2",
+   "quote_short": "less than or equal to (<=) 90 years",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "History of transient ischemic attacks (TIA), stroke, or seizures within 12 months of Screening",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 360,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03887455",
+   "verified": true,
+   "id": "NCT03887455-r3"
+  },
+  {
+   "quote": "Any other medical conditions (example, cardiac, respiratory, gastrointestinal, renal disease) which are not stably and adequately controlled, or which in the opinion of the investigator(s) could affect the participant's safety or interfere with the study assessments",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "kidney_qualitative",
+   "op": "has",
+   "value": "any",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03887455",
+   "verified": true,
+   "id": "NCT03887455-r4",
+   "quote_short": "renal disease) which are not stably and adequately controlled",
+   "quote_whole_clause": true,
+   "qualifier": "not stably and adequately controlled",
+   "clause_fix": "the quote began mid-clause (\"renal disease) which...\"); whole item, and the rule applies only to kidney disease that is not controlled"
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2024)",
+  "year": 2024,
+  "source_type": "paper",
+  "pmcid": "PMC11084061",
+  "doi": "10.1186/s13195-024-01441-8",
+  "title": "Updated safety results from phase 3 lecanemab study in early Alzheimer’s disease",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11084061/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC11084061/",
+  "hop_rule": null,
+  "hop_dim": null,
+  "text_sha256": "d9b27eb7c7774471600977fe1262bd33012f2e2f4e002fc6be4038aef0c6069c"
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "alzheimers",
+  "label": "early Alzheimer's disease",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with mild memory and thinking problems caused by Alzheimer's disease, or with mild Alzheimer's dementia",
+  "quote": "Meet the National Institute of Aging - Alzheimer's Association (NIA-AA) core clinical criteria for MCI due to Alzheimer's disease - intermediate likelihood",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT03887455",
+  "verified": true
+ },
+ "finished": {
+  "year": 2026,
+  "date": "2026-12-31",
+  "estimated": true,
+  "future": true,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

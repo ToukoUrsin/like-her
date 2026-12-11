@@ -1,0 +1,257 @@
+{
+ "summary": {
+  "where": "helsinki-box",
+  "at": "2026-12-11T17:51:57.574Z",
+  "papers": 40,
+  "answered_200": 20,
+  "no_answer_or_error": 20,
+  "min_ms": 2886,
+  "p50_ms": 27106,
+  "p90_ms": 48001,
+  "max_ms": 52742,
+  "limit_ms": 60000,
+  "concurrency": 6
+ },
+ "results": [
+  {
+   "id": "PMC10092219",
+   "status": 0,
+   "ms": 60003,
+   "error": "no answer in 60 s"
+  },
+  {
+   "id": "PMC10463803",
+   "status": 0,
+   "ms": 60002,
+   "error": "no answer in 60 s"
+  },
+  {
+   "id": "PMC10952937",
+   "status": 0,
+   "ms": 60001,
+   "error": "no answer in 60 s"
+  },
+  {
+   "id": "PMC11074069",
+   "status": 200,
+   "ms": 32027,
+   "bytes": 115094
+  },
+  {
+   "id": "PMC11252526",
+   "status": 0,
+   "ms": 60001,
+   "error": "no answer in 60 s"
+  },
+  {
+   "id": "PMC12053352",
+   "status": 200,
+   "ms": 31440,
+   "bytes": 165433
+  },
+  {
+   "id": "PMC12332864",
+   "status": 200,
+   "ms": 27442,
+   "bytes": 93808
+  },
+  {
+   "id": "PMC12728728",
+   "status": 200,
+   "ms": 23828,
+   "bytes": 121194
+  },
+  {
+   "id": "PMC13337159",
+   "status": 0,
+   "ms": 60002,
+   "error": "no answer in 60 s"
+  },
+  {
+   "id": "PMC1769508",
+   "status": 0,
+   "ms": 60016,
+   "error": "no answer in 60 s"
+  },
+  {
+   "id": "PMC3117310",
+   "status": 200,
+   "ms": 30387,
+   "bytes": 95236
+  },
+  {
+   "id": "PMC3605409",
+   "status": 500,
+   "ms": 12613,
+   "bytes": 150
+  },
+  {
+   "id": "PMC3680656",
+   "status": 200,
+   "ms": 12225,
+   "bytes": 100105
+  },
+  {
+   "id": "PMC3896794",
+   "status": 200,
+   "ms": 13910,
+   "bytes": 73746
+  },
+  {
+   "id": "PMC3901347",
+   "status": 200,
+   "ms": 21561,
+   "bytes": 81472
+  },
+  {
+   "id": "PMC4104493",
+   "status": 200,
+   "ms": 20190,
+   "bytes": 104477
+  },
+  {
+   "id": "PMC4151878",
+   "status": 500,
+   "ms": 17467,
+   "bytes": 150
+  },
+  {
+   "id": "PMC4265383",
+   "status": 200,
+   "ms": 48001,
+   "bytes": 101241
+  },
+  {
+   "id": "PMC4404571",
+   "status": 200,
+   "ms": 46677,
+   "bytes": 75287
+  },
+  {
+   "id": "PMC4580720",
+   "status": 200,
+   "ms": 52742,
+   "bytes": 182981
+  },
+  {
+   "id": "PMC4595742",
+   "status": 0,
+   "ms": 60003,
+   "error": "no answer in 60 s"
+  },
+  {
+   "id": "PMC4845271",
+   "status": 200,
+   "ms": 2886,
+   "bytes": 89183
+  },
+  {
+   "id": "PMC4889207",
+   "status": 200,
+   "ms": 26107,
+   "bytes": 103219
+  },
+  {
+   "id": "PMC4985288",
+   "status": 500,
+   "ms": 11268,
+   "bytes": 150
+  },
+  {
+   "id": "PMC5864139",
+   "status": 200,
+   "ms": 20975,
+   "bytes": 64242
+  },
+  {
+   "id": "PMC6064581",
+   "status": 200,
+   "ms": 26749,
+   "bytes": 111042
+  },
+  {
+   "id": "PMC6625590",
+   "status": 200,
+   "ms": 26711,
+   "bytes": 94194
+  },
+  {
+   "id": "PMC7308542",
+   "status": 0,
+   "ms": 60002,
+   "error": "no answer in 60 s"
+  },
+  {
+   "id": "PMC7497508",
+   "status": 200,
+   "ms": 27106,
+   "bytes": 77805
+  },
+  {
+   "id": "PMC7726979",
+   "status": 503,
+   "ms": 32023,
+   "bytes": 190
+  },
+  {
+   "id": "PMC7758931",
+   "status": 503,
+   "ms": 32054,
+   "bytes": 190
+  },
+  {
+   "id": "PMC7823314",
+   "status": 200,
+   "ms": 30957,
+   "bytes": 107938
+  },
+  {
+   "id": "PMC7882560",
+   "status": 200,
+   "ms": 31102,
+   "bytes": 81019
+  },
+  {
+   "id": "PMC7957959",
+   "status": 0,
+   "ms": 60001,
+   "error": "no answer in 60 s"
+  },
+  {
+   "id": "PMC8189096",
+   "status": 503,
+   "ms": 173,
+   "bytes": 190
+  },
+  {
+   "id": "PMC8189985",
+   "status": 503,
+   "ms": 173,
+   "bytes": 190
+  },
+  {
+   "id": "PMC8352126",
+   "status": 503,
+   "ms": 173,
+   "bytes": 190
+  },
+  {
+   "id": "PMC8499340",
+   "status": 503,
+   "ms": 181,
+   "bytes": 190
+  },
+  {
+   "id": "PMC9008564",
+   "status": 503,
+   "ms": 168,
+   "bytes": 190
+  },
+  {
+   "id": "PMC9245817",
+   "status": 503,
+   "ms": 157,
+   "bytes": 190
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+  "title": "Effect of 15-mg Edoxaban on Clinical Outcomes in 3 Age Strata in Older Patients With Atrial Fibrillation",
+  "authors": [
+    "Masaru Kuroda",
+    "Eiji Tamiya",
+    "Takahisa Nose",
+    "Akiyoshi Ogimoto",
+    "Junki Taura",
+    "Yuki Imamura",
+    "Masayuki Fukuzawa",
+    "Takuya Hayashi",
+    "Masaharu Akao",
+    "Takeshi Yamashita",
+    "Gregory Y. H. Lip",
+    "Ken Okumura"
+  ],
+  "journal": "JAMA Cardiology",
+  "year": "2022",
+  "ids": {
+    "pmcid": "PMC9008564",
+    "pmid": "35416910",
+    "doi": "10.1001/jamacardio.2022.0480"
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "abstract": "This randomized clinical trial investigates the effect of 15-mg edoxaban in patients aged 80 years and older who are not candidates for standard-dose oral anticoagulants owing to bleeding risk.",
+  "sections": [
+    {
+      "name": "Question",
+      "sentences": [
+        "Is very low-dose edoxaban (15 mg daily) beneficial among Japanese patients aged 80 to 84 years, 85 to 89 years, and 90 years or older who are not considered candidates for standard-dose oral anticoagulants because of high bleeding risk?"
+      ]
+    },
+    {
+      "name": "Findings",
+      "sentences": [
+        "In this prespecified subanalysis of the randomized clinical trial Edoxaban Low-Dose for Elder Care Atrial Fibrillation Patients (ELDERCARE–AF) of 984 patients, results showed that very low-dose edoxaban reduced the incidence of stroke or systemic embolism consistently across these 3 age strata, with a numerically higher risk of major or clinically relevant nonmajor bleeding that did not reach statistical significance."
+      ]
+    },
+    {
+      "name": "Meaning",
+      "sentences": [
+        "Very low-dose edoxaban may be considered for reduction of stroke or systemic embolism in older Japanese patients with AF who are at high risk of bleeding."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "The prevalence of atrial fibrillation (AF) increases with age, and AF and age are both independent risk factors for stroke.",
+        "To prevent cardioembolic stroke in patients with AF, clinical guidelines recommend using direct oral anticoagulants (DOACs), even in older patients.",
+        "However, evidence on the use of DOACs in extremely older patients is lacking, and many physicians remain reluctant to prescribe standard doses of DOACs to extremely older patients owing to risk factors for bleeding in this patient group, such as severe kidney impairment, history of bleeding, previous falls, polypharmacy, and frailty.",
+        "The Edoxaban Low-Dose for Elder Care Atrial Fibrillation Patients (ELDERCARE–AF) trial was a randomized clinical trial in which the effect of a once-daily 15-mg dose of edoxaban vs placebo on the primary efficacy end point of stroke or systemic embolism was investigated in older Japanese patients (≥80 years) with AF who were not considered candidates for a standard OAC regimen.",
+        "Edoxaban was found to be superior to placebo in reducing the incidence of stroke or systemic embolism.",
+        "In contrast, the incidence of major bleeding was higher with edoxaban vs placebo; however, this difference was not statistically significant.",
+        "Of major bleeding events, the incidence of gastrointestinal bleeding was higher with edoxaban vs placebo.",
+        "Although there was no influence of age (≤85 and >85 years) on the effect of edoxaban on stroke or systemic embolism, it remains unclear whether the effects of edoxaban are consistent even in extremely older patients, such as those 90 years or older.",
+        "The present subanalysis of the ELDERCARE–AF trial was conducted to (1) explore the risk of stroke or systemic embolism and major bleeding in the prespecified 3 age strata among older patients with AF in the ELDERCARE-AF trial (≥80 years) and (2) explore the effect of edoxaban 15-mg treatment vs placebo in the 3 age strata."
+      ]
+    },
+    {
+      "name": "Study Design",
+      "sentences": [
+        "This was a subanalysis of the ELDERCARE-AF trial.",
+        "ELDERCARE–AF was a phase 3, multicenter, double-blind, randomized, placebo-controlled, event-driven, superiority study conducted from August 5, 2016, to December 27, 2019.",
+        "Eligible patients were randomized to treatment with edoxaban (15 mg once daily) or placebo in a 1:1 ratio.",
+        "The ELDERCARE–AF trial was conducted in accordance with the ethical principles that have their origin in the Declaration of Helsinki.",
+        "The institutional review board at each participating site approved the study.",
+        "All participants provided written informed consent.",
+        "The ELDERCARE–AF trial was registered at ClinicalTrials.gov.",
+        "This study followed Consolidated Standards of Reporting Trials (CONSORT) reporting guidelines.",
+        "More information on the trial protocol is available in Supplement 1."
+      ]
+    },
+    {
+      "name": "Patients",
+      "sentences": [
+        "Patients were included in the study if they were aged 80 years or older, had a history of AF documented within 1 year of consent, and had congestive heart failure, hypertension, age (≥75 years), diabetes, previous stroke or transient ischemic attack (CHADS2) score of 2 points or greater.",
+        "All patients were Japanese.",
+        "Patients had to be considered ineligible for OACs (warfarin, dabigatran, rivaroxaban, apixaban, or edoxaban) at the recommended therapeutic strength (warfarin) or the approved doses for 1 or more of the following reasons: low creatinine clearance (15-30 mL per minute), history of bleeding from a critical area/organ or gastrointestinal bleeding, low body weight (≤45 kg), continuous use of nonsteroidal anti-inflammatory drugs (NSAIDs), and current use of an antiplatelet drug.",
+        "Patients with moderate-severe mitral stenosis and/or mechanical heart valves were excluded."
+      ]
+    },
+    {
+      "name": "Efficacy and Safety End Points",
+      "sentences": [
+        "The primary efficacy end point was the composite of stroke or systemic embolism, and the primary safety end point was International Society on Thrombosis and Hemostasis–defined major bleeding.",
+        "The net clinical outcome was defined as the composite of stroke, systemic embolism, major bleeding, or death from any cause.",
+        "Secondary efficacy and safety end points have been defined previously."
+      ]
+    },
+    {
+      "name": "Statistical Analysis",
+      "sentences": [
+        "The target sample size was 800 patients (400 in each group); sample size calculations have been published previously.",
+        "The primary efficacy analysis was performed in the intent-to-treat population.",
+        "The safety analysis was performed in the safety analysis set (all patients who received ≥1 dose of the trial drug).",
+        "This subanalysis was prespecified to evaluate patients in the ELDERCARE–AF trial according to age at baseline.",
+        "Patients were divided into 3 strata according to age (80-84 years, 85-89 years, and ≥90 years).",
+        "Patient demographic and clinical characteristics are described using distributions and summary statistics.",
+        "Continuous variables are reported as means and SD.",
+        "The time to first event of stroke or systemic embolism was analyzed using a Cox proportional hazards model by treatment group; CHADS2 score (2 or ≥3 points) was used as a covariate, with a 2-sided significance level of 5%.",
+        "Relative risk was estimated using hazard ratios (HRs) with 95% CIs.",
+        "The same method was used to analyze the secondary efficacy end points.",
+        "The cumulative incidence of efficacy events was estimated by treatment group using Kaplan-Meier analysis.",
+        "Bleeding events are summarized by group and were analyzed for the on-treatment period, which included the treatment period and up to 3 days after the last dose of the study drug or the end of the study.",
+        "Absolute risk reduction of efficacy and safety end points between treatment groups was estimated.",
+        "The effect of age as a categorical and/or continuous variable on the efficacy and safety outcomes was evaluated using a Cox proportional hazards model.",
+        "The following baseline characteristics were included in the multivariate model as adjustment factors: sex, type of AF, coronary artery disease, dementia, history of falling within the past year, frailty, congestive heart failure, all forms of diabetes, hypertension, previous stroke or transient ischemic attack, history of OAC therapy, history of bleeding, low body weight (≤45 kg), continuous use of NSAIDs, use of an antiplatelet drug, and kidney function based on creatinine clearance.",
+        "Statistical analyses were performed using SAS software, version 9.4 (SAS Institute)."
+      ]
+    },
+    {
+      "name": "Patients",
+      "sentences": [
+        "In total, 1086 patients were enrolled, and 984 patients were randomly assigned (492 patients in the edoxaban group, 492 patients in the placebo group) and categorized into subgroups by age (354 patients [36.0%] in the group aged 80-84 years, 374 [38.0%] in the group aged 85-89 years, 256 [26.0%] in the group aged ≥90 years).",
+        "Mean (SD) age for each group was as follows: age group 80 to 84 years, 82.2 (1.4) years; age group 85 to 89 years, 86.8 (1.4) years; age group 90 years or older, 92.3 (2.1) years.",
+        "A total of 419 men (42.6%) and 565 women (57.4%) were included in the study.",
+        "Table 1 shows the baseline patient characteristics by age subgroups.",
+        "The proportion of male patients showed a tendency to decrease with increasing age.",
+        "Body mass index (calculated as weight in kilograms divided by height in meters squared); creatinine clearance; prevalence of dyslipidemia and diabetes; hypertension, abnormal liver/kidney function, stroke history, bleeding history or predisposition, labile international normalized ratios, elderly (>65 years), drug/alcohol usage (HAS–BLED) score; continuous use of NSAIDs; and use of an antiplatelet drug decreased significantly with age.",
+        "The prevalence of congestive heart failure, severe kidney impairment, and frail status increased significantly with age."
+      ]
+    },
+    {
+      "name": "Effects of Edoxaban on Major Outcomes by Age Subgroups",
+      "sentences": [
+        "Baseline patient characteristics in the edoxaban and placebo groups by age subgroups are shown in Table 2.",
+        "There were no differences in the characteristics in each age subgroup between the edoxaban and placebo groups."
+      ]
+    },
+    {
+      "name": "Stroke or Systemic Embolism",
+      "sentences": [
+        "In the placebo group, stroke or systemic embolism occurred in 10 of 181 patients (estimated [SE] event rate, 3.9% [1.2%] per patient-year) in the group aged 80 to 84 years, 18 of 184 patients (7.3% [1.7%] per patient-year) in the group aged 85 to 89 years, and 16 of 127 patients (10.1% [2.5%] per patient-year) in the group 90 years or older (eTable in Supplement 2).",
+        "The incidence of stroke or embolism increased with patient age, but there was no statistical difference after adjustment by the baseline characteristics.",
+        "In the edoxaban group, stroke or systemic embolism occurred in 4 of 173 patients (estimated [SE] event rate, 1.6% [0.8%] per patient-year) in the group aged 80 to 84 years, 7 of 190 patients (2.8% [1.1%] per patient-year) in the group aged 85 to 89 years, and 4 of 129 patients (2.4% [1.2%] per patient-year) in the group 90 years or older.",
+        "The incidences were all lower in the edoxaban vs placebo group, and there was no interaction with age (80-84 years, HR, 0.41; 95% CI, 0.13-1.31; P =.13; 85-89 years, HR, 0.42; 95% CI, 0.17-0.99; P =.05; ≥90 years, HR, 0.23; 95% CI, 0.08-0.68; P =.008; interaction P =.65) (Figure 1)."
+      ]
+    },
+    {
+      "name": "Major Bleeding",
+      "sentences": [
+        "In the placebo group, major bleeding occurred in 1 of 180 patients (0.4% per patient-year) in the group aged 80 to 84 years, 7 of 183 patients (3.0% per patient-year) in the group aged 85 to 89 years, and 3 of 127 patients (2.1% per patient-year) in the group 90 years or older in the safety analysis set (eTable in Supplement 2).",
+        "In the edoxaban group, major bleeding occurred in 5 of 173 patients (2.2% per patient-year) in the group aged 80 to 84 years, 5 of 190 patients (2.2% per patient-year) in the group aged 85 to 89 years, and 10 of 129 patients (6.5% per patient-year) in the group 90 years or older in the 3 age strata.",
+        "There was no interaction with age in the incidence of major bleeding (80-84 years, HR, 5.27; 95% CI, 0.61-45.36; P =.13; 85-89 years, HR, 0.74; 95% CI, 0.24-2.33; P =.61; ≥90 years, HR, 3.02; 95% CI, 0.82-11.21; P =.10; interaction P =.15) (Figure 2).",
+        "Of major bleeding events, the incidences of gastrointestinal bleeding in the placebo and edoxaban groups were 0 of 180 events (0% per patient-year) and 3 of 173 (1.3% per patient-year), respectively, in the group aged 80 to 84 years, and 4 of 183 events (1.7% per patient-year) and 2 of 190 events (0.9% per patient-year), respectively, in the group aged 85 to 89 years, whereas they were 1 of 127 events (0.7% per patient-year) and 9 of 129 events (5.9% per patient-year), respectively, in the group 90 years or older (HR, 8.37; 95% CI, 1.04-67.07; P =.05)."
+      ]
+    },
+    {
+      "name": "All-Cause Death and Other Bleeding Events",
+      "sentences": [
+        "In both placebo and edoxaban groups, the incidence of all-cause death increased with age, and there was no difference between the edoxaban and placebo groups in all age subgroups (80-84 years, HR, 1.28; 95% CI, 0.62-2.67; P =.50; 85-89 years, HR, 0.91; 95% CI, 0.53-1.53; P =.71; ≥90 years, HR, 0.86; 95% CI, 0.49-1.51; P =.60; interaction P =.65) (Figure 1).",
+        "The incidences of major or clinically relevant nonmajor bleeding (80-84 years, HR, 1.64; 95% CI, 0.90-2.97; P =.10; 85-89 years, HR, 1.63; 95% CI, 0.96-2.77; P =.07; ≥90 years, HR, 1.57; 95% CI, 0.93-2.67; P =.09; interaction P >.99) and clinically relevant nonmajor bleeding (80-84 years, HR, 1.47; 95% CI, 0.79-2.74; P =.23; 85-89 years, HR, 2.00; 95% CI, 1.10-3.64; P =.02; ≥90 years, HR, 1.35; 95% CI, 0.75-2.41; P =.32; interaction P =.64) were both higher in the edoxaban group than in the placebo group, and there was no interaction with age (Figure 2).",
+        "Also, there was no interaction with age in the incidences of minor bleeding and all bleeding between the placebo and edoxaban groups.",
+        "There was no fatal bleeding in the edoxaban group."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "The present subanalysis of the randomized clinical trial ELDERCARE–AF showed that among older patients with AF aged 80 years or older (1) the incidence of stroke or systemic embolism was higher in the older-age strata; (2) 15-mg edoxaban reduced the incidence of stroke or systemic embolism compared with placebo consistently across the 3 age strata; and (3) the incidences of major or clinically relevant nonmajor bleeding and clinically relevant nonmajor bleeding were numerically higher in the edoxaban group than in the placebo group without an interaction with age.",
+        "A previous observational study reported that the overall annual incidence of ischemic stroke among Chinese patients with AF aged 80 years or older was as high as 11.3% per patient-year.",
+        "A prespecified analysis of the Effective Anticoagulation with Factor Xa Next Generation in Atrial Fibrillation—Thrombolysis in Myocardial Infarction 48 (ENGAGE AF–TIMI 48) trial on edoxaban vs warfarin for the subgroups aged younger than 65 years, 65 to 74 years, and 75 years or older showed that the annual rates of major efficacy and safety outcomes in the edoxaban and warfarin groups increased with age.",
+        "Moreover, a post hoc analysis of extremely older patients aged 80 years or older and 85 years or older showed a higher incidence of both stroke and bleeding events with increasing age.",
+        "A post hoc analysis of the Randomized Evaluation of Long-Term Anticoagulation Therapy (RE–LY) trial on dabigatran vs warfarin for the subgroups aged younger than 75 years, 75 to 79 years, 80 to 84 years, and 85 years or older showed that the event rates for stroke or systemic embolism in the warfarin-treated group increased with advancing age, and those of major bleeding increased with age in both the warfarin- and dabigatran-treated groups.",
+        "In the present prespecified subanalysis of the ELDERCARE–AF trial for the groups aged 80 to 84 years, 85 to 89 years, and 90 years or older, we found a higher risk of thromboembolism in the older age group in the placebo group treated with no OACs.",
+        "After adjusting for potential confounders, however, no statistically significant correlation was found between the age and thromboembolic incidence (eTable in Supplement 2).",
+        "Older age encompasses various risk factors for stroke and bleeding, such as kidney dysfunction, low body weight, multiple comorbidities, polypharmacy, frailty, and others.",
+        "Although the advancing age may represent a simple indicator for adverse outcomes, not chronological but biological age may matter.",
+        "The Fushimi AF registry reported that extremely older Japanese patients with AF (n = 479, ≥85 years) had a higher incidence of stroke but similar major bleeding risks than the younger population with AF.",
+        "Interestingly, the incidence of stroke or systemic embolism was higher in extremely older patients taking OACs, most of which was warfarin, than those not taking OACs.",
+        "This paradoxical finding may be explained by lower levels of warfarin control and unidentified risk factors.",
+        "Using the National Health Insurance Research Database, a Taiwan nationwide cohort study reported that among patients with AF who were 90 years of age or older, warfarin was associated with a lower risk of ischemic stroke and positive net clinical benefit.",
+        "It was estimated that OACs may still be effective for thromboprophylaxis in extremely older patients.",
+        "One of the main features of the present ELDERCARE–AF trial is its study design: a double-blind, randomized, placebo-controlled trial.",
+        "Because of the absence of a standard of care for older patients with AF who are not considered candidates for a standard OAC regimen owing to their high bleeding risk, placebo was selected as a comparator with 15-mg edoxaban.",
+        "The results showed that 15-mg edoxaban significantly reduced the incidence of stroke or systemic embolism compared with placebo, and furthermore, the efficacy was consistent across the prespecified 3 age strata including patients aged 90 years or older.",
+        "The subanalysis or post hoc analysis of the previous DOAC trials showed the consistent efficacies of the drugs to warfarin regardless of age.",
+        "It is worth noting that the baseline patient characteristics in these trials were different from those in the ELDERCARE–AF trial in which only the older patients with high risks of bleeding, such as severe kidney impairment, were enrolled.",
+        "Thus, 15-mg edoxaban may be an effective treatment option even in extremely older patients who have additive bleeding risk factors.",
+        "It should be re-emphasized, however, that this trial involved only older Japanese patients with AF with a relatively low body weight and high risk of bleeding.",
+        "Therefore, the results may not be applied to other ethnic populations.",
+        "Conversely, the patients treated with 15-mg edoxaban had a higher tendency toward major bleeding than those who received placebo without an interaction with age.",
+        "It is noted that of the 13 major bleeding events occurring in the group aged 90 years or older, 10 were gastrointestinal bleeding, with 9 in the edoxaban group.",
+        "Although there was no fatal bleeding in the edoxaban group, a careful attention to bleeding risk, especially to gastrointestinal bleeding, needs to be given when treating the extremely older patients with 15-mg edoxaban."
+      ]
+    },
+    {
+      "name": "Limitations",
+      "sentences": [
+        "This study had some limitations.",
+        "A large proportion of patients discontinued the ELDERCARE–AF trial because of their high-risk status.",
+        "However, no patients were lost to follow-up, and only 6 withdrew consent because of bleeding-related concerns.",
+        "Most patients who withdrew did so because of adverse events unrelated to bleeding or because they were no longer capable of participation.",
+        "A separate analysis was conducted to evaluate whether patient discontinuation influenced the results; however, similar results to those of the primary analysis were obtained.",
+        "The trial sample size was not powered for any subgroup analyses, and the event rates in the subgroups were low.",
+        "Furthermore, this trial was conducted in older Japanese individuals with low body mass and a high risk for bleeding, limiting extrapolation of current findings to other elderly populations."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "In this subanalysis of the ELDERCARE–AF randomized clinical trial, results showed that among Japanese patients 80 years or older with AF who were not considered candidates for standard OACs, a once-daily 15-mg edoxaban dose was superior to placebo in preventing stroke or systemic embolism consistently in all 3 age strata, including the nonagenarians, with a relatively higher incidence of major bleeding than placebo."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC9008564",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

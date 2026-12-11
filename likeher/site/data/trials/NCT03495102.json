@@ -1,0 +1,134 @@
+{
+ "nct": "NCT03495102",
+ "acronym": "AWARD-11",
+ "title": "A Study of the Efficacy and Safety of Dulaglutide (LY2189265) in Participants With Type 2 Diabetes",
+ "official_title": "A Randomized, Double-Blind, Parallel Arm Study of the Efficacy and Safety of Investigational Dulaglutide Doses When Added to Metformin in Patients With Type 2 Diabetes Mellitus",
+ "drugs": [
+  "dulaglutide"
+ ],
+ "comparator": "Dulaglutide 1.5 mg",
+ "condition": "Diabetes Mellitus, Type 2",
+ "enrollment": 1842,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2019-10-10",
+ "sponsor": "Eli Lilly and Company",
+ "registry_url": "https://clinicaltrials.gov/study/NCT03495102",
+ "eligibility_text": "Inclusion Criteria:\n\n* Have type 2 diabetes mellitus (T2DM) for at least 6 months\n* Have been treated with stable metformin dose for at least 3 months\n* Have HbA1c ≥7.5% and ≤11.0% at study entry\n* Have body mass index (BMI) ≥25 kilograms per meter squared (kg/m^2)\n\nExclusion Criteria:\n\n* Have type 1 diabetes mellitus\n* Have used any glucagon-like peptide-1 receptor agonist (GLP-1 RA) or insulin, not including prior short term insulin use (≤14 days)\n* Have been taking any other medicine for diabetes (other than metformin) during the last 3 months\n* Have used in the last 3 months (or plan to use) prescription weight loss medications\n* Have disorders associated with slowed emptying of the stomach contents, or have had any stomach surgeries for the purpose of weight loss\n* Current participation in or intent to begin during the study an organized diet and/or exercise weight reduction program (other than the lifestyle and dietary measures for diabetes)\n* Have acute or chronic hepatitis, signs and symptoms of any other liver disease other than nonalcoholic fatty liver disease (NAFLD), or alanine transaminase (ALT) level >2.5 times the upper limit of the reference range, as determined by the central laboratory at study entry; participants with NAFLD are eligible for participation in this trial\n* Had chronic or acute pancreatitis any time prior to study entry\n* Have had a heart attack or stroke in the past 2 months, or have heart failure that significantly limits their physical activity\n* Estimated glomerular filtration rate (eGFR) <30 milliliters/minute/1.73m^2 (or lower than the country-specific threshold for discontinuing metformin therapy per local label), calculated by the Chronic Kidney Disease-Epidemiology (CKD-EPI) equation, as determined by the central laboratory at study entry and confirmed at lead-in\n* Have a personal or family history of medullary thyroid carcinoma or personal history of multiple endocrine neoplasia syndrome type 2\n* Have proliferative retinopathy or maculopathy requiring acute treatment according to the opinion of the investigator",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 57.1,
+  "sd": 10,
+  "bands": [],
+  "of": 1842,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": false,
+  "source": null,
+  "rules_added": 0
+ },
+ "rules": [
+  {
+   "quote": "Estimated glomerular filtration rate (eGFR) <30 milliliters/minute/1.73m^2 (or lower than the country-specific threshold for discontinuing metformin therapy per local label), calculated by the Chronic Kidney Disease-Epidemiology (CKD-EPI) equation, as determined by the central laboratory at study entry and confirmed at lead-in",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03495102",
+   "verified": true,
+   "id": "NCT03495102-r1",
+   "quote_short": "Estimated glomerular filtration rate (eGFR) <30 milliliters/minute/1.73m^2",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Have had a heart attack or stroke in the past 2 months, or have heart failure that significantly limits their physical activity",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 60,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03495102",
+   "verified": true,
+   "id": "NCT03495102-r2",
+   "quote_short": "Have had a heart attack or stroke in the past 2 months",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Have had a heart attack or stroke in the past 2 months, or have heart failure that significantly limits their physical activity",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 60,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03495102",
+   "verified": true,
+   "id": "NCT03495102-r3",
+   "quote_short": "Have had a heart attack or stroke in the past 2 months",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "quote": "18 Years",
+   "source": "registry",
+   "source_field": "minimumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT03495102",
+   "verified": true,
+   "id": "NCT03495102-r4"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:41Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "t2d",
+  "label": "type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who had type 2 diabetes for at least 6 months",
+  "quote": "Have type 2 diabetes mellitus (T2DM) for at least 6 months",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT03495102",
+  "verified": true
+ },
+ "finished": {
+  "year": 2019,
+  "date": "2019-05-28",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "dulaglutide 1.5 mg"
+}

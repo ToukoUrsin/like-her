@@ -1,0 +1,148 @@
+{
+ "nct": "NCT02551094",
+ "acronym": "COLCOT",
+ "title": "Colchicine Cardiovascular Outcomes Trial (COLCOT)",
+ "official_title": "Colchicine Cardiovascular Outcomes Trial (COLCOT)",
+ "drugs": [
+  "colchicine (low dose)"
+ ],
+ "comparator": "colchicine, colchicine placebo",
+ "condition": "Coronary Artery Disease, Myocardial Infarction",
+ "enrollment": 4745,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2019-07-17",
+ "sponsor": "Montreal Heart Institute",
+ "registry_url": "https://clinicaltrials.gov/study/NCT02551094",
+ "eligibility_text": "Inclusion Criteria:\n\n* Males and females of at least 18 years of age capable and willing to provide informed consent\n* Patient must have suffered a documented acute myocardial infarction within the last 30 days\n* Patient must be treated according to national guidelines (including anti-platelet therapy, statin, renin-angiotensin-aldosterone system inhibitor (preferably angiotensin-converting enzyme) and beta-blocker when indicated)\n* Patient must have completed any planned percutaneous revascularization procedures associated with his or her qualifying myocardial infarction\n* Female patient is either not of childbearing potential, defined as postmenopausal for at least one year or surgically sterile, or is of childbearing potential and practicing at least one method of contraception and preferably two complementary forms of contraception\n* Patient is judged to be in good general health as determined by the principal investigator\n* Patient must be able and willing to comply with the requirements of this study protocol\n\nExclusion Criteria:\n\n* Patient with a poorly controlled medical condition, such as New York Heart Association Class III-IV heart failure, a left ventricular ejection fraction of less than 35%, recent stroke (within the past 3 months), or any other condition which in the opinion of the investigator, would put the patient at risk if participating in this study\n* Patient with a Type 2 index MI (secondary to ischemic imbalance)\n* Patient with a prior coronary artery bypass graft within the past 3 years, or planned\n* Patient currently in cardiogenic shock or with hemodynamic instability\n* Patient with a history of cancer or lymphoproliferative disease within the last 3 years other than a successfully treated non-metastatic cutaneous squamous cell or basal cell carcinoma and or localized carcinoma in situ of the cervix\n* Patient with inflammatory bowel disease (Crohn's disease or ulcerative colitis) or patient with chronic diarrhea\n* Patient with pre-existent progressive neuromuscular disease or patient with creatine phosphokinase level greater than 3 times the upper limit of normal (unless due to myocardial infarction which is allowed) as measured within the past 30 days and determined to be non-transient through repeat testing\n* Patient with any of the following as measured within the past 30 days, and determined to be non-transient through repeat testing: hemoglobin less than 115 grams/L, white blood cell count less than 3.0 X 10(9)/L,platelet count less than 110 X 10(9)/L, alanine aminotransferase greater than 3 times the upper limit of normal, total bilirubin greater than 2 times the upper limit of normal (unless due to Gilbert syndrome, which is allowed), creatinine greater than 2 times the upper limit of normal\n* Patient with a history of cirrhosis, chronic active hepatitis or sever hepatic disease\n* Female patient who is pregnant, or breast-feeding or is considering becoming pregnant during the study or for 6 months after the last dose of study medication\n* Patient with a history of clinically significant drug or alcohol abuse in the last year\n* Patient is currently using or plan to begin chronic systemic steroid therapy (oral or intravenous) during the study (topical or inhaled steroids are allowed)\n* Patient currently taking colchicine for other indications (mainly chronic indications represented by Familial Mediterranean Fever or gout); there is no wash-out period required for patients who have been treated with colchicine and stopped treatment prior to enrollment\n* Patient with history of an allergic reaction or significant sensitivity to colchicine\n* Patient who has used an investigational chemical agent less than 30 days or 5 half-lives prior to the screening visit (whichever is longer)\n* Patient is considered by he investigator, for any reason, to be an unsuitable candidate for the study",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 60.6,
+  "sd": 10.7,
+  "bands": [],
+  "of": 4745,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC12663531, PMC7700755",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Males and females of at least 18 years of age capable and willing to provide informed consent",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02551094",
+   "verified": true,
+   "id": "NCT02551094-r1",
+   "quote_short": "at least 18 years of age",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "creatinine greater than 2 times the upper limit of normal",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "kidney_qualitative",
+   "op": "has",
+   "value": "moderate",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02551094",
+   "verified": true,
+   "id": "NCT02551094-r2",
+   "plain": "kept out people whose blood creatinine was more than 2 times the upper limit of normal"
+  },
+  {
+   "quote": "Patient with a prior coronary artery bypass graft within the past 3 years, or planned",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 1095,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02551094",
+   "verified": true,
+   "id": "NCT02551094-r3",
+   "quote_short": "prior coronary artery bypass graft within the past 3 years",
+   "quote_whole_clause": true,
+   "plain": "took no one with heart bypass surgery in the last 3 years, or one planned",
+   "clause_fix": "the quote dropped \", or planned\" (a planned bypass also excludes)"
+  },
+  {
+   "quote": "recent stroke (within the past 3 months)",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02551094",
+   "verified": true,
+   "id": "NCT02551094-r4"
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2020)",
+  "year": 2020,
+  "source_type": "paper",
+  "pmcid": "PMC7700755",
+  "doi": "10.1093/eurheartj/ehaa659",
+  "title": "Time-to-treatment initiation of colchicine and cardiovascular outcomes after myocardial infarction in the Colchicine Cardiovascular Outcomes Trial (COLCOT)",
+  "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7700755/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7700755/",
+  "hop_rule": null,
+  "hop_dim": null,
+  "text_sha256": "225d71ba36c256d795ef05a362d6a2a2b81bb320802cdc5bf47d5fc22502143d"
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:09:46Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "acs",
+  "label": "a recent heart attack",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who had a documented heart attack within the last 30 days",
+  "quote": "Patient must have suffered a documented acute myocardial infarction within the last 30 days",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT02551094",
+  "verified": true
+ },
+ "finished": {
+  "year": 2019,
+  "date": "2019-07-17",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

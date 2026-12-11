@@ -1,0 +1,117 @@
+{
+ "nct": "NCT01084005",
+ "acronym": "Linagliptin at 70 and older",
+ "title": "Efficacy and Safety of Linagliptin in Elderly Patients With Type 2 Diabetes",
+ "official_title": "A Phase III Randomised, Double Blind, Placebo-controlled, Parallel Group, Efficacy and Safety Study of Linagliptin (5 mg) Administered Orally Once Daily Over 24 Weeks in Type 2 Diabetic Patients (Age >= 70 Years) With Insufficient Glycaemic Control( HbA1c >= 7.0) Despite Metformin and/or Sulphonylurea and/or Insulin Therapy",
+ "drugs": [
+  "linagliptin"
+ ],
+ "comparator": "placebo",
+ "condition": "Diabetes Mellitus, Type 2",
+ "enrollment": 241,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": null,
+ "sponsor": "Boehringer Ingelheim",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01084005",
+ "eligibility_text": "Inclusion criteria:\n\n1. Type 2 diabetes mellitus\n2. HbA1c >= 7.0%\n3. Age >= 70 years\n4. Signed and dated written informed consent\n\nExclusion criteria:\n\n1. Myocardial infarction, stroke or TIA within 3 months prior to informed consent\n2. Impaired hepatic function\n3. Treatment with glitazones, GLP-1 analogues, DPP-4 inhibitors or rapid acting or pre-mixed insulins\n4. Treatment with anti-obesity drugs",
+ "registry_ages": {
+  "min": "70 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 74.9,
+  "sd": 4.3,
+  "bands": [],
+  "of": 241,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": false,
+  "source": null,
+  "rules_added": 0
+ },
+ "rules": [
+  {
+   "quote": "Age >= 70 years",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 70,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01084005",
+   "verified": true,
+   "id": "NCT01084005-r1"
+  },
+  {
+   "quote": "Myocardial infarction, stroke or TIA within 3 months prior to informed consent",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01084005",
+   "verified": true,
+   "id": "NCT01084005-r2"
+  },
+  {
+   "quote": "Myocardial infarction, stroke or TIA within 3 months prior to informed consent",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 90,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01084005",
+   "verified": true,
+   "id": "NCT01084005-r3"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:43:16Z",
+  "patient_data_sent": 0
+ },
+ "group": "older_adults",
+ "group_label": "made for older adults",
+ "older_adults": {
+  "why": "the registry's minimum age is 70",
+  "min_age": 70
+ },
+ "indication": {
+  "key": "t2d",
+  "label": "type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with type 2 diabetes",
+  "quote": "Type 2 diabetes mellitus",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01084005",
+  "verified": true
+ },
+ "finished": {
+  "year": 2011,
+  "date": "2011-06",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

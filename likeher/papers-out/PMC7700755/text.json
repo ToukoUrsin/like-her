@@ -1,0 +1,221 @@
+{
+  "title": "Time-to-treatment initiation of colchicine and cardiovascular outcomes after myocardial infarction in the Colchicine Cardiovascular Outcomes Trial (COLCOT)",
+  "authors": [
+    "Nadia Bouabdallaoui",
+    "Jean-Claude Tardif",
+    "David D Waters",
+    "Fausto J Pinto",
+    "Aldo P Maggioni",
+    "Rafael Diaz",
+    "Colin Berry",
+    "Wolfgang Koenig",
+    "Jose Lopez-Sendon",
+    "Habib Gamra",
+    "Ghassan S Kiwan",
+    "Lucie Blondeau",
+    "Andreas Orfanos",
+    "Reda Ibrahim",
+    "Jean C Grégoire",
+    "Marie-Pierre Dubé",
+    "Michelle Samuel",
+    "Olivier Morel",
+    "Pascal Lim",
+    "Olivier F Bertrand",
+    "Simon Kouz",
+    "Marie-Claude Guertin",
+    "Philippe L L’Allier",
+    "Francois Roubille"
+  ],
+  "journal": "European Heart Journal",
+  "year": "2020",
+  "ids": {
+    "pmcid": "PMC7700755",
+    "pmid": "32860034",
+    "doi": "10.1093/eurheartj/ehaa659"
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "abstract": "AbstractAimsThe COLchicine Cardiovascular Outcomes Trial (COLCOT) demonstrated the benefits of targeting inflammation after myocardial infarction (MI). We aimed to determine whether time-to-treatment initiation (TTI) influences the beneficial impact of colchicine.Methods and resultsIn COLCOT, patients were randomly assigned to receive colchicine or placebo within 30 days post-MI. Time-to-treatment initiation was defined as the length of time between the index MI and the initiation of study medication. The primary efficacy endpoint was a composite of cardiovascular death, resuscitated cardiac arrest, MI, stroke, or urgent hospitalization for angina requiring coronary revascularization. The relationship between endpoints and various TTI (<3, 4–7 and >8 days) was examined using multivariable Cox regression models. Amongst the 4661 patients included in this analysis, there were 1193, 720, and 2748 patients, respectively, in the three TTI strata. After a median follow-up of 22.7 months, there was a significant reduction in the incidence of the primary endpoint for patients in whom colchicine was initiated < Day 3 compared with placebo [hazard ratios (HR) = 0.52, 95% confidence intervals (CI) 0.32–0.84], in contrast to patients in whom colchicine was initiated between Days 4 and 7 (HR = 0.96, 95% CI 0.53–1.75) or > Day 8 (HR = 0.82, 95% CI 0.61–1.11). The beneficial effects of early initiation of colchicine were also demonstrated for urgent hospitalization for angina requiring revascularization (HR = 0.35), all coronary revascularization (HR = 0.63), and the composite of cardiovascular death, resuscitated cardiac arrest, MI, or stroke (HR = 0.55, all P < 0.05).ConclusionPatients benefit from early, in-hospital initiation of colchicine after MI.Trial RegistrationCOLCOT ClinicalTrials.gov number, NCT02551094.",
+  "sections": [
+    {
+      "name": "Aims",
+      "sentences": [
+        "The COLchicine Cardiovascular Outcomes Trial (COLCOT) demonstrated the benefits of targeting inflammation after myocardial infarction (MI).",
+        "We aimed to determine whether time-to-treatment initiation (TTI) influences the beneficial impact of colchicine."
+      ]
+    },
+    {
+      "name": "Methods and results",
+      "sentences": [
+        "In COLCOT, patients were randomly assigned to receive colchicine or placebo within 30 days post-MI.",
+        "Time-to-treatment initiation was defined as the length of time between the index MI and the initiation of study medication.",
+        "The primary efficacy endpoint was a composite of cardiovascular death, resuscitated cardiac arrest, MI, stroke, or urgent hospitalization for angina requiring coronary revascularization.",
+        "The relationship between endpoints and various TTI (<3, 4–7 and >8 days) was examined using multivariable Cox regression models.",
+        "Amongst the 4661 patients included in this analysis, there were 1193, 720, and 2748 patients, respectively, in the three TTI strata.",
+        "After a median follow-up of 22.7 months, there was a significant reduction in the incidence of the primary endpoint for patients in whom colchicine was initiated < Day 3 compared with placebo [hazard ratios (HR) = 0.52, 95% confidence intervals (CI) 0.32–0.84], in contrast to patients in whom colchicine was initiated between Days 4 and 7 (HR = 0.96, 95% CI 0.53–1.75) or > Day 8 (HR = 0.82, 95% CI 0.61–1.11).",
+        "The beneficial effects of early initiation of colchicine were also demonstrated for urgent hospitalization for angina requiring revascularization (HR = 0.35), all coronary revascularization (HR = 0.63), and the composite of cardiovascular death, resuscitated cardiac arrest, MI, or stroke (HR = 0.55, all P < 0.05)."
+      ]
+    },
+    {
+      "name": "Conclusion",
+      "sentences": [
+        "Patients benefit from early, in-hospital initiation of colchicine after MI."
+      ]
+    },
+    {
+      "name": "Trial Registration",
+      "sentences": [
+        "COLCOT ClinicalTrials.gov number, NCT02551094."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "See page 4100 for the editorial comment on this article (doi: 10.1093/eurheartj/ehaa752)"
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Myocardial infarction (MI) is associated with an acute exacerbation of cardiovascular (CV) inflammation superimposed on the chronic atherosclerosis-related inflammatory process.",
+        "Intense inflammation observed at the time of an acute MI has been shown to be involved in the pathogenesis of post-infarction remodelling, with NLRP3 inflammasome activation playing a particularly important and deleterious role in this setting.",
+        "Colchicine is an inexpensive, orally administered, potent anti-inflammatory medication that was initially extracted from the plant autumn crocus.",
+        "Its mechanism of action is through the inhibition of tubulin polymerization leading to effects on cellular adhesion molecules, inflammatory chemokines, and the inflammasome.",
+        "Colchicine at the low dose of 0.5 mg daily was shown to significantly reduce the risk of ischaemic CV events by 23% compared with placebo when initiated within the first 30 days after MI in the COLchicine Cardiovascular Outcomes Trial (COLCOT).",
+        "Whether the timing of inflammation reduction after MI has a clinical impact is not known.",
+        "Specifically, the importance of initiating colchicine immediately during the hospitalization for MI remains to be determined.",
+        "We hypothesized that early initiation of inflammation reduction with colchicine is associated with greater clinical benefits after MI.",
+        "Therefore, we aimed to determine whether TTI of colchicine influenced its beneficial impact on CV outcomes in COLCOT."
+      ]
+    },
+    {
+      "name": "Study design and patient population",
+      "sentences": [
+        "COLCOT was an international multicentre, randomized, double-blinded trial that randomly assigned patients to receive either low-dose colchicine (0.5 mg once daily) or placebo.",
+        "The study protocol and main results have been published.",
+        "Patients were considered eligible if they had a recent MI (<30 days).",
+        "Main exclusion criteria were severe heart failure, reduced left ventricular ejection fraction (<35%), recent stroke (<3 months), type 2 MI, recent (<3 years), or planned coronary artery bypass graft (CABG), history of cancer (<3 years), and inflammatory bowel disease or chronic diarrhoea.",
+        "All patients enrolled in the trial benefitted from percutaneous coronary intervention whenever indicated and guidelines-directed management of CV disease prior to randomization.",
+        "Clinical follow-up consisted of evaluations at 1 and 3 months after randomization and every 3 months thereafter.",
+        "An independent clinical endpoint committee, blinded to trial-group assignment, adjudicated clinical endpoints.",
+        "The trial was locally approved by the various institutional review boards, and all patients signed a written informed consent before enrolment."
+      ]
+    },
+    {
+      "name": "Efficacy endpoints",
+      "sentences": [
+        "The primary efficacy endpoint was a composite of CV death, resuscitated cardiac arrest, MI, stroke, or urgent hospitalization for angina requiring coronary revascularization.",
+        "The secondary endpoints consisted of the components of the primary efficacy endpoint, all-cause death, and a composite of CV death, resuscitated cardiac arrest, MI, or stroke.",
+        "Exploratory endpoints included all coronary revascularizations, including both elective and urgent coronary revascularizations."
+      ]
+    },
+    {
+      "name": "Cut-offs for time-to-treatment initiation of colchicine",
+      "sentences": [
+        "Three different cut-offs for TTI were used in order to determine the association between early initiation of therapy and clinical outcomes.",
+        "These cut-offs were determined based on the usual journey of patients with MI,.",
+        "The first 30-day post-MI timeline was divided into three independent periods of time and analysed as such: from Day 0 to 3, referring to in-hospital management; from Day 4 to 7, referring to early post-discharge period, and from Day 8 to 30, referring to late post-discharge period."
+      ]
+    },
+    {
+      "name": "Statistical analysis",
+      "sentences": [
+        "Data were centrally analysed by an independent academic biostatistics centre at the Montreal Health Innovations Coordinating Center.",
+        "The present analysis was conducted amongst patients who received at least one dose of the study medication (referred to as the safety population in the main protocol,9 Figure 1 ).",
+        "Time-to-treatment initiation was defined as the length of time in days between the index MI and the initiation of the study medication, and three specific cut-offs were analysed (≤ Day 3, Days 4 to 7, and ≥ Day 8).",
+        "Early initiation of therapy was defined as TTI ≤3 days.",
+        "Baseline characteristics were summarized using counts and percentages for categorical variables and mean ± standard deviation (SD) for continuous variables.",
+        "For each baseline characteristic, comparisons were made using ANOVA for continuous variables and Chi-Square test for categorical variables according to TTI strata.",
+        "Analyses of the efficacy endpoints, expressed as time to event, were conducted according to TTI.",
+        "Adjusted hazard ratios (HR) along with 95% confidence intervals (CI) were calculated from stepwise multivariable Cox regression models adjusted for the same covariates that were used in the main analysis of the COLCOT trial.",
+        "All statistical tests were two-sided and conducted at the 0.05 significance level.",
+        "Statistical analyses were performed with the use of SAS software, version 9.4 (SAS Institute)."
+      ]
+    },
+    {
+      "name": "Baseline characteristics",
+      "sentences": [
+        "Of the 4745 patients randomized in COLCOT, 4661 were included in the present analysis (colchicine, N = 2322; placebo, N = 2339) ( Figure 1 ).",
+        "Overall, patients were randomized at 13.5 ± 10.1 days following the index MI, 25.6% between Days 0 and 3, 15.4% between Days 4 and 7 and 59.0% at Day 8 or after.",
+        "Baseline characteristics were similar between the colchicine and placebo groups (Table 1).",
+        "Patients were mostly men (81.0%) with a mean age of 60.5 years, 20.2% had diabetes, 51.0% had a history of hypertension, 29.7% were active smokers, and 16.8% had had a prior percutaneous coronary intervention (PCI).",
+        "Background therapy included aspirin, a second anti-platelet agent and a statin in 98.8%, 98.0%, and 99.0% of patients, respectively.",
+        "The vast majority of patients (93.0%) underwent PCI during the index hospitalization, with no difference in terms of time to PCI between the two groups.",
+        "Baseline characteristics according to TTI strata are shown in Table 2.",
+        "Patients in whom therapy was initiated between Days 0 and 3, when compared with those at Days 8–30, were younger (59.1 ± 10.8 vs. 61.3 ± 10.4 years) and more often active smokers (43.8% vs. 20.2%), had less commonly hypertension (41.1% vs. 56.2%), and diabetes (17.4% vs. 22.0%) but underwent more often PCI associated with the index MI (95.8% vs. 91.3%), all P < 0.05."
+      ]
+    },
+    {
+      "name": "Effects of time-to-treatment initiation on the primary efficacy endpoint",
+      "sentences": [
+        "The effects of colchicine on the primary endpoint according to TTI are shown in Table 3 and Figure 2.",
+        "A primary endpoint event occurred in 4.3% of patients in the colchicine group, as compared with 8.3% of those in the placebo group when TTI was between Days 0 and 3 (N = 1193, HR = 0.52, 95% CI 0.32–0.84, P = 0.007, Figure 3A).",
+        "Corresponding rates were 6.0% and 5.9% when TTI was between Days 4 and 7 (N = 720) and 5.7% and 7.1% when TTI was on Day 8 or after (N = 2748), but these differences between groups did not reach statistical significance.",
+        "Table 3 also shows the percentages of patients with events and the hazard ratios for the components of the primary endpoint, including CV death (HR = 1.04, 95% CI 0.15–7.37), resuscitated cardiac arrest (HR = 0.33, 95% CI 0.03–3.20), MI (HR = 0.58, 95% CI 0.32–1.05), stroke (HR = 0.21, 95% CI 0.02–1.81), and urgent hospitalization for angina requiring coronary revascularization (HR = 0.35, 95% CI 0.14–0.88)."
+      ]
+    },
+    {
+      "name": "Effects of time-to-treatment initiation on the secondary and exploratory efficacy endpoints",
+      "sentences": [
+        "The effects of colchicine on the secondary and exploratory endpoints are shown in Table 3.",
+        "The secondary efficacy endpoint consisting of a composite of CV death, cardiac arrest, MI, or stroke occurred in 3.3% of the patients in the colchicine group and in 6.1% of those in the placebo group when TTI was between Days 0 and 3 (HR = 0.55; 95% CI, 0.32–0.95, Figure 3B).",
+        "The exploratory endpoint of all coronary revascularizations occurred in 5.5% of patients in the colchicine group, as compared with 8.7% of those in the placebo group when TTI was between Days 0 and 3 (HR = 0.63, 95% CI 0.40–0.97).",
+        "There were six deaths in both study groups when TTI was between Days 0 and 3 (HR = 1.03, 95% 0.33–3.19)."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "This analysis of COLCOT shows that early initiation of low-dose colchicine within the first 3 days after MI is associated with a reduction of 48% in the risk of the primary endpoint consisting of a composite of CV death, resuscitated cardiac arrest, MI, stroke, or urgent hospitalization for angina requiring coronary revascularization, in comparison with placebo.",
+        "This result was due to a lower incidence of MIs, strokes, and urgent hospitalizations for angina leading to coronary revascularization.",
+        "The secondary efficacy endpoint consisting of a composite of CV death, resuscitated cardiac arrest, MI, or stroke was also significantly reduced by 45% with early initiation of low-dose colchicine.",
+        "The benefits were more marked when treatment was initiated within the first 3 days after MI, as compared with between Days 4 and 30, supporting the strategy of in-hospital initiation of colchicine in order to improve CV outcomes post-MI."
+      ]
+    },
+    {
+      "name": "Acute inflammatory response following myocardial infarction",
+      "sentences": [
+        "Convincing evidence converge towards inflammation as a key factor in CV disease progression and exacerbation.",
+        "In the acute phase of MI, cardiomyocyte necrosis generates damage-associated molecular patterns, which in turn activate the complement cascade and stimulate toll-like receptor and interleukin-1 signalling,.",
+        "These factors trigger an intense inflammatory response that may lead to adverse myocardial remodelling and in which activated inflammasomes within myocardial fibroblasts play a crucial role,,.",
+        "Furthermore, an acute systemic inflammation response has been demonstrated in patients with recent MI, and associated with infarct size.",
+        "Colchicine binds to tubulin and prevents microtubule polymerization, consequently reducing inflammasome activation and pro-inflammatory cytokine release.",
+        "Colchicine concentrates preferentially in white blood cells, thus exerting its anti-inflammatory effects even at low doses.",
+        "The importance of early initiation of colchicine on CV outcomes after MI in COLCOT is compatible with an effect on innate immune cells.",
+        "Short-term anti-inflammatory therapy with colchicine was also associated with smaller infarct size and reduced inflammatory response in a pilot study of patients with STEMI undergoing primary PCI.",
+        "The benefit of colchicine in reducing the risk of stroke was large in COLCOT, which supports the favourable vascular effects of inflammation reduction with this medication.",
+        "Whether there is a particular effect of colchicine on the cerebral vascular bed is unknown.",
+        "In contrast, there was no significant impact of colchicine on the incidence of atrial fibrillation in COLCOT."
+      ]
+    },
+    {
+      "name": "Targeting residual cardiovascular risk with anti-inflammatory therapy",
+      "sentences": [
+        "Inflammation contributes to all phases of atherosclerotic disease, and recent data from randomized trials have provided novels insights into the role of inflammation modulation for CV risk reduction.",
+        "The Canakinumab Anti-Inflammatory Thrombosis Outcomes Study (CANTOS) of patients with stable coronary disease demonstrated that the selective IL-1 β inhibitor canakinumab yielded a reduction of 15% in the risk of a CV event, which was correlated with the lowering of inflammation biomarker levels.",
+        "The main COLCOT results revealed that colchicine reduced the risk of ischaemic CV events by 23% in the post-MI setting.",
+        "Results from the present COLCOT analysis suggest that early suppression of inflammation after MI provides even greater benefits, with a reduction of 48% in the risk of the composite primary endpoint when colchicine was initiated between Days 0 and 3.",
+        "The demonstrated cost-effectiveness of low-dose colchicine also supports its large-scale use after MI.",
+        "Results of the LoDoCo2 study of patients with stable coronary artery disease will complement those of COLCOT in the post-MI setting."
+      ]
+    },
+    {
+      "name": "Limitations",
+      "sentences": [
+        "This analysis has limitations.",
+        "Time-to-treatment initiation was analysed using three strata chosen according to the usual journey of patients with uncomplicated MI.",
+        "A larger trial might have allowed a better assessment of individual endpoints and subgroups."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "Early initiation of low-dose colchicine after MI greatly reduced the risk of ischaemic CV events compared with placebo.",
+        "These results support in-hospital initiation of adjunctive anti-inflammatory therapy with colchicine for post-MI prevention."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC7700755",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

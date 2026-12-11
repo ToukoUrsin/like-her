@@ -1,0 +1,221 @@
+{
+  "title": "Denosumab Safety and Efficacy Among Participants in the FREEDOM Extension Study With Mild to Moderate Chronic Kidney Disease",
+  "authors": [
+    "Aaron Broadwell",
+    "Arkadi Chines",
+    "Peter R Ebeling",
+    "Edward Franek",
+    "Shuang Huang",
+    "Shawna Smith",
+    "David Kendler",
+    "Osvaldo Messina",
+    "Paul D Miller"
+  ],
+  "journal": "The Journal of Clinical Endocrinology and Metabolism",
+  "year": "2021",
+  "ids": {
+    "pmcid": "PMC7823314",
+    "pmid": "33211870",
+    "doi": "10.1210/clinem/dgaa851"
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "abstract": "AbstractContextThe effects of long-term exposure to denosumab in individuals with renal insufficiency are unknown.ObjectiveThis post hoc analysis evaluates the long-term safety and efficacy of denosumab in individuals with mild-to-moderate chronic kidney disease (CKD) (stages 2 and 3) using data from the pivotal phase 3, double-blind, 3-year FREEDOM (NCT00089791) and open-label, 7-year extension (NCT00523341) studies.Participants and MethodsWomen age 60 to 90 years with a bone mineral density (BMD) T-score of less than –2.5 to greater than –4.0 at the total hip or lumbar spine were randomly assigned 1:1 to receive denosumab 60 mg subcutaneously every 6 months (long-term arm) or placebo (cross-over arm) in FREEDOM; eligible participants could enroll in the extension to receive denosumab 60 mg subcutaneously every 6 months. Change in estimated glomerular filtration rate (eGFR) from study baseline and annualized rates of fracture and adverse events (AEs) were the main outcome measures.ResultsMost participants (1259/1969 [64%] long-term arm; 1173/1781 [66%] crossover arm) with baseline CKD stage 2 or 3 remained within the same CKD subgroup at study completion; less than 3% progressed to CKD stage 4. Participants in all eGFR subgroups showed similar, persistent BMD gains over time and a low incidence of fractures. The percentage of participants reporting serious AEs was similar among renal subgroups (normal, CKD stage 2, CKD stage 3a, CKD stage 3b) both for the long-term (54% vs 52% vs 57% vs 58%) and crossover (43% vs 42% vs 43% vs 68%) arms, except CKD stage 3b subgroup, crossover arm.ConclusionThe safety and efficacy of denosumab did not differ among participants with mild to moderate CKD.",
+  "sections": [
+    {
+      "name": "Context",
+      "sentences": [
+        "The effects of long-term exposure to denosumab in individuals with renal insufficiency are unknown."
+      ]
+    },
+    {
+      "name": "Objective",
+      "sentences": [
+        "This post hoc analysis evaluates the long-term safety and efficacy of denosumab in individuals with mild-to-moderate chronic kidney disease (CKD) (stages 2 and 3) using data from the pivotal phase 3, double-blind, 3-year FREEDOM (NCT00089791) and open-label, 7-year extension (NCT00523341) studies."
+      ]
+    },
+    {
+      "name": "Participants and Methods",
+      "sentences": [
+        "Women age 60 to 90 years with a bone mineral density (BMD) T-score of less than –2.5 to greater than –4.0 at the total hip or lumbar spine were randomly assigned 1:1 to receive denosumab 60 mg subcutaneously every 6 months (long-term arm) or placebo (cross-over arm) in FREEDOM; eligible participants could enroll in the extension to receive denosumab 60 mg subcutaneously every 6 months.",
+        "Change in estimated glomerular filtration rate (eGFR) from study baseline and annualized rates of fracture and adverse events (AEs) were the main outcome measures."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "Most participants (1259/1969 [64%] long-term arm; 1173/1781 [66%] crossover arm) with baseline CKD stage 2 or 3 remained within the same CKD subgroup at study completion; less than 3% progressed to CKD stage 4.",
+        "Participants in all eGFR subgroups showed similar, persistent BMD gains over time and a low incidence of fractures.",
+        "The percentage of participants reporting serious AEs was similar among renal subgroups (normal, CKD stage 2, CKD stage 3a, CKD stage 3b) both for the long-term (54% vs 52% vs 57% vs 58%) and crossover (43% vs 42% vs 43% vs 68%) arms, except CKD stage 3b subgroup, crossover arm."
+      ]
+    },
+    {
+      "name": "Conclusion",
+      "sentences": [
+        "The safety and efficacy of denosumab did not differ among participants with mild to moderate CKD."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Aging is associated with a gradual decline in renal function, so the average level of renal function among community-dwelling individuals older than 70 years is at or below the threshold used to define chronic kidney disease (CKD; estimated glomerular filtration rate [eGFR] < 90 mL/min).",
+        "It is estimated that 85% of women with osteoporosis have mild to moderate renal impairment, defined as an estimated creatinine clearance (CCr) of less than or equal to 60 mL/min, whereas 24% have severe renal compromise (CCr < 35 mL/min).",
+        "Because bone quality and renal function both decline with age, osteoporosis and CKD are common comorbid conditions that reduce the quality of life and contribute to morbidity and mortality in older individuals.",
+        "Both conditions have a negative impact on bone health due to reductions in bone mineral density (BMD), abnormal bone turnover, and increased risk of fracture.",
+        "Mild to moderate CKD is associated with a significantly increased risk of vertebral, hip, and radial fractures compared with age-matched individuals with normal renal function.",
+        "Given the prevalence of osteoporosis and CKD among older individuals, it is important to understand the safety and efficacy of osteoporosis therapies in patients with renal insufficiency and any effects of these agents on intrinsic renal function.",
+        "When treatment choices are considered, the side effects and risk of administration must be weighed against the accuracy of diagnosis and benefit of treatment.",
+        "There may be uncertainties regarding the safety of medications in the context of altered metabolism in CKD.",
+        "Almost half of all medications used, including bisphosphonates, are eliminated by the kidney and therefore may accumulate beyond normal levels in patients with reduced renal function.",
+        "The levels of bone turnover markers present in patients with renal osteodystrophy range from severely suppressed to markedly elevated, which could also influence the choice of osteoporosis treatment (ie, antiresorptive or anabolic).",
+        "Denosumab is a human monoclonal antibody targeting receptor activator of nuclear factor κ-B ligand (RANKL) that inhibits osteoclasts to decrease bone resorption and increase BMD.",
+        "Denosumab is not metabolized or excreted by the kidney, and 3-year data from the pivotal phase 3, placebo-controlled FREEDOM trial in postmenopausal women with osteoporosis showed similar efficacy and safety of denosumab between participants with and without renal impairment.",
+        "However, the effects of long-term exposure to denosumab in individuals with renal insufficiency are unknown.",
+        "Here, using 10-year data from the FREEDOM trial and its open-label extension, in which participants in the long-term denosumab and placebo-to-denosumab crossover arms received up to 10 and 7 years of continuous denosumab therapy, respectively, we assessed the safety and efficacy of denosumab in individuals with different levels of renal function and changes in renal function over time."
+      ]
+    },
+    {
+      "name": "Study design and participants",
+      "sentences": [
+        "The designs of the FREEDOM trial (NCT00089791) and its open-label extension (NCT00523341) have been described previously.",
+        "FREEDOM was a phase 3, randomized, double-blind, 3-year, placebo-controlled trial conducted at 214 centers worldwide.",
+        "Enrolled individuals were postmenopausal women age 60 to 90 years with lumbar spine or total hip BMD T-scores between –4.0 and –2.5.",
+        "Participants were randomly assigned to receive placebo or 60 mg denosumab subcutaneously (SC) every 6 months (Q6M) for 3 years.",
+        "At the end of 3 years, participants who missed no more than one dose of the investigational product could enroll in the open-label extension to receive denosumab 60 mg SC Q6M for an additional 7 years.",
+        "All participants were instructed to take daily calcium (≥ 1000 mg) and vitamin D (≥ 400 IU).",
+        "Women randomly assigned to receive denosumab in FREEDOM could receive up to 10 years of denosumab treatment (“long-term arm”); women randomly assigned to receive placebo in FREEDOM could receive up to 7 years of denosumab treatment (“crossover arm”).",
+        "Informed consent was obtained from each participant.",
+        "The studies were conducted in accordance with the principles set out in the Declaration of Helsinki and were formally approved by the appropriate institutional review board, ethical review committee, or equivalent at each study site.",
+        "In the present analysis, the long-term arm included all individuals who were randomly assigned to denosumab in FREEDOM and received at least one dose of denosumab in the open-label extension; the crossover arm included all individuals randomly assigned to placebo in FREEDOM and received at least one dose of denosumab in the open-label extension.",
+        "Participants were further grouped according to baseline eGFR, normalized to body surface area and calculated using the Modification of Diet in Renal Disease (MDRD) study equation, as follows: normal renal function, eGFR greater than or equal to 90 mL/min/1.73 m2; CKD stage 2, eGFR 60 to 89 mL/min/1.73 m2; CKD stage 3a, eGFR 45 to 59 mL/min/1.73 m2; CKD stage 3b, eGFR 30 to 44 mL/min/1.73 m2; and CKD stage 4, eGFR 15 to 29 mL/min/1.73 m2.",
+        "The MDRD equation was well validated and was used to estimate eGFR; because this analysis did not differentiate based on sex or race, the Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) equation using splines was not used.",
+        "Baseline assessments for the long-term and crossover arms were conducted at FREEDOM and open-label extension baselines, respectively."
+      ]
+    },
+    {
+      "name": "Outcome measures",
+      "sentences": [
+        "Vertebral fractures were identified by a central facility (Bioclinica) using lateral thoracic and lumbar spine radiographs.",
+        "Nonvertebral fractures excluded those of the skull, face, mandible, metacarpus, finger phalanges, toe phalanges, and pathological fractures and fractures associated with a high severity of trauma and required confirmation by diagnostic imaging or a radiologist’s report.",
+        "In the long-term denosumab arm, new vertebral fracture rates were calculated for year 1 (FREEDOM baseline to 12 months), year 2 (> 12-24 months), year 3 (> 24-36 months), years 4 and 5 (> 36-60 months), year 6 (> 60-72 months), years 7 and 8 (> 72-96 months), and years 9 and 10 (> 96-120 months); in the crossover arm, new vertebral fracture rates were calculated for years 1 and 2 (open-label extension baseline to 24 months), year 3 (> 24-36 months), years 4 and 5 (> 36-60 months), and years 6 and 7 (>60-84 months).",
+        "Nonvertebral fracture rates were calculated for each year of the 10 treatment years in the long-term arm and 7 treatment years in the crossover arm.",
+        "BMD was measured by dual-energy x-ray absorptiometry of the lumbar spine and proximal femur.",
+        "BMD measurements were obtained at baseline and years 1, 2, 3, 4, 5, 6, 8, and 10 for the long-term arm and baseline and years 1, 2, 3, 5, and 7 in the crossover arm.",
+        "FREEDOM year 1 and 2 lumbar spine BMD was measured in a substudy with a limited number of participants; BMD was measured in all participants at baseline and year 3 only.",
+        "Safety was evaluated on the basis of treatment-emergent adverse event (AE) and serious adverse event (SAE) incidence.",
+        "The Medical Dictionary for Regulatory Activities version 13.0 (MedDRA v13.0) was used to code and report AEs.",
+        "Cases of osteonecrosis of the jaw (ONJ) were reviewed by an independent external adjudication committee.",
+        "Albumin-corrected serum calcium was measured at study baseline and 6-month intervals thereafter during FREEDOM, and at baseline, every 6 months for 2 years, and every 12 months thereafter during the open-label extension.",
+        "In-study hypocalcemia was reported by the investigator and defined as a combination of the following preferred MedDRA terms: blood calcium decreased, calcium deficiency, calcium ionized decreased, and hypocalcemia.",
+        "The maximum hypocalcemia toxicity grade was calculated using the Common Terminology Criteria for Adverse Events version 3.0 (CTCAE; grade 1, < lower limit of normal-8.0 mg/dL [2.0 mmol/L]; grade 2, < 8.0-7.0 mg/dL [< 2.0-1.75 mmol/L]).",
+        "The change in eGFR subgroup from baseline to last in-study visit for each participant was assessed and summarized."
+      ]
+    },
+    {
+      "name": "Statistical analyses",
+      "sentences": [
+        "This analysis reports the annualized incidence rate of new vertebral fractures and the annualized, cumulative incidence rate of nonvertebral fractures based on Kaplan-Meier estimate.",
+        "BMD values were summarized using descriptive statistics and plotted as mean with 95% CI.",
+        "The outcomes were evaluated both for the long-term and crossover arms."
+      ]
+    },
+    {
+      "name": "Participant characteristics",
+      "sentences": [
+        "The FREEDOM extension study enrolled 4550 women (2343 long-term, 2207 crossover).",
+        "Of these, 2342 and 2200 women in the long-term and crossover arms had an eGFR assessment at FREEDOM and extension baselines, respectively, and were included in the present analysis.",
+        "Less than 20% of individuals in either arm had normal renal function at baseline, and the majority in the long-term (1969/2342; 84%) and crossover (1781/2200; 81%) arms had mild or moderate renal insufficiency (CKD stage 2 or 3) prior to receiving denosumab.",
+        "Few participants (N = 4 long-term; N = 5 crossover) had CKD stage 4 at baseline; none had CKD stage 5.",
+        "The individuals with CKD stage 4 were not included in the analysis of annualized incidence rates of new vertebral and nonvertebral fractures, percentage change in BMD from baseline, and postbaseline shift in hypocalcemia grade.",
+        "In both treatment arms, individuals with poorer renal function were generally older and had lower BMD T-scores.",
+        "Participant characteristics in each treatment arm by baseline renal function are provided in Table 1."
+      ]
+    },
+    {
+      "name": "Fracture incidence and change in bone mineral density with long-term denosumab",
+      "sentences": [
+        "For years 1 through 3 of FREEDOM, the annualized incidence rate of new vertebral fractures was 2.5%, 1.7%, 0.9%, and 1.6% for placebo-treated participants and 0.6%, 0.3%, 1.2%, and 0% for denosumab-treated participants with normal renal function, CKD stage 2, CKD stage 3a, and CKD stage 3b at baseline, respectively.",
+        "In the extension, the annualized incidence rate of new vertebral fractures was 0.9%, 0.8%, 0.8%, and 0.7% for long-term denosumab-treated participants and 1.7%, 1.7%, 1.4%, and 1.7% for crossover denosumab-treated participants with normal renal function, CKD stage 2, CKD stage 3a, and CKD stage 3b at extension baseline, respectively (Fig. 1A).",
+        "For nonvertebral fractures, the annualized cumulative incidence rate over the 3 years of FREEDOM was 2.4%, 2.0%, 1.7%, and 4.0% for placebo-treated participants and 2.2%, 1.8%, 1.7%, and 3.0% for denosumab-treated participants with normal renal function, CKD stage 2, CKD stage 3a, and CKD stage 3b at baseline, respectively.",
+        "In the extension, the annualized cumulative incidence rate of nonvertebral fractures was 2.3%, 2.5%, 2.2%, and 2.7% for long-term denosumab-treated participants and 3.7%, 2.5%, 2.3%, and 2.4% for crossover denosumab-treated participants with normal renal function, CKD stage 2, CKD stage 3a, and CKD stage 3b at extension baseline, respectively (Fig. 1B).",
+        "In the long-term denosumab arm, BMD increased from FREEDOM baseline by 22.0%, 21.7%, 21.7%, and 23.7% at the lumbar spine and by 9.7%, 9.4%, 9.8%, and 7.4% at the total hip among individuals with normal renal function, CKD stage 2, CKD stage 3a, and CKD stage 3b, respectively.",
+        "In the crossover arm after 7 years of denosumab treatment, BMD increased from extension baseline by 17.1%, 17.0%, 16.8%, and 14.9% at the lumbar spine and by 8.2%, 7.5%, 7.6%, and 6.2% at the total hip among individuals with normal renal function, CKD stage 2, CKD stage 3a, and CKD stage 3b, respectively (Fig. 2)."
+      ]
+    },
+    {
+      "name": "Shift in renal function from baseline",
+      "sentences": [
+        "Among participants with normal renal function at baseline, 45.8% in the long-term arm and 59.4% in the crossover arm maintained normal renal function at the last in-study visit, whereas 48.5% and 35.5%, respectively, progressed to CKD stage 2.",
+        "Among women treated for 3 years with placebo in FREEDOM, 62.8% maintained normal renal function and 35.3% progressed to CKD stage 2.",
+        "Among those with mild to moderate renal impairment at baseline, the majority in the long-term (1259/1969; 63.9%) and crossover (1173/1781; 65.9%) denosumab arms remained within the same CKD stage subgroup at the last in-study visit.",
+        "The majority of placebo-treated participants with CKD stage 2 or 3 at baseline (2421/3212; 75.4%) also remained within the same CKD stage subgroup at the end of 3 years.",
+        "Less than 3% of individuals in either denosumab arm progressed from CKD stage 2 or 3 to CKD stage 4 (Table 2); no participants initiated renal replacement therapy."
+      ]
+    },
+    {
+      "name": "Incidence of hypocalcemia and other adverse events",
+      "sentences": [
+        "The percentages of participants reporting AEs and SAEs were similar among renal subgroups for both the long-term and crossover arms.",
+        "Overall, the percentages of women reporting AEs and SAEs were similar among renal subgroups both for the long-term and crossover arms; however, a higher percentage of participants with SAEs was observed in the CKD stage 3b subgroup compared with other subgroups in the crossover arm.",
+        "Seven women in the long-term arm (< 0.3%) and 5 women in the crossover arm (< 0.3%) developed ONJ.",
+        "Hypocalcemia as an AE occurred in 6 participants in the long-term arm (< 0.3%) and 10 participants in the crossover arm (< 0.5%), and only 1 participant (in the crossover arm) developed hypocalcemia classified as an SAE (Table 3).",
+        "None of the individuals in the long-term arm developed hypocalcemia in the first 36 months of the FREEDOM study.",
+        "In the crossover arm, 1 woman with normal renal function, 3 women with CKD stage 2, and 1 woman with CKD stage 3a developed hypocalcemia in the first 6 months of treatment with denosumab.",
+        "Among participants showing a decrease from baseline in albumin-corrected calcium, the majority of individuals in both treatment arms (> 90%) shifted within grade 0 of the CTCAE v3.0 criteria.",
+        "A shift in hypocalcemia from grade 0 to 1 was observed in 3.0%, 3.1%, 3.1%, and 6.1% of participants in the long-term arm with normal renal function, CKD stage 2, CKD stage 3a, and CKD stage 3b, respectively, and in 5.8%, 3.5%, 4.7%, and 3.0% of participants in the crossover arm with normal renal function, CKD stage 2, CKD stage 3a, and CKD stage 3b, respectively.",
+        "Less than 2% of participants in either arm had a maximum postbaseline shift in hypocalcemia from grade 0 to 2 (Fig. 3)."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "Our results demonstrate that denosumab was equally effective at increasing BMD and reducing fracture risk in women with normal renal function vs those with mild to moderate renal insufficiency.",
+        "The magnitude and persistence of BMD gain and fracture reduction over time were similar for all renal subgroups and consistent with the overall results reported for the total study population in the FREEDOM and extension studies, as well as 3-year findings of a post hoc analysis of FREEDOM data evaluating individuals stratified by level of renal function.",
+        "Despite the aging of the study population, long-term treatment with denosumab was not associated with a further decline in renal function from baseline in the majority of participants, and there were no major differences in rates of AEs or SAEs, including hypocalcemia, by stage of CKD over the 7- or 10-year treatment periods.",
+        "Given the high prevalence of osteoporosis and decline in renal function among aging individuals, it is important to recognize and treat osteoporosis in the context of CKD.",
+        "Indeed, low BMD in patients with CKD is associated with a 1.5- to 2-fold greater risk of fracture than that in the general population.",
+        "Diagnosing and treating osteoporosis in the setting of CKD is complex because of the unique mechanisms responsible for low BMD in each disease and abnormalities in bone and mineral metabolism that develop with progressive renal decline, termed chronic kidney disease–mineral and bone disorder (CKD-MBD).",
+        "In its 2017 updated guideline, Kidney Disease: Improving Global Outcomes (KDIGO) recommends osteoporosis treatment decisions for patients with CKD stage 3a to 5D take into account the magnitude and reversibility of the biochemical abnormalities and progression of CKD, with consideration of a bone biopsy prior to osteoporosis treatment to understand the underlying bone pathology.",
+        "Although rarely performed for CKD stages 0 to 3, bone biopsy is needed in advanced CKD to diagnose osteoporosis, which cannot be diagnosed on the basis of BMD or the presence of fragility fractures in these patients, and to exclude adynamic renal bone disease.",
+        "The present post hoc analysis of a large, randomized clinical trial demonstrates the long-term safety and efficacy of denosumab for osteoporosis treatment in individuals with normal renal function to CKD stage 3 and an absence of clear abnormalities in mineral metabolism.",
+        "Unfortunately, our analysis had limited power to assess fracture risk reduction and BMD gain in individuals with more severe impairment of renal function (CKD stages 4 and 5).",
+        "Bisphosphonates are widely used to prevent fractures in women with postmenopausal osteoporosis, and data from pivotal trials and their extension studies have shown no effects of treatment with oral alendronate, risedronate, and ibandronate on renal function.",
+        "Reports comparing alendronate with placebo in individuals with CKD stages 3 to 5 showed variable results for BMD improvement with alendronate over placebo in individuals with mild to moderate CKD.",
+        "Regarding fracture, the risks of clinical fracture and vertebral fracture were reduced with alendronate treatment to a similar degree in those with and without impaired renal function.",
+        "A pooled analysis of 9 clinical trials suggested the safety and efficacy of risedronate in osteoporotic women with an age-related decline in renal function.",
+        "However, no study has reported data for a bisphosphonate treatment duration longer than 3 years.",
+        "Because of their clearance by the kidneys and reports of renal impairment and acute renal failure associated with the use of intravenous zoledronic acid, all bisphosphonates carry a warning for use in patients with severe renal impairment (CCr < 30 mL/min).",
+        "Additional data are needed to assess the safety of bisphosphonates in patients with moderate to severe CKD, as well as the potential for empiric bisphosphonate dose reductions to lessen retention of these drugs in patients with significantly impaired renal excretion.",
+        "In addition to the greater gains in BMD achieved with denosumab over bisphosphonates, there may be benefits of denosumab over other osteoporosis treatments in the setting of renal impairment, given that denosumab is not metabolized or excreted by the kidneys.",
+        "In our analysis, long-term denosumab treatment was not associated with a decline in renal function, which supports previous findings after 3 years of denosumab treatment.",
+        "Because there is no negative impact of denosumab on renal function and the drug is not removed during dialysis, there is no need for dose adjustment in patients with impaired renal function.",
+        "Furthermore, given the mechanism of action of denosumab, there is no bone retention of the drug even with long-term use.",
+        "In the event that a patient with CKD has a contraindication or needs to discontinue denosumab, treatment with another antiresorptive agent would be needed to avoid the rebound in bone turnover and increased fracture risk after denosumab discontinuation.",
+        "Additional studies are needed to address antiresorptive treatment in patients with more severe CKD; however, the long-term data presented here support the safety and efficacy of denosumab in participants with mild to moderate CKD.",
+        "Any antiresorptive treatment for osteoporosis can reduce serum calcium levels, and hypocalcemia is a known AE in patients receiving denosumab.",
+        "Care should be taken to ensure that patients are calcium and vitamin D replete prior to initiating therapy and to supplement with calcium and vitamin D during treatment.",
+        "However, vitamin D supplementation may not be sufficient to overcome the risk of hypocalcemia in patients with advanced CKD because of the lack of conversion of 25-hydroxyvitamin D in the diseased kidney.",
+        "In the present analysis, less than 1% of participants developed hypocalcemia, and only one case was classified as severe.",
+        "This observation is likely because the FREEDOM and extension trials excluded individuals with hyperparathyroidism or hypoparathyroidism, hypocalcemia, and vitamin D deficiency, and participants were instructed to take calcium and vitamin D supplementation daily.",
+        "In the published literature, the incidence of hypocalcemia following denosumab administration to CKD patients is approximately 13% to 15%.",
+        "Hypocalcemia is more common in patients with more advanced CKD and is observed more commonly after the first denosumab dose.",
+        "Importantly, with aggressive adherence to preventive measures, such as calcium and calcitriol supplementation, use of high-calcium dialysate, and weekly blood test monitoring for calcium in the first month after initiating denosumab, episodes of hypocalcemia may be avoided.",
+        "In the study by Block et al, calcium and vitamin D supplementation was added during the trial, and no participant who received adequate supplementation developed hypocalcemia.",
+        "Several limitations of this study should be considered.",
+        "First, the majority of participants had mild CKD classified as CKD stage 2, very few had CKD stage 4, and none had CKD stage 5.",
+        "However, the 3-year FREEDOM analysis reported by Jamal et al included a relatively larger number of individuals with CKD stage 4 (N = 73) and demonstrated that treatment efficacy and safety did not differ by renal function.",
+        "Second, owing to the criteria applied for participation in FREEDOM and the extension study, patients were excluded if they had a diagnosis of either secondary hyperparathyroidism or CKD requiring dialysis.",
+        "This is an important limitation of most clinical trials evaluating osteoporosis therapies, because included individuals with reduced eGFR likely have age-related declines in renal function rather than intrinsic renal disease with known renal pathology (eg, diabetes, systemic lupus erythematosus) or proteinuria.",
+        "Thus, results from our study population may not be generalizable to the typical CKD patient population, in which abnormal mineral metabolism is common and dialysis is often required to compensate for poor renal function.",
+        "Additional studies are needed to investigate the safety and efficacy of antiresorptive treatments in the setting of advanced kidney disease and renal pathology, specifically how gains in BMD can be achieved without further perturbation of the mineral balance.",
+        "Third, the present analysis was descriptive in nature and did not evaluate statistical significance.",
+        "Finally, given the 10-year duration of the study, there was a decline over time in the number of participants who remained in the analysis.",
+        "In conclusion, in this post hoc analysis of women treated with denosumab for up to 10 years, the safety and efficacy of denosumab did not substantially differ among participants with mild to moderate CKD.",
+        "Furthermore, long-term exposure to denosumab does not appear to have a meaningful effect on renal function in women with postmenopausal osteoporosis."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC7823314",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

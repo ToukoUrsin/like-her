@@ -1,0 +1,15 @@
+{
+ "protocol": "like-her-paper-rules/v1",
+ "paper": {
+  "pmcid": "PMC7700755",
+  "title": "Time-to-treatment initiation of colchicine and cardiovascular outcomes after myocardial infarction in the Colchicine Cardiovascular Outcomes Trial (COLCOT)",
+  "year": "2020",
+  "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "kind": null,
+  "doi": "10.1093/eurheartj/ehaa659"
+ },
+ "text_sha256": "225d71ba36c256d795ef05a362d6a2a2b81bb320802cdc5bf47d5fc22502143d",
+ "offsets": "UTF-16 code units into text.json: part abstract = .abstract; part section = .sections[section_index].sentences joined with one space; part title = .title",
+ "answered_by": "this file (rules.json), fixed at build time; no AI model is asked",
+ "trials": []
+}

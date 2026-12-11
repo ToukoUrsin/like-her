@@ -1,0 +1,324 @@
+[
+ {
+  "name": "RE-LY: stroke 20 days ago is not a sure exclusion (only a severe, disabling one in 6 months is)",
+  "nct": "NCT00262600",
+  "patient": {
+   "age": 79,
+   "sex": "male",
+   "crcl": 60,
+   "meds": [
+    "aspirin"
+   ],
+   "conditions": [
+    "recent_stroke"
+   ],
+   "stroke_days": 20
+  },
+  "expect": {
+   "verdict": "U",
+   "rules": {
+    "NCT00262600-r3": "U",
+    "NCT00262600-r4": "N"
+   }
+  }
+ },
+ {
+  "name": "RE-LY: any stroke 10 days ago keeps him out",
+  "nct": "NCT00262600",
+  "patient": {
+   "age": 79,
+   "sex": "male",
+   "crcl": 60,
+   "meds": [],
+   "conditions": [
+    "recent_stroke"
+   ],
+   "stroke_days": 10
+  },
+  "expect": {
+   "verdict": "E",
+   "rules": {
+    "NCT00262600-r4": "E"
+   }
+  }
+ },
+ {
+  "name": "RE-LY: stroke 200 days ago, neither window",
+  "nct": "NCT00262600",
+  "patient": {
+   "age": 79,
+   "sex": "male",
+   "crcl": 60,
+   "meds": [],
+   "conditions": [
+    "recent_stroke"
+   ],
+   "stroke_days": 200
+  },
+  "expect": {
+   "verdict": "N",
+   "rules": {
+    "NCT00262600-r3": "N",
+    "NCT00262600-r4": "N"
+   }
+  }
+ },
+ {
+  "name": "RE-LY: stroke, date not given",
+  "nct": "NCT00262600",
+  "patient": {
+   "age": 79,
+   "sex": "male",
+   "crcl": 60,
+   "meds": [],
+   "conditions": [
+    "recent_stroke"
+   ]
+  },
+  "expect": {
+   "verdict": "U",
+   "rules": {
+    "NCT00262600-r3": "U",
+    "NCT00262600-r4": "U"
+   }
+  }
+ },
+ {
+  "name": "ROCKET AF: aspirin (dose not entered), no stroke -> Unclear from the 100 mg allowance, not kept out",
+  "nct": "NCT00403767",
+  "patient": {
+   "age": 79,
+   "sex": "male",
+   "crcl": 60,
+   "meds": [
+    "aspirin"
+   ],
+   "conditions": []
+  },
+  "expect": {
+   "verdict": "U",
+   "rules": {
+    "NCT00403767-r3": "N",
+    "NCT00403767-r4": "U",
+    "NCT00403767-r5": "N",
+    "NCT00403767-r6": "N",
+    "NCT00403767-r7": "N"
+   }
+  }
+ },
+ {
+  "name": "ROCKET AF: aspirin above 165 mg a day -> kept out",
+  "nct": "NCT00403767",
+  "patient": {
+   "age": 79,
+   "sex": "male",
+   "crcl": 60,
+   "meds": [
+    "aspirin_high"
+   ],
+   "conditions": []
+  },
+  "expect": {
+   "verdict": "E",
+   "rules": {
+    "NCT00403767-r5": "E"
+   }
+  }
+ },
+ {
+  "name": "ROCKET AF: aspirin plus clopidogrel -> kept out",
+  "nct": "NCT00403767",
+  "patient": {
+   "age": 79,
+   "sex": "male",
+   "crcl": 60,
+   "meds": [
+    "aspirin",
+    "p2y12",
+    "dual_antiplatelet"
+   ],
+   "conditions": []
+  },
+  "expect": {
+   "verdict": "E",
+   "rules": {
+    "NCT00403767-r3": "E"
+   }
+  }
+ },
+ {
+  "name": "ROCKET AF: stroke 10 days ago -> kept out (14-day window)",
+  "nct": "NCT00403767",
+  "patient": {
+   "age": 79,
+   "sex": "male",
+   "crcl": 60,
+   "meds": [
+    "aspirin"
+   ],
+   "conditions": [
+    "recent_stroke"
+   ],
+   "stroke_days": 10
+  },
+  "expect": {
+   "verdict": "E",
+   "rules": {
+    "NCT00403767-r7": "E",
+    "NCT00403767-r6": "U"
+   }
+  }
+ },
+ {
+  "name": "ROCKET AF: stroke 20 days ago -> Unclear (severe, disabling not asked), not kept out by the 14-day rule",
+  "nct": "NCT00403767",
+  "patient": {
+   "age": 79,
+   "sex": "male",
+   "crcl": 60,
+   "meds": [],
+   "conditions": [
+    "recent_stroke"
+   ],
+   "stroke_days": 20
+  },
+  "expect": {
+   "verdict": "U",
+   "rules": {
+    "NCT00403767-r7": "N",
+    "NCT00403767-r6": "U"
+   }
+  }
+ },
+ {
+  "name": "HYVET: stroke 30 days ago -> Unclear (only brain bleeds exclude)",
+  "nct": "NCT00122811",
+  "patient": {
+   "age": 85,
+   "sex": "female",
+   "egfr": 60,
+   "crcl": 50,
+   "meds": [],
+   "conditions": [
+    "recent_stroke"
+   ],
+   "stroke_days": 30
+  },
+  "expect": {
+   "rules": {
+    "NCT00122811-r3": "U"
+   }
+  }
+ },
+ {
+  "name": "JUPITER: woman 55 -> kept out (women 60+)",
+  "nct": "NCT00239681",
+  "patient": {
+   "age": 55,
+   "sex": "female"
+  },
+  "expect": {
+   "rules": {
+    "NCT00239681-r1": "N",
+    "NCT00239681-r6": "E"
+   }
+  }
+ },
+ {
+  "name": "JUPITER: man 55 -> not kept out by age",
+  "nct": "NCT00239681",
+  "patient": {
+   "age": 55,
+   "sex": "male"
+  },
+  "expect": {
+   "rules": {
+    "NCT00239681-r1": "N",
+    "NCT00239681-r6": "N"
+   }
+  }
+ },
+ {
+  "name": "JUPITER: sex not given, age 55 -> Unclear",
+  "nct": "NCT00239681",
+  "patient": {
+   "age": 55
+  },
+  "expect": {
+   "rules": {
+    "NCT00239681-r6": "U"
+   }
+  }
+ },
+ {
+  "name": "ARISTOTLE: stroke 5 days ago -> kept out; 10 days -> not by that rule",
+  "nct": "NCT00412984",
+  "patient": {
+   "age": 82,
+   "sex": "female",
+   "crcl": 27,
+   "meds": [],
+   "conditions": [
+    "recent_stroke"
+   ],
+   "stroke_days": 5
+  },
+  "expect": {
+   "rules": {
+    "NCT00412984-r7": "E"
+   }
+  }
+ },
+ {
+  "name": "ARISTOTLE: stroke 10 days ago",
+  "nct": "NCT00412984",
+  "patient": {
+   "age": 82,
+   "sex": "female",
+   "crcl": 27,
+   "meds": [],
+   "conditions": [
+    "recent_stroke"
+   ],
+   "stroke_days": 10
+  },
+  "expect": {
+   "rules": {
+    "NCT00412984-r7": "N"
+   }
+  }
+ },
+ {
+  "name": "ORION-10: eGFR 25, no dialysis -> no eGFR rule keeps her out (amended)",
+  "nct": "NCT03399370",
+  "patient": {
+   "age": 80,
+   "sex": "female",
+   "egfr": 25,
+   "meds": [],
+   "conditions": []
+  },
+  "expect": {
+   "absent": [
+    "NCT03399370-r2"
+   ]
+  }
+ },
+ {
+  "name": "ANTARCTIC: aspirin is not an exclusion",
+  "nct": "NCT01538446",
+  "patient": {
+   "age": 80,
+   "sex": "male",
+   "meds": [
+    "aspirin"
+   ],
+   "conditions": []
+  },
+  "expect": {
+   "absent": [
+    "NCT01538446-r3"
+   ]
+  }
+ }
+]

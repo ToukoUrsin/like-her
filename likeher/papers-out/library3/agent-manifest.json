@@ -1,0 +1,70 @@
+{
+  "brand": "Open-access library agent",
+  "networks": [
+    {
+      "name": "oa_library",
+      "front_man": "library_agent",
+      "hocon": "./oa_library.network.json",
+      "description": "Ask any open-access paper in Europe PMC whether it backs a citation.",
+      "tags": [
+        "agentified-website",
+        "paper-agent"
+      ],
+      "sample_queries": [
+        "Paper PMC10057489. Does this paper support this claim? Claim: \"...\""
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls no other sites. Any site may ask this paper's agent; it answers only from the paper's own text."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "oa_library",
+    "front_man": "library_agent",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "oa_library",
+        "front_man": "library_agent",
+        "aliases": [
+          "oa_library",
+          "library_agent"
+        ],
+        "url": "oa_library"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "read_paper"
+    ]
+  }
+}

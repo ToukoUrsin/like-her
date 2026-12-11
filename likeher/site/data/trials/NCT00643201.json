@@ -1,0 +1,318 @@
+{
+ "nct": "NCT00643201",
+ "acronym": "AMPLIFY",
+ "title": "Efficacy and Safety Study of Apixaban for the Treatment of Deep Vein Thrombosis or Pulmonary Embolism",
+ "official_title": "A Safety and Efficacy Trial Evaluating the Use of Apixaban in the Treatment of Symptomatic Deep Vein Thrombosis and Pulmonary Embolism",
+ "drugs": [
+  "apixaban"
+ ],
+ "comparator": "Apixaban",
+ "condition": "Venous Thrombosis",
+ "enrollment": 5614,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2013-03",
+ "sponsor": "Bristol-Myers Squibb",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00643201",
+ "eligibility_text": "Inclusion Criteria:\n\n* Men and women ≥ 18 years of age\n* Clinical diagnosis of DVT or PE\n\nExclusion Criteria:\n\n* Contraindications for enoxaparin or warfarin\n* Active bleeding or high risk for serious bleeding\n* Short life expectancy\n* Uncontrolled high blood pressure\n* Significantly impaired kidney or liver function",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 56.9,
+  "sd": 16,
+  "bands": [
+   {
+    "label": "Less than (<) 65",
+    "n": 3491,
+    "of": 5395,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "65 to < 75",
+    "n": 1130,
+    "of": 5395,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "Greater than, equal to (>=) 75",
+    "n": 774,
+    "of": 5395,
+    "measure": "Age, Customized"
+   }
+  ],
+  "of": 5395,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC4845271, PMC8189985",
+  "rules_added": 5,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Men and women ≥ 18 years of age",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00643201",
+   "verified": true,
+   "id": "NCT00643201-r1",
+   "quote_short": "≥ 18 years of age",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Significantly impaired kidney or liver function",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "kidney_qualitative",
+   "op": "has",
+   "value": "severe",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00643201",
+   "verified": true,
+   "id": "NCT00643201-r2",
+   "plain": "kept out people with significantly impaired kidney or liver function; it gives no number"
+  },
+  {
+   "quote": "serum creatinine >2.5 mg/dL",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "creatinine",
+   "op": ">",
+   "value": 2.5,
+   "unit": "mg/dL",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4845271/",
+   "verified": true,
+   "id": "NCT00643201-r3",
+   "in_agent_text": true,
+   "pmcid": "PMC4845271",
+   "source_label": "a paper from this trial's data (secondary analysis, 2015)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4845271/",
+   "europepmc": {
+    "pmcid": "PMC4845271",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4845271/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 5,
+    "section": "Study Population",
+    "start": 1016,
+    "end": 1043
+   }
+  },
+  {
+   "quote": "calculated creatinine clearance (CrCl) <25 mL/min",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<",
+   "value": 25,
+   "unit": "mL/min",
+   "source": "paper",
+   "source_url": null,
+   "verified": false,
+   "id": "NCT00643201-r4"
+  },
+  {
+   "quote": "an indication other than VTE for which long-term anticoagulation was planned",
+   "dim": "anticoagulant",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": [
+    "warfarin",
+    "doac"
+   ],
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4845271/",
+   "verified": true,
+   "id": "NCT00643201-r5",
+   "in_agent_text": true,
+   "pmcid": "PMC4845271",
+   "source_label": "a paper from this trial's data (secondary analysis, 2015)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4845271/",
+   "quote_short": "an indication other than VTE for which long",
+   "quote_whole_clause": true,
+   "clause_fix": "quote cut at a hyphen",
+   "europepmc": {
+    "pmcid": "PMC4845271",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4845271/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 5,
+    "section": "Study Population",
+    "start": 761,
+    "end": 837
+   }
+  },
+  {
+   "quote": "dual antiplatelet therapy",
+   "dim": "antiplatelet",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": "dual_antiplatelet",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8189985/",
+   "verified": true,
+   "id": "NCT00643201-r6",
+   "pmcid": "PMC8189985",
+   "source_label": "a paper from this trial's data (secondary analysis, 2021)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC8189985/",
+   "in_agent_text": true,
+   "europepmc": {
+    "pmcid": "PMC8189985",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8189985/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 8,
+    "section": "Study Design and Population",
+    "start": 899,
+    "end": 924
+   }
+  },
+  {
+   "quote": "treatment with aspirin at a dosage of more than 165 mg daily",
+   "dim": "antiplatelet",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": "aspirin_high",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8189985/",
+   "verified": true,
+   "id": "NCT00643201-r7",
+   "pmcid": "PMC8189985",
+   "source_label": "a paper from this trial's data (secondary analysis, 2021)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC8189985/",
+   "in_agent_text": true,
+   "europepmc": {
+    "pmcid": "PMC8189985",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8189985/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 8,
+    "section": "Study Design and Population",
+    "start": 926,
+    "end": 986
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2015)",
+  "year": 2015,
+  "source_type": "paper",
+  "pmcid": "PMC4845271",
+  "doi": "10.1161/JAHA.115.002340",
+  "title": "Apixaban Reduces Hospitalizations in Patients With Venous Thromboembolism: An Analysis of the Apixaban for the Initial Management of Pulmonary Embolism and Deep‐Vein Thrombosis as First‐Line Therapy (AMPLIFY) Trial",
+  "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4845271/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4845271/",
+  "hop_rule": "NCT00643201-r5",
+  "hop_dim": "anticoagulant",
+  "text_sha256": "c9fb01411563220088057415eb1ae4b3b40e54da5b448e187cf9398e7bb6b356",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4845271/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC4845271",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2015)",
+   "year": 2015,
+   "title": "Apixaban Reduces Hospitalizations in Patients With Venous Thromboembolism: An Analysis of the Apixaban for the Initial Management of Pulmonary Embolism and Deep‐Vein Thrombosis as First‐Line Therapy (AMPLIFY) Trial",
+   "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4845271/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4845271/",
+   "text_sha256": "c9fb01411563220088057415eb1ae4b3b40e54da5b448e187cf9398e7bb6b356",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4845271/fullTextXML"
+  },
+  {
+   "pmcid": "PMC8189985",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2021)",
+   "year": 2021,
+   "title": "Efficacy, Safety, and Exposure of Apixaban in Patients with High Body Weight or Obesity and Venous Thromboembolism: Insights from AMPLIFY",
+   "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8189985/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC8189985/",
+   "text_sha256": "56af13032355bd3f3ce5f9d9c5704d4b035d8be7f6cb2bf6d96e0002e82a44a4",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8189985/fullTextXML"
+  }
+ ],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "vte",
+  "label": "a blood clot in a leg or lung (DVT/PE)",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who had been diagnosed with a blood clot in a leg vein or in the lung",
+  "quote": "Clinical diagnosis of DVT or PE",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT00643201",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 5614,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 5395,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 5,395, not 5,614."
+ },
+ "finished": {
+  "year": 2013,
+  "date": "2013-03",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "enoxaparin, then warfarin"
+}

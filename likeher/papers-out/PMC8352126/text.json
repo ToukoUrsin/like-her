@@ -1,0 +1,219 @@
+{
+  "title": "Prospective Evaluation of Malignancy in 17,708 Patients Randomized to Ezetimibe Versus Placebo",
+  "authors": [
+    "Giugliano RP, Gencer B, Wiviott SD, Park JG, Fuchs CS, Goessling W, Musliner TA, Tershakovec AM, Blazing MA, Califf R, Cannon CP, Braunwald E."
+  ],
+  "journal": "JACC: CardioOncology",
+  "year": "2020",
+  "ids": {
+    "pmcid": "PMC8352126",
+    "pmid": "34396246",
+    "doi": "10.1016/j.jaccao.2020.07.008"
+  },
+  "license": "cc by-nc-nd",
+  "abstract": "AbstractBackgroundAn increased risk of malignancy was reported with simvastatin/ezetimibe in 1,873 patients in the SEAS (Simvastatin and Ezetimibe in Aortic Stenosis) trial.ObjectivesThe purpose of this study was to clarify this unexpected finding in a larger sample size of patients stabilized after acute coronary syndrome, we conducted a prospective systematic analysis of malignancy events in IMPROVE-IT (Improved Reduction of Outcomes: Vytorin Efficacy International Trial).MethodsWithin IMPROVE-IT, 17,708 patients post–acute coronary syndrome were randomized to either ezetimibe 10 mg or matching placebo on a background of simvastatin 40 mg who took ≥1 dose of the study drug. Suspected tumors (benign and malignant) reported by investigators or identified from a review of adverse events were adjudicated by oncologists without knowledge of drug assignment. The primary malignancy endpoint included new, relapsing, or progressive malignancies (excluding nonmelanotic skin malignancies). The secondary endpoint was death due to malignancy.ResultsIn this trial, 1,470 patients developed the primary malignancy endpoint during a median 6 years of follow-up. The most common malignancy locations were prostate (18.9%), lung (16.8%), and bladder (8.8%) with no differences by treatment group (p > 0.05 for each location). Kaplan-Meier 7-year rates of malignancies were similar with ezetimibe and placebo (10.2% vs. 10.3%; hazard ratio: 1.03; 95% confidence interval: 0.93 to 1.14; p = 0.56), as were the rates for malignancy death (3.8% vs. 3.6%; hazard ratio: 1.04; 95% confidence interval: 0.88 to 1.23; p = 0.68).ConclusionsAmong 17,708 patients receiving simvastatin 40 mg daily, those randomized to ezetimibe 10 mg daily had a similar incidence of malignancy and deaths due to malignancy compared with those receiving placebo during a median follow-up of 6 years (96,377 patient-years). (IMPROVE-IT: Examining Outcomes in Subjects With Acute Coronary Syndrome: Vytorin [Ezetimibe/Simvastatin",
+  "sections": [
+    {
+      "name": "Background",
+      "sentences": [
+        "An increased risk of malignancy was reported with simvastatin/ezetimibe in 1,873 patients in the SEAS (Simvastatin and Ezetimibe in Aortic Stenosis) trial."
+      ]
+    },
+    {
+      "name": "Objectives",
+      "sentences": [
+        "The purpose of this study was to clarify this unexpected finding in a larger sample size of patients stabilized after acute coronary syndrome, we conducted a prospective systematic analysis of malignancy events in IMPROVE-IT (Improved Reduction of Outcomes: Vytorin Efficacy International Trial)."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "Within IMPROVE-IT, 17,708 patients post–acute coronary syndrome were randomized to either ezetimibe 10 mg or matching placebo on a background of simvastatin 40 mg who took ≥1 dose of the study drug.",
+        "Suspected tumors (benign and malignant) reported by investigators or identified from a review of adverse events were adjudicated by oncologists without knowledge of drug assignment.",
+        "The primary malignancy endpoint included new, relapsing, or progressive malignancies (excluding nonmelanotic skin malignancies).",
+        "The secondary endpoint was death due to malignancy."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "In this trial, 1,470 patients developed the primary malignancy endpoint during a median 6 years of follow-up.",
+        "The most common malignancy locations were prostate (18.9%), lung (16.8%), and bladder (8.8%) with no differences by treatment group (p > 0.05 for each location).",
+        "Kaplan-Meier 7-year rates of malignancies were similar with ezetimibe and placebo (10.2% vs. 10.3%; hazard ratio: 1.03; 95% confidence interval: 0.93 to 1.14; p = 0.56), as were the rates for malignancy death (3.8% vs. 3.6%; hazard ratio: 1.04; 95% confidence interval: 0.88 to 1.23; p = 0.68)."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "Among 17,708 patients receiving simvastatin 40 mg daily, those randomized to ezetimibe 10 mg daily had a similar incidence of malignancy and deaths due to malignancy compared with those receiving placebo during a median follow-up of 6 years (96,377 patient-years).",
+        "(IMPROVE-IT: Examining Outcomes in Subjects With Acute Coronary Syndrome: Vytorin [Ezetimibe/Simvastatin] vs Simvastatin [P04103]; NCT00202878)",
+        "Key Words: acute coronary syndromes, cancer, ezetimibe, lipid-lowering therapy, lipids, malignancy, statin",
+        "Abbreviations and Acronyms: ACS, acute coronary syndrome; BMI, body mass index; CI, confidence interval; hs-CRP, high-sensitive C-reactive protein; HR, hazard ratio; KM, Kaplan-Meier; LDL-C, low-density lipoprotein cholesterol; PCSK9, proprotein convertase subtilisin kexin 9; PH, proportional hazard; RR, risk ratio"
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Patients with established atherosclerotic cardiovascular disease are at higher risk of death attributed both to cardiovascular and noncardiovascular origin.",
+        "Although malignancy is characterized by different biological pathways and pharmacological targets, it shares similar causal risk factors (e.g., age, smoking, inflammation, and diabetes) with cardiovascular disease.",
+        "Therefore, both diseases can occur during a long-term clinical trial, resulting in competing risks for morbidity and mortality.",
+        "A striking example came from the CANTOS (Canakinumab Antiinflammatory Thrombosis Outcome Study), in which a monoclonal antibody targeting inflammation studied primarily to reduce major adverse cardiovascular events was associated with a significant reduction of lung malignancy.",
+        "Meta-analyses of therapies lowering low-density lipoprotein cholesterol (LDL-C) demonstrated that prevention of cardiovascular events was proportional to the absolute reduction in LDL-C levels with no major safety concerns, specifically no increase in malignancies.",
+        "However, available data from previous LDL-C–lowering clinical trials have not systematically adjudicated data for malignancy, because these were not considered disease-related events.",
+        "An increased rate of malignancy associated with the use of the combination of ezetimibe and simvastatin was unexpectedly reported in the SEAS (Simvastatin and Ezetimibe in Aortic Stenosis) trial, which compared simvastatin-ezetimibe to placebo in 1,873 adults with mild-to-moderate aortic stenosis over a median follow-up of 4.4 years.",
+        "Ezetimibe is a nonstatin drug that inhibits the intestinal absorption of cholesterol by targeting the transmembrane protein, Nieman-Pick C1-Like 1.",
+        "It is recommended for further LDL-C reduction in combination with a statin.",
+        "In IMPROVE-IT (Improved Reduction of Outcomes: Vytorin Efficacy International Trial), the daily addition of 10 mg ezetimibe to 40 mg simvastatin in patients with acute coronary syndrome (ACS) with LDL-C levels between 50 and 125 mg/dl resulted in an incremental reduction of LDL-C to median achieved LDL-C value of 53 mg/dl versus 70 mg/dl (p < 0.001) and a significant reduction in the primary cardiovascular composite outcome compared with simvastatin alone during a median follow-up of 6 years (32.7% vs. 34.7%; hazard ratio [HR]: 0.94; 95% confidence interval [CI]: 0.89 to 0.99; p = 0.016).",
+        "In this present analysis, we report the results on malignancy in patients post-ACS participating in IMPROVE-IT treated with simvastatin who were randomized to ezetimibe versus placebo and followed up for a median of 6 years."
+      ]
+    },
+    {
+      "name": "Study population",
+      "sentences": [
+        "The design and results of IMPROVE-IT have been published previously.",
+        "IMPROVE-IT was a multinational, double-blind, randomized, placebo-controlled trial that enrolled 18,144 patients from October 26, 2005 to July 8, 2010 after a period of stabilization following a hospitalization for ACS.",
+        "Patients were randomized in a 1:1 manner to once daily treatment with either 40 mg simvastatin plus 10 ezetimibe or 40 mg simvastatin plus matching placebo.",
+        "The study population included men and women age ≥50 years who had been hospitalized within the previous 10 days for ACS, comprising myocardial infarction with or without ST-segment elevation or high-risk unstable angina.",
+        "To be eligible, the LDL-C level measured within 24 h after hospital admission had to be 50 to 125 mg/dl for patients not receiving prior lipid-lowering therapy, or 50 to 100 mg/dl for patients on prior long-term prescription of lipid-lowering therapy.",
+        "Major exclusion criteria most relevant to the current analysis included active malignancy or any clinically significant condition other than atherosclerotic vascular disease.",
+        "Excluded were patients with malignancy diagnosed within 5 years or who were receiving treatment for malignancy, with the exception of adequately treated in situ tumors and nonmelanotic skin malignancy.",
+        "Other exclusion criteria were hemodynamic instability, acute ischemic or arrhythmic events within 24 h before enrollment, creatinine clearance <30 ml/min, active liver disease, or prior use of statin therapy with a potency higher than 40 mg of simvastatin."
+      ]
+    },
+    {
+      "name": "Study endpoints",
+      "sentences": [
+        "The primary endpoint of IMPROVE-IT was a composite of cardiovascular death, major coronary event (nonfatal myocardial infarction, rehospitalization for unstable angina, or coronary revascularization occurring ≥30 days after randomization), or nonfatal stroke.",
+        "After the publications of the SEAS trial in 2008, the investigators of IMPROVE-IT designed and implemented a protocol to review all tumors occurring during the trial in previously and future-enrolled patients through the end of follow-up.",
+        "The primary malignancy endpoint consisted of all first new, worsening, or relapsing malignancies, excluding nonmelanotic (i.e., basal and squamous) skin malignancies.",
+        "The investigators were trained to report all suspected tumors (benign or malignant) using a prespecified data collection tool designed specifically for this study by the Executive Committee in consultation with the independent Oncology Clinical Endpoint Committee (CEC) (Supplemental Appendix).",
+        "The completeness of data reported for tumors was closely monitored on site and supplemented by a review of all adverse events reported.",
+        "All suspected tumors were adjudicated by a pair of independent oncologists unaware of assigned treatment and lipid levels.",
+        "Pathology reports were used as a primary source of information when available.",
+        "The tumors were initially classified as malignant or benign, and then subclassified as new versus present prior to randomization.",
+        "If present prior to randomization, malignancies were additionally characterized as worsening versus relapsing versus stable.",
+        "Further classifications were performed by organ system disease and malignancy extent.",
+        "The malignancy extent for solid tumor was graded as: 1) local disease only; 2) spread to contiguous structures; 3) metastatic; and 4) unknown.",
+        "The extent for leukemia, lymphoma, and other blood malignancies was graded as: 1) acute; 2) chronic; and 3) unknown.",
+        "The relationship between the malignancy and the vital status was adjudicated by the Oncology CEC.",
+        "Nonmalignancy deaths were reviewed by a central CEC consisting of neurologists (who reviewed stroke and intracranial hemorrhage) or cardiologists (all other nontumor cases).",
+        "Disagreements between members were resolved by consensus."
+      ]
+    },
+    {
+      "name": "Statistical analysis",
+      "sentences": [
+        "Baseline characteristics stratified by the development of post-randomization malignancy are reported as frequencies and percentages for categorical variable and compared using the chi-square test.",
+        "Continuous variables were reported as medians with 25th and 75th percentiles (quartile 1 to quartile 3) for continuous variables and compared using the Wilcoxon test.",
+        "All analyses were performed first on a modified intention-to-treat basis defined as patients who received at least a single dose of the study drug.",
+        "If a patient developed several primary malignancy endpoints, the first event was used for the primary analysis.",
+        "Malignancies are presented as Kaplan-Meier (KM) rates at 7 years stratified by the treatment group and compared using the log-rank test.",
+        "The cumulative incidence plots for the primary malignancy endpoint and the secondary endpoint of death due to malignancy were presented graphically using KM product-limit method.",
+        "In addition, the frequencies and percentages of malignancy by location are presented by treatment group.",
+        "The Cox proportional hazard (PH) regression model was used for the analysis and data presented with HR and 95% CI comparing the ezetimibe/simvastatin arm with the placebo/simvastatin arm.",
+        "We tested for effect modification by evaluating the interaction terms for high-risk subgroups, including gender, age (≥75 years vs. <75 years), smoking status (current vs. past vs. never), total cholesterol quartiles, body mass index categories, high-sensitive C-reactive protein, TIMI Risk Score for Secondary Prevention, and randomized treatment on the risk of the primary malignancy endpoint.",
+        "The PH assumption was satisfied using visual inspection of Schoenfeld residual plots and performing Supremum test for PH assumption.",
+        "Sensitivity analyses were performed considering different definitions of malignancy events: 1) new, worsening, and relapsing malignancies; 2) new malignancies only; or 3) worsening or relapsing malignancies only.",
+        "For each malignancy endpoint, we performed additional analyses including and excluding basal cell and squamous cell malignancies of the skin, as well as limiting malignancy events to only those with available pathology reports.",
+        "We also performed a competing risk analysis integrating all-cause death as a competing outcome in the model using Fine and Gray’s method.",
+        "Finally, we also evaluated the HRs in both arms with increasing duration of follow-up as done in previous publications.",
+        "All analyses were performed using SAS software, version 9.4 (SAS Institute Inc., Cary, North Carolina).",
+        "A 2-sided p < 0.05 was considered as significant.",
+        "The institutional review board/ethics committee at each participating center approved the protocol and amendments, and all patients gave written informed consent."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "There were 436 (2.4%) of the 18,144 randomized patients who did not take any study drug, thus 17,708 patients who took at least one dose of the study drug were included in this analysis (Supplemental Figure 1).",
+        "Of these, 15,895 patients had no tumor event and 231 had a benign tumor only (115 in the simvastatin/ezetimibe arm and 116 in the simvastatin/placebo arm).",
+        "At the end of the trial (median [interquartile range] of follow-up: 6.0 [4.3 to 7.2] years), 1,582 patients had a malignancy of which 1,470 met the primary malignancy endpoint (726 in the placebo arm and 744 in the ezetimibe arm) and 112 had nonmelanotic skin malignancy.",
+        "Among the 1,470 patients who met the primary malignancy endpoint, 1,370 patients had new malignancy, 53 had progressive malignancy, and 47 had relapsing malignancy (Supplemental Figure 1).",
+        "Patients who met the primary malignancy endpoint (N = 1,470) compared with those who did not (N = 16,238) were significantly older (median age: 66.8 vs. 62.8 years; p < 0.001), had lower baseline creatinine clearance (80.7 vs. 85.0 ml/min; p < 0.001), and were more likely to be male (80.5% vs. 75.3%; p < 0.001), white (90.1% vs. 83.4%; p < 0.001), a current smoker (37.2% vs. 32.6%; p < 0.001), and to have pre-existing peripheral artery disease (7.8% vs. 5.4%; p < 0.001) or prior coronary artery bypass graft (10.9% vs. 9.1%; p = 0.025) (Table 1).",
+        "No significant baseline differences between patients who did versus did not experience the primary malignancy endpoint were found for lipid values or high-sensitive C-reactive protein levels, or in the prior use of statin (35.9% vs. 34.3%; p = 0.21).",
+        "The 7-year KM rate for the primary malignancy endpoint was similar between the ezetimibe and placebo groups (7-year event rates of 10.2% vs. 10.3%; log-rank test p = 0.56; HR: 1.03; 95% CI: 0.93 to 1.14) (Central Illustration).",
+        "There were 277 (3.8%) deaths due to malignancy in the ezetimibe versus 268 (3.6%) in the placebo arm (log-rank test p = 0.68; HR: 1.04; 95% CI: 0.88 to 1.23) (Figure 1).",
+        "In sensitivity analyses, the estimates were similar when including basal and squamous cell skin malignancy (905 vs. 908 cases; 12.5% vs. 12.8%; HR: 1.00; 95% CI: 0.91 to 1.10).",
+        "The restriction of the primary endpoint to new malignancy did not significantly alter the results (690 vs. 674 cases; 9.6% vs. 9.7%; HR: 1.03; 95% CI: 0.92 to 1.14) (Table 2) nor did an analysis of all new malignancies that included basal and squamous cell skin malignancies (851 vs. 857 cases; 11.9% vs. 12.2%; HR: 0.99; 95% CI: 0.90 to 1.09).",
+        "The results were consistent when limiting the primary endpoint definition to cases confirmed with pathology reports (640 vs. 629 cases; 8.8% vs. 8.9%; HR: 1.02; 95% CI: 0.92 to 1.14) (Supplemental Table 1).",
+        "In the competing risk analysis with consideration of all-cause death, we found similar results (7-year event rates of 9.8% vs. 9.8%; HR: 1.03; 95% CI: 0.93 to 1.15; p = 0.53) (Supplemental Table 2).",
+        "In the overall population, the most common organ locations of the primary malignancy endpoint were prostate (18.9%), lung (16.8%), and bladder (8.8%).",
+        "By treatment arm, the most common malignancy locations were lung (16.0% in the ezetimibe arm vs. 17.6% in the simvastatin monotherapy arm; p = 0.40), prostate in men (19.3% in the simvastatin-ezetimibe arm vs. 18.5% in the placebo arm; p = 0.72), and bladder (8.1% in the ezetimibe arm vs. 9.5% in the placebo arm; p = 0.33) (Supplemental Table 3).",
+        "Breast malignancy occurred in 26.4% of female patients in the ezetimibe arm versus 18.9% patients in the placebo arm (p = 0.13) (and only 1 case in men).",
+        "The rates of malignancy events did not differ by treatment group for any location (p > 0.05 for all comparisons) (Table 3).",
+        "Results were similar between treatment groups for deaths due to malignancy by location (p > 0.05 for each comparison) (Supplemental Table 4).",
+        "Further analyses by gender showed no significant differences between treatment groups for both the primary malignancy endpoint (p > 0.05 for each comparison) (Supplemental Tables 5 and 6) and deaths due to malignancy (p > 0.05 for each comparison) (Supplemental Tables 7 and 8).",
+        "Finally, we did not observe any differences in the extent of malignancy by treatment arm (Table 4).",
+        "In subgroup analyses, the rates of the primary malignancy endpoint were similar between treatment groups for each of the 8 pre-specified high-risk subgroups (each p for interaction >0.05) (Figure 2).",
+        "The risks for the primary malignancy endpoint with ezetimibe versus placebo were similar in men (7-year KM event rates 10.8% vs. 10.9%; HR: 1.03; 95% CI: 0.92 to 1.16; p = 0.59) and in women (8.3% vs. 8.3%; HR: 1.03; 95% CI: 0.81 to 1.30; p = 0.82; p for interaction = 0.96).",
+        "The risks of death due to malignancy between treatment groups were consistent across the pre-specified high-risk subgroups (each p for interaction >0.05) (Figure 3).",
+        "During the 7 years of follow-up, there was no divergence in the KM curves over time (Figure 1); the year-by-year HRs for the primary malignancy endpoint comparing the two treatment arms did not demonstrate a progressive trend over time (Table 5)."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "The data presented in this analysis of IMPROVE-IT are robust.",
+        "A total of 17,708 patients with a median follow-up of 6 years (96,377 patient-years) after acute coronary syndromes were studied.",
+        "The addition of ezetimibe to simvastatin did not affect the risk of malignancy.",
+        "No differences were found in new, worsening, or relapsing malignancy, or after: 1) including or excluding nonmelanoma skin malignancies; 2) limiting the malignancy definition to new malignancies only or when including relapsing/worsening malignancies; or 3) restricting the endpoint to patients with available pathology reports.",
+        "In addition, we did not find differences between treatment groups in deaths due to malignancy, malignancy location, or among high-risk subgroups.",
+        "Finally, we did not observe any increased relative risk with ezetimibe versus placebo with longer follow-up duration to 7 years.",
+        "In the SEAS trial (approximately one-tenth the size of IMPROVE-IT) of patients with aortic stenosis, incident malignancy was diagnosed in 105 patients (11.1%) randomized to the ezetimibe-simvastatin combination, as compared with 70 patients (7.5%) in the placebo group (p = 0.01).",
+        "Fatal malignancies diagnosed after discontinuation of the study drug or placebo occurred in 39 patients in the ezetimibe-simvastatin group versus 23 in the placebo group (p = 0.05).",
+        "The excess malignancy risk in the ezetimibe-simvastatin group was not restricted to a single organ and the risk did not increase over time.",
+        "Because simvastatin had been studied in more than 41,541 patients in large double-blind randomized trials without an increase in malignancy as previously reported, attention focused on whether the excess in malignancy in SEAS may have been related to ezetimibe.",
+        "Because ezetimibe inhibits the absorption, not only of cholesterol, but also of phytosterols and other nutrients that have possible protective roles against malignancy, a potential mechanism for increased risk of malignancy with ezetimibe has been proposed.",
+        "To clarify whether an excess in malignancy existed in other large randomized studies with ezetimibe, in 2011 a combined analysis from the SHARP (Study of Heart and Renal Protection) trial and an interim analysis from the ongoing IMPROVE-IT (analysis limited to 11,354 patients with a follow-up of 1 year) was performed in a total of 20,617 patients randomized to ezetimibe versus placebo.",
+        "In contrast to the SEAS trial (mean follow-up: 4.1 years), the combined data from the SHARP trial (mean follow-up: 2.7 years) and the interim IMPROVE-IT data (mean follow-up: 1.0 year) did not show an increased risk of malignancy with ezetimibe (risk ratio: 0.96; 95% CI: 0.82 to 1.12; p = 0.61).",
+        "When combining data from all three datasets (SEAS, SHARP, and IMPROVE-IT), the risk ratio (RR) was 1.06 (95% CI: 0.92 to 1.22; p = 0.46).",
+        "There was no evidence of an increased RR over time (p for trend = 0.54), suggesting the absence of a temporal association or causal inference between ezetimibe exposure and risk of malignancy over a follow-up period of 18,604 person-years.",
+        "Major strengths of our analysis are the systematic evaluation of all tumors (malignant or benign), a thorough classification of all possible malignancies with multiple sensitivity analyses, and an independent assessment by a panel of oncologists who were unaware of study treatment and lipid levels.",
+        "In contrast, previous studies have usually reported malignancy as a safety outcome, without a broad review of all tumors or use of an independent blinded adjudication process as is typically performed for the primary and secondary efficacy endpoints related to the disease.",
+        "Therefore, we agree with Peto et al. that the malignancy findings reported from SEAS were likely due to chance.",
+        "The present study reinforces the importance of testing previously unanticipated findings in a large and independent database with prospectively validated methods for malignancy events adjudication.",
+        "Some concern has been expressed that statin and other LDL-C–lowering drugs might be carcinogenic.",
+        "Because simvastatin was a mandatory background therapy in both arms of IMPROVE-IT, our analysis cannot address any potential hypothesis regarding the association between simvastatin use and cancer.",
+        "However, the cholesterol treatment trialist meta-analysis in 90,056 patients treated with statins and 14 trials showed no association between LDL-C reduction and an increased risk of malignancy with statin (statin: 2,810 events, 1.4% per year; controls: 2,804 events, 1.4% per year; RR: 1.00; 95% CI: 0.95 to 1.04).",
+        "In the updated analysis from the cholesterol treatment trialist cycle 2, including 174,149 patients and 27 trials, the reduction of LDL-C with statin (or high-intensity statin) had no effect on the incidence of newly diagnosed malignancy (RR: 1.00; 95% CI: 0.96 to 1.05) or on deaths to malignancy (RR: 1.00; 95% CI: 0.93 to 1.07) compared with control (placebo or low-intensity statin) over a median treatment duration of 4.8 years.",
+        "Furthermore, there was no increased malignancy rate despite very low achieved LDL-C lowering with the proprotein convertase subtilisin kexin 9 (PCSK9) inhibitors in the FOURIER (Further Cardiovascular Outcomes Research with PCSK9 Inhibition in Subjects With Elevated Risk) and ODYSSEY-OUTCOMES (Evaluation of Cardiovascular Outcomes After an Acute Coronary Syndrome During Treatment With Alirocumab) trials.",
+        "Finally, achievement of very low LDL-C levels with ezetimibe in IMPROVE-IT (<30 mg/dl) and with evolocumab in FOURIER (<20 mg/dl) at 1 month after randomization was not associated with an increase in major safety events, including new malignancies.",
+        "We acknowledge limitations to this analysis.",
+        "First, although IMPROVE-IT was a large multicenter, multinational trial that enrolled a broad population of patients after an ACS hospitalization, patients were selected for enrollment who fulfilled appropriate inclusion criteria.",
+        "Frail patients at higher risk of malignancy may have been less likely to qualify and/or willing to participate in this clinical trial.",
+        "Therefore, the applicability of the observations described to patients excluded from IMPROVE-IT is unknown.",
+        "Second, as previously reported, the discontinuation of study medication was highest early and stabilized to 8% per year.",
+        "However, study drug discontinuation was not related to the addition of ezetimibe and data continued to be collected and analyzed regardless of whether patients continued study treatment or not.",
+        "Third, the average follow-up of 6 years might be not long enough to detect a carcinogenic signal, particularly for slowly growing malignancies with a long latency period.",
+        "However, there is no indication that the risks by treatment arm would have changed over a longer follow-up nor that the KM curves would have started to diverge beyond the available follow-up of 6 years.",
+        "Fourth, the systematic prospective collection for malignancies started in 2008, roughly 3 years after the start of the trial, and consequently part of the malignancy data was collected retrospectively.",
+        "Fifth, although the analyses of outcomes stratified by subgroups were pre-specified, the power was low in these subgroups.",
+        "Finally, we did not measure phytosterols or other potential protective or tumor-promoting factors in blood to evaluate the effect of ezetimibe on the potential mechanistic pathways related to malignancy."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "We found that ezetimibe did not increase the rates of malignancy nor deaths due to malignancy in 17,708 patients with recent ACS treated with simvastatin and followed up for a median of 6 years totaling 96,377 patient-years of follow-up.",
+        "COMPETENCY IN PATIENT CARE AND PROCEDURAL SKILLS: The addition of ezetimibe to simvastatin did not affect the risk of malignancy.",
+        "No differences were found in new, worsening, or relapsing malignancy.",
+        "Findings remained consistent after: 1) including or excluding nonmelanoma skin malignancies; 2) limiting malignancy outcome definitions to either new malignancy or including relapsing/worsening malignancy; or 3) restricting the endpoint to patients with available pathology reports.",
+        "In addition, we did not find differences between treatment groups in deaths due to malignancy, malignancy location, extent of malignancy, or among high-risk subgroups.",
+        "Finally, we did not observe any increased relative risk with ezetimibe versus placebo with longer follow-up duration.",
+        "TRANSLATIONAL OUTLOOK: Our findings support the 2018 Cholesterol Guidelines recommendations to intensify lipid-lowering treatment to lower LDL-C levels in patients with ACS.",
+        "The use of ezetimibe in addition to simvastatin can be safely considered for the long-term lipid-lowering management of patients with ACS.",
+        "Our data highlight the importance of considering malignancy outcomes in the design of long-term cardiovascular trials because the incidence of cancer endpoints approaches the incidence of traditional cardiovascular endpoints over time."
+      ]
+    },
+    {
+      "name": "Acknowledgment",
+      "sentences": [
+        "We thank Andrew J. Wagner, MD, PhD (Dana Farber Cancer Institute, Harvard Medical School, Boston, Massachusetts) for his contribution as a member of the Oncology CEC."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC8352126",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

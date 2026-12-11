@@ -1,0 +1,112 @@
+# Like Her's nginx server, the same Like Her locations the hosted site runs (https://hk-cognizant-agenticweb.fly.dev/lh/).
+# The official nginx image fills in RELAY_TOKEN and SITE_ORIGIN when it starts. RELAY_TOKEN is the key of the
+# OpenAI-compatible model relay behind the free try and the live rule reading (deploy/njs/lh.js); without it those two
+# routes fail closed and everything else works.
+js_path /etc/nginx/njs/;
+js_import lh from lh.js;
+js_shared_dict_zone zone=lh_count:64k type=number;
+js_shared_dict_zone zone=lh_rules:4m timeout=7d evict;
+js_fetch_trusted_certificate /etc/ssl/certs/ca-certificates.crt;
+js_fetch_timeout 90s;
+js_fetch_buffer_size 32k;
+js_fetch_max_response_buffer_size 2m;
+resolver 1.1.1.1 8.8.8.8 ipv6=off valid=300s;
+resolver_timeout 10s;
+# Live rule reading: one site-wide daily counter (in lh.js), a cache of read trials, a slow rate.
+limit_req_zone $server_name zone=lh_read:1m rate=10r/m;
+# The free try (the chat is bring-your-own-key by default): a few model calls per visitor, few site-wide.
+limit_req_zone $binary_remote_addr zone=lh_try:10m rate=6r/m;
+limit_req_zone $server_name zone=lh_try_all:1m rate=40r/m;
+# Europe PMC's own copy of a paper (fullTextXML, by PMCID only). Europe PMC is slow (often 10-40 s) and its error
+# answers carry no CORS header, so the page asks through this route; one answer is kept for a day.
+proxy_cache_path /var/cache/nginx/epmc levels=1:2 keys_zone=epmc:2m max_size=64m inactive=7d use_temp_path=off;
+limit_req_zone $binary_remote_addr zone=lh_epmc:10m rate=60r/m;
+map $request_id $relay_tok { default "${RELAY_TOKEN}"; }
+map $http_origin $llm_origin_ok { default 0; "${SITE_ORIGIN}" 1; }
+
+server {
+  listen 8080;
+  root /usr/share/nginx/html;
+  index index.html;
+  gzip on;
+  gzip_types text/css application/javascript text/javascript application/json image/svg+xml;
+  # Agentic web: other sites' agents read this site's manifest and network, so every file is public.
+  add_header Access-Control-Allow-Origin "*" always;
+  add_header X-Content-Type-Options "nosniff" always;
+  location ~* \.(js|css|svg)$ { add_header Access-Control-Allow-Origin "*" always; add_header Cache-Control "public, max-age=300"; }
+  location ~* \.mjs$ { types {} default_type application/javascript; add_header Access-Control-Allow-Origin "*" always; add_header Cache-Control "public, max-age=300"; }
+
+  # The clearly labelled free try (one chat turn and one live paper check, counted on the page).
+  # Visitors with a key never use it: their key goes only to their own provider.
+  location = /lh/llm-try/chat/completions {
+    if ($llm_origin_ok = 0) { return 403; }
+    if ($request_method != POST) { return 405; }
+    limit_req zone=lh_try burst=10 nodelay;
+    limit_req zone=lh_try_all burst=20 nodelay;
+    limit_req_status 429;
+    client_max_body_size 256k;
+    proxy_pass https://hk-llm-relay.fly.dev/v1/chat/completions;
+    proxy_ssl_server_name on;
+    proxy_set_header Host hk-llm-relay.fly.dev;
+    proxy_set_header Authorization "Bearer $relay_tok";
+    proxy_set_header Cookie "";
+    proxy_hide_header Access-Control-Allow-Origin;
+    proxy_read_timeout 120s;
+  }
+  location /lh/llm-try/ { return 404; }
+
+  # Read a trial's rules live (drugs outside the catalog). Body {nct} only; lh.js fetches the public registry text itself.
+  location = /lh/api/read-rules {
+    if ($llm_origin_ok = 0) { return 403; }
+    limit_req zone=lh_read burst=8 nodelay;
+    limit_req_status 429;
+    client_max_body_size 1k;
+    js_content lh.readRules;
+  }
+  location = /lh/api/read-rules/status { js_content lh.status; }
+
+  # Europe PMC relay, the fallback when the browser's direct request to www.ebi.ac.uk fails or is slow. Only a
+  # PMCID goes out; nothing about the visitor. A copy is kept for a day and refreshed in the background after that
+  # (stale copy served meanwhile). When Europe PMC fails and no copy is kept (after a restart), the answer is the copy
+  # saved when the site was built (likeher/scripts/epmc_bake.mjs; X-Epmc-Copy: saved). X-Epmc-Cache says which:
+  # MISS (fetched from Europe PMC now), HIT/STALE/UPDATING (kept copy; X-Epmc-Fetched = Europe PMC's Date header), SAVED.
+  location ~ "^/lh/epmc/(PMC[0-9]{4,9})$" {
+    set $pmc $1;
+    limit_req zone=lh_epmc burst=30 nodelay;
+    limit_req_status 429;
+    proxy_pass https://www.ebi.ac.uk/europepmc/webservices/rest/$pmc/fullTextXML;
+    proxy_ssl_server_name on;
+    proxy_set_header Host www.ebi.ac.uk;
+    proxy_set_header Cookie "";
+    proxy_set_header Origin "";
+    proxy_hide_header Set-Cookie;
+    proxy_ignore_headers Set-Cookie Cache-Control Expires;
+    proxy_pass_header Date;
+    proxy_cache epmc;
+    proxy_cache_key $pmc;
+    proxy_cache_valid 200 1d;
+    proxy_cache_valid 404 1h;
+    proxy_cache_use_stale error timeout updating http_500 http_502 http_503 http_504;
+    proxy_cache_background_update on;
+    proxy_cache_lock on;
+    proxy_cache_lock_timeout 60s;
+    proxy_connect_timeout 10s;
+    proxy_read_timeout 60s;
+    proxy_intercept_errors on;
+    error_page 500 502 503 504 = @epmc_saved;
+    add_header X-Epmc-Cache $upstream_cache_status always;
+    add_header X-Epmc-Fetched $upstream_http_date always;
+    add_header Cache-Control "public, max-age=3600" always;
+  }
+  location @epmc_saved {
+    try_files /lh/epmc-saved/$pmc.xml =502;
+    default_type application/xml;
+    add_header X-Epmc-Copy "saved" always;
+    add_header X-Epmc-Cache "SAVED" always;
+    add_header Cache-Control "no-store" always;
+  }
+  location /lh/epmc-saved/ { internal; }
+  location /lh/epmc/ { return 404; }
+  location = / { return 302 /lh/; }
+  location / { try_files $uri $uri/ =404; }
+}

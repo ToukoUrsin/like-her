@@ -1,0 +1,226 @@
+{
+  "title": "Ticagrelor versus clopidogrel in patients with acute coronary syndromes intended for non-invasive management: substudy from prospective randomised PLATelet inhibition and patient Outcomes (PLATO) trial",
+  "authors": [
+    "James SK, Roe MT, Cannon CP, Cornel JH, Horrow J, Husted S, Katus H, Morais J, Steg PG, Storey RF, Stevens S, Wallentin L, Harrington RA, PLATO Study Group."
+  ],
+  "journal": "The BMJ",
+  "year": "2011",
+  "ids": {
+    "pmcid": "PMC3117310",
+    "pmid": "21685437",
+    "doi": "10.1136/bmj.d3527"
+  },
+  "license": "cc by-nc",
+  "abstract": "AbstractObjective To evaluate efficacy and safety outcomes in patients in the PLATelet inhibition and patient Outcomes (PLATO) trial who at randomisation were planned for a non-invasive treatment strategy.Design Pre-specified analysis of pre-randomisation defined subgroup of prospective randomised clinical trial.Setting 862 centres in 43 countries.Participants 5216 (28%) of 18 624 patients admitted to hospital for acute coronary syndrome who were specified as planned for non-invasive management.Interventions Randomised treatment with ticagrelor (n=2601) versus clopidogrel (2615).Main outcome measurements Primary composite end point of cardiovascular death, myocardial infarction, and stroke; their individual components; and PLATO defined major bleeding during one year.Results 2183 (41.9%) patients had coronary angiography during their initial hospital admission, 1065 (20.4%) had percutaneous coronary intervention, and 208 (4.0%) had coronary artery bypass surgery. Cumulatively, 3143 (60.3%) patients had been managed non-invasively by the end of follow-up. The incidence of the primary end point was lower with ticagrelor than with clopidogrel (12.0% (n=295) v 14.3% (346); hazard ratio 0.85, 95% confidence interval 0.73 to 1.00; P=0.04). Overall mortality was also lower (6.1% (147) v 8.2% (195); 0.75, 0.61 to 0.93; P=0.01). The incidence of total major bleeding (11.9% (272) v 10.3% (238); 1.17, 0.98 to 1.39; P=0.08) and non-coronary artery bypass grafting related major bleeding (4.0% (90) v 3.1% (71); 1.30, 0.95 to 1.77; P=0.10) was numerically higher with ticagrelor than with clopidogrel.Conclusions In patients with acute coronary syndrome initially intended for non-invasive management, the benefits of ticagrelor over clopidogrel were consistent with those from the overall PLATO results, indicating the broad benefits of P2Y12 inhibition with ticagrelor regardless of intended management strategy.Trial registration Clinical trials NCT00391872.",
+  "sections": [
+    {
+      "name": "Abstract",
+      "sentences": [
+        "Objective To evaluate efficacy and safety outcomes in patients in the PLATelet inhibition and patient Outcomes (PLATO) trial who at randomisation were planned for a non-invasive treatment strategy.",
+        "Design Pre-specified analysis of pre-randomisation defined subgroup of prospective randomised clinical trial.",
+        "Setting 862 centres in 43 countries.",
+        "Participants 5216 (28%) of 18 624 patients admitted to hospital for acute coronary syndrome who were specified as planned for non-invasive management.",
+        "Interventions Randomised treatment with ticagrelor (n=2601) versus clopidogrel (2615).",
+        "Main outcome measurements Primary composite end point of cardiovascular death, myocardial infarction, and stroke; their individual components; and PLATO defined major bleeding during one year.",
+        "Results 2183 (41.9%) patients had coronary angiography during their initial hospital admission, 1065 (20.4%) had percutaneous coronary intervention, and 208 (4.0%) had coronary artery bypass surgery.",
+        "Cumulatively, 3143 (60.3%) patients had been managed non-invasively by the end of follow-up.",
+        "The incidence of the primary end point was lower with ticagrelor than with clopidogrel (12.0% (n=295) v 14.3% (346); hazard ratio 0.85, 95% confidence interval 0.73 to 1.00; P=0.04).",
+        "Overall mortality was also lower (6.1% (147) v 8.2% (195); 0.75, 0.61 to 0.93; P=0.01).",
+        "The incidence of total major bleeding (11.9% (272) v 10.3% (238); 1.17, 0.98 to 1.39; P=0.08) and non-coronary artery bypass grafting related major bleeding (4.0% (90) v 3.1% (71); 1.30, 0.95 to 1.77; P=0.10) was numerically higher with ticagrelor than with clopidogrel.",
+        "Conclusions In patients with acute coronary syndrome initially intended for non-invasive management, the benefits of ticagrelor over clopidogrel were consistent with those from the overall PLATO results, indicating the broad benefits of P2Y12 inhibition with ticagrelor regardless of intended management strategy.",
+        "Trial registration Clinical trials NCT00391872."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "In patients with non-ST elevation acute coronary syndrome with moderate to high risk characteristics, current guidelines recommend an invasive strategy with angiography followed by percutaneous coronary intervention or coronary artery bypass grafting if appropriate.",
+        "However, the Invasive versus Conservative Treatment in Unstable Coronary Syndromes (ICTUS) trial supports a conservative, non-invasive strategy with intensive medical treatment and invasive procedures only in case of signs or symptoms of ischaemia, and this is considered an appropriate treatment strategy for non-ST elevation acute coronary syndrome in patients at lower risk.",
+        "A considerable proportion of patients do not have angiography or revascularisation during the initial hospital admission.",
+        "However, dual antiplatelet treatment with aspirin and the P2Y12 inhibitor clopidogrel is recommended for 12 months in all patients with non-ST elevation acute coronary syndrome, as both patients who had revascularisation and those managed medically derived benefit in post hoc analyses from the Clopidogrel in Unstable angina to prevent Recurrent Events (CURE) trial.",
+        "No clinical trial has prospectively evaluated P2Y12 inhibitors in patients intended for an initial non-invasive management strategy.",
+        "The PLATelet inhibition and patient Outcomes (PLATO) trial found that the reversibly binding oral P2Y12-inhibitor ticagrelor was superior to clopidogrel for the prevention of the composite end point of death from vascular causes, myocardial infarction, and stroke, as well as vascular death in itself and total death, without an increase in major bleeding, in a broad population of patients with acute coronary syndromes starting treatment as soon as possible after hospital admission.",
+        "A pre-specified objective of the PLATO trial was to compare ticagrelor and clopidogrel in the stratum of patients with non-ST elevation acute coronary syndrome whom, at randomisation, the treating physician stated as planned for a non-invasive treatment strategy.",
+        "Selection of a strategy before randomisation provides the opportunity to do a proper statistical comparison between the groups."
+      ]
+    },
+    {
+      "name": "Design overview",
+      "sentences": [
+        "The PLATO trial enrolled 18 624 patients from 43 countries between October 2006 and July 2008.",
+        "Details of the design, patients, outcome definitions, and results have been published.",
+        "Patients were included if they were admitted to hospital with ST segment elevation acute coronary syndrome scheduled for primary percutaneous coronary intervention or non-ST segment elevation acute coronary syndrome, with onset of symptoms during the previous 24 hours.",
+        "For non-ST segment elevation acute coronary syndrome, at least two of the following three criteria were required: ST segment depression or transient elevation of at least 1 mm in two or more contiguous leads; a positive biomarker indicating myocardial necrosis; and one additional risk indicator, including age over 60 years, previous myocardial infarction or coronary artery bypass grafting, carotid artery disease, previous ischaemic stroke, transient ischaemic attack, carotid stenosis, cerebral revascularisation, diabetes mellitus, peripheral artery disease, or chronic renal dysfunction (creatinine clearance <60 mL/min).",
+        "The most important exclusion criteria included contraindication to clopidogrel, fibrinolytic treatment within 24 hours, need for oral anticoagulation treatment, need for dialysis, and clinically important anaemia or thrombocytopenia."
+      ]
+    },
+    {
+      "name": "Setting and participants",
+      "sentences": [
+        "At the time of randomisation, the treating physician designated patients as planned for initial invasive management or initial conservative management in the interactive voice randomisation system.",
+        "The investigator answered the following question just before randomisation: “Concerning this patient, do you intend to use an invasive strategy, with coronary angiography followed by revascularisation based on the coronary anatomy, or a non-invasive strategy?” These designations were considered to be non-binding but created statistically proper pre hoc subgroups for this analysis.",
+        "After randomisation, subsequent decisions to do angiography and revascularisation based on changes in the patients’ clinical statuses were not restricted."
+      ]
+    },
+    {
+      "name": "Randomisation and interventions",
+      "sentences": [
+        "Patients were randomly assigned to ticagrelor or clopidogrel.",
+        "Ticagrelor was given in a loading dose of 180 mg followed by 90 mg twice daily.",
+        "Patients randomised to clopidogrel who had not received an open label loading dose and had not been taking clopidogrel for at least five days before randomisation received a 300 mg loading dose of clopidogrel study drug followed by 75 mg daily.",
+        "Others continued a maintenance dose of 75 mg clopidogrel daily.",
+        "All patients received acetylsalicylic acid (aspirin) unless they were intolerant of it.",
+        "The randomised treatment continued for a minimum of six months and a maximum of 12 months; the median length of study treatment in the overall population was 9.1 months."
+      ]
+    },
+    {
+      "name": "Outcomes and follow-up",
+      "sentences": [
+        "The primary efficacy end point was the composite of death from vascular causes, myocardial infarction, or stroke.",
+        "Secondary end points included the individual components of the primary end point; all cause mortality; non-vascular mortality; death from vascular causes or myocardial infarction, stroke, severe recurrent cardiac ischaemia, recurrent cardiac ischaemia, transient ischaemic attack, or other arterial thrombotic event; stroke subclassified as ischaemic, haemorrhagic, and unknown.",
+        "Death from vascular causes included cardiovascular deaths, cerebrovascular deaths, or any other death for which no non-vascular cause was clearly documented.",
+        "The primary safety end point was PLATO defined total major bleeding.",
+        "Definitions of bleeding used in the trial have been previously published.",
+        "An independent central adjudication committee, unaware of the group assignments, adjudicated all primary and secondary end points and major and minor bleeding events.",
+        "TIMI major bleeding was programmed from the electronic case report form, using a cut-off point of ≥5 g/dL haemoglobin, but did not necessarily require clinical evidence of excessive bleeding after coronary artery bypass grafting."
+      ]
+    },
+    {
+      "name": "Statistical analysis",
+      "sentences": [
+        "The analysis was a pre-specified stratum of the total trial.",
+        "We used univariable Cox proportional hazards models to analyse the primary and secondary end point results.",
+        "We present Kaplan-Meier curves for each treatment group for selected end points and procedures.",
+        "We present estimates of the end points for each treatment group as the Kaplan-Meier rates at 360 days and total number of events during follow-up.",
+        "When we analysed subgroups, we derived the P value for interaction from a Cox model containing subgroup membership, treatment, and the subgroup by treatment interaction.",
+        "We used the intention to treat principle and SAS version 9.2 for all analyses.",
+        "We used a P value of 0.05 as a critical value determining statistical significance of the overall treatment differences."
+      ]
+    },
+    {
+      "name": "Patients",
+      "sentences": [
+        "The PLATO trial recruited 18 624 patients with acute coronary syndrome (with or without ST elevation) from 862 centres in 43 countries between October 2006 and July 2008.",
+        "At the time of randomisation, 5216 (28%) patients were specified by the investigator as being intended for a non-invasive treatment strategy (fig 1).",
+        "Of these, 2601 patients were randomised to ticagrelor and 2615 to clopidogrel.",
+        "The median age was 65 years, and 36.5% were women (table 1).",
+        "The median time from onset of symptoms to randomisation was 16.6 (interquartile range 9.1-22.0) hours, and the duration of the randomised treatment was 276 (175-365) days.",
+        "Despite the initial intent for a non-invasive approach, 2183 (41.9%) patients had coronary angiography during the initial hospital admission, at a median of 51 hours to in-hospital angiography; 1065 (20.4%) had in-hospital percutaneous coronary intervention, at a median of 70 hours; and 208 (4.0%) had in-hospital coronary artery bypass grafting at a median of 12 days (table 2).",
+        "At the end of follow-up, 2040 (40%) of the patients had had a revascularisation procedure; 1514 (72.6%) of these had percutaneous coronary intervention only, 559 (25.8%) had coronary artery bypass grafting only, and 33 (1.6%) had both (fig 2).",
+        "Most patients were diagnosed as having non-ST elevation myocardial infarction and unstable angina at discharge, but 451 patients (218 patients in the ticagrelor group and 233 in the clopidogrel group) had ST elevation myocardial infarction as their final diagnosis (table 2 and fig 1).",
+        "Compared with patients with intended invasive management, patients with intended non-invasive management were older, were more often women, and more often had cardiovascular risk factors such as diabetes, previous myocardial infarction, heart failure, stroke, and renal and peripheral artery disease (table 1).",
+        "Furthermore, they had a higher average Thrombolysis In Myocardial Infarction (TIMI) non ST-elevation myocardial infarction risk score but less often had a positive troponin test (table 1).",
+        "On the basis of the intended non-invasive management, unfractionated heparin, glycoprotein IIb/IIIa inhibitors, and bivalirudin were used less often but fondaparinux and low molecular weight heparin were used more often.",
+        "During hospital admission, the proportion of patients who had coronary angiography was less than half, percutaneous coronary intervention about a quarter, and coronary artery bypass grafting slightly more than two thirds those of the invasive cohort (table 2)."
+      ]
+    },
+    {
+      "name": "Outcomes",
+      "sentences": [
+        "The incidence of the primary composite end point was significantly lower with ticagrelor than with clopidogrel (14.3% v 12.0%; hazard ratio 0.85, 95% confidence interval 0.73 to 1.00; P=0.04).",
+        "All cause mortality was reduced from 8.2% to 6.1% (hazard ratio 0.75, 0.61 to 0.93; P=0.01) and cardiovascular mortality from 7.2% to 5.5% (0.76, 0.61 to 0.96; P=0.02) with use of ticagrelor rather than clopidogrel.",
+        "The rate of myocardial infarction and the composite of cardiovascular death and other thromboembolic events did not differ significantly between the groups.",
+        "Rates of stroke were not significantly different, although numerically more haemorrhagic strokes occurred in the ticagrelor group (table 3).",
+        "Compared with patients with intended invasive treatment, patients with intended non-invasive management had an initially lower primary event rate, but the event curves crossed at approximately 30 days and increased more over time (fig 3).",
+        "The benefit for ticagrelor compared with clopidogrel was consistent between the two cohorts; the hazard ratio was 0.85 (0.85 to 1.00) in the non-invasive cohort and 0.84 (0.75 to 0.94) in the invasive cohort (P for interaction=0.89).",
+        "The total mortality was higher in the intended non-invasive cohort than in the intended invasive cohort during the entire course of the study (fig 4), but the relative benefit with ticagrelor was consistent (hazard ratio 0.75 (0.61 to 0.93) v 0.80 (0.61 to 0.93): P for interaction=0.64)."
+      ]
+    },
+    {
+      "name": "Bleeding",
+      "sentences": [
+        "We found no statistically significant difference in the rates of PLATO defined total major bleeding: 11.9% for ticagrelor treated patients and 10.3% for clopidogrel treated patients (hazard ratio 1.17, 0.98 to 1.39; P=0.08) (fig 5, table 3).",
+        "Nor did we find any significant difference between the randomised groups when we used the TIMI definition of major bleeding.",
+        "The incidence of life threatening or fatal major bleedings did not differ between the groups.",
+        "Numerically more intracranial bleedings occurred in the ticagrelor group, but the difference was not statistically significant.",
+        "We found a significantly higher incidence of PLATO defined other major bleedings and of the composite of major and minor bleedings in the ticagrelor group owing to a higher incidence of bleedings related to non-coronary artery bypass grafting during long term treatment."
+      ]
+    },
+    {
+      "name": "Outcome in subgroups",
+      "sentences": [
+        "In the overall PLATO population, 7955 patients had non-ST elevation acute coronary artery syndrome as their final diagnosis.",
+        "Among these, 2910 (36.6%) patients were intended for non-invasive management at the time of randomisation.",
+        "The result for ticagrelor compared with clopidogrel in this subgroup was consistent with the overall results in the non-invasive cohort, with non-significant diagnosis by treatment interactions for the primary outcome (P=0.58), mortality (P=0.91), and major bleeding (P=0.90).",
+        "Among the intended non-invasively managed patients, 87 patients in the ticagrelor group were admitted without persistent ST elevation or new left bundle branch block but had ST elevation myocardial infarction as their final diagnosis compared with 103 patients in the clopidogrel group.",
+        "Also, among 3948 patients who did not actually have revascularisation during their hospital admission despite the initially intended management strategy (as a post-randomisation decision), ticagrelor reduced the primary outcome compared with clopidogrel, consistent with the overall results, from 15.2% (726) to 12.2% (224) (hazard ratio 0.81, 0.68 to 0.97)."
+      ]
+    },
+    {
+      "name": "Significant versus insignificant coronary disease among patients who had in-hospital angiography",
+      "sentences": [
+        "Of all patients (intended invasive and non-invasive) who had coronary angiography during hospital admission, significant coronary disease, defined as at least one stenosis greater than 50%, was found in 10 755/11 503 (94%) of those who were intended for invasive management and in 596/674 (89%) of those who were initially intended for non-invasive management.",
+        "Patients with no significant disease had numerically lower event rates compared with those who were discovered to have significant disease.",
+        "The primary composite event rate and mortality were consistently numerically lower in the ticagrelor group compared with the clopidogrel group, with no increase in major bleeding, independent of angiographic findings."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "This substudy of the PLATO trial indicates that treatment with ticagrelor compared with clopidogrel reduces major ischaemic events without significantly increasing major bleeding across the spectrum of management strategies for acute coronary syndrome.",
+        "The unique design of the trial, with collection of information about the intended management strategy at the time of randomisation, allowed us to investigate the outcome of the randomised treatments in patients with an intended non-invasive treatment strategy without interference from post-randomisation treatment selections.",
+        "This patient population has been under-represented in most clinical trials, and no other oral platelet inhibitor has been prospectively investigated in the setting of a primary non-invasive management strategy."
+      ]
+    },
+    {
+      "name": "Comparison with other studies",
+      "sentences": [
+        "The Global Utilisation of Strategies To prevent Occluded arteries IV (GUSTO IV) trial prospectively showed a high level of platelet inhibition achieved with the glycoprotein IIb/IIIa receptor inhibitor abciximab during 24 or 48 hours compared with placebo in patients with non-ST elevation acute coronary syndrome who were intended for initial medical management.",
+        "However, in contrast to the significant benefit of abciximab that has been shown in patients with acute coronary syndrome having percutaneous coronary intervention, abciximab increased the incidence of bleeding and did not reduce ischaemic end points in this trial that encouraged an early non-invasive management strategy.",
+        "Clopidogrel versus placebo in addition to aspirin for acute coronary syndrome has not been evaluated prospectively in patients not intended for invasive management.",
+        "However, the Clopidogrel in Unstable angina to prevent Recurrent ischemic Events (CURE) trial showed consistent benefit whether or not revascularisation was actually done.",
+        "The ongoing TRILOGY (NCT00699998) trial is investigating the efficacy and safety of the thienopyridine prasugrel compared with clopidogrel in patients at high risk selected for medical management of acute coronary syndrome.",
+        "In the PLATO trial, 28% of the total patient population and 37% of the patients with a final diagnosis of non-ST elevation acute coronary artery syndrome were designated as planned for initial non-invasive management by the treating physician.",
+        "Several registries and clinical trials have shown that 30-60% of patients admitted with non-ST elevation acute coronary syndrome in the Western world do not actually have cardiac catheterisation during hospital admission and 45-80% of patients do not have revascularisation.",
+        "The patients in PLATO intended for non-invasive management had a higher long term event rate than did those intended for invasive management, probably related in part to their high risk profile at baseline.",
+        "These findings are consistent with registry data and post hoc analyses from clinical trials showing an up to twofold higher event rate compared with patients who have revascularisation.",
+        "The shape of the event curves for the primary outcome differed between the invasive and non-invasive cohorts, with a higher early event rate in the invasive cohort and crossing event curves reflecting the different distributions of ST elevation and non-ST elevation acute coronary syndrome in the two cohorts and peri-procedural events."
+      ]
+    },
+    {
+      "name": "Invasive management",
+      "sentences": [
+        "Despite an intended non-invasive strategy at the time of randomisation, approximately half of the patients had coronary angiography, a third had percutaneous coronary intervention, and one tenth had coronary artery bypass grafting during the course of the study for emerging clinical indications.",
+        "The relative reduction of the primary ischaemic end point and mortality by ticagrelor compared with clopidogrel was independent of the initial pre-randomisation treatment strategy, without any significant increase in major bleeding.",
+        "Although the results in subgroups based on post-randomisation clinical data and treatment options have to be interpreted with caution, the benefit of ticagrelor compared with clopidogrel was consistent with the overall trial results.",
+        "Thus, the results were in favour of ticagrelor whether or not revascularisation was actually done post-randomisation and whether or not significant coronary disease was found at any angiography during hospital admission."
+      ]
+    },
+    {
+      "name": "Safety",
+      "sentences": [
+        "Although rates of PLATO defined overall major bleeding did not differ significantly between the randomised groups, an excess of minor bleedings occurred, particularly of those not related to coronary artery bypass grafting during long term treatment.",
+        "We also found a numerical increase in intracerebral bleedings, although the numbers were very small.",
+        "The higher incidence of minor bleedings should be taken into consideration in patients at low risk not intended for invasive treatment, as patients at low risk of thromboembolic events have a low potential benefit from more extensive antithrombotic treatment and bleeding complications tend to accrue over time."
+      ]
+    },
+    {
+      "name": "Conclusion and implications",
+      "sentences": [
+        "In a population of patients with acute coronary syndrome managed with a planned non-invasive treatment strategy, more intense P2Y12 receptor inhibition with ticagrelor achieved a clinically important reduction in ischaemic events and mortality, but without increasing major bleeding, compared with clopidogrel.",
+        "These results indicate the broad benefits of intensified P2Y12 inhibition for patients with acute coronary syndrome across management strategies."
+      ]
+    },
+    {
+      "name": "What is already known on this topic",
+      "sentences": [
+        "Ticagrelor reduced ischaemic events and mortality compared with clopidogrel, with similar major bleeding rates, through 12 months in the PLATO trial",
+        "30-60% of patients admitted with non-ST elevation acute coronary syndrome in the Western world do not have cardiac catheterisation during hospital admission, and 45-80% do not have revascularisation",
+        "No clinical trial has prospectively reported outcomes with P2Y12 inhibitors among patients intended for initial non-invasive management"
+      ]
+    },
+    {
+      "name": "What this study adds",
+      "sentences": [
+        "In acute coronary syndrome patients initially intended for non-invasive management, ticagrelor achieved a clinically important reduction in ischaemic events and mortality compared with clopidogrel, without increasing major bleeding",
+        "The reduction of ischaemic events and mortality by ticagrelor over clopidogrel was consistent in acute coronary syndrome patients with non-ST elevation who did not actually have revascularisation",
+        "The benefits of intensified P2Y12 inhibition apply across different management strategies",
+        "Cite this as: BMJ 2011;342:d3527"
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC3117310",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

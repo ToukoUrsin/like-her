@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "paper",
+      "front_man": "paper_agent",
+      "aliases": [
+        "paper",
+        "paper_agent"
+      ],
+      "url": "paper"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

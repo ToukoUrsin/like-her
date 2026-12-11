@@ -1,0 +1,324 @@
+{
+  "title": "Inclisiran in Patients with CKD",
+  "authors": [
+    "Landmesser U, Ray KK, Raal FJ, Garcia Conde L, Han J, Koenig W, Leiter LA, Schwartz GG, Wright RS,  on behalf of the ORION Investigators."
+  ],
+  "journal": "Journal of the American Society of Nephrology : JASN",
+  "year": "2026",
+  "ids": {
+    "pmcid": "PMC13337159",
+    "pmid": "41604274",
+    "doi": "10.1681/asn.0000001006"
+  },
+  "license": "cc by",
+  "abstract": "Visual Abstract Keywords: atherosclerosis, atherosclerotic cardiovascular disease, CKD, eGFR, inclisiran, lipid therapy, low-density lipoprotein cholesterol, PCSK9 inhibitor",
+  "sections": [
+    {
+      "name": "Key Points",
+      "sentences": [
+        "Inclisiran for LDL cholesterol reduction was analyzed post hoc in patients with CKD.",
+        "Mean percentage LDL cholesterol reduction from baseline was around 50% regardless of eGFR in phase 3 trials.",
+        "Inclisiran showed sustained and effective LDL cholesterol–lowering in patients across various levels of eGFR values, without new safety findings."
+      ]
+    },
+    {
+      "name": "Background",
+      "sentences": [
+        "Lowering LDL cholesterol reduces the risk of atherosclerotic cardiovascular disease in patients with CKD.",
+        "The efficacy and safety of inclisiran versus placebo in patients without and with CKD were investigated in a post hoc pooled analysis of three phase 3 trials (ORION-9, ORION-10, and ORION-11)."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "Patients with heterozygous familial hypercholesterolemia, atherosclerotic cardiovascular disease or its risk equivalent, and elevated LDL cholesterol were randomized 1:1 to subcutaneous inclisiran or placebo on days 1 and 90 and every 6 months thereafter for 540 days.",
+        "Patients were stratified based on baseline eGFR (by CKD Epidemiology Collaboration equation): ≥90, 60 to <90, 45 to <60, and 15 to <45 ml/min per 1.73 m2.",
+        "Coprimary end points were percentage change in LDL cholesterol at day 510 and time-adjusted percentage change after day 90 and through day 540.",
+        "Safety was also evaluated."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "Of 3660 patients, 1610 (44%) had eGFR ≥90, 1608 (44%) 60 to <90, 300 (8%) 45 to <60, and 142 (4%) 15 to <45 ml/min per 1.73 m2.",
+        "The mean (95% confidence interval) placebo-corrected percentage changes in LDL cholesterol from baseline at day 510 in patients with eGFR ≥90, 60 to <90, 45 to <60, and 15 to <45 ml/min per 1.73 m2 were −49.9% (−53.2 to −46.6), −51.2% (−54.4 to −48.0), −54.7% (−62.5 to −47.0), and −44.7% (−57.6 to −31.8), respectively (P < 0.001); the corresponding mean (95% confidence interval) time-adjusted placebo-corrected percentage changes in LDL cholesterol from baseline after day 90 through day 540 were −48.4% (−50.8 to −46.1), −51.8% (−54.2 to −49.4), −55.6% (−61.0 to −50.2), and −50.4% (−59.3 to −41.5; each P < 0.001).",
+        "Significant decreases in total cholesterol, apolipoprotein B, non-HDL cholesterol, and lipoprotein(a) occurred in all eGFR groups.",
+        "Inclisiran was well tolerated without new safety findings."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "Inclisiran demonstrated sustained and effective LDL cholesterol reduction in patients with or at risk of atherosclerotic cardiovascular disease, regardless of baseline eGFR as low as 15 ml/min per 1.73 m2, without new safety findings."
+      ]
+    },
+    {
+      "name": "Clinical Trial registry name and registration number:",
+      "sentences": [
+        "ClinicalTrials.gov, ORION-9 (NCT03397121), ORION-10 (NCT03399370), and ORION-11 (NCT03400800)."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Patients with CKD experience a significantly higher risk of atherosclerotic cardiovascular disease events.",
+        "More severe CKD, as reflected by lower eGFR, is associated with greater incidence of cardiovascular events and death.",
+        "Furthermore, patients with prevalent atherosclerotic cardiovascular disease and CKD are at even higher risk of cardiovascular events.",
+        "Present guidelines consistently classify patients with advanced CKD at high risk, but recommendations for LDL cholesterol treatment goals differ.",
+        "The Kidney Disease Improving Global Outcomes (KDIGO) guideline recommends statin therapy for patients with CKD and atherosclerotic cardiovascular disease without specifying LDL cholesterol goals.",
+        "The European Society of Cardiology (ESC) recommends LDL cholesterol goals of <1.4 mmol/L (<55 mg/dl) or <1.8 mmol/L (<70 mg/dl), plus an LDL cholesterol reduction of >50% from baseline, respectively, for patients considered at high or very high risk on the basis of eGFR <60 ml/min per 1.73 m2.",
+        "Both the American College of Cardiology/American Heart Association and the ESC guidelines recommend statin therapy for patients with atherosclerotic cardiovascular disease and non–dialysis-dependent stages 3-5 CKD, regardless of baseline LDL cholesterol levels.",
+        "However, some patients with CKD experience myopathy or statin intolerance, necessitating the use of nonstatin lipid therapies.",
+        "Consequently, KDIGO, ESC, and American College of Cardiology/American Heart Association guidelines each indicate that nonstatin therapies, such as ezetimibe or proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors, be considered for patients who do not achieve LDL cholesterol goals despite maximum-tolerated statin therapy.",
+        "In fact, on a background of statin therapy, ezetimibe and anti-PCSK9 monoclonal antibodies have been shown to reduce the risk of cardiovascular events compared with placebo.",
+        "Inclisiran, a first-in-class small interfering RNA agent, degrades PCSK9 mRNA in the liver to prevent PCSK9 production, resulting in increased LDL receptor concentration and reduced plasma LDL cholesterol levels.",
+        "Pivotal phase 3 ORION-9 (NCT03397121), ORION-10 (NCT03399370), and ORION-11 (NCT03400800) trials demonstrated that twice-yearly (after initial and 3-month doses) inclisiran provides sustained and effective LDL cholesterol lowering and is well tolerated in patients with or at high risk of atherosclerotic cardiovascular disease.",
+        "In addition, data from the phase 1 ORION-7 (N=31) and phase 2 ORION-1 (N=247) trials demonstrate that exposure to inclisiran sodium 300 mg reduced PCSK9 and LDL cholesterol levels consistently across CKD stages 1-4; patients requiring hemodialysis (stage 5) were excluded.",
+        "Patients with more advanced CKD had higher initial maximum plasma concentrations of inclisiran after administration, but this heightened exposure did not affect LDL cholesterol reduction, and inclisiran was undetectable in plasma after 48 hours, suggesting that dose adjustments are not necessary across various stages of CKD.",
+        "Studies ORION-7 and ORION-1 were able to provide follow-up to 210 days of evaluation.",
+        "The post hoc pooled analysis of the ORION-9, ORION-10, and ORION-11 trials aimed to assess the efficacy and safety of inclisiran versus placebo in a large pool of patients, encompassing those without or with CKD, over an extended follow-up duration."
+      ]
+    },
+    {
+      "name": "Study Design and Participants",
+      "sentences": [
+        "The analysis cohort included participants from the pivotal phase 3 ORION-9, ORION-10, and ORION-11 double-blind, placebo-controlled, parallel-group trials.",
+        "Qualifying patients had heterozygous familial hypercholesterolemia, atherosclerotic cardiovascular disease or its risk equivalent, and elevated LDL cholesterol (≥100 mg/dl for heterozygous familial hypercholesterolemia and atherosclerotic cardiovascular disease risk equivalent; ≥70 mg/dl for atherosclerotic cardiovascular disease) at screening despite maximally tolerated statins with or without additional oral lipid-lowering therapy.",
+        "The maximum tolerated statin dose was defined as the maximum dose that can be taken on a regular basis without intolerable adverse events.",
+        "For patients who are intolerant to statins, it was necessary to provide documented evidence of intolerance to the lowest approved dose of at least two different statins.",
+        "Patients receiving anti-PCSK9 monoclonal antibodies were excluded.",
+        "Detailed inclusion and exclusion criteria have been published previously.",
+        "In all three trials, participants were initially required to have a screening eGFR >30 ml/min per 1.73 m2 by eGFR using local clinical methodology.",
+        "In the ORION-10 trial, the protocol was later amended to remove the eGFR criterion and to instead require no current or planned dialysis or kidney transplantation, therefore allowing inclusion of some patients with severe kidney impairment as measured at the local study site.",
+        "For this post hoc pooled analysis, all results were based on eGFR values estimated by the 2021 CKD Epidemiology Collaboration equation applied to creatinine measurements as provided by the central laboratory.",
+        "Patients were classified into four categories based on their baseline eGFR.",
+        "These categories align with KDIGO GFR categories: ≥90 ml/min per 1.73 m2 (KDIGO GFR category G1); 60 to <90 ml/min per 1.73 m2 (KDIGO GFR category G2); 45 to <60 ml/min per 1.73 m2 (KDIGO GFR category G3A); and 15 to <45 ml/min per 1.73 m2 (KDIGO GFR category G3B–G4).",
+        "None of the patients had eGFR <15 ml/min per 1.73 m2, which aligns with KDIGO GFR category G5.",
+        "In the pivotal phase 3 trials, patients were randomized 1:1 to receive 300 mg inclisiran sodium (equivalent to 284 mg inclisiran) or placebo on days 1, 90, 270, and 450, with maximum-tolerated background oral lipid-lowering therapy.",
+        "Follow-up visits for laboratory and safety assessments were conducted on days 30, 150, 330, and 510 and the end-of-trial visit on day 540 (Supplemental Figure 1).",
+        "In all three trials, randomization was stratified according to background statin use and additionally according to country in the ORION-9 and ORION-11 trials.",
+        "ORION-9 included patients from Canada, Europe, South Africa, and the United States; ORION-10 from the United States; and ORION-11 from Czech Republic, Germany, Hungary, The Netherlands, Poland, South Africa, Ukraine, and the United Kingdom.",
+        "The study protocols were approved by the relevant Institutional Review Board/independent ethics committee, and all participants provided informed consent."
+      ]
+    },
+    {
+      "name": "Outcomes",
+      "sentences": [
+        "The coprimary efficacy end points were the percentage change in LDL cholesterol from baseline at day 510 and time-adjusted percentage change in LDL cholesterol from baseline after day 90 up to day 540.",
+        "The key secondary efficacy end points were the absolute change in LDL cholesterol from baseline at day 510 and time-adjusted absolute change in LDL cholesterol from baseline after day 90 up to day 540.",
+        "Other secondary end points included the percentage and absolute changes from baseline at day 510 in total cholesterol, non-HDL cholesterol, apolipoprotein B (ApoB), triglycerides, lipoprotein(a) (Lp(a) at day 540), and remnant cholesterol (this was derived post hoc for the analysis).",
+        "Exploratory post hoc end points included the effects of inclisiran on eGFR outcomes such as the number of patients with a decline in eGFR by ≥30%, ≥40%, and ≥50% based on baseline eGFR status and the percentage change in eGFR over time.",
+        "Safety end points included the proportion of patients with treatment-emergent adverse events (TEAEs), serious TEAEs, TEAEs leading to discontinuation, death, frequent TEAEs (reported in ≥5% of patients), and clinically significant laboratory values."
+      ]
+    },
+    {
+      "name": "Statistical Analysis",
+      "sentences": [
+        "Baseline characteristics and efficacy were evaluated in the intent-to-treat (ITT) population comprising all randomized patients in the three trials.",
+        "The percentage and absolute changes in LDL cholesterol from baseline to day 510 were analyzed using an analysis of covariance model with a multiple imputation washout model for missing data.",
+        "The time-adjusted percentage and absolute changes in LDL cholesterol from baseline after day 90 up to day 540 was analyzed using a mixed-effects model for repeated measures with a control-based pattern mixture model for missing data imputation.",
+        "The time-adjusted percentage (or absolute) change was defined as the average percentage (or absolute) change in LDL cholesterol from baseline after day 90 up to day 540 and was calculated from the respective mixed-effects model for repeated measures as a linear combination of the estimated means of the corresponding time points.",
+        "Details of the multiple imputation methods and handling of missing data due to early discontinuation, including patients lost to follow-up, are available in Supplemental Appendix 1.",
+        "The percentage and absolute changes in other atherogenic lipids from baseline to day 510 were analyzed using a mixed-effects model for repeated measures without imputation.",
+        "For Lp(a), median-based analysis at day 540 was provided from a quantile regression model without imputation of missing data.",
+        "Models were applied separately within each eGFR categories.",
+        "Tests for the interaction of treatment with eGFR categories were conducted for the key efficacy end points.",
+        "Analyses by eGFR categories were not prespecified and, therefore, were not adjusted for multiplicity.",
+        "Nominal P values and 95% confidence intervals (CIs) were considered as measures for the strength of the association between treatment arms and end points and not formal criteria to claim statistical significance.",
+        "Safety was analyzed in the safety population comprising all patients who received ≥1 dose of the study drug."
+      ]
+    },
+    {
+      "name": "Demographics and Baseline Characteristics",
+      "sentences": [
+        "In this pooled analysis, all 3660 randomized patients had available baseline eGFR levels and were classified into four groups: 1610 (44%) had eGFR ≥90, 1608 (44%) had 60 to <90, 300 (8%) had 45 to <60, and 142 (4%) had 15 to <45 ml/min per 1.73 m2.",
+        "There were 14 patients (0.4%) with baseline eGFR <30 ml/min per 1.73 m2, all but one from ORION-10.",
+        "This trial allowed patients with severe kidney impairment at screening and those with screening eGFR >30 ml/min per 1.73 m2 but presenting a lower value at baseline.",
+        "No patient had baseline eGFR <15 ml/min per 1.73 m2, which would qualify for kidney failure.",
+        "Owing to the limited number of patients with baseline eGFR 15 to <30 ml/min per 1.73 m2 and the imbalance between treatment groups (inclisiran n=10; placebo, n=4), robust results could not be generated using the statistical modeling techniques applied.",
+        "Therefore, this subset was analyzed together with patients having baseline eGFR of 15 to <45 ml/min per 1.73 m2.",
+        "Baseline demographic and clinical characteristics were balanced between the inclisiran and placebo groups across all eGFR categories (Table 1).",
+        "Overall, 3107 patients (85%) had atherosclerotic cardiovascular disease and 553 (15%) were atherosclerotic cardiovascular disease risk equivalent.",
+        "Patients with lower rate of eGFR were older, more likely to be women, and more likely to have clinical atherosclerotic cardiovascular disease, heart failure, and hypertension and had a less intensive use of a lipid-lowering therapy.",
+        "The mean LDL cholesterol at baseline was lower in patients with eGFR 15 to <45 ml/min per 1.73 m2 compared with patients with higher eGFR, likely due to the use of higher intensity lipid-lowering therapy in the former groups.",
+        "Overall, 237 (6%) patients discontinued the trials before the day 540 visit, including 46 (1%) patients considered lost to follow-up."
+      ]
+    },
+    {
+      "name": "Primary End Points",
+      "sentences": [
+        "The mean percentage change in LDL cholesterol from baseline at day 510 and the corresponding time-adjusted percentage change from baseline after day 90 up to day 540 were significantly greater with inclisiran versus placebo (P < 0.001), irrespective of baseline eGFR category (Figure 1A).",
+        "In patients with eGFR ≥90, 60 to <90, 45 to <60, and 15 to <45 ml/min per 1.73 m2, the mean (95% CI) placebo-corrected percentage changes in LDL cholesterol from baseline at day 510 were −49.9% (−53.2 to −46.6), −51.2% (−54.4 to −48.0), −54.7% (−62.5 to −47.0), and −44.7% (−57.6 to −31.8), respectively (P < 0.001, Figure 1A; treatment by eGFR subgroup interaction effect P = 0.42; Supplemental Table 1).",
+        "The corresponding mean (95% CI) time-adjusted placebo-corrected percentage changes in LDL cholesterol from baseline after day 90 up to day 540 were −48.4% (−50.8 to −46.1), −51.8% (−54.2 to −49.4), −55.6% (−61.0 to −50.2), and −50.4% (−59.3 to −41.5) (each P < 0.001, Figure 1A; treatment by eGFR subgroup interaction effect P = 0.11; Supplemental Table 1)."
+      ]
+    },
+    {
+      "name": "Key Secondary End Points",
+      "sentences": [
+        "The mean absolute change in LDL cholesterol from baseline at day 510 and the corresponding time-adjusted absolute change from baseline after day 90 up to day 540 were significantly greater with inclisiran versus placebo (P < 0.001), irrespective of baseline eGFR category (Figure 1B).",
+        "In patients with eGFR ≥90, 60 to <90, 45 to <60, and 15 to <45 ml/min per 1.73 m2, the mean (95% CI) placebo-corrected absolute changes in LDL cholesterol (mg/dl) from baseline at day 510 were −53.7 (−57.5 to −50.0), −52.8 (−56.1 to −49.5), −55.7 (−62.9 to −48.4), and−46.6 (−59.1 to −34.2), respectively (each P < 0.001, Figure 1B; treatment by eGFR subgroup interaction effect P = 0.55; Supplemental Table 1).",
+        "The corresponding mean (95% CI) time-adjusted placebo-corrected absolute changes in LDL cholesterol (mg/dl) from baseline after day 90 and up to day 540 was −52.0 (−54.7 to −49.2), −53.0 (−55.5 to −50.5), −56.3 (−61.7 to −50.9), and −50.5 (−58.5 to −42.6) mg/dl, respectively (each P < 0.001, Figure 1B; treatment by eGFR subgroup interaction effect P = 0.71; Supplemental Table 1)."
+      ]
+    },
+    {
+      "name": "Other Secondary End Points",
+      "sentences": [
+        "The placebo-corrected percentage changes in total cholesterol, ApoB, non–HDL cholesterol, triglycerides, Lp(a), and remnant cholesterol from baseline to day 510 (day 540 for Lp[a]) were significantly greater with inclisiran than with placebo, regardless of eGFR category.",
+        "The placebo-corrected absolute changes correlated with their respective percentage changes (Table 2).",
+        "The interactions of treatment and eGFR subgroups were not statistically significant for most atherogenic lipids with the exception of triglycerides and remnant cholesterol (Supplemental Table 1)."
+      ]
+    },
+    {
+      "name": "Exploratory End Points",
+      "sentences": [
+        "The proportions of patients experiencing reduction in eGFR by ≥30%, ≥40%, and ≥50% were not significantly different between inclisiran and placebo groups, regardless of eGFR category (P > 0.05 for all; Supplemental Table 2).",
+        "The percentage change in eGFR over time showed no effect of inclisiran compared with placebo (Supplemental Figure 1)."
+      ]
+    },
+    {
+      "name": "Safety",
+      "sentences": [
+        "The safety population comprised 3655 patients classified by baseline eGFR.",
+        "Inclisiran was well tolerated, with a safety profile similar to placebo, except for a higher proportion of patients with clinically relevant mild or moderate TEAEs at the injection site with inclisiran, regardless of baseline eGFR categories (Table 3 and Supplemental Tables 2 and 3).",
+        "The most common TEAEs (≥5%) in both treatment arms were diabetes mellitus, nasopharyngitis, upper respiratory tract infection, and hypertension.",
+        "TEAEs and treatment-emergent serious adverse events were more frequent in patients with low eGFR at baseline (Table 3).",
+        "Frequent TEAEs with inclisiran were generally similar to placebo and consistent across the eGFR categories.",
+        "Clinically relevant laboratory abnormalities were low and similar for inclisiran and placebo, independent of baseline eGFR category (Supplemental Table 3)."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "This post hoc pooled analysis of 3660 patients from the pivotal phase 3 ORION-9, ORION-10, and ORION-11 trials demonstrated that inclisiran, compared with placebo, reduced LDL cholesterol significantly and consistently with a favorable safety profile, across categories of kidney function spanning CKD stages 1-4.",
+        "Inclisiran, administered twice yearly (after initial and 3-month doses) for up to 18 months provided sustained and effective LDL cholesterol reductions after the second dose until the end of the study (placebo-corrected time-adjusted percentage change) of 48.4%, 51.8%, 55.6%, and 50.4% among patients with eGFR ≥90, 60 to <90, 45 to <60, and 15 to <45 ml/min per 1.73 m2, respectively.",
+        "These findings align with the overall pooled population results, where the time-adjusted percentage reduction in LDL cholesterol was 50.5%.",
+        "Compared with individuals with normal kidney function, patients with CKD typically exhibit distinct differences in their lipid profiles, including elevated triglycerides, increased levels of Lp(a), and reduced HDL cholesterol.",
+        "In individuals with impaired kidney function, triglycerides, Lp(a), and non–HDL cholesterol may correlate with cardiovascular risk.",
+        "Our analysis showed significant reductions in each of these atherogenic lipoproteins with inclisiran across all eGFR categories.",
+        "Non–HDL cholesterol, a comprehensive measure of cholesterol content in ApoB-containing particles, was reduced by >45% with inclisiran.",
+        "ApoB, which represents the total number of atherogenic particles, was reduced by >42% with inclisiran versus placebo.",
+        "Moreover, remnant cholesterol, which is a proatherogenic risk factor in individuals with CKD, was reduced by >16% (up to >40% in eGFR 15 to <45 ml/min per 1.73 m2 group) with inclisiran versus placebo.",
+        "These changes are important in a population where cardiovascular risk reduction can be challenging.",
+        "Assignment to inclisiran versus placebo did not affect the trajectory of kidney function, with no difference in the numbers of patients with reductions in eGFR ≥30%, ≥40%, or ≥50% (Supplemental Table 4).",
+        "A prior analysis showed transient greater plasma inclisiran concentration in patients with kidney dysfunction versus patients with normal kidney function, but in the current analysis, CKD severity did not affect the reduction of LDL cholesterol with inclisiran.",
+        "A meta-analysis found that high-intensity statins significantly reduced the decline in eGFR compared with placebo, usual care or no-statin treatment.",
+        "However, this effect was not observed with moderate-intensity or low-intensity statins.",
+        "Nonetheless, the KDIGO guidelines endorse moderate-intensity or high-intensity statin in patients with CKD.",
+        "Analyses of the Further Cardiovascular Outcomes Research With PCSK9 Inhibition in Subjects With Elevated Risk and ODYSSEY OUTCOMES trials corroborate a lower usage of high-intensity statins in populations with advanced CKD, which aligns with the present study patients (Table 1 and Supplemental Table 5).",
+        "Anti-PCSK9 monoclonal antibodies have shown effective LDL cholesterol reduction in combination with statin in hypercholesterolemia patients, regardless of impaired kidney function, similar to inclisiran results in patients with CKD.",
+        "Inclisiran was generally well tolerated regardless of CKD severity, with similar proportions of TEAEs and treatment-emergent serious adverse events reported between treatment arms and across eGFR subgroups.",
+        "The safety profile was consistent with the overall pooled population.",
+        "TEAEs at the injection site were more common with inclisiran but were mild to moderate, with none being severe.",
+        "A pooled analysis of seven clinical trials with 3576 patients showed that long-term inclisiran treatment for up to 6 years was well tolerated without new safety findings.",
+        "Furthermore, ORION-8 demonstrated a favorable long-term safety and tolerability profile with up to 6.8 years of inclisiran exposure.",
+        "There are limitations to this pooled analysis.",
+        "There were very few patients with severe form of the disease, with only 142 patients having a baseline eGFR 15 to <45 ml/min per 1.73 m2.",
+        "Furthermore, there were only 14 patients with eGFR of 15 to <30 ml/min per 1.73 m2, and none had an eGFR <15 ml/min per 1.73 m2.",
+        "Hence, estimates of efficacy, safety, and tolerability of inclisiran are imprecise in CKD stages 3B and 4 and unknown in CKD stage 5.",
+        "Furthermore, data on urinary albumin-to-creatinine ratio or urinary protein-to-creatinine ratio were not collected in the original ORION-9, ORION-10, and ORION-11 studies and are therefore unavailable for this post hoc analysis.",
+        "This limits our ability to evaluate kidney damage markers and their relationship to LDL cholesterol lowering.",
+        "To ensure accurate kidney function classification despite this limitation, eGFR was calculated using the 2021 CKD Epidemiology Collaboration equation.",
+        "In addition, cardiovascular outcome data were not captured in these trials, which restricts conclusions regarding long-term cardiorenal benefit.",
+        "Ongoing placebo-controlled cardiovascular outcomes trials, including ORION-4, VICTORION-1 Prevent, and VICTORION-2 Prevent, will provide further insights into efficacy, safety, and tolerability of inclisiran in high-risk populations.",
+        "Inclisiran, administered twice-yearly (after initial and 3-month doses) with maximum-tolerated statins or other oral lipid-lowering therapies, provides sustained and effective LDL cholesterol lowering with favorable safety for a broad range of patients with atherosclerotic cardiovascular disease, including those with advanced CKD.",
+        "However, given the limited sample size in advanced CKD stages, these findings should be interpreted with caution."
+      ]
+    },
+    {
+      "name": "Acknowledgments",
+      "sentences": [
+        "The authors thank all the investigators, trial site staff, and patient volunteers who participated in the trials.",
+        "The authors thank Shreekant Sharma and Ritika Paul (Novartis Healthcare Pvt Ltd., India) for providing medical writing support and assistance, which was funded by Novartis Pharma AG, Basel, Switzerland, in accordance with Good Publication Practice guidelines (http://www.ismpp.org/gpp3), and Klaus Molle, PhD (Novartis Pharma AG), for critical review of the manuscript.",
+        "The data in this article were presented in part at the American College of Cardiology 70th Annual Scientific Session, Atlanta, Georgia; May 15-17, 2021."
+      ]
+    },
+    {
+      "name": "Contributor Information",
+      "sentences": [
+        "Collaborators: John Homan, Traci Turner, Linda Hemphill, Chad Wadell, John Pullman, Robert Fishberg, Joshua Knowles, Seth Baum, Leslie Forgosh, Anthony Captain, Atoya Adams, Alexis Baass, Robert Dufour, Jean Bergeron, Daniel Gaudet, Lesley Burgess, Nyda Fourie, Soritha Coetzer, Mark Abelson, Elane Van Nieuwenhuizen, Iftikhar Ebrahim, Maria Pretorius, Dirkie Jansen van Rensburg, Frederick Raal, Gerben Mol, Eric Stroes, Gerard Hovingh, Frank Visseren, Henricus van Kesteren, Paul van Bergen, Luis Masana, Fernando Civeira Murillo, Jose Luis Diaz, Francisco Fuentes Jimenez, Daniel Zambon Rados, Xavier Pinto Sala, Erik Schmidt, Lars Juel Andersen, Pernille Corell, Morten Bottcher, Kristian Korsgaard Thomsen, Ib Christian Klausen, Jens Dahlgaard Hove, Åke Olsson, Stefano Romeo, Mats Eriksson, Vera Adamkova, Lucie Solcova, Jan Zeman, James Kopp, Michael Adams, Linda Murray, Charles Michieli, Jeffery DeGrauw, William Ellison, Leslie Tharenos, Stephen Halpern, Michele Reynolds, Michael Noss, Gary Korff, Stephen Canowitz, Randall Severance, Douglas Schumacher, William Kirby, Jeffrey Klein, Rickie Conrady, Tami Wahlin, Robert Lending, Michael Harper, Jennifer Kay, Mehrdad Ariani, John Scott, Ahmed Arif, Mohammad Shoukfeh, Bogdan Gheorghiu, Matthew Teltser, Timothy Crater, David Ramstad, Sara Llerena, Anwar Ahmad, Krishnamoorthy Vivekananthan, Jeffrey Wayne, Neil Fraser, Dennis Levinson, Jeffrey Geohas, Barry McLean, Sady Alpizar, John Evans, Robert Buynak, Michael Seep, Sashi Makam, Ramachandra Patak, Matthew Budoff, Ahmad Aslam, Stephen Jones, Seth Baum, Alvaro Murcia, Hessam Aazami, Jalal Abbas, Jeffrey Anderson, David Bouda, Robert Busch, Robert Falcone, Leslie Forgosh, Randal Jacks, John LeDoux, Steven Lupovitch, Sharan Mahal, Joe Pouzar, Priyavadan Shah, Thomas Stuckey, Suhail Zavaro, Jose Cardona, Mahesh Changlani, Winston Gandy, Bernard Garcia, William Jennings, Norman Lepor, James Lovell, Ronald Mayfield, Howard Rubenstein, Gerald Shockey, Stuart Stoller, Joseph Szcytowski, Antonio Terrelonge, Jorge Venereo, Phillip Toth, Laura Akright, Mahesh Amin, Nabil Andrawis, Anthony Captain, Anurekha Chadha, Ankur Doshi, Jonathan Fialkow, Ferris George, Timberly Gilford, Ashwini Gore, Tariq Haddad, Aaron Hartman, Sandeep Khurana, Michael Koren, Srikanth Malempati, Joaquin Martinez-Arraras, Mark Napoli, Brien Peirpont, Drew Purdy, Erich Schramm, Alfred Tan, Charles Treasure, Kishor Vora, Jonathan Waltman, Andrew Waxler, James Wild, Jonathan Bornfreund, Atoya Adams, Saadat Ansari, Sabrina Benjamin, Kenneth Blaze, Cristian Breton, Thomas Carlson, Evelyne Davidson, William Davila, Philip Diller, Frank Eder, Mahfouz El-Shahawy, Roger Estevez, Neil Farris, David Henderson, James Holler, Mumtazuddin Zubair Jafar, Curtis Jantzi, Vicki Kalen, Daniel Koontz, Padma Mangu, Brock Merritt, Alan Miller, Nidal Morrar, Edward Pereira, Jorge Posada, William Randall, Lilia Rodriguez Ables, Saihari Sadanandan, Satinder Saini, Bruce Seaton, Charles Sharpe, Pamela Stearns, Sanjay Vora, Michelle Welch, Mohamed El-Shahawy, Robert Lipetz, Traci Turner, Jorge Navas, George Kichura, Phyllis Marx, Jan Malecha, Antonin Dufka, Katrin Arelin, Suresh Yadav, Christel Contzen, Liana Vismane, Manuela Licka, Károly Nagy, Csaba Hajdú, Karoly Wittmann, Csilla Nemeti, Malgorzata Duszynska, Anna Sidorowicz-Bialynicka, Piotr Rozpondek, Malgorzata Jagielska-Plata, Jolanta Krzykowska, Dorota Knychas, Elzbieta Blach, Robert Glowka, Jerzy Pregowski, Donald Drozdz, Renata Bijata-Bronisz, Danuta Wronska, Rafal Sztembis, Jaroslaw Trebacz, Boguslaw Derlaga, Marek Styczkiewicz, Bozena Zieba, Teresa Rusicka, Janusz Spyra, Lesley Burgess, Nyda Fourie, Dorothea Urbach, Thomas Coetzer, Elane Nieuwenhuizen, Landman Lombard, Yacoob Vahed, Suzanne Blignaut, Inna Sorokina, Oleksandra Donets, Halyna Myshanych, Oleksandr Kovalov, Anna Kulyk, Myroslava Vayda, Orest Abrahamovych, Vira Tseluyko, Roman Stets, Imrozia Arif, Nicoletta Sulli, Devina Weeraratne, Yieng Huong, Madhu Venkate Gowda, Christina Kyriakidou, Hawys Thomas, Nicoletta Sulli, Adrian Renouf Adrian, Mark Blagden, Rehan Symonds, Mahadev Ramjee, Timothy Hall, Ian Collyer, Philip Stratford-Smith, Paul Jackson, Grainne Breen, Keith Richardson, Stephen Tomkinson, Simon De Vial, Samina Ashraf, Peter Wilson, and Damian Allcock"
+      ]
+    },
+    {
+      "name": "Disclosures",
+      "sentences": [
+        "Disclosure forms, as provided by each author, are available with the online version of the article at http://links.lww.com/JSN/F677."
+      ]
+    },
+    {
+      "name": "Author Contributions",
+      "sentences": [
+        "Conceptualization: Lorena Garcia Conde, Jackie Han, Wolfgang Koenig, Ulf Landmesser, Lawrence A. Leiter, Frederick J. Raal, Kausik K. Ray, Gregory G. Schwartz, R. Scott Wright.",
+        "Data curation: Lorena Garcia Conde, Jackie Han, Wolfgang Koenig, Ulf Landmesser, Lawrence A. Leiter, Frederick J. Raal, Kausik K. Ray, Gregory G. Schwartz, R. Scott Wright.",
+        "Formal analysis: Jackie Han.",
+        "Funding acquisition: Wolfgang Koenig, Ulf Landmesser, Lawrence A. Leiter, Frederick J. Raal, Kausik K. Ray, Gregory G. Schwartz, R. Scott Wright.",
+        "Investigation: Lorena Garcia Conde, Jackie Han, Wolfgang Koenig, Ulf Landmesser, Lawrence A. Leiter, Frederick J. Raal, Kausik K. Ray, Gregory G. Schwartz, R. Scott Wright.",
+        "Methodology: Lorena Garcia Conde, Jackie Han, Wolfgang Koenig, Ulf Landmesser, Lawrence A. Leiter, Frederick J. Raal, Kausik K. Ray, Gregory G. Schwartz, R. Scott Wright.",
+        "Project administration: Lorena Garcia Conde, Jackie Han.",
+        "Resources: Lorena Garcia Conde, Jackie Han.",
+        "Software: Lorena Garcia Conde, Jackie Han.",
+        "Supervision: Lorena Garcia Conde, Jackie Han, Wolfgang Koenig, Ulf Landmesser, Lawrence A. Leiter, Frederick J. Raal, Kausik K. Ray, Gregory G. Schwartz, R. Scott Wright.",
+        "Validation: Lorena Garcia Conde, Jackie Han.",
+        "Writing – original draft: Ulf Landmesser.",
+        "Writing – review & editing: Lorena Garcia Conde, Jackie Han, Wolfgang Koenig, Ulf Landmesser, Lawrence A. Leiter, Frederick J. Raal, Kausik K. Ray, Gregory G. Schwartz, R. Scott Wright."
+      ]
+    },
+    {
+      "name": "Funding",
+      "sentences": [
+        "This work was supported by Novartis Pharma AG, Basel, Switzerland."
+      ]
+    },
+    {
+      "name": "Declarative Statements",
+      "sentences": [
+        "This study includes clinical experimentation and received Institutional Review Board or Ethics Committee approval.",
+        "All patients provided written informed consent.",
+        "This study includes clinical experimentation and complies with the Declaration of Helsinki."
+      ]
+    },
+    {
+      "name": "Data Availability Statements",
+      "sentences": [
+        "Data Type: Clinical Trial Data.",
+        "Reason for Restricted Access: Requests for patient-level data and supporting clinical documents will be considered by an independent review panel based on scientific merit.",
+        "All data provided are anonymized to respect the privacy of patients who have participated in the trial in line with applicable laws and regulations.",
+        "This availability of these trial data is according to the criteria and process described on www.clinicalstudydatarequest.com."
+      ]
+    },
+    {
+      "name": "Supplemental Material",
+      "sentences": [
+        "This article contains the following supplemental material online at http://links.lww.com/JSN/F678.",
+        "Supplemental Summary 1.",
+        "List of investigators and study sites.",
+        "Supplemental Appendix 1.",
+        "Details of multiple imputation methods and missing data.",
+        "Supplemental Table 1.",
+        "Treatment-by-eGFR subgroup interaction effects (ITT population).",
+        "Supplemental Table 2.",
+        "Frequent TEAEs (≥5% in any treatment group) by baseline eGFR (safety population).",
+        "Supplemental Table 3.",
+        "Clinically relevant laboratory measurements by baseline eGFR (safety population).",
+        "Supplemental Table 4.",
+        "Proportion of patients achieving exploratory eGFR thresholds at any visit by baseline eGFR (ITT population).",
+        "Supplemental Table 5.",
+        "Statin use at baseline with dose by baseline eGFR (ITT population).",
+        "Supplemental Figure 1.",
+        "Percent change in eGFR from baseline (ITT population)."
+      ]
+    },
+    {
+      "name": "Data Availability Statement",
+      "sentences": [
+        "Data Type: Clinical Trial Data.",
+        "Reason for Restricted Access: Requests for patient-level data and supporting clinical documents will be considered by an independent review panel based on scientific merit.",
+        "All data provided are anonymized to respect the privacy of patients who have participated in the trial in line with applicable laws and regulations.",
+        "This availability of these trial data is according to the criteria and process described on www.clinicalstudydatarequest.com."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC13337159",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

@@ -1,0 +1,81 @@
+{
+ "nct": "NCT00262600",
+ "acronym": "RE-LY",
+ "title": "Randomized Evaluation of Long Term Anticoagulant Therapy (RE-LY) With Dabigatran Etexilate",
+ "drugs": [
+  "dabigatran"
+ ],
+ "comparator": "warfarin",
+ "condition": "atrial fibrillation",
+ "enrollment": 18113,
+ "completed": null,
+ "registry_url": "https://clinicaltrials.gov/study/NCT00262600",
+ "eligibility_text": "Inclusion criteria Patients with non-valvular atrial fibrillation (AF), at moderate to high risk of stroke, or systemic embolism with at least one additional risk factor (i.e. previous ischemic stroke, TIA, or systemic embolism, left ventricular dysfunction, age \\>=75 years, age \\>=65 with either diabetes mellitus, history of coronary artery disease or hypertension)\n\nExclusion criteria\n\n1. Prosthetic heart valves requiring anticoagulation per se, or hemodynamically relevant valve disease that is expected to require surgical intervention during the course of the study\n2. Severe, disabling stroke within the previous 6 months, or any stroke within the previous 14 days\n3. Conditions associated with an increased risk of bleeding\n4. Contraindication to warfarin treatment\n5. Reversible causes of atrial fibrillation (e.g., cardiac surgery, pulmonary embolism, untreated hyperthyroidism).\n6. Plan to perform a pulmonary vein ablation or surgery for cure of the AF\n7. Severe renal impairment (estimated creatinine clearance \\<=30 mL/min)\n8. Active infective endocarditis\n9. Active liver disease\n10. Women who are pregnant, lactating, or of childbearing potential who refuse to use a medically acceptable form of contraception throughout the study\n11. Anaemia (haemoglobin \\<100g/L) or thrombocytopenia (platelet count \\<100 x 109/L)\n12. Patients who have developed transaminase elevations upon exposure to ximelagatran\n13. Patients who have received an investigational drug in the past 30 days or are participating in another drug study\n14. Patients considered unreliable by the investigator concerning the requirements for follow-up during the study and/or compliance with study drug administration, has a life expectancy less than the expected duration of the trial due to concomitant disease, or has any condition which in the opinion of the investigator, would not allow safe participation in the study (e.g., drug addiction, alcohol abuse)\n15. Any known hypersensitivity to galactose if the warfarin used contains galactose.",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 71.5,
+  "sd": 8.7,
+  "bands": [
+   {
+    "label": "<65",
+    "n": 2981,
+    "of": 18113,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "65<= and <75",
+    "n": 7894,
+    "of": 18113,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": ">=75",
+    "n": 7238,
+    "of": 18113,
+    "measure": "Age, Customized"
+   }
+  ],
+  "source_url": "https://clinicaltrials.gov/study/NCT00262600?tab=results"
+ },
+ "abridged": false,
+ "rules": [
+  {
+   "id": "NCT00262600-1",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<=",
+   "value": 30,
+   "unit": "mL/min",
+   "quote": "Severe renal impairment (estimated creatinine clearance \\<=30 mL/min)",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00262600",
+   "context": "",
+   "verified": true
+  },
+  {
+   "id": "NCT00262600-2",
+   "dim": "liver",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "liver_disease",
+   "unit": "",
+   "quote": "Active liver disease",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00262600",
+   "context": "",
+   "verified": true
+  }
+ ],
+ "paper": null,
+ "age_result": null,
+ "extracted": {
+  "model": "hand-read (seed)",
+  "at": "2026-12-11"
+ }
+}

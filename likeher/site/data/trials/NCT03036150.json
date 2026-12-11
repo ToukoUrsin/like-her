@@ -1,0 +1,238 @@
+{
+ "nct": "NCT03036150",
+ "acronym": "DAPA-CKD",
+ "title": "A Study to Evaluate the Effect of Dapagliflozin on Renal Outcomes and Cardiovascular Mortality in Patients With Chronic Kidney Disease",
+ "official_title": "A Study to Evaluate the Effect of Dapagliflozin on Renal Outcomes and Cardiovascular Mortality in Patients With Chronic Kidney Disease",
+ "drugs": [
+  "dapagliflozin"
+ ],
+ "comparator": "Placebo",
+ "condition": "Chronic Kidney Disease",
+ "enrollment": 4304,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2020-06-12",
+ "sponsor": "AstraZeneca",
+ "registry_url": "https://clinicaltrials.gov/study/NCT03036150",
+ "eligibility_text": "Inclusion Criteria:\n\n* Provision of signed informed consent prior to any study specific procedures\n* Female or male aged ≥18 years at the time of consent\n* eGFR ≥25 and ≤75 mL/min/1.73m2 (CKD-EPI Formula) at visit 1\n* Evidence of increased albuminuria 3 months or more before visit 1 and UACR ≥200 and ≤5000 mg/g at visit 1\n* Stable, and for the patient maximum tolerated labelled daily dose, treatment with ACE-I or ARB for at least 4 weeks before visit 1, if not medically contraindicated,\n\nExclusion Criteria:\n\n* Autosomal dominant or autosomal recessive polycystic kidney disease, lupus nephritis or ANCA-associated vasculitis\n* Receiving cytotoxic therapy, immunosuppressive therapy or other immunotherapy for primary or secondary renal disease within 6 months prior to enrolment\n* History of organ transplantation\n* Receiving therapy with an SGLT2 inhibitor within 8 weeks prior to enrolment or previous intolerance of an SGLT2 inhibitor\n* Type 1 diabetes mellitus\n* New York Heart Association (NYHA) class IV Congestive Heart Failure at the time of enrolment\n* MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment",
+ "registry_ages": {
+  "min": "18 Years",
+  "max": "130 Years"
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 61.8,
+  "sd": 12.1,
+  "bands": [
+   {
+    "label": "<= 50 years",
+    "n": 732,
+    "of": 4304,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "> 50 years",
+    "n": 3572,
+    "of": 4304,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "<= 65 years",
+    "n": 2486,
+    "of": 4304,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "> 65 years",
+    "n": 1818,
+    "of": 4304,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "<=65 years",
+    "n": 2486,
+    "of": 4304,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "66-75 years",
+    "n": 1330,
+    "of": 4304,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "> 75 years",
+    "n": 488,
+    "of": 4304,
+    "measure": "Age, Customized"
+   }
+  ],
+  "of": 4304,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03036150/Prot_000.pdf",
+  "rules_added": 0,
+  "kind": "protocol"
+ },
+ "rules": [
+  {
+   "quote": "Female or male aged ≥18 years at the time of consent",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 18,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03036150",
+   "verified": true,
+   "id": "NCT03036150-r1",
+   "quote_short": "aged ≥18 years",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "eGFR ≥25 and ≤75 mL/min/1.73m2",
+   "dim": "kidney",
+   "kind": "include",
+   "field": "egfr",
+   "op": ">=",
+   "value": 25,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03036150",
+   "verified": true,
+   "id": "NCT03036150-r2"
+  },
+  {
+   "quote": "eGFR ≥25 and ≤75 mL/min/1.73m2",
+   "dim": "kidney",
+   "kind": "include",
+   "field": "egfr",
+   "op": "<=",
+   "value": 75,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03036150",
+   "verified": true,
+   "id": "NCT03036150-r3"
+  },
+  {
+   "quote": "MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 84,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03036150",
+   "verified": true,
+   "id": "NCT03036150-r4"
+  },
+  {
+   "quote": "MI, unstable angina, stroke or transient ischemic attack within 12 weeks prior to enrolment",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 84,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03036150",
+   "verified": true,
+   "id": "NCT03036150-r5"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<=",
+   "value": 130,
+   "unit": "years",
+   "quote": "130 Years",
+   "source": "registry",
+   "source_field": "maximumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT03036150",
+   "verified": true,
+   "id": "NCT03036150-r6"
+  }
+ ],
+ "paper": {
+  "kind": "protocol",
+  "label": "the trial's protocol (posted on ClinicalTrials.gov)",
+  "year": null,
+  "source_type": "protocol",
+  "pmcid": null,
+  "doi": null,
+  "title": "Trial protocol posted on ClinicalTrials.gov (Prot_000.pdf)",
+  "licence": null,
+  "open_licence": false,
+  "url": "https://cdn.clinicaltrials.gov/large-docs/50/NCT03036150/Prot_000.pdf",
+  "agent_url": null
+ },
+ "papers": [],
+ "age_result": {
+  "quote": "Absolute risk of kidney composite endpoint was highest in patients < 50 years (10.7 and 6.2 per 100 patient-years in the placebo and dapagliflozin groups, respectively) and lowest in patients ≥ 80 years (3.0 and 1.2 per 100 patient-years in the placebo and dapagliflozin groups, respectively).",
+  "pmcid": "PMC11074069",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074069/",
+  "title": "Effects of Dapagliflozin in Chronic Kidney Disease Across the Spectrum of Age and by Sex",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC11074069/",
+  "verified": true,
+  "note": null,
+  "kind": "own_trial_data",
+  "paper_kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2023)",
+  "year": 2023,
+  "europepmc": {
+   "pmcid": "PMC11074069",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11074069/fullTextXML",
+   "verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+   "checked_at": "2026-12-11T14:08:17Z"
+  },
+  "at": {
+   "part": "abstract",
+   "section_index": null,
+   "section": null,
+   "start": 1313,
+   "end": 1606
+  },
+  "text_sha256": "17ccfeec1818b42ef5126418c0c8b26084ff27cbaefc1d0dad26ddb8541e9377"
+ },
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "ckd",
+  "label": "chronic kidney disease",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people whose kidney function test was moderately to severely reduced, within a set range, at the first visit",
+  "quote": "eGFR ≥25 and ≤75 mL/min/1.73m2 (CKD-EPI Formula) at visit 1",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT03036150",
+  "verified": true
+ },
+ "finished": {
+  "year": 2020,
+  "date": "2020-06-12",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

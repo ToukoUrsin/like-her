@@ -1,0 +1,111 @@
+{
+ "nct": "NCT00781391",
+ "acronym": "ENGAGE AF-TIMI 48",
+ "title": "Global Study to Assess the Safety and Effectiveness of Edoxaban (DU-176b) vs Standard Practice of Dosing With Warfarin in Patients With Atrial Fibrillation",
+ "drugs": [
+  "edoxaban"
+ ],
+ "comparator": "warfarin",
+ "condition": "atrial fibrillation",
+ "enrollment": 21105,
+ "completed": "2013-05",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00781391",
+ "eligibility_text": "Inclusion Criteria:\n\n* 21 years of age or older; male or female.\n* Able to provide written informed consent.\n* History of documented AF within the prior 12 months\n* A moderate to high risk of stroke, as defined by CHADS2 index score of at least 2\n\nExclusion Criteria:\n\n* Transient atrial fibrillation secondary to other reversible disorders\n* Subjects with moderate or severe mitral stenosis, unresected atrial myxoma, or a mechanical heart valve\n* Subjects with any contraindication for anticoagulant agents;\n* Subjects with conditions associated with high risk of bleeding or have known or suspected hereditary or acquired bleeding disorders\n* Females of childbearing potential including the following:\n\n  * Females with a history of tubal-ligation\n  * Females less than 2 years post-menopausal",
+ "registry_ages": {
+  "min": "21 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 70.6,
+  "sd": 9.42,
+  "bands": [
+   {
+    "label": "<=18 years",
+    "n": 0,
+    "of": 21026,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": "Between 18 and 65 years",
+    "n": 5483,
+    "of": 21026,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": ">=65 years",
+    "n": 15543,
+    "of": 21026,
+    "measure": "Age, Categorical"
+   }
+  ],
+  "source_url": "https://clinicaltrials.gov/study/NCT00781391?tab=results"
+ },
+ "abridged": true,
+ "rules": [
+  {
+   "id": "NCT00781391-1",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 21,
+   "unit": "years",
+   "quote": "21 years of age or older",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00781391",
+   "context": "",
+   "verified": true
+  },
+  {
+   "id": "NCT00781391-2",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min",
+   "quote": "severe renal dysfunction (creatinine clearance [CrCl] <30 mL/min)",
+   "source": "paper",
+   "source_url": "https://europepmc.org/article/PMC/PMC4802446",
+   "pmcid": "PMC4802446",
+   "context": "Key exclusion criteria were severe renal dysfunction (creatinine clearance [CrCl] <30 mL/min), a high bleeding risk, receiving or anticipated to receive dual antiplatelet therapy, or a history of stroke, acute coronary syndrome, or coronary revascularization within 30 days of randomization.",
+   "verified": true
+  },
+  {
+   "id": "NCT00781391-3",
+   "dim": "antiplatelet",
+   "kind": "exclude",
+   "field": "meds",
+   "op": "has",
+   "value": "dual_antiplatelet",
+   "unit": "",
+   "quote": "receiving or anticipated to receive dual antiplatelet therapy",
+   "source": "paper",
+   "source_url": "https://europepmc.org/article/PMC/PMC4802446",
+   "pmcid": "PMC4802446",
+   "context": "Key exclusion criteria were severe renal dysfunction (creatinine clearance [CrCl] <30 mL/min), a high bleeding risk, receiving or anticipated to receive dual antiplatelet therapy, or a history of stroke, acute coronary syndrome, or coronary revascularization within 30 days of randomization.",
+   "verified": true
+  }
+ ],
+ "paper": {
+  "pmcid": "PMC4802446",
+  "doi": "10.1161/jaha.115.002587",
+  "title": "Concomitant Use of Single Antiplatelet Therapy With Edoxaban or Warfarin in Patients With Atrial Fibrillation: Analysis From the ENGAGE AF-TIMI48 Trial.",
+  "licence": "cc by-nc",
+  "agent_url": "https://ask-the-source-papers.netlify.app/library/oa_library"
+ },
+ "age_result": {
+  "quote": "In the elderly (≥75 years), the rates of stroke/systemic embolic event were similar with edoxaban versus warfarin (hazard ratio 0.83 [0.66–1.04]), while major bleeding was significantly reduced with edoxaban (hazard ratio 0.83 [0.70–0.99]).",
+  "pmcid": "PMC4889207",
+  "source_url": "https://europepmc.org/article/PMC/PMC4889207",
+  "agent_url": "https://ask-the-source-papers.netlify.app/library/oa_library",
+  "verified": true,
+  "paper_title": "Efficacy and Safety of Edoxaban in Elderly Patients With Atrial Fibrillation in the ENGAGE AF-TIMI 48 Trial.",
+  "licence": "cc by-nc-nd"
+ },
+ "extracted": {
+  "model": "hand-read (seed)",
+  "at": "2026-12-11"
+ }
+}

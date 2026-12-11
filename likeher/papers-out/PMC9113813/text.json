@@ -1,0 +1,281 @@
+{
+  "title": "No Effect of Levothyroxine on Hemoglobin in Older Adults With Subclinical Hypothyroidism: Pooled Results From 2 Randomized Controlled Trials",
+  "authors": [
+    "Du Puy RS, Poortvliet RKE, Mooijaart SP, Stott DJ, Quinn T, Sattar N, Westendorp RGJ, Kearney PM, McCarthy VJC, Byrne S, Rodondi N, Baretella O, Collet TH, van Heemst D, Dekkers OM, Jukema JW, Smit JWA, Gussekloo J, den Elzen WPJ."
+  ],
+  "journal": "The Journal of Clinical Endocrinology and Metabolism",
+  "year": "2022",
+  "ids": {
+    "pmcid": "PMC9113813",
+    "pmid": "35218666",
+    "doi": "10.1210/clinem/dgac106"
+  },
+  "license": "cc by-nc-nd",
+  "abstract": "AbstractContextSubclinical thyroid dysfunction and anemia are common disorders, and both have increasing prevalence with advancing age.ObjectiveThe aim of this study was to assess whether levothyroxine treatment leads to a rise in hemoglobin levels in older persons with subclinical hypothyroidism.MethodsThis preplanned combined analysis of 2 randomized controlled trials included community-dwelling persons aged 65 years and older with subclinical hypothyroidism who were randomly assigned to levothyroxine or placebo treatment. The levothyroxine dose was periodically titrated aiming at thyroid stimulating hormone (TSH) level within the reference range, with mock titrations in the placebo group. The main outcome measure was the change in hemoglobin level after 12 months.ResultsAnalyses included 669 participants (placebo n = 337, levothyroxine n = 332) with a median age of 75 years (range, 65-97) and mean baseline hemoglobin of 13.8 ± 1.3 g/dL. Although levothyroxine treatment resulted in a reduction in TSH from baseline after 12 months of follow-up compared with placebo, the change in hemoglobin level was not different between the levothyroxine and the placebo groups (−0.03 g/dL [95% CI, −0.16 to 0.11]). Similar results were found in stratified analyses including sex, age, or TSH levels. No difference in change of hemoglobin levels after 12 months was identified in 69 participants with anemia at baseline (−0.33 g/dL [95% CI, −0.87 to 0.21]).ConclusionIn persons aged 65 years and older with subclinical hypothyroidism, treatment with levothyroxine does not lead to a rise in hemoglobin levels, regardless of the presence of anemia.Keywords: thyroid, anemia, RCT, subclinical hypothyroidism, older adults",
+  "sections": [
+    {
+      "name": "Context",
+      "sentences": [
+        "Subclinical thyroid dysfunction and anemia are common disorders, and both have increasing prevalence with advancing age."
+      ]
+    },
+    {
+      "name": "Objective",
+      "sentences": [
+        "The aim of this study was to assess whether levothyroxine treatment leads to a rise in hemoglobin levels in older persons with subclinical hypothyroidism."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "This preplanned combined analysis of 2 randomized controlled trials included community-dwelling persons aged 65 years and older with subclinical hypothyroidism who were randomly assigned to levothyroxine or placebo treatment.",
+        "The levothyroxine dose was periodically titrated aiming at thyroid stimulating hormone (TSH) level within the reference range, with mock titrations in the placebo group.",
+        "The main outcome measure was the change in hemoglobin level after 12 months."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "Analyses included 669 participants (placebo n = 337, levothyroxine n = 332) with a median age of 75 years (range, 65-97) and mean baseline hemoglobin of 13.8 ± 1.3 g/dL.",
+        "Although levothyroxine treatment resulted in a reduction in TSH from baseline after 12 months of follow-up compared with placebo, the change in hemoglobin level was not different between the levothyroxine and the placebo groups (−0.03 g/dL [95% CI, −0.16 to 0.11]).",
+        "Similar results were found in stratified analyses including sex, age, or TSH levels.",
+        "No difference in change of hemoglobin levels after 12 months was identified in 69 participants with anemia at baseline (−0.33 g/dL [95% CI, −0.87 to 0.21])."
+      ]
+    },
+    {
+      "name": "Conclusion",
+      "sentences": [
+        "In persons aged 65 years and older with subclinical hypothyroidism, treatment with levothyroxine does not lead to a rise in hemoglobin levels, regardless of the presence of anemia.",
+        "Keywords: thyroid, anemia, RCT, subclinical hypothyroidism, older adults"
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "Subclinical thyroid dysfunction and anemia are common disorders, and both have increasing prevalence with advancing age.",
+        "The symptoms of both subclinical hypothyroidism and anemia are frequently nonspecific and of similar nature (e.g., fatigue, malaise, shortness of breath, and exercise intolerance).",
+        "A number of studies have suggested a potential causal relationship between thyroid dysfunction and hematopoiesis.",
+        "Lower hemoglobin levels have been observed in persons with (subclinical) hypothyroidism compared with their euthyroid counterparts and small cohort studies have shown increases in hemoglobin and erythropoietin levels after treatment of overt hypothyroidism.",
+        "We reported earlier the results of an individual participant data meta-analysis using data from 16 independent observational cohort studies including more than 42 000 participants.",
+        "In participants with both overt and subclinical hypothyroidism, we demonstrated a higher anemia prevalence.",
+        "In addition, reduced thyroid function at baseline was associated with an increased risk of anemia during follow-up.",
+        "To date, however, there is a lack of experimental evidence of the effect of levothyroxine treatment on hemoglobin levels in older persons with subclinical hypothyroidism.",
+        "The aim of this study was to assess whether levothyroxine treatment for subclinical hypothyroidism leads to a rise in hemoglobin levels in older persons.",
+        "We performed a preplanned secondary outcome analysis of 2 randomized controlled trials on levothyroxine treatment for subclinical hypothyroidism in older persons."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "The current preplanned combined analysis uses data from the TRUST (Thyroid hormone Replacement for Untreated older adults with Subclinical hypothyroidism Trial) trial and the IEMO 80-plus Thyroid trial.",
+        "Both trials were randomized, double-blind, placebo-controlled parallel group trials investigating the potential multimodal effects of levothyroxine treatment for persons with subclinical hypothyroidism aged 65 years and older, and aged 80 years and older, respectively.",
+        "The identical design, study processes, and infrastructure allowed for a preplanned combined analysis.",
+        "Consequently, the combined cohorts are presented and analyzed as a single study group throughout the manuscript.",
+        "The full study protocols and statistical analysis plans for the TRUST Thyroid trial and the IEMO 80-plus Thyroid trial have been published previously.",
+        "In short, persons aged 65 years and older (TRUST Thyroid trial) or 80 years and older (IEMO 80-plus Thyroid trial) with a diagnosis of subclinical hypothyroidism, defined as elevated thyrotropin (thyroid stimulating hormone; TSH) levels (≥ 4.6 and ≤ 19.9 mIU/L), measured on at least 2 occasions with an interval between >3 months and 3 years apart, and free thyroxine (fT4) within normal local laboratory ranges, were enrolled.",
+        "Exclusion criteria included, but were not limited to, the use of levothyroxine, antithyroid medication, clinical diagnosis of dementia, recent hospitalization for major illness, and terminal illness.",
+        "Participants were randomized in a 1:1 ratio to levothyroxine or placebo.",
+        "The study medication consisted of levothyroxine sodium tablets and matching placebo tablets taken orally daily.",
+        "The intervention group started with 50 micrograms daily (or 25 micrograms for participants with body weight < 50 kg or a history of coronary heart disease) and the control group with a matching placebo for 6 to 8 weeks.",
+        "Two optional up- or down-titrations after 6- to 8-week intervals, and one at 12 months of follow-up ensured adequate treatment while avoiding potential overtreatment, mirroring routine clinical practice.",
+        "An adaptive mock titration schedule was applied for the placebo group.",
+        "Participants, general practitioners (GPs) and study personnel remained blinded to treatment allocation and thyroid function test results throughout the study.",
+        "Ethics approval was obtained from the medical ethics committees and competent authorities in the Netherlands, United Kingdom, Switzerland, and Ireland.",
+        "Written informed consent was obtained from all participants."
+      ]
+    },
+    {
+      "name": "Study Outcome",
+      "sentences": [
+        "The predetermined outcome of the present analysis was the change from baseline hemoglobin levels after 12 months of treatment.",
+        "Hemoglobin data was analyzed from samples collected as part of an ancillary biobank procedure.",
+        "Hemoglobin (Hb) levels were measured as part of a complete blood count in automated analysis systems in EDTA anticoagulated blood samples and measured within 4 hours of sample collection (the Netherlands: Sysmex XN10/20; Scotland: Sysmex XN10; Switzerland: Siemens Advia; Ireland: Advia 2120i until October 2015, and afterwards Sysmex XN-9000), at baseline and after 12 months.",
+        "Anemia was defined according to the World Health Organization criteria (Hb < 12 g/dL for women and Hb < 13 g/dL for men) and anemia severity as mild (women: 11.0 ≤ Hb ≤ 11.9 g/dL, men: 11.0 ≤ Hb ≤ 12.9 g/dL), moderate (all: 8.0 ≤ Hb ≤ 10.9 g/dL) or severe (all: Hb < 8.0 g/dL)."
+      ]
+    },
+    {
+      "name": "Additional Variables",
+      "sentences": [
+        "Thyroid function tests (TSH and fT4 levels) were performed by certified medical laboratories at each site: (1) the Netherlands: Elecsys 2010 (Roche), Architect (Abbott), UniCel DxL (Beckman), Immulite 2000XPI (Siemens), or Vitros ECoQ (Ortho Clinical Diagnostics); (2) United Kingdom: Architect (Abbott); (3) Switzerland: Elecsys 2010 (Roche); and (4) Ireland: Cobas 8001 or E601 (Roche) or Architect (Abbott).",
+        "Data for fT4 levels at 12 months were available for a subsample of participants (total n = 115, United Kingdom n = 75, the Netherlands n = 37, Ireland n = 3).",
+        "Socio-demographic data (age, sex and race), information on lifestyle factors (smoking and alcohol intake), the presence of prior conditions and medication use (prescribed and over-the-counter) were recorded by research nurses during baseline and follow-up visits.",
+        "Comorbidity was defined as having a history of one or more of the following diagnoses: myocardial infarction, angina, stroke, transient ischemic attacks, heart failure, peripheral vascular disease, revascularization, atrial fibrillation, hypertension, diabetes mellitus, epilepsy, dementia, osteoporosis, or other disease."
+      ]
+    },
+    {
+      "name": "Statistical Methods",
+      "sentences": [
+        "To investigate cross-sectional associations between thyroid hormones and hemoglobin or anemia status, linear mixed effect regression models and logistic regression models were used, adjusting for possible confounders age and sex at baseline.",
+        "Treatment effects were calculated using linear mixed effect regression models (differences in the change of hemoglobin levels between baseline and at 12 months) and logistic regression models (odds of developing anemia or resolving anemia during follow-up), adjusting for study site, study, treatment dose at randomization, age, sex, smoking status, and alcohol consumption, with treatment (levothyroxine or placebo) as the independent variable, hemoglobin level or anemia (stratified for sex) as the dependent variable, age and alcohol as covariates, and sex and smoking status as fixed factors.",
+        "All confounding variables were assessed for statistical interaction with all P-for-interactions above the 0.05 significance threshold.",
+        "Subgroup analyses were performed, stratified by sex, age (< 80 vs ≥ 80 years), TSH level by quartiles (4.6 to 5.10 mIU/L, 5.11 to 5.76 mIU/L, 5.77 to 6.99 mIU/L, and 7.00 to 19.9 mIU/L), hemoglobin level by quartiles (men: 9.35 to 13.70, 13.71 to 14.50, 14.51 to 15.20, and >15.21 g/dL; women: 9.67 to 12.73, 12.74 to 13.40, 13.41 to 14.02, and >14.02 g/dL) and the presence of anemia at baseline.",
+        "Differences in median hemoglobin levels at baseline were analyzed across quartiles of TSH and fT4 using Kruskal-Wallis tests.",
+        "Analyses of the treatment effects were performed in the modified intention-to-treat (mITT) population, based on participants with data available for hemoglobin levels.",
+        "A per protocol analysis in participants with uninterrupted use of study medication throughout the studies was included as a sensitivity analysis.",
+        "Analyses were repeated while excluding participants using concomitant anti-anemic medications (iron supplements, parenteral iron preparations, vitamin B12, folic acid, erythropoietin, or other anti-anemic drugs, n = 47).",
+        "All data analyses were performed with SPSS Statistics Software version 22.0 for Windows (IBM, Armond, NY, USA).",
+        "A P value less than 0.05 was considered statistically significant."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "For both studies, 2989 individuals were assessed for eligibility and a total of 842 participants (737 in TRUST, 105 in IEMO) were randomized in the main studies.",
+        "For the present analysis, 669 participants (592 in TRUST, 77 in IEMO) whose hemoglobin levels were measured in baseline biobank samples were included (placebo n = 337, levothyroxine n = 332, Fig. 1).",
+        "Table 1 presents the baseline characteristics of the study participants.",
+        "The median age of the population was 75 years (range, 65-97) in both treatment groups.",
+        "Men constituted 47.5% and 49.1% of all participants in the placebo and levothyroxine groups, respectively.",
+        "More than 83% of the study population had one or more comorbid condition.",
+        "The mean hemoglobin level in the placebo group was 13.8 g/dL (SD 1.3; mean in women 13.4 g/dL [SD 1.1], mean in men 14.3 g/dL [SD 1.3]) and in the levothyroxine group 13.8 g/dL (SD 1.3; mean in women 13.4 g/dL [SD 1.1]; mean in men 14.3 g/dL [SD 1.4]).",
+        "At baseline, 13.1% of the participants had anemia in the placebo group; 11.4% had anemia in the levothyroxine group.",
+        "Analysis of the baseline characteristics of the excluded participants that did not have hemoglobin levels available demonstrated minor differences compared with the participants with hemoglobin levels available (Supplemental Table 1).",
+        "Table 2 shows the relation between thyroid function and hematological parameters at baseline.",
+        "No association was observed between TSH or fT4 levels and hemoglobin levels in univariable and multivariable regression models.",
+        "Although a small association between higher fT4 and the odds of having anemia was observed at baseline (odds ratio [OR] 1.13; 95% CI, 1.01 to 1.26; P = 0.041), in the multivariable models’ higher levels of TSH or fT4 were not associated with increased odds of having anemia.",
+        "Median hemoglobin levels at baseline were comparable across quartiles of TSH and fT4 (Fig. 2).",
+        "Although significant reductions in TSH (−1.98 mIU/L; 95% CI, −2.30 to −1.66; P < 0.001) and increases in fT4 (2.33; 95% CI, 1.87 to 2.80; P < 0.001) over 12 months of follow-up were observed in the levothyroxine group compared with the placebo group, no differences between the groups were observed in the change in hemoglobin levels after 12 months of follow-up (between-group difference −0.03 g/dL; 95% CI, −0.16 to 0.11; P = 0.703, Fig. 3).",
+        "Results were not substantially different in the per protocol analysis for participants that remained on the assigned treatment after 12 months and had no major protocol violations (hemoglobin treatment effect −0.05 g/dL; 95% CI, −0.19 to 0.10; P = 0.530).",
+        "Similar results were also found when subgroups were stratified by sex, age, quartiles of TSH levels, or quartiles of hemoglobin levels in men and women.",
+        "No difference in change of hemoglobin levels after 12 months was identified in 69 participants with anemia at baseline (−0.33 g/dL [95% CI, −0.87 to 0.21]) or in nonanemic participants at baseline (0.01 g/dL [95% CI, −0.12 to 0.15]).",
+        "(Table 3).",
+        "In the 618 (92.4%) participants for whom hemoglobin measurements were available at 12 months, levothyroxine treatment was not associated with decreased odds of developing anemia (placebo n = 17/272, levothyroxine n = 19/277, OR 1.16 [95% CI, 0.59 to 2.29], P = 0.675) or increased odds of resolution of anemia (placebo n = 11/37, levothyroxine n = 7/32, OR 1.80 [95% CI, 0.54 to 5.93], P = 0.337).",
+        "Similar results were found in sensitivity analyses restricted to participants with anemia without anti-anemic medication (data not shown).",
+        "No confounding variables in any of the models demonstrated significant statistical interaction (data not shown)."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "In this combined analysis of 2 randomized trials of older adults with a diagnosis of subclinical hypothyroidism, levothyroxine treatment for 12 months was not associated with an increase in hemoglobin levels.",
+        "Additionally, no changes in hemoglobin levels were observed in relevant subgroup analyses including sex, age, and baseline hemoglobin levels.",
+        "No baseline associations were identified between TSH and hemoglobin levels or the presence of anemia.",
+        "A clinically insignificant increased odds of having anemia at baseline was identified for fT4 in the univariable analysis, which was no longer present when correcting for the influence of sex and age, and it is regarded as a chance finding.",
+        "These findings are in contrast with some earlier observational studies, but in line with a few prospective cohort studies and a recent systematic review.",
+        "In some (meta-analyses of) observational studies, associations between hemoglobin and levothyroxine treatment are found in patients with subclinical hypothyroidism, but these are lacking in our experimental study.",
+        "This paradoxical discrepancy is not fully understood.",
+        "One hypothetical explanation may be that despite using data from the largest randomized controlled trials (RCTs) to date on levothyroxine treatment for subclinical hypothyroidism in community-dwelling older adults with 12 months of follow-up, the analyses may still have suffered from a lack of power.",
+        "Alternatively, hypothetical explanations for the observational-experimental paradox may include an overestimation of exposure-outcome associations in observational studies, publication bias for more pronounced observational results, or increased heterogeneity in observational research that introduces confounding (ie, wider spectra of inclusion criteria, comorbidities, disease severity, or treatment modalities).",
+        "Still, a more likely explanation for the lack of experimental association could be that subclinical hypothyroidism and anemia may not actually be causally related.",
+        "For instance, in an earlier meta-analysis of observational data, a clear association was found between subclinical hypothyroidism and anemia cross-sectionally.",
+        "This association remained in the longitudinal analyses, hinting at possible causal pathways, although less pronounced.",
+        "In order to determine whether any potential associations were indeed causal in nature, experimental data were required.",
+        "The results from this study, however, do not support the causal hypothesis.",
+        "In line with earlier results from the TRUST and IEMO trials, in which no beneficial effects of levothyroxine treatment were demonstrated for a range of clinically relevant outcomes, including thyroid-specific and generic quality of life, grip strength, blood pressure, and body mass index, the lack of a beneficial effect on hemoglobin levels is an added finding suggesting a limited clinical value of treating subclinical hypothyroidism with levothyroxine monotherapy in older persons.",
+        "Interestingly, Christ-Crain and colleagues observed increases in erythropoietin levels upon levothyroxine treatment in a small placebo-controlled RCT of women (mean age 59 years [SD 1]) with subclinical hypothyroidism, while hemoglobin levels and hematocrit remained unchanged after 48 weeks of treatment.",
+        "One may hypothesize that effects of thyroid function on hemoglobin levels may only become apparent in those with overt hypothyroidism or severe anemia.",
+        "Indeed, a number of studies have shown a beneficial effect of thyroid hormone treatment in patients with overt hypothyroidism on erythropoietin levels.",
+        "Only one prior published experimental study evaluated change in hemoglobin levels in subclinically hypothyroid patients with iron-deficiency after levothyroxine supplementation.",
+        "However, in this study participants were randomized to simultaneous levothyroxine and iron supplementation for the treatment group and compared with iron supplementation alone for the control group.",
+        "To our knowledge, the current study is the first to investigate the effect of levothyroxine supplementation alone on hemoglobin levels in older adults with subclinical hypothyroidism.",
+        "The absence of change in hemoglobin levels in our study—even in those with the lowest hemoglobin levels—may suggest that in older persons with subclinical hypothyroidism hematopoietic processes are quite robust to changes such as levothyroxine treatment.",
+        "The present study used data from the largest RCTs to date on levothyroxine treatment for subclinical hypothyroidism in community-dwelling older adults with 12 months of follow-up, but some limitations must be acknowledged.",
+        "First, despite the sample size of these RCTs, few participants (n = 21) had a baseline TSH level of more than 10 mIU/L, that is, the upper end of the subclinical hypothyroid spectrum, in which a few earlier studies identified additional risks of unwanted health effects.",
+        "The majority of participants in our RCTs had mild subclinical hypothyroidism (TSH between 4.6 and 10.0 mIU/L).",
+        "Second, the number of participants with anemia at baseline was rather low, leading to insufficient power to study the effects of levothyroxine on hemoglobin in those with anemia.",
+        "However, an absence of treatment effect was consistent across stratifications based on quartiles of hemoglobin levels at baseline.",
+        "Some degree of missing data is not uncommon for RCTs in adults aged 65 years and over (eg, due to errors in laboratory measurements, consent withdrawal from additional blood analyses, measurements outside of the predetermined protocol window, withdrawal from follow-up, or death).",
+        "Minor differences in baseline characteristics between the trial participants with hemoglobin measurements available and those without hemoglobin measurements can be identified, but it is not to be expected that any treatment effects would be different if these participants had been included.",
+        "Moreover, any missing data are believed to be missing at random across the treatment groups, so as not to have unbalanced the analyses.",
+        "Third, fT4 levels were not routinely measured at 12 months and were only available in a subset of participants.",
+        "Still, these results illustrate that, apart from persistently lowering TSH, levothyroxine treatment did result in a significant increase in fT4.",
+        "The lack of effect of levothyroxine on hemoglobin levels in this study can therefore not be explained by a lack of increase in thyroid hormone function.",
+        "Fourth, additional markers of erythropoiesis or other potential causes of anemia such as ferritin, iron, folate, vitamin B12, or kidney function, were not available, restricting further exploration of underlying pathophysiological mechanisms.",
+        "Fifth, although sensitivity analyses were performed excluding those using anti-anemic medication such as iron, vitamin B12, or erythropoietin, no information was available on blood transfusions or venesection.",
+        "In conclusion, treatment with levothyroxine does not improve hemoglobin levels in individuals aged 65 years and older with a diagnosis of subclinical hypothyroidism.",
+        "Whether anemia in patients with more marked hypothyroidism is responsive to treatment with levothyroxine needs further experimental studies."
+      ]
+    },
+    {
+      "name": "Acknowledgments",
+      "sentences": [
+        "The authors would like to thank all the participants who participated in the TRUST Thyroid Trial and IEMO 80-plus Thyroid Trial; the physicians, nurses and administrative staff at each study site; the general practitioners and laboratories that helped to recruit participants; members of the Independent Data Monitoring Committee (Prof.",
+        "Gary Ford, Prof.",
+        "Thompson, G. Robinson, Prof.",
+        "Colin Dayan, and Prof.",
+        "Kathleen Bennett); members of the study Endpoint Committee (Prof.",
+        "Peter Langhorne, Prof.",
+        "J. Wouter Jukema, Dr. Tinh-Hai Collet, Prof.",
+        "Olaf M. Dekkers, and Dr. Anne Marie O’Flynn); members of the TRUST/IEMO Biobank Committee (Prof.",
+        "Patricia M. Kearney, Prof.",
+        "Naveed Satar, Dr. Manuel R. Blum, Dr. Nathalie Schwab, and Dr. Wendy P.J. den Elzen); the staff of Mawdsley-Brooks & Co.",
+        "(UK) responsible for the logistics of handling and distributing the study medication; Merck KGaA for providing the levothyroxine and matching placebos without recompense; and the staff of the Robertson Centre for Biostatistics for providing the electronic data capture and safeguarding."
+      ]
+    },
+    {
+      "name": "Abbreviations",
+      "sentences": [
+        "free thyroxine",
+        "hemoglobin",
+        "IEMO 80-plus thyroid trial, NTR3851",
+        "odds ratio",
+        "Thyroid hormone Replacement for Untreated older adults with Subclinical hypothyroidism Trial, NCT01660126",
+        "thyrotropin (thyroid stimulating hormone)"
+      ]
+    },
+    {
+      "name": "Grants or Fellowships Supporting the Writing of the Paper",
+      "sentences": [
+        "The TRUST Thyroid trial was supported by research grant (278148) from the European Union FP7-HEALTH-2011 program.",
+        "The IEMO 80-plus Thyroid trial was supported by research grant (627001001) from ZonMw under the ZonMw programme Evidence-based Medicine in Old age.",
+        "Study medication (levothyroxine and matching placebo) was supplied free of charge by Merck KGaA.",
+        "The sponsors and funding bodies had no role in the design and conduct of the study; in the collection, analysis, and interpretation of the data; or in the preparation, review, or approval of the manuscript."
+      ]
+    },
+    {
+      "name": "Author Contributions",
+      "sentences": [
+        "R.S.D.P., S.P.M., D.J.S., and W.P.J.d.E. had full access to the study data and manuscript and take responsibility for the integrity of the work as a whole.",
+        "Study concept and design: J.G., P.M.K., S.P.M., N.R., D.J.S., R.G.J.W. Acquisition, analysis, and interpretation of the data: R.S.D.P., W.P.J.d.E. Drafting of the manuscript: R.S.D.P., W.P.J.d.E. Critical revision of the manuscript for important intellectual content: R.P., S.P.M., D.J.S., T.Q., N.S., R.G.J.W., P.M.K., V.J.C.M., S.B. Funding European Union, Swiss National Science Foundation, and ZonMw: N.R., O.B., T.H.C., J.G., O.M.D., J.W.J., J.W.A.S., D.v.H. Statistical analysis: R.S.D.P., W.P.J.d.E. Obtained funding: J.G., S.P.M., D.J.S., N.R., R.G.J.W., P.M.K. Administrative, technical, or material support: Supervision: J.G., S.P.M., N.R., D.J.S., R.G.J.W."
+      ]
+    },
+    {
+      "name": "Disclosures",
+      "sentences": [
+        "The authors have nothing to disclose.",
+        "The sponsors and funding bodies had no role in the design and conduct of the study; in the collection, analysis, and interpretation of the data; or in the preparation, review, or approval of the manuscript.",
+        "N.R. received research grants from the Swiss National Science Foundation (SNSF 320030-150025 and 320030-172676), the Swiss Heart Foundation and an investigator-driven grant Velux Stiftung (grant 974a).",
+        "T.C. received research grants from the Swiss National Science Foundation (PZ00P3-167826), the Swiss Society of Endocrinology and Diabetes, the Leenaards Foundation, and the Vontobel Foundation.",
+        "D.v.H. received research grants from the European Union Horizon 2020 research and innovation programme (Thyrage, 666869).",
+        "All other authors declare no competing interests."
+      ]
+    },
+    {
+      "name": "Declaration of Interests",
+      "sentences": [
+        "The TRUST Thyroid trial was supported by research grant (278148) from the European Union FP7-HEALTH-2011 program.",
+        "Dr. Rodondi is supported to study thyroid dysfunction by research grants from the Swiss National Science Foundation (320030-172676 and 32003B_200606 to Prof.",
+        "Rodondi).",
+        "Other financial support for the TRUST trial in Switzerland was supplied by grants from the Swiss Heart Foundation (to Dr. Rodondi), and an investigator-driven grant from Velux Stiftung (974a to Dr. Rodondi).",
+        "The IEMO 80-plus Thyroid trial was supported by research grant (627001001) from ZonMw under the ZonMw programme Evidence-based Medicine in Old age and by grants from the Swiss National Science Foundation (SNSF 320030-150025 and 320030-172676 to Dr. Rodondi).",
+        "Study medication (levothyroxin and matching placebo) was supplied free of charge by Merck KGaA.",
+        "Dr Collet’s research is supported by grants from the Swiss National Science Foundation (PZ00P3-167826), the Swiss Society of Endocrinology and Diabetes, the Leenaards Foundation, and the Vontobel Foundation.",
+        "The research of Dr. van Heemst is supported by a grant from the European Union Horizon 2020 research and innovation programme (Thyrage, 666869).",
+        "All other authors declare no competing interests.",
+        "The sponsors and funding bodies had no role in the design and conduct of the study; in the collection, analysis, and interpretation of the data; or in the preparation, review, or approval of the manuscript."
+      ]
+    },
+    {
+      "name": "Clinical Trial Information",
+      "sentences": [
+        "TRUST: Clinicaltrials.gov: NCT01660126, https://clinicaltrials.gov/ct2/show/NCT01660126",
+        "IEMO: Netherlands Trial Register: NTR3851, https://www.trialregister.nl/trial/3681"
+      ]
+    },
+    {
+      "name": "Data Availability",
+      "sentences": [
+        "Some or all datasets generated during and/or analyzed during the current study are not publicly available but are available from the corresponding author on reasonable request."
+      ]
+    },
+    {
+      "name": "Data Availability Statement",
+      "sentences": [
+        "Some or all datasets generated during and/or analyzed during the current study are not publicly available but are available from the corresponding author on reasonable request."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC9113813",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

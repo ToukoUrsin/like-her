@@ -1,0 +1,238 @@
+{
+ "nct": "NCT00122811",
+ "acronym": "HYVET",
+ "title": "The Hypertension in the Very Elderly Trial (HYVET)",
+ "official_title": "The Hypertension in the Very Elderly Trial (HYVET)",
+ "drugs": [
+  "indapamide (with perindopril)"
+ ],
+ "comparator": null,
+ "condition": "Hypertension",
+ "enrollment": 4000,
+ "phase": [
+  "PHASE4"
+ ],
+ "status": "UNKNOWN",
+ "completed": "2008-10",
+ "sponsor": "Imperial College London",
+ "registry_url": "https://clinicaltrials.gov/study/NCT00122811",
+ "eligibility_text": "Inclusion Criteria:\n\n* Aged 80 or older\n* Sitting systolic BP 160-199 mmHg AND sitting diastolic BP < 110 mmHg\n\nExclusion Criteria:\n\n* Known accelerated hypertension (retinal haemorrhages or exudates or papilloedema).\n* Overt clinical congestive heart failure requiring treatment with a diuretic or angiotensin converting enzyme inhibitor. Subjects allowed if treated with digoxin only.\n* Renal failure (serum creatinine of more than 150 µmol/l).\n* Previous documented cerebral or subarachnoid haemorrhage in the last 6 months. (Ischaemic cerebral and cardiac events do not exclude, although the patient must be neurologically and cardiologically stable.)\n* Condition expected to severely limit survival, e.g. terminal illness.\n* Known secondary hypertension (e.g. renal artery stenosis, chronic renal insufficiency, and endocrine cause).\n* Gout.\n* Clinical diagnosis of dementia.\n* Resident in a nursing home, i.e. where the dependency and care requirements of the patients are such that they require the regular input of qualified nurses and therefore the majority of staff in the home are nurses (other forms of residential care are acceptable).\n* Unable to stand up or walk\n* Participation in a drug trial within the past month preceding selection.\n* Alcohol or drug abuse.\n* Less than 2 months placebo run-in.\n* Contraindications to use of trial drugs",
+ "registry_ages": {
+  "min": "80 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": null,
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC1769508",
+  "rules_added": 2,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Aged 80 or older",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 80,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00122811",
+   "verified": true,
+   "id": "NCT00122811-r1"
+  },
+  {
+   "quote": "Renal failure (serum creatinine of more than 150 µmol/l)",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "creatinine",
+   "op": ">",
+   "value": 1.7,
+   "unit": "mg/dL",
+   "converted_from": "150 umol/L",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00122811",
+   "verified": true,
+   "id": "NCT00122811-r2"
+  },
+  {
+   "quote": "Previous documented cerebral or subarachnoid haemorrhage in the last 6 months. (Ischaemic cerebral and cardiac events do not exclude, although the patient must be neurologically and cardiologically stable.)",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 180,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT00122811",
+   "verified": true,
+   "id": "NCT00122811-r3",
+   "quote_short": "Previous documented cerebral or subarachnoid haemorrhage in the last 6 months.",
+   "quote_whole_clause": true,
+   "qualifier": "a bleed in or around the brain",
+   "plain": "took no one with a bleed in or around the brain in the last 6 months; ischaemic strokes did not keep people out (which kind hers was is not asked here)",
+   "clause_fix": "the rule is about brain bleeds only and the item says ischaemic events do not exclude; it was read as any stroke"
+  },
+  {
+   "quote": "Patients must be over the age of 80",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">",
+   "value": 80,
+   "unit": "years",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1769508/",
+   "verified": true,
+   "id": "NCT00122811-r4",
+   "in_agent_text": true,
+   "pmcid": "PMC1769508",
+   "source_label": "a paper from this trial's data (secondary analysis, 2006)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC1769508/",
+   "europepmc": {
+    "pmcid": "PMC1769508",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1769508/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 5,
+    "section": "Brief overview of the HYVET main trial protocol",
+    "start": 162,
+    "end": 197
+   }
+  },
+  {
+   "quote": "no evidence of renal failure",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "kidney_qualitative",
+   "op": "has",
+   "value": "severe",
+   "unit": null,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1769508/",
+   "verified": true,
+   "id": "NCT00122811-r5",
+   "in_agent_text": true,
+   "pmcid": "PMC1769508",
+   "source_label": "a paper from this trial's data (secondary analysis, 2006)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC1769508/",
+   "plain": "took only people with no sign of kidney failure (it gives no number)",
+   "europepmc": {
+    "pmcid": "PMC1769508",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1769508/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 5,
+    "section": "Brief overview of the HYVET main trial protocol",
+    "start": 253,
+    "end": 281
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2006)",
+  "year": 2006,
+  "source_type": "paper",
+  "pmcid": "PMC1769508",
+  "doi": "10.1186/1745-6215-7-33",
+  "title": "Fracture risk and the use of a diuretic (indapamide sr) ± perindopril: a substudy of the Hypertension in the Very Elderly Trial (HYVET)",
+  "licence": "http://creativecommons.org/licenses/by/2.0",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1769508/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC1769508/",
+  "hop_rule": "NCT00122811-r5",
+  "hop_dim": "kidney",
+  "text_sha256": "c7214a1a3e553480b1a13a3a0ce6dca6758bdd2e90c39177fe80fa71022c6b70",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1769508/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC1769508",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2006)",
+   "year": 2006,
+   "title": "Fracture risk and the use of a diuretic (indapamide sr) ± perindopril: a substudy of the Hypertension in the Very Elderly Trial (HYVET)",
+   "licence": "http://creativecommons.org/licenses/by/2.0",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1769508/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC1769508/",
+   "text_sha256": "c7214a1a3e553480b1a13a3a0ce6dca6758bdd2e90c39177fe80fa71022c6b70",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1769508/fullTextXML"
+  }
+ ],
+ "age_result": {
+  "quote": "The HYpertension in the Very Elderly Trial (HYVET) was a double-blind, placebo-controlled study of antihypertensives in people with hypertension aged 80 and over, which found that treatment with antihypertensives would lead to a reduction in risk of stroke, cardiovascular events, and total mortality",
+  "pmcid": "PMC4404571",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4404571/",
+  "title": "No evidence that frailty modifies the positive impact of antihypertensive treatment in very elderly people: an investigation of the impact of frailty upon treatment effect in the HYpertension in the Very Elderly Trial (HYVET) study, a double-blind, placebo-controlled study of antihypertensives in people with hypertension aged 80 and over",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC4404571/",
+  "verified": true,
+  "note": "whole trial was 80+",
+  "kind": "own_trial_data",
+  "paper_kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2015)",
+  "year": 2015,
+  "europepmc": {
+   "pmcid": "PMC4404571",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4404571/fullTextXML",
+   "verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+   "checked_at": "2026-12-11T14:08:17Z"
+  },
+  "at": {
+   "part": "section",
+   "section_index": 6,
+   "section": "Background",
+   "start": 2221,
+   "end": 2521
+  },
+  "text_sha256": "68b06395169878a16a332f070237a4d1513b4472ab2f396ae871dc9193d2680d"
+ },
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "group": "older_adults",
+ "group_label": "made for older adults",
+ "older_adults": {
+  "why": "the registry's minimum age is 80",
+  "min_age": 80
+ },
+ "indication": {
+  "key": "hypertension",
+  "label": "high blood pressure in very elderly people",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people whose sitting blood pressure had a top number of 160 to 199 and a bottom number below 110",
+  "quote": "Sitting systolic BP 160-199 mmHg AND sitting diastolic BP \\< 110 mmHg",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT00122811",
+  "verified": true
+ },
+ "finished": {
+  "year": 2008,
+  "date": "2008-10",
+  "estimated": true,
+  "future": false,
+  "from": "registry study completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

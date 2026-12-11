@@ -1,0 +1,146 @@
+{
+ "nct": "NCT04531462",
+ "acronym": "Empagliflozin in older adults with type 2 diabetes",
+ "title": "A Study to Test How Well Empagliflozin Works in Japanese People With Type 2 Diabetes Who Are Older Than 65 Years",
+ "official_title": "A Randomised, Double-blind, Placebo-controlled, Parallel Group, 52 Weeks Phase IV Trial to Evaluate Efficacy and Safety of Oral, Once Daily Empagliflozin in Elderly Japanese Patients With Type 2 Diabetes Mellitus and Insufficient Glycaemic Control",
+ "drugs": [
+  "empagliflozin"
+ ],
+ "comparator": "Placebo",
+ "condition": "Diabetes Mellitus, Type 2",
+ "enrollment": 129,
+ "phase": [
+  "PHASE4"
+ ],
+ "status": "COMPLETED",
+ "completed": "2022-08-26",
+ "sponsor": "Boehringer Ingelheim",
+ "registry_url": "https://clinicaltrials.gov/study/NCT04531462",
+ "eligibility_text": "Inclusion Criteria:\n\n* Japanese (defined as patient has parents who are Japanese) patients with diagnosis of Type 2 diabetes mellitus (T2DM) prior to informed consent\n* Glycated hemoglobin (HbA1c) ≥7.0% and ≤10.0% for patients at Visit 1 (screening). If the patient is on treatment with oral antidiabetic drug(s) potentially associated with severe hypoglycaemia (e.g., sulfonylurea or glinides), the following HbA1c value is used as criterion\n\n  * HbA1c ≥7.5% and ≤10.0% for age ≥65 and <75\n  * HbA1c ≥8.0% and ≤10.0% for age ≥75\n* Patients on diet and exercise regimen who are drug-naïve (drug-naïve is defined as no antidiabetic drugs for at least 12 weeks prior to informed consent) or on treatment with any oral antidiabetic drug (OAD) other than Glucagon-Like Peptide-1 (GLP-1) agonists and Sodium-glucose cotransporter 2 (SGLT-2) inhibitor. Antidiabetic therapy has to be unchanged for 12 weeks prior to randomisation (any thiazolidinedione therapy has to be unchanged for at least 18 weeks prior to informed consent).\n* Age ≥65 years at informed consent\n* BMI ≥22 kg/m2 at Visit 1 (screening)\n* Male or post-menopausal (a point in time 12 months after a woman's last period) female patients\n* Patient signed and dated written informed consent in accordance with International Conference on Harmonization (ICH)- Good Clinical Practice (GCP) and local legislation prior to admission to the Trial\n\nExclusion Criteria:\n\n* Uncontrolled hyperglycaemia with a fasting glucose level >200 milligram per deciliter (mg/dL) (>11.1 millimol per Liter (mmol/L)) during run-in period\n* Treatment with insulin within 12 weeks prior to informed consent\n* Impaired cognitive ability as supported by Mini mental state examination (MMSE-J, defined as ≤23) and verified by the investigator at screening\n* Acute coronary syndrome (ST-elevation myocardial infarction [STEMI], non-STEMI, and unstable angina pectoris), stroke or transient ischemic attack within 12 weeks prior to informed consent\n* Indication of liver disease, defined by serum levels of either alanine aminotransferase (ALT = serum glutamic-pyruvic transaminase [SGPT]), aspartate aminotransferase (AST = serum glutamic-oxaloacetic transaminase[SGOT]), or alkaline phosphatase (ALP) above 3 x upper limit of normal (ULN) as determined during screening and run-in period\n* Impaired renal function, defined as Estimated glomerular filtration rate (eGFR) <45 milliliter per minute per 1.73 square meter (mL/min/1.73 m2, severe renal impairment, Modification of Diet in Renal Disease (MDRD) formula) as determined during screening and run-in period\n* Low grip strength defined as <28 kilogram (kg) for male or as <18 kg for female at screening\n* Short length of calf circumference defined as <34 centimeter (cm) for male or 33 cm for female at screening\n* further exclusion criteria apply",
+ "registry_ages": {
+  "min": "65 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 74.1,
+  "sd": 5,
+  "bands": [],
+  "of": 127,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC8031078",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Age ≥65 years at informed consent",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 65,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT04531462",
+   "verified": true,
+   "id": "NCT04531462-r1"
+  },
+  {
+   "quote": "Impaired renal function, defined as Estimated glomerular filtration rate (eGFR) <45 milliliter per minute per 1.73 square meter (mL/min/1.73 m2, severe renal impairment, Modification of Diet in Renal Disease (MDRD) formula) as determined during screening and run-in period",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 45,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT04531462",
+   "verified": true,
+   "id": "NCT04531462-r2",
+   "quote_short": "(eGFR) <45 milliliter per minute per 1.73 square meter",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Acute coronary syndrome (ST-elevation myocardial infarction [STEMI], non-STEMI, and unstable angina pectoris), stroke or transient ischemic attack within 12 weeks prior to informed consent",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 84,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT04531462",
+   "verified": true,
+   "id": "NCT04531462-r3"
+  },
+  {
+   "quote": "Acute coronary syndrome (ST-elevation myocardial infarction [STEMI], non-STEMI, and unstable angina pectoris), stroke or transient ischemic attack within 12 weeks prior to informed consent",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 84,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT04531462",
+   "verified": true,
+   "id": "NCT04531462-r4"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:42:55Z",
+  "patient_data_sent": 0
+ },
+ "group": "older_adults",
+ "group_label": "made for older adults",
+ "older_adults": {
+  "why": "the registry's minimum age is 65",
+  "min_age": 65
+ },
+ "indication": {
+  "key": "t2d",
+  "label": "type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people of Japanese parentage who had been diagnosed with type 2 diabetes before agreeing to join the trial",
+  "quote": "Japanese (defined as patient has parents who are Japanese) patients with diagnosis of Type 2 diabetes mellitus (T2DM) prior to informed consent",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT04531462",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 129,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 127,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 127, not 129."
+ },
+ "finished": {
+  "year": 2022,
+  "date": "2022-08-19",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

@@ -1,0 +1,212 @@
+{
+  "title": "No evidence that frailty modifies the positive impact of antihypertensive treatment in very elderly people: an investigation of the impact of frailty upon treatment effect in the HYpertension in the Very Elderly Trial (HYVET) study, a double-blind, placebo-controlled study of antihypertensives in people with hypertension aged 80 and over",
+  "authors": [
+    "Jane Warwick",
+    "Emanuela Falaschetti",
+    "Kenneth Rockwood",
+    "Arnold Mitnitski",
+    "Lutgarde Thijs",
+    "Nigel Beckett",
+    "Christopher Bulpitt",
+    "Ruth Peters"
+  ],
+  "journal": "BMC Medicine",
+  "year": "2015",
+  "ids": {
+    "pmcid": "PMC4404571",
+    "pmid": "25880068",
+    "doi": "10.1186/s12916-015-0328-1"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "abstract": "BackgroundTreatment for hypertension with antihypertensive medication has been shown to reduce stroke, cardiovascular events, and mortality in older adults, but there is concern that such treatment may not be appropriate in frailer older adults. To investigate whether there is an interaction between effect of treatment for hypertension and frailty in older adults, we calculated the frailty index (FI) for all available participants from the HYpertension in the Very Elderly Trial (HYVET) study, a double-blind, placebo-controlled study of antihypertensives in people with hypertension aged 80 and over, and obtained frailty adjusted estimates of the effect of treatment with antihypertensive medication on risk of stroke, cardiovascular events, and mortality.MethodsParticipants in HYVET were randomised 1:1 to active treatment with indapamide sustained release 1.5 mg ± perindopril 2 to 4 mg or to matching placebo. Data relating to blood pressure, comorbidities, cognitive function, depression, and quality of life were collected at entry into the study and at subsequent follow-up visits. The FI was calculated at entry, based on 60 potential deficits. The distribution of FI was similar to that seen in population studies of adults aged 80 years and above (median FI, 0.17; IQR, 0.11–0.24). Cox regression was used to assess the impact of FI at entry to the study on subsequent risk of stroke, total mortality, and cardiovascular events. Models were stratified by region of recruitment and adjusted for sex and age at entry. Extending these models to include a term for a possible interaction between treatment for hypertension and FI provided a formula for the treatment effect as a function of FI. For all three models, the point estimates of the hazard ratios for the treatment effect decreased as FI increased, although to varying degrees and with varying certainty.ResultsWe found no evidence of an interaction between effect of treatment for hypertension and frailty as measured by the F",
+  "sections": [
+    {
+      "name": "Background",
+      "sentences": [
+        "Treatment for hypertension with antihypertensive medication has been shown to reduce stroke, cardiovascular events, and mortality in older adults, but there is concern that such treatment may not be appropriate in frailer older adults.",
+        "To investigate whether there is an interaction between effect of treatment for hypertension and frailty in older adults, we calculated the frailty index (FI) for all available participants from the HYpertension in the Very Elderly Trial (HYVET) study, a double-blind, placebo-controlled study of antihypertensives in people with hypertension aged 80 and over, and obtained frailty adjusted estimates of the effect of treatment with antihypertensive medication on risk of stroke, cardiovascular events, and mortality."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "Participants in HYVET were randomised 1:1 to active treatment with indapamide sustained release 1.5 mg ± perindopril 2 to 4 mg or to matching placebo.",
+        "Data relating to blood pressure, comorbidities, cognitive function, depression, and quality of life were collected at entry into the study and at subsequent follow-up visits.",
+        "The FI was calculated at entry, based on 60 potential deficits.",
+        "The distribution of FI was similar to that seen in population studies of adults aged 80 years and above (median FI, 0.17; IQR, 0.11–0.24).",
+        "Cox regression was used to assess the impact of FI at entry to the study on subsequent risk of stroke, total mortality, and cardiovascular events.",
+        "Models were stratified by region of recruitment and adjusted for sex and age at entry.",
+        "Extending these models to include a term for a possible interaction between treatment for hypertension and FI provided a formula for the treatment effect as a function of FI.",
+        "For all three models, the point estimates of the hazard ratios for the treatment effect decreased as FI increased, although to varying degrees and with varying certainty."
+      ]
+    },
+    {
+      "name": "Results",
+      "sentences": [
+        "We found no evidence of an interaction between effect of treatment for hypertension and frailty as measured by the FI.",
+        "Both the frailer and the fitter older adults with hypertension appeared to gain from treatment."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "Further work to examine whether antihypertensive treatment modifies frailty as measured by the FI should be explored."
+      ]
+    },
+    {
+      "name": "Trial registration",
+      "sentences": [
+        "ClinicalTrials.gov NCT00122811 (July 2005)"
+      ]
+    },
+    {
+      "name": "Electronic supplementary material",
+      "sentences": [
+        "The online version of this article (doi:10.1186/s12916-015-0328-1) contains supplementary material, which is available to authorized users."
+      ]
+    },
+    {
+      "name": "Background",
+      "sentences": [
+        "The global population is ageing and with ageing comes an increased prevalence of both frailty and hypertension.",
+        "Treatment for hypertension with antihypertensive medication has been shown to reduce stroke, cardiovascular events, and mortality in older adults.",
+        "Nevertheless, the potential benefit associated with providing treatment for hypertension must be weighed against the potential risk of overtreatment (excessive blood pressure lowering), polypharmacy, and the impact of side effects.",
+        "There is concern that the treatment may not be beneficial in all older adults, particularly the frailest.",
+        "Frailty, a clinical state in which there is an increase in an individual’s vulnerability for developing increased dependency and/or mortality when exposed to a stressor, has been assessed in a number of ways, varying from evaluation of specific impairments to a holistic operational definition, the Frailty Index (FI), which is quantified by counting the number of diseases, symptoms, or similar health ‘deficits’.",
+        "The FI theoretically ranges from 0 to 1.0, with a higher FI indicating a higher level of frailty, but in practice has a maximum observed value of around 0.7 and, perhaps because it is more comprehensive, has been shown to be a better predictor of new disability and mortality than the Cardiovascular Health Study or Study of Osteoporotic Fractures scales.",
+        "FI may be calculated from any data set with sufficient information related to participant deficits (the recommended minimum is 30 deficits that are not saturated within the data set) and in a number of global population datasets has shown consistent relationships between ageing and mortality, with higher frailty scores at older ages and higher frailty associated with an increased risk of death.",
+        "The deficits included in the FI do not need to be independent of each other.",
+        "Population studies of very old adults report a mean FI of around 0.16 to 18 in those in their early 80s rising to approximately 0.20 over 90 years.",
+        "The FI is applicable at any age, but of particular use in very elderly people, in whom frailty levels are more widely distributed than in the general population, i.e., ranging from the very frail to the robust fitter older adult.",
+        "The HYpertension in the Very Elderly Trial (HYVET) was a double-blind, placebo-controlled study of antihypertensives in people with hypertension aged 80 and over, which found that treatment with antihypertensives would lead to a reduction in risk of stroke, cardiovascular events, and total mortality.",
+        "However, participants recruited to HYVET, in common with many clinical trials and other studies, are likely to have been healthier than the general very elderly hypertensive population.",
+        "In consequence, the applicability of the results to the wider elderly population has been questioned, so that uncertainty remains as to whether treatment benefits also extend to the frailer elderly people.",
+        "To investigate further, we calculated the FI for all available HYVET study participants and obtained frailty-adjusted estimates of the effect of antihypertensive treatment in very elderly people."
+      ]
+    },
+    {
+      "name": "Methods",
+      "sentences": [
+        "The HYVET trial randomised participants 1:1 to active treatment with indapamide sustained release 1.5 mg ± perindopril 2 to 4 mg or to matching placebo.",
+        "The full inclusion criteria for entry into HYVET have been reported in full elsewhere; briefly, participants were required to be hypertensive (average sitting systolic blood pressure ≥160 mmHg), to have no condition likely to limit life to less than a year, no diagnosis of dementia, and no need of 24-hour nursing care.",
+        "Participants gave written informed consent and were assessed at baseline and at 3-monthly intervals for the first year and 6-monthly intervals thereafter until they either died, withdrew from the study, or the trial ended.",
+        "Data relating to blood pressure, comorbidities, cognitive function, depression, and quality of life were collected at baseline and at subsequent follow-up visits.",
+        "Key relevant endpoints were selected prior to the start of the trial and these included incident stroke (the primary endpoint), total mortality, and incident cardiovascular events.",
+        "Data relating to trial endpoints were collected as these occurred and the endpoints validated by an independent blinded committee.",
+        "All appropriate ethical and regulatory permissions were obtained.",
+        "Trial registration number is NCT00122811.",
+        "The FI was calculated at entry to the study and based on 60 deficits as detailed in Additional file 1.",
+        "Each deficit was coded as either present or absent in accordance with previous published methodology.",
+        "To be eligible for inclusion in the FI, the risk of developing a deficit must increase in the general population with increasing age, be associated with varied organ systems, have negative health associations, and be present in at least roughly 1% of the population under study but not to be saturated in the study data.",
+        "The number of deficits present was counted for each study participant and divided by 60, the maximum number of deficits possible in our data, to give the FI.",
+        "Information on all 60 deficits was not available for all participants, partly because some had opted out of the quality of life sub-study and partly because of the usual missing data issues.",
+        "Where missing data meant that the FI calculation for a particular participant would be based on fewer than the intended 60 possible deficits, the FI was calculated as the number of deficits divided by the number available for that participant.",
+        "Where missing data meant that the FI calculation for a particular participant would be based on fewer than the recommended minimum of 30 possible deficits, the FI was not calculated but set to missing and the subject excluded from the analysis.",
+        "Cox regression was used to assess the impact of FI at entry to the study on subsequent risk of fatal and non-fatal stroke, total mortality, and cardiovascular events (fatal and non-fatal stroke, myocardial infarction and heart failure).",
+        "Models were stratified by region of recruitment (Western Europe, Eastern Europe, China) to allow each to have a different baseline hazard function (calibrate FI) and adjusted for sex and age at entry to the study.",
+        "There was no adjustment for baseline cardiovascular disease as this forms part of the FI.",
+        "The validity of the proportional hazards assumption was assessed using diagnostic plots and Grambsch and Therneau tests, and the overall model fit was assessed graphically by plotting the Nelson-Aalen cumulative hazard function versus the Cox-Snell residuals and comparing to a 45° reference line.",
+        "We fitted Cox regression models (stratified by region) with terms for baseline age, sex, FI, treatment, and an interaction between treatment and FI to obtain a formula for the treatment effect as a function of FI to illustrate the impact of FI upon the estimate of treatment effect obtained from our models.",
+        "The estimates of treatment effect from this model, and associated 95% confidence intervals (CIs), were then presented graphically.",
+        "The relationship between baseline FI and subsequent drop out was investigated to establish whether participants for whom the FI could not be calculated, owing to incomplete data, differed substantially from those for whom the FI could be calculated."
+      ]
+    },
+    {
+      "name": "Characteristics of participants",
+      "sentences": [
+        "The HYVET trial randomised 3,845 participants, of whom only the 2,656 who consented to complete an additional quality of life questionnaire provided sufficient data to allow the calculation of the FI.",
+        "The baseline characteristics of these participants are given in Table 1.",
+        "There did not appear to be any imbalance between the treatment groups.",
+        "We also compared those for whom the FI was calculable with those for whom it was not.",
+        "There was no difference between them in terms of age, sex, previous cardiovascular disease, or baseline sitting systolic blood pressure but there was a difference in cognitive test score; the median Mini-Mental State Exam (MMSE) score at entry to the study in those in whom FI was calculable was 26.0 (Interquartile range (IQR), 22–28) and in those in whom FI was not calculable was 27.0 (IQR, 24–29) (P <0.001, Mann–Witney test)."
+      ]
+    },
+    {
+      "name": "Frailty index (FI)",
+      "sentences": [
+        "The distribution of the constituents used to calculate the FI was similar in the two treatment groups (Additional file 2: Table S1).",
+        "The distribution of FI at entry to the study was skewed with mean and median values 0.19 (standard deviation (SD), 0.10) and 0.17 (IQR, 0.11–0.24), respectively, and range 0.01 to 0.63 (Figure 1).",
+        "Median FI was higher (P <0.01, Mann–Whitney rank-sum test) for women (0.18; IQR, 0.12–0.26) compared to men (0.15; IQR, 0.10–0.21).",
+        "On average, FI scores increased slowly with age (0.003 per year of age (95% CI, 0.002–0.004)).",
+        "Greater FI at entry to the study was associated with an increased risk of death (HR, 1.24 per 0.05 increase in FI; 95% CI, 1.18–1.30), cardiovascular events (HR, 1.23 per 0.05 increase in FI; 95% CI, 1.16–1.30), and stroke (HR, 1.26 per 0.05 increase in FI; 95% CI, 1.15–1.37).",
+        "Adjustment for treatment group, age, and sex, and stratification by region of recruitment did not alter these findings."
+      ]
+    },
+    {
+      "name": "Effect of frailty on estimates of treatment effect from HYVET",
+      "sentences": [
+        "Median follow-up was similar in the two treatment groups.",
+        "For time to death, median follow-up was 22 months (IQR, 13–34) in the placebo group compared to 23 months (IQR, 13–35) in the active treatment group; for time to cardiovascular events, median follow-up was 21 months in the placebo group (IQR, 12–33) and 23 months (IQR, 13–35) in the active treatment group; and for time to stroke, median follow-up was 21 months (IQR, 12–34) in the placebo group and 23 months (IQR, 13–34) in the active treatment group.",
+        "The proportionality assumption was not violated (P values for the global Grambsch and Therneau tests of the proportional hazards assumption for the models for time to death, time to cardiovascular events, and time to stroke were 0.78, 0.14, and 0.39, respectively) and overall model fit was adequate.",
+        "The estimate of treatment effect obtained from the Cox regression models (Table 2) did not change with adjustment for baseline FI.",
+        "Treatment with an anti-hypertensive was associated with a 36% reduction in risk of fatal and non-fatal stroke (HR, 0.64; 95% CI, 0.42–0.96; P = 0.03) after adjustment for baseline FI, sex, and age, and stratification for region of recruitment.",
+        "Similarly, active treatment within HYVET significantly reduced the risk of fatal and non-fatal cardiovascular events (HR, 0.59; 95% CI, 0.45–0.77) but there was no significant difference in total mortality between the placebo and active treatment groups (HR, 0.83; 95% CI, 0.66–1.04).",
+        "The adjusted hazard ratios (HR) for all three endpoints were similar to those seen in the main trial results (which were HR, 0.68; 95% CI, 0.47–0.98 for stroke; HR, 0.66; 95% CI, 0.53–0.82 for cardiovascular events, and HR, 0.79; 95% CI, 0.65–0.95 for mortality).",
+        "Repeating these analyses with previous cardiovascular disease excluded from the calculation of FI did not materially affect the results.",
+        "There was no significant interaction between treatment effect and frailty for any of the three endpoints (P values for the interaction term in the interaction models for stroke, cardiovascular events, and total mortality were 0.52, 0.73, and 0.61, respectively).",
+        "Estimates of the log HR for the treatment effect obtained from these interaction models are plotted versus FI, with the associated CIs (Figure 2) and HRs for selected values of FI (FI = 0.1, 0.2, 0.3, 0.4, 0.5, and 0.6) are reported in Table 3.",
+        "For all three models the point estimate of the HR for the treatment effect decreases as FI increases, although to varying degrees and with varying certainty."
+      ]
+    },
+    {
+      "name": "Association between frailty and premature withdrawal",
+      "sentences": [
+        "There were 347 patients for whom baseline FI was calculable but who withdrew from the study and were therefore censored in the analysis at the date of withdrawal.",
+        "The distribution of baseline FI was not the same for those who withdrew and those who did not withdraw from the study (Mann–Whitney test, P <0.0001).",
+        "The median FI was 0.19 (IQR, 0.13–0.27) in those who withdrew from the study and 0.16 (IQR, 0.11–0.24) in those who did not withdraw.",
+        "The withdrawal rate in the least frail category (FI ≤0.10) was 9% compared to 17% in the frailest category (FI ≥0.35) and there was no difference in withdrawal rate between the treatment groups (14.38% placebo group vs. 14.90% active treatment group).",
+        "Within the most frail category (FI ≥0.35), the withdrawal rate was 21% in the active treatment group (n = 99) compared to 14% (n = 94) in the placebo group, but this was not significant (P = 0.18, χ2 test)."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "Frailty as measured by the FI was a strong predictor of stroke, total mortality, and cardiovascular events in the HYVET trial, which is in agreement with multiple analyses from observational datasets.",
+        "We found no evidence of an interaction between baseline FI and treatment with antihypertensives on risk of stroke, death from all causes, or cardiovascular events in very elderly people.",
+        "Furthermore, the burden of frailty amongst HYVET participants at baseline was similar to that seen in population studies.",
+        "Overall this suggests both that the HYVET population is more representative in terms of frailty than may have been supposed, and that benefits associated with blood pressure lowering treatment are accrued in both frailer and fitter older adults.",
+        "These results would imply that frailty alone should not be used as a criteria for determining whether or not the treatment of an individual aged 80 and over with an antihypertensive to lower blood pressure to a goal of <150/80 mmHg is justified.",
+        "Nevertheless, further work is required to fully characterize the benefit risk balance in this age group, with particular attention paid to the impact of any treatment adverse effects and/or a diagnosis of dementia, especially as there is epidemiological evidence to suggest that high blood pressure may not be harmful, and may even be beneficial, in the very elderly who are frail or have a functional disability.",
+        "In general, as the degree of frailty increases, so does the chance of functional impairment or mobility impairment.",
+        "Furthermore, as the associations between risk factors and adverse outcomes may differ at extreme age and in frailty subgroups, and be dependent on risk factor change over time, a more nuanced approach to the interpretation of results may be required.",
+        "However, our results must be interpreted with caution.",
+        "The number of items (at least 30) required to complete an FI meant that, of the 3,845 participants randomized, only the 2,656 (69%) who consented to complete an additional quality of life questionnaire had sufficient data.",
+        "Nevertheless, it is reassuring that those for whom an FI was not calculable differed chiefly only in relation to cognition, scoring on average one point higher on the MMSE at entry, statistically but not clinically different.",
+        "It is also possible that treatment with an anti-hypertensive may have affected participant withdrawals differentially, leading to bias in our estimate of the treatment effect.",
+        "However, we found no difference in withdrawal rate between the treatment groups (14.38% placebo group vs. 14.90% active treatment group) and even amongst the frailest participants (FI ≥0.35) the withdrawal rate was only 17% overall.",
+        "Although only 2,656 participants were available from the HYVET trial for these analyses these data still represent a significant number of older adults.",
+        "One must also be careful not to over interpret the results from the interaction models presented in Table 3 and Figure 2.",
+        "Although the estimate of the log HR decreases as FI increases for all three endpoints, the interaction term in the respective models were not significant (overall the relationship between frailty and treatment effect was not strong).",
+        "Furthermore, the wider CIs in the extremes are to be expected, given that very little of our data lies in the region FI <0.1 and FI >0.4 (Figure 2).",
+        "This analysis has some strengths.",
+        "In particular, the use of data from a double-blind, placebo-controlled clinical trial also allows exploration of this by randomised group providing a more robust finding that would be possible from observational data alone.",
+        "The similarity of the FI at baseline with large observational datasets supports the potential applicability of the results.",
+        "As far as the authors know, this is the first time the FI has been used in analysing the results of a clinical trial, particularly a hypertensive very elderly group.",
+        "Although only 69% of the randomized patients were included, this still constitutes a significant number within the literature base for this age group."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "Our analyses show that in the HYVET study participants there was no evidence of an interaction between treatment effect and frailty.",
+        "Both the frailer and the fitter older adults with hypertension appeared to gain from treatment.",
+        "Further work in is needed to confirm these findings in other similar datasets and to explore whether antihypertensive treatment modifies frailty as measured by the FI.",
+        "Additionally, examining this more holistically, looking at impact of treatment over time, would be of additional benefit and is motivating further research by our group."
+      ]
+    },
+    {
+      "name": "Ethical approval",
+      "sentences": [
+        "All appropriate ethical and regulatory permissions were obtained.",
+        "This included approval in all participating countries by national drug or healthcare agencies, national ethics committees, and where required local ethical committees.",
+        "The documentation is therefore large and complex.",
+        "Full copies are archived by Imperial College London.",
+        "HYVET was approved in the UK by the Multi-Centre Research Ethics Committee for Wales (MREC 98/9/16)."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC4404571",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

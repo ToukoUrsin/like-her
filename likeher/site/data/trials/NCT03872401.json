@@ -1,0 +1,192 @@
+{
+ "nct": "NCT03872401",
+ "acronym": "VESALIUS-CV",
+ "title": "Effect of Evolocumab in Patients at High Cardiovascular Risk Without Prior Myocardial Infarction or Stroke",
+ "official_title": "A Double-blind, Randomized, Placebo-controlled, Multicenter Study to Evaluate the Impact of Evolocumab on Major Cardiovascular Events in Patients at High Cardiovascular Risk Without Prior Myocardial Infarction or Stroke",
+ "drugs": [
+  "evolocumab"
+ ],
+ "comparator": "Placebo",
+ "condition": "Coronary Heart Disease (CHD)",
+ "enrollment": 12301,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2025-07-25",
+ "sponsor": "Amgen",
+ "registry_url": "https://clinicaltrials.gov/study/NCT03872401",
+ "eligibility_text": "Inclusion criteria:\n\n* Age: Adult participants ≥ 50 (men) or ≥ 55 (women) to ˂ 80 years of age (either sex) and meeting lipid criteria.\n* Lipid Criteria: Low-density lipoprotein cholesterol (LDL-C) ≥ 90 mg/dL (≥ 2.3 mmol/L) or non high-density lipoprotein cholesterol (non-HDL)-C ≥ 120 mg/dL (≥ 3.1 mmol/L), or apolipoprotein B ≥ 80 mg/dL (≥ 1.56 µmol/L).\n\n  3.Diagnostic evidence of at least one of the following (A-D) at screening:\n\nA.Significant coronary artery disease (CAD) meeting at least 1 of the following criteria:\n\n* History of coronary revascularization with multi-vessel coronary disease as evidenced by any of the following:\n\n  1. percutaneous coronary intervention (PCI) of 2 or more vessels, including branch arteries,\n  2. PCI or coronary artery bypass grafting (CABG) with residual 50% stenosis in a separate, unrevascularized vessel, or\n  3. multi-vessel CABG 5 years or more prior to screening.\n* Significant coronary disease without prior revascularization as evidenced by either a ≥70% stenosis of at least 1 coronary artery, ≥50% stenosis of 2 or more coronary arteries, or ≥50% stenosis of the left main coronary artery.\n* known coronary artery calcium score ≥100 in participants without a coronary artery revascularization prior to randomization.\n\nB. Significant atherosclerotic cerebrovascular disease meeting at least 1 of the following criteria:\n\n* prior transient ischemic attack with ≥50% carotid stenosis.\n* internal or external carotid artery stenosis of ≥70% or 2 or more ≥50% stenoses.\n* prior internal or external carotid artery revascularization.\n\nC. Significant peripheral arterial disease meeting at least 1 of the following criteria:\n\n* ≥50% stenosis in a limb artery.\n* history of abdominal aorta treatment (percutaneous and surgical) due to atherosclerotic disease.\n* ankle brachial index (ABI) <0.85.\n\nD. Diabetes mellitus with at least 1 of the following:\n\n* known microvascular disease, defined by diabetic nephropathy or treated retinopathy. Diabetic nephropathy defined as persistent microalbuminuria (urinary albumin to creatinine ratio ≥30mg/g) and/or persistent estimated glomerular filtration rate (eGFR) <60 mL/min/1.73 m^2 that is not reversible due to an acute illness.\n* chronic daily treatment with an intermediate or long-acting insulin.\n* diabetes diagnosis ≥10 years ago.\n\n  •At least 1 of the following 1 high-risk criteria (most recent lab values within 6 months prior to screening, as applicable):\n* Polyvascular disease, defined as coronary, carotid, or peripheral artery stenosis ≥50% in a second distinct vascular location in a participant with coronary, cerebral or peripheral arterial disease (A, B, or C above).\n* Presence of either diabetes mellitus or metabolic syndrome in a participant with coronary, cerebral, or peripheral artery disease (A, B, or C above).\n* At least 1 coronary, carotid, or peripheral artery residual stenosis of ≥50% in a participant with diabetes meeting inclusion criterion (D above).\n* LDL-C ≥130 mg/dL (≥3.36 mmol/L), OR non-HDL-C ≥160 mg/dL (≥4.14 mmol/L), OR apolipoprotein B ≥120 mg/dL (2.3 µmol/L) if available.\n* Lipoprotein (a) >125 nmol/L (50 mg/dL).\n* Known familial hypercholesterolemia.\n* Family history of premature coronary artery disease defined as an MI or CABG in the participant's father or brother at age <55 years or an MI or CABG in the participant's mother or sister at age <60 years.\n* High sensitive c-reactive protein (hsCRP) ≥3.0 mg/L in the absence of an acute illness.\n* Current tobacco use.\n\n  -≥65 years of age.\n* Menopause before 40 years of age.\n* eGFR 15 to <45 mL/min/1.73 m^2.\n* Coronary artery calcification score ≥300 in a participant without a coronary revascularization prior to randomization.\n\nExclusion criteria\n\n* MI or stroke prior to randomization.\n* CABG ˂ 3 months prior to screening.\n* eGFR ˂ 15 mL/min/1.73 m^2.\n* Uncontrolled or recurrent ventricular tachycardia in the absence of an implantable-cardioverter defibrillator.\n* Atrial fibrillation or atrial flutter not on anticoagulation therapy (vitamin K antagonist, heparin, low molecular weight heparin, fondaparinux,or non-Vitamin K antagonist oral anticoagulant).\n* Triglycerides ≥ 500 mg/dL (5.7 mmol/L) measured up to 3 months prior to screening. The most recent results must be used.\n* Last measured left-ventricular ejection fraction ˂ 30% or New York Heart Association (NYHA) Functional Class III/IV.\n* Planned arterial revascularization.",
+ "registry_ages": {
+  "min": "50 Years",
+  "max": "79 Years"
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 65.4,
+  "sd": 6.9,
+  "bands": [],
+  "of": 12257,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": false,
+  "source": null,
+  "rules_added": 0
+ },
+ "rules": [
+  {
+   "quote": "≥ 50 (men)",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 50,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03872401",
+   "verified": true,
+   "id": "NCT03872401-r1",
+   "when": {
+    "field": "sex",
+    "value": "male"
+   },
+   "plain": "took only men aged 50 or older",
+   "clause_fix": "age floor differs by sex; the women's floor was dropped"
+  },
+  {
+   "id": "NCT03872401-r7",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 55,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03872401",
+   "quote": "Age: Adult participants ≥ 50 (men) or ≥ 55 (women) to ˂ 80 years of age (either sex) and meeting lipid criteria.",
+   "when": {
+    "field": "sex",
+    "value": "female"
+   },
+   "plain": "took only women aged 55 or older",
+   "verified": true,
+   "clause_fix": "the women's age floor",
+   "added_by_clause_audit": true
+  },
+  {
+   "quote": "Age: Adult participants ≥ 50 (men) or ≥ 55 (women) to ˂ 80 years of age (either sex) and meeting lipid criteria.",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<",
+   "value": 80,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03872401",
+   "verified": true,
+   "id": "NCT03872401-r2",
+   "quote_short": "˂ 80 years of age",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "eGFR ˂ 15 mL/min/1.73 m^2",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 15,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03872401",
+   "verified": true,
+   "id": "NCT03872401-r3"
+  },
+  {
+   "quote": "MI or stroke prior to randomization",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03872401",
+   "verified": true,
+   "id": "NCT03872401-r4"
+  },
+  {
+   "quote": "MI or stroke prior to randomization",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT03872401",
+   "verified": true,
+   "id": "NCT03872401-r5"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": "<=",
+   "value": 79,
+   "unit": "years",
+   "quote": "79 Years",
+   "source": "registry",
+   "source_field": "maximumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT03872401",
+   "verified": true,
+   "id": "NCT03872401-r6"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T15:26:39Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "ascvd",
+  "label": "heart or artery disease, or high risk of it",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with medical evidence at screening of at least one of the listed qualifying conditions (A to D).",
+  "quote": "Diagnostic evidence of at least one of the following (A-D) at screening:",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT03872401",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 12301,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 12257,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 12,257, not 12,301."
+ },
+ "finished": {
+  "year": 2025,
+  "date": "2025-07-25",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

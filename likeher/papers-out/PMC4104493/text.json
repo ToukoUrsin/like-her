@@ -1,0 +1,266 @@
+{
+  "title": "Efficacy and safety of apixaban compared with warfarin according to age for stroke prevention in atrial fibrillation: observations from the ARISTOTLE trial",
+  "authors": [
+    "Sigrun Halvorsen",
+    "Dan Atar",
+    "Hongqiu Yang",
+    "Raffaele De Caterina",
+    "Cetin Erol",
+    "David Garcia",
+    "Christopher B. Granger",
+    "Michael Hanna",
+    "Claes Held",
+    "Steen Husted",
+    "Elaine M. Hylek",
+    "Petr Jansky",
+    "Renato D. Lopes",
+    "Witold Ruzyllo",
+    "Laine Thomas",
+    "Lars Wallentin"
+  ],
+  "journal": "European Heart Journal",
+  "year": "2014",
+  "ids": {
+    "pmcid": "PMC4104493",
+    "pmid": "24561548",
+    "doi": "10.1093/eurheartj/ehu046"
+  },
+  "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+  "abstract": "AimsThe risk of stroke in patients with atrial fibrillation (AF) increases with age. In the ARISTOTLE trial, apixaban when compared with warfarin reduced the rate of stroke, death, and bleeding. We evaluated these outcomes in relation to patient age.Methods and resultsA total of 18 201 patients with AF and a raised risk of stroke were randomized to warfarin or apixaban 5 mg b.d. with dose reduction to 2.5 mg b.d. or placebo in 831 patients with ≥2 of the following criteria: age ≥80 years, body weight ≤60 kg, or creatinine ≥133 μmol/L. We used Cox models to compare outcomes in relation to patient age during 1.8 years median follow-up. Of the trial population, 30% were <65 years, 39% were 65 to <75, and 31% were ≥75 years. The rates of stroke, all-cause death, and major bleeding were higher in the older age groups (P < 0.001 for all). Apixaban was more effective than warfarin in preventing stroke and reducing mortality across all age groups, and associated with less major bleeding, less total bleeding, and less intracranial haemorrhage regardless of age (P interaction >0.11 for all). Results were also consistent for the 13% of patients ≥80 years. No significant interaction with apixaban dose was found with respect to treatment effect on major outcomes.ConclusionThe benefits of apixaban vs. warfarin were consistent in patients with AF regardless of age. Owing to the higher risk at older age, the absolute benefits of apixaban were greater in the elderly.",
+  "sections": [
+    {
+      "name": "Aims",
+      "sentences": [
+        "The risk of stroke in patients with atrial fibrillation (AF) increases with age.",
+        "In the ARISTOTLE trial, apixaban when compared with warfarin reduced the rate of stroke, death, and bleeding.",
+        "We evaluated these outcomes in relation to patient age."
+      ]
+    },
+    {
+      "name": "Methods and results",
+      "sentences": [
+        "A total of 18 201 patients with AF and a raised risk of stroke were randomized to warfarin or apixaban 5 mg b.d. with dose reduction to 2.5 mg b.d. or placebo in 831 patients with ≥2 of the following criteria: age ≥80 years, body weight ≤60 kg, or creatinine ≥133 μmol/L. We used Cox models to compare outcomes in relation to patient age during 1.8 years median follow-up.",
+        "Of the trial population, 30% were <65 years, 39% were 65 to <75, and 31% were ≥75 years.",
+        "The rates of stroke, all-cause death, and major bleeding were higher in the older age groups (P < 0.001 for all).",
+        "Apixaban was more effective than warfarin in preventing stroke and reducing mortality across all age groups, and associated with less major bleeding, less total bleeding, and less intracranial haemorrhage regardless of age (P interaction >0.11 for all).",
+        "Results were also consistent for the 13% of patients ≥80 years.",
+        "No significant interaction with apixaban dose was found with respect to treatment effect on major outcomes."
+      ]
+    },
+    {
+      "name": "Conclusion",
+      "sentences": [
+        "The benefits of apixaban vs. warfarin were consistent in patients with AF regardless of age.",
+        "Owing to the higher risk at older age, the absolute benefits of apixaban were greater in the elderly."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "sentences": [
+        "The prevalence of atrial fibrillation (AF) increases with age, from ∼0.5% at 40–50 years, to ∼10% or more at 80 years.",
+        "Patients with AF are at increased risk of stroke, and the annual stroke risk in AF patients is increasing with age.",
+        "Warfarin and other vitamin K antagonists are effective treatments, reducing the risk of stroke by about two-thirds, but their use is limited by a narrow therapeutic range, drug and food interactions, the need for coagulation monitoring, and the risk of bleeding.",
+        "The risk of bleeding including intracranial haemorrhage (ICH) increases with age, and as such is a variable in the HASBLED bleeding risk score (assigning one point each for hypertension, abnormal renal/liver function, stroke, bleeding history or predisposition, labile international normalized ratio (INR), elderly >65 years, drugs/alcohol concomitantly).",
+        "These limitations contribute to the underuse of warfarin in AF patients, observed particularly in the older age group.",
+        "Recently, compared with warfarin, novel oral anticoagulants have been shown to be at least as good at reducing stroke and result in lower rate of ICH, with less drug and food interactions and no need for coagulation monitoring.",
+        "The Apixaban for Reduction in Stroke and Other Thromboembolic Events in Atrial Fibrillation (ARISTOTLE) trial compared apixaban (a novel oral direct factor Xa inhibitor) with warfarin for the prevention of stroke or systemic embolism in patients with AF and at least one additional risk factor for stroke.",
+        "The study demonstrated that apixaban 5 mg twice daily compared with warfarin was associated with a lower risk of stroke or systemic embolism, caused less bleeding including ICH, and resulted in lower mortality.",
+        "In this pre-specified subgroup analysis of the ARISTOTLE trial, we assessed the efficacy and safety of apixaban compared with warfarin according to age."
+      ]
+    },
+    {
+      "name": "Patients and study design",
+      "sentences": [
+        "The details of the ARISTOTLE trial have been published previously.",
+        "In brief, this double-blind, randomized trial enrolled patients with AF or atrial flutter and at least one CHADS2 risk factor for stroke or systemic embolism (cardiac failure, hypertension, age 75 years or older, and diabetes are assigned 1 point each and previous stroke or TIA is assigned 2 points) at 1034 clinical sites in 39 countries between 19 December 2006, and 2 April 2010.",
+        "Patients were randomly assigned (1:1) to apixaban or dose-adjusted warfarin (target INR 2.0–3.0) by a 24 h central computerized and interactive voice-response system.",
+        "The apixaban dose was 5 mg twice daily, or 2.5 mg twice daily for patients with two or more of the following factors: age ≥80 years, bodyweight ≤60 kg, serum creatinine ≥133 μmol/L (≥1.5 mg/dL).",
+        "Randomization was stratified according to whether patients had received warfarin previously and according to clinical site.",
+        "Patients with a previous ICH or any stroke within 7 days before random assignment were excluded.",
+        "Concomitant use of aspirin (≤165 mg/day) was allowed, but dual antiplatelet therapy with aspirin plus clopidogrel was not allowed at study entry.",
+        "If the need for dual antiplatelet therapy arose later, it was allowed.",
+        "The median duration of follow-up was 1.8 years (IQR 1.4–2.3).",
+        "Ethics committee approval was obtained for all investigational sites, and all patients gave written informed consent.",
+        "ARISTOTLE was registered with ClinicalTrials.gov, number NCT00412984."
+      ]
+    },
+    {
+      "name": "Study outcomes",
+      "sentences": [
+        "The primary efficacy outcome was stroke or systemic embolism.",
+        "The key secondary outcome was all-cause death.",
+        "The primary and secondary efficacy analyses included all patients who were randomly assigned (intention-to-treat population).",
+        "The primary safety outcome was International Society on Thrombosis and Haemostasis major bleeding.",
+        "Other secondary safety outcomes were intracranial and total bleeding.",
+        "A clinical events committee adjudicated the primary and secondary efficacy and safety outcomes on the basis of pre-specified criteria."
+      ]
+    },
+    {
+      "name": "Statistical analysis",
+      "sentences": [
+        "To address the primary hypothesis of effect modification according to age, we tested for an interaction between continuous age and treatment in a Cox proportional hazards model for outcome, fit using restricted cubic splines for age to allow non-linear relationship.",
+        "Age was considered as a continuous variable to capture the most complete and accurate information contained in the variable.",
+        "The efficacy analyses (stroke or systemic embolism, and mortality) included all randomly assigned patients (intention to treat) and all events from the time of randomization until the efficacy cut-off date (predefined as 30 January 2011).",
+        "The safety (bleeding) analyses included all patients who received at least one dose of study drug and included all events from the first dose of study drug until 2 days after the last dose.",
+        "To simplify the description of patient characteristics and outcomes, patients were arranged into three pre-specified age categories (<65 years, 65 to <75 years, and ≥75 years).",
+        "In a supplementary analysis, we also tested for an interaction between categorical age and treatment.",
+        "The efficacy and safety of apixaban vs. warfarin are presented as hazard ratios (HRs) with 95% confidence intervals (CIs) for each age category.",
+        "Continuous variables are reported as means and standard deviations (SD), and between-group comparisons tested by ANOVA for normally distributed data and the Wilcoxon rank sum test for data that were not normally distributed.",
+        "Categorical variables are reported as numbers and percentages, and compared across groups by Chi-square tests or Fisher's exact tests, as appropriate.",
+        "Kaplan–Meier curves were created to illustrate the event rates according to age categories over time.",
+        "Additionally, age was included in a Cox proportional hazard model to study outcomes in relation to patient age, irrespective of study drug assignment.",
+        "The overall P-values were calculated using age as a continuous variable, fit using restricted cubic splines to allow for non-linear relationship.",
+        "The analyses were repeated after adjustment for the following baseline characteristics: systolic blood pressure, body weight, body mass index, smoking, history of myocardial infarction, clinically relevant spontaneous bleeding, fall within previous year, type of AF, prior use of vitamin-K antagonists, prior stroke, TIA or systemic embolism, prior heart failure or reduced left ventricular ejection fraction, diabetes, hypertension, and renal function based on creatinine clearance.",
+        "All analyses were performed using the SAS software, version 9.1 (SAS Institute Inc., Cary, NC, USA).",
+        "A two-sided P-value of <0.05 was considered statistically significant."
+      ]
+    },
+    {
+      "name": "Patient characteristics",
+      "sentences": [
+        "Of the 18 201 patients enrolled in the ARISTOTLE trial, 5471 (30%) were <65 years of age, 7052 (39%) were 65 to <75 years of age, and 5678 (31%) were ≥75 years of age.",
+        "The youngest patient was 19 years old and the oldest patient 100 years old.",
+        "A total of 2436 patients were ≥80 years of age (13% of the total population); 2352 octagenarians and 84 nonagenarians.",
+        "Baseline characteristics of patients according to age category are shown in Table 1.",
+        "Patients 75 years or older of age were more likely to be female, have prior stroke, prior bleeding, or impaired renal function, but less likely to have a history of congestive heart failure or diabetes.",
+        "CHADS2 score was ≥3 in 20.1% of patients aged <65 years vs. 48.5% of patients ≥75 years.",
+        "A HAS-BLED score of ≥3 was found in only 5.3% of patients <65 years of age, compared with 27.9% of patients 65–74 years and 33.7% of patients ≥75 of age.",
+        "A reduced dose of apixaban 2.5 mg twice daily or placebo was administered in 19 patients <65 years of age, 22 patients 65–74 years, and in 790 patients ≥75 years of age (13.9% of patients ≥75 years).",
+        "Most of these patients were ≥80 years of age (n = 766, 31% of patients ≥80 years).",
+        "In patients receiving warfarin, the median TTR was lower in the younger compared with the older patient group [64.8% (50.1, 75.1) for age <65 and 67.2% (53.7, 77.4) for age ≥75; P < 0.0001]; however, the numerical difference was small (<3%).",
+        "Excluding patients who died, more elderly patients discontinued study drug before the end of the study [1067 (20.2%) of 5290 patients <65 years, 1483 (21.8%) of 6792 patients aged 65–74 years, and 1496 (27.9%) of 5361 patients ≥75 years of age; P < 0.0001]."
+      ]
+    },
+    {
+      "name": "Outcomes according to age",
+      "sentences": [
+        "Examining the entire population irrespective of study drug assignment, older patients were at higher risk of all cardiovascular events during the trial (Figure 1).",
+        "The annualized stroke or systemic embolism rate was 0.93% in patients <65 years, 1.49% in patients 65–74 years of age, and 1.86% in patients ≥75 years of age (Table 2).",
+        "All-cause mortality also increased with age: 2.65% per year in patients <65 year, 3.06% in patients 65–74 years, and 5.69% per year in patients ≥75 years (P < 0.0001).",
+        "The incidence of cardiovascular death increased from 1.63% per year in patients <65 years of age to 2.75% per year in patients ≥75 years (P < 0.0001).",
+        "Major bleeding occurred in 1.34, 2.40, and 4.24% of patients per year in the age groups <65, 65–74, and ≥75 years, respectively (HR of patients ≥75 years compared with patients <65 years, 3.13; 95% CI 2.56 –3.83, P < 0.0001).",
+        "The rate of ICH also increased with age: 0.33, 0.53, and 0.85% of patients per year in the respective age groups (P < 0.0001).",
+        "After adjustments for baseline characteristics, the rates per year of all-cause mortality, major bleeding, and net clinical events still increased significantly with age However, after adjustment for covariates, the significance was lost for the increase in rate of stroke with chronological age (P = 0.10) (Table 2)."
+      ]
+    },
+    {
+      "name": "Efficacy and safety of apixaban vs. warfarin according to age",
+      "sentences": [
+        "The effect of apixaban compared with warfarin on major study outcomes according to age is shown in Figure 2.",
+        "Apixaban was more effective than warfarin in reducing stroke or systemic embolism with a consistent effect across age groups (interaction with continuous age, P = 0.11).",
+        "Analysis of all-cause mortality in relation to age revealed no significant interaction with age on the effect of apixaban vs. warfarin on mortality (interaction with continuous age, P = 0.43) (Figure 2).",
+        "Apixaban reduced the rate of major bleeding compared with warfarin with a consistent treatment effect across age groups (interaction with continuous age, P = 0.63).",
+        "Treatment with apixaban compared with warfarin reduced the rate of ICH in patients 65–74 years (HR 0.35, 95% CI 0.20–0.60), as well as in patients ≥75 years of age (HR 0.34, CI 0.20–0.57).",
+        "In patients <65 years of age, the numbers of ICHs were very low in both groups (0.31% for apixaban vs. 0.35% for warfarin per year, HR 0.87, 95% CI 0.43–1.74).",
+        "No significant interaction with age on the effect of apixaban vs. warfarin on ICH was found (interaction with continuous age, P = 0.20).",
+        "Apixaban also reduced the rate of fatal bleeding or fatal haemorrhagic stroke compared with warfarin across age groups [0.22% per year with warfarin vs. 0.05% per year with apixaban in patients 65–74 years (HR 0.23, CI 0.07–0.80); 0.41% per year vs. 0.13% per year in patients ≥75 years (HR 0.33, CI 0.13–0.82)] (interaction with continuous age, P = 0.23).",
+        "Treatment with apixaban reduced the risk of net clinical events compared with warfarin in a consistent way across age groups (interaction with continuous age, P = 0.18).",
+        "Even after adjusting for baseline differences, there was no evidence of a differential treatment effect according to age for any of the efficacy or safety outcomes, nor for net clinical events (data not shown).",
+        "The results were consistent also in patients ≥80 years of age (n = 2436): stroke or systemic embolism was reduced from 1.9% per year with warfarin to 1.53% per year with apixaban (HR 0.81, 95% CI 0.51–1.29), major bleeding from 5.41% per year with warfarin to 3.55% per year with apixaban (HR 0.66, 95% CI 0.48–0.90), and ICH from 1.32% per year with warfarin to 0.47% per year with apixaban (HR 0.36, 95% CI 0.17–0.77).",
+        "When testing for an interaction between categorical age and treatment, similar results were found without any significant interactions, except for an interaction of borderline significance on net clinical benefit (interaction with categorical age, P = 0.042)."
+      ]
+    },
+    {
+      "name": "Treatment effect in subgroups of patients ≥75 years of age",
+      "sentences": [
+        "Most patients ≥75 years of age (89%) had impaired renal function (Table 1).",
+        "The occurrence of stroke or systemic embolism and major bleeding in the elderly in relation to renal function is shown in Table 3.",
+        "The benefits of apixaban compared with warfarin were consistent across the range of estimated glomerular filtration rate (GFR), also in the elderly.",
+        "In patients ≥75 years of age, 2288 patients were warfarin naïve (40%).",
+        "In this group, stroke or systemic embolism occurred in 1.95% per year with apixaban and 2.58% per year with warfarin (HR 0.75, CI 0.50–1.14), while major bleeding occurred in 3.74% per year with apixaban vs. 4.86% per year with warfarin (HR 0.77, CI 0.56–1.06).",
+        "No significant interaction with warfarin experience on the effect of apixaban vs. warfarin was found.",
+        "In patients ≥75 years of age and low predicted individual TTR (<66%) (n = 2406), stroke or systemic embolism occurred in 2.24% per year with apixaban vs. 3.26% per year with warfarin (HR 0.69, CI 0.47–1.00), whereas in patients with high predicted TTR (≥66%), the rate was 1.09% per year with apixaban vs. 1.45% per year with warfarin (HR 0.75, CI 0.48–1.18) (interaction P = 0.75).",
+        "In patients with low predicted TTR, major bleeding occurred in 2.80% per year with apixaban vs. 5.8% per year with warfarin (HR 0.49, CI 0.35–0.68), whereas in patients with high predicted TTR, major bleeding occurred in 3.71% per year with apixaban vs. 4.77% per year with warfarin (HR 0.77, CI 0.59–1.01).",
+        "The reduction in major bleeding with apixaban vs. warfarin appeared to be greater in elderly patients with low vs. high predicted TTR (interaction P = 0.029).",
+        "In patients ≥75 years administered a reduced apixaban dose 2.5 mg twice daily or placebo (n = 790), stroke, or systemic embolism occurred in 1.65% per year with apixaban and 3.13% per year with warfarin (HR 0.52, CI 0.25–1.08).",
+        "For the 5 mg dose, the primary outcome occurred in 1.54% per year with apixaban vs. 2.05% per year with warfarin (HR 0.75, CI 0.55–1.03).",
+        "For the 2.5 mg dose, major bleeding occurred in 3.29% per year with apixaban vs. 6.54% per year with warfarin (HR 0.55, CI 0.31–0.94), and for the 5 mg dose, in 3.21% per year with apixaban vs. 5.00% per year with warfarin (HR 0.66, CI 0.53–0.83).",
+        "No significant interactions were found among treatment and dose, neither when studying patients ≥age 75 (Figure 3), nor when studying the full cohort of subjects who received the reduced dose of apixaban."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "sentences": [
+        "These observations from the ARISTOTLE study show that the risk of stroke, death, and major bleeding increases significantly with age, and that apixaban compared with warfarin reduces these outcomes in a consistent manner regardless of age, including in the group at least 80 years of age.",
+        "As the absolute risks were higher in the older patient groups, the lack of interaction between treatment and age implies that the absolute benefits of apixaban were greater in the older population.",
+        "Previous studies have shown that anticoagulation treatment with warfarin is superior to antiplatelet treatment with aspirin for stroke prevention in patients with AF, even in the elderly.",
+        "However, the risk of ICH, the numerous food and drug interactions, and the need for regular monitoring and dose adjustments complicate the long-term use of these drugs and render treatment with these agents problematic especially in the elderly.",
+        "The development of new oral anticoagulants, at least as effective and safer than warfarin, with no requirement for routine coagulation monitoring and with less interactions than warfarin, is particularly attractive for the older patient group.",
+        "In this study, apixaban was shown to be superior to warfarin with respect to stroke prevention, bleeding complications, and mortality, with consistency across all age groups.",
+        "The superiority of apixaban vs. warfarin was shown to be consistent even in patients ≥80 years.",
+        "Taken together with the lack of need for coagulation monitoring and the few drug interactions, apixaban appears to be an attractive alternative for elderly patients with AF.",
+        "The dose of apixaban or placebo was reduced from 5 mg twice daily to 2.5 mg twice daily in 831 patients with two or more of the following factors: age ≥80 years, bodyweight ≤60 kg, and serum creatinine ≥133 μmol/L (≥1.5 mg/dL).",
+        "Most of the patients receiving the reduced dose were ≥75 years old (n = 790).",
+        "Target INR was kept at 2.0–3.0 in all patient groups according to current guidelines.",
+        "The reduced dose was associated with a similar reduction in stroke and major bleeding as the normal dose of 5 mg twice daily, confirming that this was an appropriate dose in this high-risk group of patients.",
+        "As has been shown previously, when compared with warfarin, apixaban treatment reduced the rate of stroke, death, and major bleeding regardless of renal function.",
+        "In this study, we have shown that this also applies for the subgroup of patients ≥75 years: apixaban was superior to warfarin across the range of estimated GFR, with no significant interaction between the treatment effect and the level of renal dysfunction.",
+        "This is a very important finding, since a large proportion of elderly patients have impaired renal function.",
+        "The superiority of apixaban in this high-risk population, both with respect to efficacy and safety, makes apixaban an attractive and safe choice in this patient group.",
+        "It has recently been shown that warfarin naive patients responded to treatment similarly to those who were warfarin experienced, and that the rates of stroke, major bleeding, and mortality were consistently lower with apixaban than with warfarin across the range of centres' and patients' predicted quality of INR control.",
+        "Our data confirm these findings in patients ≥75 years of age.",
+        "In these elderly patients, a greater reduction in major bleeding with apixaban vs. warfarin was seen in patients with low vs. high estimated TTR levels.",
+        "As this was a subgroup analysis of a subgroup, this finding should be interpreted with caution.",
+        "Another trial with apixaban, the AVERROES trial comparing apixaban with aspirin in patients with AF unsuitable for warfarin, was prematurely terminated because of a 50% reduction in the rate of stroke without any differences in major bleeding.",
+        "The superiority of apixaban when compared with aspirin with respect to the primary efficacy outcome and with respect to major bleeding was consistent among patients aged <65, 65–74, and ≥75 years.",
+        "Of note, the lack of interaction between treatment and age in studies with apixaban is in contrast to the findings in the RELY trial investigating the effect of dabigatran compared with warfarin for stroke prevention in AF.",
+        "In this trial, there was a highly significant interaction between treatment and age for major bleeding.",
+        "Both doses of dabigatran compared with warfarin were associated with lower risks of major bleeding in patients aged <75 years, but similar risk (110 mg dose) or higher risk (150 mg dose) of major bleeding in those aged ≥75 years.",
+        "This marked interaction between treatment and age eventually resulted in a recommendation of dose reduction in all patients ≥80 years.",
+        "In the ROCKET study investigating another factor Xa inhibitor (rivaroxaban) for stroke prevention in AF, the treatment effects were non-inferior to warfarin for both the primary outcome and major bleeding, but the rate of ICH was reduced.",
+        "No interaction was found between treatment and age group (<75 vs. ≥75 years) for the primary outcome (ITT), nor for major and non-major clinically relevant bleeding while on treatment.",
+        "It may seem as if the safety of the factor Xa inhibitors is less dependent on age.",
+        "This might be related to less dependence on renal function for the elimination of these agents when compared with dabigatran, or other unknown factors.",
+        "In this study, the rate per year of stroke, death, and major bleeding increased significantly with age as expected from previous studies.",
+        "However, after adjusting for all baseline characteristics, the significance was lost for the increase in stroke rate with age (P = 0.10).",
+        "We know that age comes with all sorts of comorbidities, but whether age is important above and beyond all these comorbidities is not known for sure.",
+        "Our finding that age per se, after adjustments, turned out non-significant with respect to stroke, suggests that it is not the chronological age, but rather the biological age that matters.",
+        "However, this finding needs to be confirmed in another study.",
+        "In a supplementary analysis, using age as a categorical variable, there was an interaction of borderline significance with respect to net clinical benefit, demonstrating that when compared with warfarin, patients 65 years of age or older treated with apixaban seemed to have a greater treatment effect than patients less than 65 years of age, in whom net clinical benefit was neutral.",
+        "However, our primary analysis was analysing age as a continuous variable that provides more complete and robust information, and this analysis showed no significant interaction.",
+        "This study has several limitations.",
+        "One important drawback is the fact that it is a subgroup analysis, although pre-specified, of a trial that comprised all age groups.",
+        "Another limitation pertains to the relatively low number of very old patients (2436 patients were ≥80 years of age).",
+        "A selection bias towards more healthy patients being included in the study is likely, especially among the elderly.",
+        "However, 49% of patients ≥75 years had CHADS2 score ≥3, 89% had impaired renal function, and their mortality per year was 5.7% (Figure 1, Table 2), showing that this was really a high risk group of patients."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "sentences": [
+        "This analysis of the ARISTOTLE trial shows that the benefits of apixaban vs. warfarin in reducing stroke or systemic embolism, causing less bleeding and decreasing mortality were consistent in patients with AF regardless of age, with an even greater absolute benefit with increasing age.",
+        "In light of these data, apixaban was demonstrated to be very attractive for stroke prevention in AF across the spectrum of age, and particularly for the elderly."
+      ]
+    },
+    {
+      "name": "Funding",
+      "sentences": [
+        "The ARISTOTLE trial was funded by Bristol-Myers Squibb and Pfizer.",
+        "The authors had full access to the data and take responsibility for its integrity.",
+        "All authors have read and agreed to the article as written.",
+        "Funding to pay the Open Access publication charges for this article was provided by the University of Oslo.",
+        "Conflict of interest: S.H. reports receiving lecture fees from Astra Zeneca, Bayer, Boehringer Ingelheim, Bristol-Myers Squibb, Lilly, Schering-Plough/Merck, and consulting fees from Bayer, Bristol-Myers Squibb and Lilly.",
+        "D.A. reports honoraria from Boehringer-Ingelheim, Bristol Myers Squibb, Pfizer, Bayer, and Nycomed-Takeda.",
+        "H.Y. reports no conflict of interest.",
+        "R.D.C. reports being Steering Committee member, National Coordinator for Italy, and Co-author of APPRAISE-2, ARISTOTLE, AVERROES.",
+        "Co-author of ESC Guidelines on Atrial Fibrillation.",
+        "Fees, honoraria, and research funding from Sanofi-Aventis, Boehringer Ingelheim, Bayer, BMS/Pfizer, Daiichi-Sankyo.",
+        "C.E. reports no conflict of interest.",
+        "D.G. reports being consultant for Bristol Meyers Squibb, Pfizer, CSL Behring, Daiichi Sankyo, Ortho McNeil Janssen, Boehringer Ingelheim.",
+        "C.B.G. reports grants from Boehringer Ingelheim, Bristol Myers Squibb, Glaxo SmithKline, Medtronic Foundation, Merck & Co., Pfizer, Sanofi-Aventis, Takeda, the Medicine's Company; consulting fees from Boehringer Ingelheim, Bristol Myers Squibb, Glaxo SmithKline, Hoffmann-La Roche, Novartis Pharmaceutical Company, Lilly, Pfizer, Sanofi-Aventis, Takeda, the Medicine's Company, Astra Zeneca.",
+        "M.H. reports being an employee of Bristol-Myers Squibb and receiving stock as a part of compensation.",
+        "C.H. reports institutional research grants from AstraZeneca, Merck, GlaxoSmithKline, Roche, and Bristol-Myers Squibb and being an advisory board member for AstraZeneca, Honoraria from AstraZeneca.",
+        "S.H. reports being an advisory board member for AstraZeneca, Bristol-Myers Squibb, Pfizer, and Bayer; research support from GlaxoSmithKline, Pfizer, and Sanofi-Aventis.",
+        "E.H. reports consulting fees, travel support, and Adjudication Committee member for Bristol-Myers Squibb, Daiichi Sankyo, Merck, Ortho-McNeil, Johnson & Johnson, and Pfizer, lecture fees from Boehringer-Ingelheim.",
+        "P.J. reports no conflict of interests.",
+        "R.L. reports grants from Bristol-Myers Squibb, AstraZeneca, Boehringer Ingelheim, DaiichiSankyo and consulting fees from Bristol-Myers Squibb, Pfizer, Bayer, and Janssen Research & Development, L.L.C. W.R. reports being steering committee member for Bristol-Myers Squibb/Pfizer.",
+        "L.T. reports no conflict of interests.",
+        "L.W. reports research grants from AstraZeneca, Merck & Co., Boehringer-Ingelheim, Bristol-Myers Squibb/Pfizer, GlaxoSmithKline; consultant for Merck & Co., Regado Biosciences, Evolva, Portola, C.S.L. Behring, Athera Biotechnologies, Boehringer-Ingelheim, AstraZeneca, GlaxoSmithKline, and Bristol-Myers Squibb/Pfizer; lecture fees from AstraZeneca, Boehringer-Ingelheim, Bristol-Myers Squibb/Pfizer, GlaxoSmithKline, and Merck & Co.; honoraria from Boehringer Ingelheim, AstraZeneca, Bristol-Myers Squibb/Pfizer, GlaxoSmithKline, and Merck & Co.; travel support from AstraZeneca and Bristol-Myers Squibb/Pfizer."
+      ]
+    }
+  ],
+  "textKind": "full",
+  "source": "https://europepmc.org/article/PMC/PMC4104493",
+  "generated": "2026-12-11",
+  "generator": "agentify-paper kit"
+}

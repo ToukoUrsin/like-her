@@ -1,0 +1,784 @@
+{
+ "checked_at": "2026-12-11T14:08:17Z",
+ "host": "28744274a40518",
+ "papers": {
+  "PMC10092219": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10092219/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 107250,
+   "sha256": "ec096659ec8ce0c7a4feb931e2c5a691e55c40223128ce05376f104771ab1c00",
+   "ms": 0
+  },
+  "PMC10463803": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10463803/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 129393,
+   "sha256": "c23158b1a7dcc07d7a190356ed895193cfef79fd194139f7a741d22e533497b4",
+   "ms": 0
+  },
+  "PMC10952937": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10952937/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 112290,
+   "sha256": "d9a31f947946306596741a7f146753c1a604e876c1b3115fd543a71d63671b41",
+   "ms": 0
+  },
+  "PMC11074069": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11074069/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 115319,
+   "sha256": "e190e7a44706642ef31410e937bf81dcb1cb1e63da7807e7bb9b72132e24f9ba",
+   "ms": 0
+  },
+  "PMC11252526": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11252526/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 71049,
+   "sha256": "5c042bb36060daf4934630b75d82a628fc012cb085e3a45d718d5c0d217780a1",
+   "ms": 0
+  },
+  "PMC12053352": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12053352/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 166152,
+   "sha256": "b5899e388b198e323b02e53318ba20b2bb38b85ee674af08505d83480ea68fb9",
+   "ms": 0
+  },
+  "PMC12332864": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12332864/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 94002,
+   "sha256": "daa268c94626eafdc759f5b7a59830109670e12f136241cd72258c74facdf982",
+   "ms": 0
+  },
+  "PMC12728728": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12728728/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 121460,
+   "sha256": "932443d7b170eb204ed6307ae320f339dafa2bcbd4ba0e9fd4f82d3902140a97",
+   "ms": 0
+  },
+  "PMC13337159": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13337159/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 141046,
+   "sha256": "e33718769029ee1262c9706e318bfc2d8ae3f28f5f5ebfe7fe4e365a6accf7d1",
+   "ms": 0
+  },
+  "PMC1769508": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1769508/fullTextXML",
+   "status": 200,
+   "bytes": 73100,
+   "sha256": "bd5b48ce0f5c7a0521b45312f2a6965a96bc3556b54e1034cb2dac183ebf7042",
+   "ms": 252605
+  },
+  "PMC3117310": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3117310/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 95344,
+   "sha256": "2621be1e0d0e43d7765aeba801488a4d728652eb0a089f4e7a3b628efeffed77",
+   "ms": 0
+  },
+  "PMC3605409": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3605409/fullTextXML",
+   "status": "HTTP Error 500: ",
+   "bytes": 0,
+   "sha256": null,
+   "ms": 227780
+  },
+  "PMC3680656": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3680656/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 100746,
+   "sha256": "50fc47db1e05eddc5c830732d3675de6c1f4f2478cdca7ffa80dfbabb5b9d40f",
+   "ms": 0
+  },
+  "PMC3896794": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3896794/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 74048,
+   "sha256": "74ac6248c1e88e3151bd6c0155d4ca7c658978aa1f84c548586fc65623bf9aef",
+   "ms": 0
+  },
+  "PMC3901347": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3901347/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 82174,
+   "sha256": "8c0a057869d45ddb35f6e06c5b2e30bb55770ea117ab5ebafd385ff04ed19732",
+   "ms": 0
+  },
+  "PMC4104493": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4104493/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 104883,
+   "sha256": "8d3605c74517f1b15ad2d8f588a42f6769301cfdab641ee6fad09d79219f7a09",
+   "ms": 0
+  },
+  "PMC4151878": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4151878/fullTextXML",
+   "status": "HTTP Error 500: ",
+   "bytes": 0,
+   "sha256": null,
+   "ms": 97513
+  },
+  "PMC4265383": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4265383/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 101592,
+   "sha256": "14dda11340bf9c9d22c92fba2fa5ac4fde97b5d50737f60fc6ada683af8c3521",
+   "ms": 0
+  },
+  "PMC4404571": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4404571/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 75523,
+   "sha256": "cc55f4057bf387e7f0a254332d04a467609f4a339cde1862204495b792f44dfd",
+   "ms": 0
+  },
+  "PMC4580720": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4580720/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 183891,
+   "sha256": "8d7a6e8a49eb6d08993e8aa8c2511c806e8c2160bf3d345db9bfc9675fe3f782",
+   "ms": 0
+  },
+  "PMC4595742": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4595742/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 112357,
+   "sha256": "144182f4c16d378bf92fc49a7c2bcf0ca96d17cfe2bf8a6be8a0a97ebfd0a818",
+   "ms": 0
+  },
+  "PMC4845271": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4845271/fullTextXML",
+   "status": "200 (fetched earlier in this check)",
+   "bytes": 89628,
+   "sha256": "c28d9806c0d76409863c1ebec147a14f49fb60ea8028c57067eb39834e1a691e",
+   "ms": 0
+  },
+  "PMC4889207": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4889207/fullTextXML",
+   "status": 200,
+   "bytes": 103815,
+   "sha256": "4c0443d817eb513698ad774831867969b38c02b72d45c6f6fbba8a31b3c8d714",
+   "ms": 59966
+  },
+  "PMC4985288": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4985288/fullTextXML",
+   "status": "The read operation timed out",
+   "bytes": 0,
+   "sha256": null,
+   "ms": 151676
+  },
+  "PMC5864139": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5864139/fullTextXML",
+   "status": 200,
+   "bytes": 64457,
+   "sha256": "81ece15ab4557ba1804c68e9d4648b2957e635e0d3de93b5e562dc3884f85963",
+   "ms": 13511
+  },
+  "PMC6064581": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6064581/fullTextXML",
+   "status": 200,
+   "bytes": 111532,
+   "sha256": "2bd9f51cfe0858d5f09ad2b82fef37318adee90784d798868e127beb1a17b1d1",
+   "ms": 22020
+  },
+  "PMC6625590": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6625590/fullTextXML",
+   "status": 200,
+   "bytes": 94589,
+   "sha256": "d859d665578b9e3da6855af0b43136421c829116e376c7efff29beeb80566052",
+   "ms": 49828
+  },
+  "PMC7308542": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7308542/fullTextXML",
+   "status": 200,
+   "bytes": 95087,
+   "sha256": "341a776e8b4c4868fd9d489ace24cba2e3f0dcdb713939ee0ff72db9f224b75e",
+   "ms": 15386
+  },
+  "PMC7497508": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7497508/fullTextXML",
+   "status": 200,
+   "bytes": 77918,
+   "sha256": "fbe028b6e90963304f42aa63a6cf8bfe5e7b126e10c15729f2f90c23d87dbf22",
+   "ms": 12053
+  },
+  "PMC7726979": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7726979/fullTextXML",
+   "status": 200,
+   "bytes": 84239,
+   "sha256": "f633c21e3d4867e6ee0bae174ac12469614f26f6a571c3c541453687b3e5afb5",
+   "ms": 72311
+  },
+  "PMC7758931": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7758931/fullTextXML",
+   "status": 200,
+   "bytes": 127607,
+   "sha256": "d0bfc91d3d67f9c21f5b12a359a213954a7822946926eb72f49b4eadc641f938",
+   "ms": 14877
+  },
+  "PMC7823314": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7823314/fullTextXML",
+   "status": 200,
+   "bytes": 108446,
+   "sha256": "53dd15f65ccb5ed8c633b74c47387d6f05a5039e8872b2577f8e6803a72b537e",
+   "ms": 50724
+  },
+  "PMC7882560": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7882560/fullTextXML",
+   "status": 200,
+   "bytes": 81397,
+   "sha256": "06a0df236592b039df2319bc9de761d5292f378d54706fe88eed6b99fa426542",
+   "ms": 16105
+  },
+  "PMC7957959": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7957959/fullTextXML",
+   "status": "HTTP Error 500: ",
+   "bytes": 0,
+   "sha256": null,
+   "ms": 153607
+  },
+  "PMC8189096": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8189096/fullTextXML",
+   "status": 200,
+   "bytes": 77534,
+   "sha256": "03a916e5e6087b857bc00b7b57ac9a030ac1ac6405d7680c4899d8b4812d6d28",
+   "ms": 14795
+  },
+  "PMC8189985": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8189985/fullTextXML",
+   "status": 200,
+   "bytes": 103727,
+   "sha256": "3b09143f87dc4680cea3f72335533d885ea99418262e08293840b4cd9037382c",
+   "ms": 45234
+  },
+  "PMC8352126": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8352126/fullTextXML",
+   "status": 200,
+   "bytes": 106083,
+   "sha256": "3fdb15ea98913f43cca2ffaf755529a1adfaf169d3c55b5b352c8133e39b375d",
+   "ms": 13369
+  },
+  "PMC8499340": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8499340/fullTextXML",
+   "status": 200,
+   "bytes": 115385,
+   "sha256": "4340346143e18f0dc0c232b1f5ba02af581681986ba76cc6ad4b825cffdf1bad",
+   "ms": 20328
+  },
+  "PMC9008564": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9008564/fullTextXML",
+   "status": 200,
+   "bytes": 101138,
+   "sha256": "e91b4dbac90a4ee8e68ad3571e843cf01166da2cc8ceb4cd72d61c3c24f3785b",
+   "ms": 45179
+  },
+  "PMC9245817": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9245817/fullTextXML",
+   "status": 200,
+   "bytes": 121229,
+   "sha256": "28cae976c7ab1c02bf0ffbe7b6d0cc79b49de1da4c7869c23459879caca76d7d",
+   "ms": 20208
+  }
+ },
+ "quotes": [
+  {
+   "nct": "NCT00089791",
+   "id": "NCT00089791-r4",
+   "pmcid": "PMC7823314",
+   "quote": "CKD requiring dialysis",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00094302",
+   "id": "NCT00094302-r6",
+   "pmcid": "PMC3605409",
+   "quote": "severe chronic kidney disease",
+   "europepmc_verified": false,
+   "how": "Europe PMC did not return the full text: HTTP Error 500: "
+  },
+  {
+   "nct": "NCT00097591",
+   "id": "NCT00097591-r5",
+   "pmcid": "PMC4151878",
+   "quote": "the receipt of any thienopyridine within 5 days of randomization",
+   "europepmc_verified": false,
+   "how": "Europe PMC did not return the full text: HTTP Error 500: "
+  },
+  {
+   "nct": "NCT00122811",
+   "id": "NCT00122811-r4",
+   "pmcid": "PMC1769508",
+   "quote": "Patients must be over the age of 80",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00122811",
+   "id": "NCT00122811-r5",
+   "pmcid": "PMC1769508",
+   "quote": "no evidence of renal failure",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00122811",
+   "id": "age_result",
+   "pmcid": "PMC4404571",
+   "quote": "The HYpertension in the Very Elderly Trial (HYVET) was a double-blind, placebo-controlled study of antihypertensives in people with hypertension aged 80 and over, which found that treatment with antihypertensives would lead to a reduction in risk of stroke, cardiovascular events, and total mortality",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00202878",
+   "id": "NCT00202878-r2",
+   "pmcid": "PMC8352126",
+   "quote": "age ≥50 years",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00202878",
+   "id": "NCT00202878-r3",
+   "pmcid": "PMC8352126",
+   "quote": "creatinine clearance <30 ml/min",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00202878",
+   "id": "NCT00202878-r4",
+   "pmcid": "PMC9245817",
+   "quote": "receiving dialysis",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00202878",
+   "id": "NCT00202878-r5",
+   "pmcid": "PMC9245817",
+   "quote": "stroke or transient ischemic attack",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00322153",
+   "id": "NCT00322153-r4",
+   "pmcid": "PMC3680656",
+   "quote": "clinically significant and active pulmonary, gastrointestinal, renal, hepatic, endocrine, or cardiovascular system disease or cancer",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00391872",
+   "id": "NCT00391872-r4",
+   "pmcid": "PMC3117310",
+   "quote": "need for dialysis",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00403767",
+   "id": "NCT00403767-r2",
+   "pmcid": "PMC4265383",
+   "quote": "severe renal insufficiency (creatinine clearance <30 mL/min)",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00403767",
+   "id": "NCT00403767-r3",
+   "pmcid": "PMC4265383",
+   "quote": "concurrent antithrombotic drugs other than aspirin (≤100 mg/day as monotherapy was allowed)",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00403767",
+   "id": "NCT00403767-r4",
+   "pmcid": "PMC4265383",
+   "quote": "concurrent antithrombotic drugs other than aspirin (≤100 mg/day as monotherapy was allowed)",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00403767",
+   "id": "NCT00403767-r5",
+   "pmcid": "PMC4265383",
+   "quote": "concurrent antithrombotic drugs other than aspirin (≤100 mg/day as monotherapy was allowed)",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00403767",
+   "id": "NCT00403767-r7",
+   "pmcid": "PMC4580720",
+   "quote": "Patients were ineligible if they had experienced a recent stroke (within 14 days in RE-LY or ROCKET AF; 7 days in ARISTOTLE; 30 days in ENGAGE AF)",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00403767",
+   "id": "age_result",
+   "pmcid": "PMC12053352",
+   "quote": "In ROCKET-AF, rate differences in the composite NCB outcome (vascular death, stroke, myocardial infarction, fatal bleeding, critical organ bleeding, and non-CNS systemic embolism) favored rivaroxaban overall and by age < 65, 65–75, and > 75 years (−84, −25, −61, and −150 cases per 10,000 patient-years, respectively).",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00412984",
+   "id": "NCT00412984-r2",
+   "pmcid": "PMC7726979",
+   "quote": "severe renal insufficiency (serum creatinine >2.5 mg/dL [221 μmol/L] or calculated creatinine clearance <25 mL/min by Cockroft-Gault)",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00412984",
+   "id": "NCT00412984-r3",
+   "pmcid": "PMC7726979",
+   "quote": "severe renal insufficiency (serum creatinine >2.5 mg/dL [221 μmol/L] or calculated creatinine clearance <25 mL/min by Cockroft-Gault)",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00412984",
+   "id": "NCT00412984-r4",
+   "pmcid": "PMC7726979",
+   "quote": "conditions other than AF that required anticoagulation such as prosthetic heart valve",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00412984",
+   "id": "NCT00412984-r5",
+   "pmcid": "PMC7726979",
+   "quote": "need for aspirin >165 mg/d or both aspirin and clopidogrel",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00412984",
+   "id": "NCT00412984-r6",
+   "pmcid": "PMC7726979",
+   "quote": "need for aspirin >165 mg/d or both aspirin and clopidogrel",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00412984",
+   "id": "NCT00412984-r7",
+   "pmcid": "PMC7726979",
+   "quote": "stroke within 7 days",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00412984",
+   "id": "age_result",
+   "pmcid": "PMC4104493",
+   "quote": "Results were also consistent for the 13% of patients ≥80 years.",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00418834",
+   "id": "NCT00418834-r2",
+   "pmcid": "PMC3901347",
+   "quote": "impaired renal function (creatinine ≥2.0 mg/d or a history of nephrotic range proteinuria)",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00440193",
+   "id": "NCT00440193-r3",
+   "pmcid": "PMC3896794",
+   "quote": "creatinine clearance (CrCl) <30 mL/min",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00440193",
+   "id": "age_result",
+   "pmcid": "PMC12053352",
+   "quote": "The risk difference increased with age from −4 (−82, 74) events in patients aged < 65 years, to −40 (−170, 89) events in patients aged 65–75 years, and up to −164 (−359, 31) events in patients aged > 75 years.",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00643201",
+   "id": "NCT00643201-r3",
+   "pmcid": "PMC4845271",
+   "quote": "serum creatinine >2.5 mg/dL",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00643201",
+   "id": "NCT00643201-r5",
+   "pmcid": "PMC4845271",
+   "quote": "an indication other than VTE for which long-term anticoagulation was planned",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00643201",
+   "id": "NCT00643201-r6",
+   "pmcid": "PMC8189985",
+   "quote": "dual antiplatelet therapy",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00643201",
+   "id": "NCT00643201-r7",
+   "pmcid": "PMC8189985",
+   "quote": "treatment with aspirin at a dosage of more than 165 mg daily",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00781391",
+   "id": "NCT00781391-r2",
+   "pmcid": "PMC4889207",
+   "quote": "an estimated creatinine clearance (CrCl) <30 mL/min",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00781391",
+   "id": "NCT00781391-r3",
+   "pmcid": "PMC7758931",
+   "quote": "other indications for anticoagulation therapy",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00781391",
+   "id": "NCT00781391-r4",
+   "pmcid": "PMC4889207",
+   "quote": "need for dual antiplatelet therapy",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00781391",
+   "id": "NCT00781391-r5",
+   "pmcid": "PMC4889207",
+   "quote": "acute coronary syndrome, stroke, or revascularization procedure within 30 days prior to enrollment",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00781391",
+   "id": "NCT00781391-r6",
+   "pmcid": "PMC4889207",
+   "quote": "acute coronary syndrome, stroke, or revascularization procedure within 30 days prior to enrollment",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00781391",
+   "id": "age_result",
+   "pmcid": "PMC4889207",
+   "quote": "In the elderly (≥75 years), the rates of stroke/systemic embolic event were similar with edoxaban versus warfarin (hazard ratio 0.83 [0.66–1.04]), while major bleeding was significantly reduced with edoxaban (hazard ratio 0.83 [0.70–0.99]).",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT00790205",
+   "id": "NCT00790205-r2",
+   "pmcid": "PMC5864139",
+   "quote": "Patients with an estimated glomerular filtration rate of <30 mL/min/1.73 m2 were not eligible for enrollment",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT01035255",
+   "id": "age_result",
+   "pmcid": "PMC4595742",
+   "quote": "From a treatment perspective, the most important finding was that the benefit of LCZ696 over enalapril was consistent across the age categories studied, although in the analysis of age as a continuous variable there was some uncertainty about fatal outcomes in the most elderly patients because of the modest number of patients age 85 years or older (n = 121).",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT01038583",
+   "id": "NCT01038583-r6",
+   "pmcid": "PMC7957959",
+   "quote": "concurrent use of anticoagulants or other antiplatelet agents",
+   "europepmc_verified": false,
+   "how": "Europe PMC did not return the full text: HTTP Error 500: "
+  },
+  {
+   "nct": "NCT01131676",
+   "id": "NCT01131676-r5",
+   "pmcid": "PMC11252526",
+   "quote": "an estimated glomerular filtration rate (eGFR) according to the Modification of Diet in Renal Disease formula of ≥ 30 mL/min per 1.73 m2",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT01165229",
+   "id": "NCT01165229-r2",
+   "pmcid": "PMC8189096",
+   "quote": "Adults aged ≥50 years",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT01165229",
+   "id": "age_result",
+   "pmcid": "PMC6625590",
+   "quote": "The VE in reducing burden of illness was lower in patients aged 80 years and older (ie, 82.2%).",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT01179048",
+   "id": "NCT01179048-r2",
+   "pmcid": "PMC4985288",
+   "quote": "an acute coronary or cerebrovascular event within 14 days before screening and randomization",
+   "europepmc_verified": false,
+   "how": "Europe PMC did not return the full text: The read operation timed out"
+  },
+  {
+   "nct": "NCT01179048",
+   "id": "NCT01179048-r3",
+   "pmcid": "PMC4985288",
+   "quote": "an acute coronary or cerebrovascular event within 14 days before screening and randomization",
+   "europepmc_verified": false,
+   "how": "Europe PMC did not return the full text: The read operation timed out"
+  },
+  {
+   "nct": "NCT01343004",
+   "id": "NCT01343004-r4",
+   "pmcid": "PMC12332864",
+   "quote": "aged 49 to 86 years",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT01343004",
+   "id": "NCT01343004-r5",
+   "pmcid": "PMC12332864",
+   "quote": "aged 49 to 86 years",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT01663402",
+   "id": "age_result",
+   "pmcid": "PMC7308542",
+   "quote": "consistent for MACE when dichotomizing at age 75 years (HR 0.85, 0.64–1.13 in ≥75 vs. 0.85, 0.78–0.93 in <75, Pinteraction = 0.19).",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT01709110",
+   "id": "NCT01709110-r4",
+   "pmcid": "PMC7497508",
+   "quote": "aged > 45 years",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT01709110",
+   "id": "NCT01709110-r5",
+   "pmcid": "PMC7497508",
+   "quote": "calculated endogenous creatinine clearance of < 30 mL/min/m2",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT01720446",
+   "id": "NCT01720446-r4",
+   "pmcid": "PMC6064581",
+   "quote": "an age ≥ 18 years",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT01720446",
+   "id": "NCT01720446-r5",
+   "pmcid": "PMC10463803",
+   "quote": "long-term or intermittent haemodialysis or peritoneal dialysis",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT01986881",
+   "id": "NCT01986881-r4",
+   "pmcid": "PMC8499340",
+   "quote": "eGFR <30 mL/min/1.73 m2",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT02540993",
+   "id": "age_result",
+   "pmcid": "PMC10952937",
+   "quote": "In this study, markers of kidney damage (eGFR decline and UACR) were reduced with finerenone in age subgroups; however, no benefit on kidney outcomes was observed in the ≥75 years age group.",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT02801669",
+   "id": "age_result",
+   "pmcid": "PMC9008564",
+   "quote": "15-mg edoxaban reduced the incidence of stroke or systemic embolism compared with placebo consistently across the 3 age strata",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT02801669",
+   "id": "main_inclusion",
+   "pmcid": "PMC9008564",
+   "quote": "Patients had to be considered ineligible for OACs (warfarin, dabigatran, rivaroxaban, apixaban, or edoxaban) at the recommended therapeutic strength (warfarin) or the approved doses for 1 or more of the following reasons: low creatinine clearance (15-30 mL per minute), history of bleeding from a critical area/organ or gastrointestinal bleeding, low body weight (≤45 kg), continuous use of nonsteroidal anti-inflammatory drugs (NSAIDs), and current use of an antiplatelet drug.",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT03036150",
+   "id": "age_result",
+   "pmcid": "PMC11074069",
+   "quote": "Absolute risk of kidney composite endpoint was highest in patients < 50 years (10.7 and 6.2 per 100 patient-years in the placebo and dapagliflozin groups, respectively) and lowest in patients ≥ 80 years (3.0 and 1.2 per 100 patient-years in the placebo and dapagliflozin groups, respectively).",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT03057977",
+   "id": "age_result",
+   "pmcid": "PMC10092219",
+   "quote": "Compared with placebo, empagliflozin reduced the primary endpoint consistently across the three age groups (hazard ratio 0.71 [95% confidence interval 0.57–0.89] for <65 years, 0.72 [0.57–0.93] for 65–74 years, 0.86 [0.67–1.10] for ≥75 years, interaction p‐trend test = 0.24).",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT03399370",
+   "id": "NCT03399370-r3",
+   "pmcid": "PMC13337159",
+   "quote": "the protocol was later amended to remove the eGFR criterion and to instead require no current or planned dialysis or kidney transplantation",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT03492281",
+   "id": "age_result",
+   "pmcid": "PMC7882560",
+   "quote": "Statistically significant benefits with vibegron versus placebo were seen in patients aged ≥ 65 and ≥ 75 years in the coprimary endpoints of change in frequency of micturition and UUI episodes and in the key secondary endpoint of urgency episodes.",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  },
+  {
+   "nct": "NCT03574597",
+   "id": "NCT03574597-r5",
+   "pmcid": "PMC12728728",
+   "quote": "presence of end-stage kidney disease",
+   "europepmc_verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)"
+  }
+ ]
+}

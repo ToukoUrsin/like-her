@@ -1,0 +1,143 @@
+{
+ "nct": "NCT02589600",
+ "acronym": "ZEST II",
+ "title": "Zoledronic Acid for Osteoporotic Fracture Prevention (ZEST II)",
+ "official_title": "ZEST II for Osteoporotic Fracture Prevention",
+ "drugs": [
+  "zoledronic acid"
+ ],
+ "comparator": "Placebo Group",
+ "condition": "Osteoporotic Fractures, Osteoporosis, Postmenopausal",
+ "enrollment": 310,
+ "phase": [
+  "PHASE4"
+ ],
+ "status": "COMPLETED",
+ "completed": "2022-06-22",
+ "sponsor": "Susan L. Greenspan",
+ "registry_url": "https://clinicaltrials.gov/study/NCT02589600",
+ "eligibility_text": "Inclusion Criteria:\n\n* women age ≥65 years including those using assistive devices to maximize generalizability if they:\n\n  1. Reside in long-term care (LTC);\n  2. Have:\n\n     * osteoporosis by axial bone density (spine, hip or forearm bone mineral density (BMD) T-score ≤ -2.5 SD); or\n     * a previous adult fragility fracture of the spine or hip; or,\n     * would be treated based on FRAX National Osteoporosis Foundation (NOF) treatment thresholds of a 10 year risk of ≥ 20% for a major osteoporotic fracture or ≥ 3% for hip fracture using femoral neck BMD.\n\nExclusion Criteria:\n\n* Men because osteoporosis is less common in men and our initial ZEST 1 study only included women.\n* Institutionalized women with subacute illnesses surviving or discharged in < 3 years.\n* Women currently on bisphosphonate, denosumab, or teriparatide therapy or who have been on a bisphosphonate for greater than 1 year during the previous 2 years because bisphosphonates are long acting.\n* Patients with a calculated creatinine clearance < 35 ml/min or who have a contraindication for bisphosphonates (allergy, hypocalcemia).",
+ "registry_ages": {
+  "min": "65 Years",
+  "max": null
+ },
+ "sex": "FEMALE",
+ "age_baseline": {
+  "mean": 80.6,
+  "sd": 7.8,
+  "bands": [
+   {
+    "label": "<=18 years",
+    "n": 0,
+    "of": 310,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": "Between 18 and 65 years",
+    "n": 0,
+    "of": 310,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": ">=65 years",
+    "n": 310,
+    "of": 310,
+    "measure": "Age, Categorical"
+   }
+  ],
+  "of": 310,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": false,
+  "source": null,
+  "rules_added": 0
+ },
+ "rules": [
+  {
+   "quote": "women age ≥65 years including those using assistive devices to maximize generalizability if they:",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 65,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02589600",
+   "verified": true,
+   "id": "NCT02589600-r1",
+   "quote_short": "women age ≥65 years",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Men because osteoporosis is less common in men and our initial ZEST 1 study only included women.",
+   "dim": "other",
+   "kind": "include",
+   "field": "sex",
+   "op": "has",
+   "value": "female",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02589600",
+   "verified": true,
+   "id": "NCT02589600-r2",
+   "quote_short": "Men because osteoporosis is less common in men",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Patients with a calculated creatinine clearance < 35 ml/min or who have a contraindication for bisphosphonates (allergy, hypocalcemia).",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<",
+   "value": 35,
+   "unit": "mL/min",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02589600",
+   "verified": true,
+   "id": "NCT02589600-r3",
+   "quote_short": "Patients with a calculated creatinine clearance < 35 ml/min",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:43:10Z",
+  "patient_data_sent": 0
+ },
+ "group": "older_adults",
+ "group_label": "made for older adults",
+ "older_adults": {
+  "why": "the registry's minimum age is 65",
+  "min_age": 65
+ },
+ "indication": {
+  "key": "osteoporosis",
+  "label": "osteoporosis or high risk of osteoporotic fracture",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with osteoporosis shown by a low bone density score in the spine, hip or forearm",
+  "quote": "osteoporosis by axial bone density (spine, hip or forearm bone mineral density (BMD) T-score ≤ -2.5 SD)",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT02589600",
+  "verified": true
+ },
+ "finished": {
+  "year": 2022,
+  "date": "2022-06-22",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

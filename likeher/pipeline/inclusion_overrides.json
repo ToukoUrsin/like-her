@@ -1,0 +1,24 @@
+{
+ "_about": "Hand entries for trial.indication / main_inclusion where the registry's inclusion text does not state the requirement in full; the quote is still verified by code (enrich.py).",
+ "items": [
+  {
+   "nct": "NCT02801669",
+   "indication": "af",
+   "indication_label": "atrial fibrillation, age 80 or older",
+   "pmcid": "PMC9008564",
+   "quote": "Patients had to be considered ineligible for OACs (warfarin, dabigatran, rivaroxaban, apixaban, or edoxaban) at the recommended therapeutic strength (warfarin) or the approved doses for 1 or more of the following reasons: low creatinine clearance (15-30 mL per minute), history of bleeding from a critical area/organ or gastrointestinal bleeding, low body weight (≤45 kg), continuous use of nonsteroidal anti-inflammatory drugs (NSAIDs), and current use of an antiplatelet drug.",
+   "plain": "took people 80 or older with atrial fibrillation who could not take the usual blood-thinner dose, for at least one listed reason, such as kidney clearance 15 to 30",
+   "checks": [
+    {
+     "field": "crcl",
+     "min": 15,
+     "max": 30,
+     "unit": "mL/min",
+     "quote": "low creatinine clearance (15-30 mL per minute)",
+     "says": "one of five reasons that let a person in; any one is enough"
+    }
+   ],
+   "note": "An inclusion reason, not an exclusion: a person whose creatinine clearance is 15 to 30 had one of the reasons this trial took people for."
+  }
+ ]
+}

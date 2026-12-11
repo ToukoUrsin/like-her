@@ -1,0 +1,191 @@
+{
+ "nct": "NCT01179048",
+ "acronym": "LEADER",
+ "title": "Liraglutide Effect and Action in Diabetes: Evaluation of Cardiovascular Outcome Results",
+ "official_title": "A Long-term, Multi-centre, International, Randomised Double-blind, Placebo-controlled Trial to Determine Liraglutide Effects on Cardiovascular Events",
+ "drugs": [
+  "liraglutide"
+ ],
+ "comparator": "Placebo",
+ "condition": "Diabetes, Diabetes Mellitus, Type 2",
+ "enrollment": 9341,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2015-12-17",
+ "sponsor": "Novo Nordisk A/S",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01179048",
+ "eligibility_text": "Inclusion Criteria: - Type 2 diabetes - Age min. 50 years at screening and concomitant cardiovascular, cerebrovascular or peripheral vascular disease or chronic renal failure or chronic heart failure OR age min. 60 years at screening and other specified risk factors of cardiovascular disease - HbA1c: 7.0% or above - Anti-diabetic drug naive or treated with one or more oral anti-diabetic drugs (OADs) or treated with human NPH insulin or long-acting insulin analogue or premixed insulin, alone or in combination with OAD(s) Exclusion Criteria: - Type 1 diabetes - Use of a glucagon-like peptide-1 (GLP-1) receptor agonist (exenatide, liraglutide or other) or pramlintide or any dipeptidyl peptidase 4 (DPP-4) inhibitor within the 3 months prior to screening (trial start) - Use of insulin other than human NPH insulin or long-acting insulin analogue or premixed insulin within 3 months prior to screening. Short-term use of other insulin during this period in connection with intercurrent illness is allowed, at Investigator's discretion",
+ "registry_ages": {
+  "min": "50 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 64.3,
+  "sd": 7.2,
+  "bands": [
+   {
+    "label": "Between 18 and 64 years",
+    "n": 5011,
+    "of": 9340,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "Between 65 to 84 years",
+    "n": 4287,
+    "of": 9340,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "85 years and over",
+    "n": 42,
+    "of": 9340,
+    "measure": "Age, Customized"
+   }
+  ],
+  "of": 9340,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC4985288, PMC6296845, PMC7754406",
+  "rules_added": 2,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Age min. 50 years at screening",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 50,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01179048",
+   "verified": true,
+   "id": "NCT01179048-r1"
+  },
+  {
+   "quote": "an acute coronary or cerebrovascular event within 14 days before screening and randomization",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 14,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4985288/",
+   "verified": true,
+   "id": "NCT01179048-r2",
+   "pmcid": "PMC4985288",
+   "source_label": "the trial's main results paper (2016)",
+   "agent_url": null,
+   "europepmc": {
+    "pmcid": "PMC4985288",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4985288/fullTextXML",
+    "verified": false,
+    "how": "Europe PMC did not return the full text: The read operation timed out",
+    "checked_at": "2026-12-11T14:08:17Z"
+   }
+  },
+  {
+   "quote": "an acute coronary or cerebrovascular event within 14 days before screening and randomization",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 14,
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4985288/",
+   "verified": true,
+   "id": "NCT01179048-r3",
+   "pmcid": "PMC4985288",
+   "source_label": "the trial's main results paper (2016)",
+   "agent_url": null,
+   "europepmc": {
+    "pmcid": "PMC4985288",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4985288/fullTextXML",
+    "verified": false,
+    "how": "Europe PMC did not return the full text: The read operation timed out",
+    "checked_at": "2026-12-11T14:08:17Z"
+   }
+  }
+ ],
+ "paper": {
+  "kind": "primary",
+  "label": "the trial's main results paper (2016)",
+  "year": 2016,
+  "source_type": "paper",
+  "pmcid": "PMC4985288",
+  "doi": "10.1056/NEJMoa1603827",
+  "title": "Liraglutide and Cardiovascular Outcomes in Type 2 Diabetes",
+  "licence": "This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.",
+  "open_licence": false,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4985288/",
+  "agent_url": null,
+  "hop_rule": "NCT01179048-r2",
+  "hop_dim": "other",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4985288/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC4985288",
+   "kind": "primary",
+   "label": "the trial's main results paper (2016)",
+   "year": 2016,
+   "title": "Liraglutide and Cardiovascular Outcomes in Type 2 Diabetes",
+   "licence": "This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.",
+   "open_licence": false,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4985288/",
+   "agent_url": null,
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4985288/fullTextXML"
+  }
+ ],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "t2d",
+  "label": "type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with type 2 diabetes",
+  "quote": "Type 2 diabetes",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01179048",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 9341,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 9340,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 9,340, not 9,341."
+ },
+ "finished": {
+  "year": 2015,
+  "date": "2015-12-17",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

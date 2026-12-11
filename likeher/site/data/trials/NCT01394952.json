@@ -1,0 +1,195 @@
+{
+ "nct": "NCT01394952",
+ "acronym": "REWIND",
+ "title": "Researching Cardiovascular Events With a Weekly Incretin in Diabetes (REWIND)",
+ "official_title": "The Effect of Dulaglutide on Major Cardiovascular Events in Patients With Type 2 Diabetes: Researching Cardiovascular Events With a Weekly INcretin in Diabetes (REWIND)",
+ "drugs": [
+  "dulaglutide"
+ ],
+ "comparator": "Placebo",
+ "condition": "Cardiovascular Disease, Diabetes Mellitus, Type 2",
+ "enrollment": 9901,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2018-08-21",
+ "sponsor": "Eli Lilly and Company",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01394952",
+ "eligibility_text": "Inclusion Criteria:\n\n* Type 2 diabetes with Hemoglobin A1c equal to or less than 9.5% (equal to or less than 81 mmol/mol)\n* Anti-hyperglycemic drug naive or treated with up to 2 oral hyperglycemic drugs with or without a glucagon-like peptide-1analog or basal insulin, or basal insulin alone\n* On stable antihyperglycemic regimen for at least 3 months\n* Age equal to or greater than 50 years with established clinical vascular disease, or age equal to or greater than 55 years and subclinical vascular disease or age equal to or greater than 60 years and at least 2 or more cardiovascular risk factors\n\nExclusion Criteria:\n\n* Uncontrolled diabetes requiring immediate therapy\n* History of severe hypoglycemia in past year\n* Acute coronary or cerebrovascular event within past 2 months\n* Planned or anticipated revascularization procedure\n* History of pancreatitis, hepatic insufficiency , chronic renal failure or of C-cell thyroid disorder\n* Pregnancy or planned pregnancy during the trial period\n* Completed or withdrawn from any study investigating dulaglutide",
+ "registry_ages": {
+  "min": "50 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 66.2,
+  "sd": 6.5,
+  "bands": [
+   {
+    "label": "<=18 years",
+    "n": 0,
+    "of": 9901,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": "Between 18 and 65 years",
+    "n": 4645,
+    "of": 9901,
+    "measure": "Age, Categorical"
+   },
+   {
+    "label": ">=65 years",
+    "n": 5256,
+    "of": 9901,
+    "measure": "Age, Categorical"
+   }
+  ],
+  "of": 9901,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "https://cdn.clinicaltrials.gov/large-docs/52/NCT01394952/Prot_000.pdf",
+  "rules_added": 2,
+  "kind": "protocol"
+ },
+ "rules": [
+  {
+   "quote": "History of pancreatitis, hepatic insufficiency , chronic renal failure or of C-cell thyroid disorder",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "kidney_qualitative",
+   "op": "has",
+   "value": "severe",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01394952",
+   "verified": true,
+   "id": "NCT01394952-r1",
+   "plain": "kept out people with chronic kidney failure; it gives no number",
+   "quote_short": "chronic renal failure",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Acute coronary or cerebrovascular event within past 2 months",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "event_qualitative",
+   "op": "has",
+   "value": "recent_acs",
+   "unit": null,
+   "within_days": 60,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01394952",
+   "verified": true,
+   "id": "NCT01394952-r2"
+  },
+  {
+   "quote": "Acute coronary or cerebrovascular event within past 2 months",
+   "dim": "other",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "recent_stroke",
+   "unit": null,
+   "within_days": 60,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01394952",
+   "verified": true,
+   "id": "NCT01394952-r3"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 50,
+   "unit": "years",
+   "quote": "50 Years",
+   "source": "registry",
+   "source_field": "minimumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT01394952",
+   "verified": true,
+   "id": "NCT01394952-r4"
+  },
+  {
+   "quote": "Have known chronic renal failure (defined as a known eGFR <15 mL/minute/1.73m2) or are on chronic dialysis at screening.",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 15,
+   "unit": "mL/min/1.73m2",
+   "source": "protocol",
+   "source_url": "https://cdn.clinicaltrials.gov/large-docs/52/NCT01394952/Prot_000.pdf",
+   "verified": true,
+   "id": "NCT01394952-r5",
+   "source_label": "the trial's protocol (posted on ClinicalTrials.gov)",
+   "quote_short": "<15 mL/minute/1.73m2)",
+   "quote_whole_clause": true,
+   "clause_fix": "quote started mid-clause"
+  },
+  {
+   "quote": "Have known chronic renal failure (defined as a known eGFR <15 mL/minute/1.73m2) or are on chronic dialysis at screening.",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "dialysis",
+   "unit": null,
+   "source": "protocol",
+   "source_url": "https://cdn.clinicaltrials.gov/large-docs/52/NCT01394952/Prot_000.pdf",
+   "verified": true,
+   "id": "NCT01394952-r6",
+   "source_label": "the trial's protocol (posted on ClinicalTrials.gov)",
+   "quote_short": "are on chronic dialysis at screening",
+   "quote_whole_clause": true,
+   "clause_fix": "whole clause"
+  }
+ ],
+ "paper": {
+  "kind": "protocol",
+  "label": "the trial's protocol (posted on ClinicalTrials.gov)",
+  "year": null,
+  "source_type": "protocol",
+  "pmcid": null,
+  "doi": null,
+  "title": "Trial protocol posted on ClinicalTrials.gov (Prot_000.pdf)",
+  "licence": null,
+  "open_licence": false,
+  "url": "https://cdn.clinicaltrials.gov/large-docs/52/NCT01394952/Prot_000.pdf",
+  "agent_url": null
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "t2d",
+  "label": "type 2 diabetes",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people with type 2 diabetes whose blood sugar control (HbA1c) was 9.5% or lower",
+  "quote": "Type 2 diabetes with Hemoglobin A1c equal to or less than 9.5% (equal to or less than 81 mmol/mol)",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01394952",
+  "verified": true
+ },
+ "finished": {
+  "year": 2018,
+  "date": "2018-08-21",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

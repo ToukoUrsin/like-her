@@ -1,0 +1,219 @@
+{
+ "nct": "NCT01709110",
+ "acronym": "VERO",
+ "title": "VERtebral Fracture Treatment Comparisons in Osteoporotic Women",
+ "official_title": "Teriparatide and Risedronate in the Treatment of Patients With Severe Postmenopausal Osteoporosis: Comparative Effects on Vertebral Fractures",
+ "drugs": [
+  "teriparatide"
+ ],
+ "comparator": "Risedronate",
+ "condition": "Postmenopausal Osteoporosis",
+ "enrollment": 1366,
+ "phase": [
+  "PHASE4"
+ ],
+ "status": "COMPLETED",
+ "completed": "2016-07",
+ "sponsor": "Eli Lilly and Company",
+ "registry_url": "https://clinicaltrials.gov/study/NCT01709110",
+ "eligibility_text": "Inclusion Criteria:\n\n* Postmenopausal women with osteoporosis, as defined by low bone mineral density (BMD), i.e. anterior-posterior lumbar spine, total hip or femoral neck BMD ≥1.5 standard deviations below the average BMD for young, healthy, non-Hispanic, Caucasian women\n* A minimum of 2 moderate or 1 severe vertebral fragility fractures (confirmed by central reader) were required\n\nExclusion Criteria:\n\n* Increased risk of osteosarcoma\n* History of unresolved skeletal diseases that affect bone metabolism\n* History of atypical subtrochanteric or diaphyseal femoral fractures\n* Abnormally high or low calcium levels\n* Abnormally high parathyroid hormone (PTH) levels\n* Severe vitamin D deficiency\n* Abnormal thyroid function not corrected by therapy\n* History of malignant neoplasms in the last 5 years\n* Active liver disease, clinical jaundice\n* Significant impairment of hepatic or renal function\n* History of nephro- or urolithiasis\n* Previous or planned kypho- or vertebroplasty\n* Active or risk for osteonecrosis of the jaw\n* Active or recent history of upper gastrointestinal disorders\n* Unable to stand or sit in the upright position for at least 30 minutes",
+ "registry_ages": {
+  "min": "45 Years",
+  "max": null
+ },
+ "sex": "FEMALE",
+ "age_baseline": {
+  "mean": 72.1,
+  "sd": 8.68,
+  "bands": [],
+  "of": 1360,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC10012932, PMC11561577, PMC7497508",
+  "rules_added": 2,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "Postmenopausal women with osteoporosis, as defined by low bone mineral density (BMD), i.e. anterior-posterior lumbar spine, total hip or femoral neck BMD ≥1.5 standard deviations below the average BMD for young, healthy, non-Hispanic, Caucasian women",
+   "dim": "other",
+   "kind": "include",
+   "field": "sex",
+   "op": "has",
+   "value": "female",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01709110",
+   "verified": true,
+   "id": "NCT01709110-r1",
+   "quote_short": "Postmenopausal women",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Significant impairment of hepatic or renal function",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "kidney_qualitative",
+   "op": "has",
+   "value": "severe",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT01709110",
+   "verified": true,
+   "id": "NCT01709110-r2",
+   "plain": "kept out people with significant impairment of kidney or liver function; it gives no number"
+  },
+  {
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 45,
+   "unit": "years",
+   "quote": "45 Years",
+   "source": "registry",
+   "source_field": "minimumAge",
+   "source_url": "https://clinicaltrials.gov/study/NCT01709110",
+   "verified": true,
+   "id": "NCT01709110-r3"
+  },
+  {
+   "quote": "aged > 45 years",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">",
+   "value": 45,
+   "unit": "years",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7497508/",
+   "verified": true,
+   "id": "NCT01709110-r4",
+   "in_agent_text": true,
+   "pmcid": "PMC7497508",
+   "source_label": "a paper from this trial's data (secondary analysis, 2020)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7497508/",
+   "europepmc": {
+    "pmcid": "PMC7497508",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7497508/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Study design and participants",
+    "start": 652,
+    "end": 667
+   }
+  },
+  {
+   "quote": "calculated endogenous creatinine clearance of < 30 mL/min/m2",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "crcl",
+   "op": "<",
+   "value": 30,
+   "unit": "mL/min",
+   "source": "paper",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7497508/",
+   "verified": true,
+   "id": "NCT01709110-r5",
+   "in_agent_text": true,
+   "pmcid": "PMC7497508",
+   "source_label": "a paper from this trial's data (secondary analysis, 2020)",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7497508/",
+   "europepmc": {
+    "pmcid": "PMC7497508",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7497508/fullTextXML",
+    "verified": true,
+    "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+    "checked_at": "2026-12-11T14:08:17Z"
+   },
+   "at": {
+    "part": "section",
+    "section_index": 7,
+    "section": "Study design and participants",
+    "start": 1382,
+    "end": 1442
+   }
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2020)",
+  "year": 2020,
+  "source_type": "paper",
+  "pmcid": "PMC7497508",
+  "doi": "10.1007/s00198-020-05463-4",
+  "title": "Efficacy of teriparatide compared with risedronate on FRAX®-defined major osteoporotic fractures: results of the VERO clinical trial",
+  "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7497508/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7497508/",
+  "hop_rule": "NCT01709110-r5",
+  "hop_dim": "kidney",
+  "text_sha256": "4404dfc41298af7a0ec1a9638d6a46d2813fdf6e9545353e7856587b95fee6f2",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7497508/fullTextXML"
+ },
+ "papers": [
+  {
+   "pmcid": "PMC7497508",
+   "kind": "secondary",
+   "label": "a paper from this trial's data (secondary analysis, 2020)",
+   "year": 2020,
+   "title": "Efficacy of teriparatide compared with risedronate on FRAX®-defined major osteoporotic fractures: results of the VERO clinical trial",
+   "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "open_licence": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7497508/",
+   "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC7497508/",
+   "text_sha256": "4404dfc41298af7a0ec1a9638d6a46d2813fdf6e9545353e7856587b95fee6f2",
+   "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7497508/fullTextXML"
+  }
+ ],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:08:36Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "osteoporosis",
+  "label": "postmenopausal osteoporosis",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people who are postmenopausal women with osteoporosis, meaning low bone mineral density",
+  "quote": "Postmenopausal women with osteoporosis, as defined by low bone mineral density (BMD)",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT01709110",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 1366,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 1360,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 1,360, not 1,366."
+ },
+ "finished": {
+  "year": 2016,
+  "date": "2016-07",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "risedronate"
+}

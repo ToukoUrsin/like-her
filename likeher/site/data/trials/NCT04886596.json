@@ -1,0 +1,111 @@
+{
+ "nct": "NCT04886596",
+ "acronym": "AReSVi-006",
+ "title": "Efficacy Study of GSK's Investigational Respiratory Syncytial Virus (RSV) Vaccine in Adults Aged 60 Years and Above",
+ "official_title": "A Phase 3, Randomized, Placebo-controlled, Observer-blind, Multi-country Study to Demonstrate the Efficacy of a Single Dose and Annual Revaccination Doses of GSK's RSVPreF3 OA Investigational Vaccine in Adults Aged 60 Years and Above",
+ "drugs": [
+  "RSV vaccine (Arexvy)"
+ ],
+ "comparator": "Placebo Group",
+ "condition": "Respiratory Syncytial Virus Infections",
+ "enrollment": 26675,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2024-05-31",
+ "sponsor": "GlaxoSmithKline",
+ "registry_url": "https://clinicaltrials.gov/study/NCT04886596",
+ "eligibility_text": "Inclusion Criteria:\n\n* A male or female ≥ 60 YOA at the time of first vaccination, who live in the community (community dwelling participants) or in a long-term care facility (LTCF participants).\n* Participants who, in the opinion of the investigator, can and will comply with the requirements of the protocol.\n\nNote: In case of physical incapacity that would preclude the self-completion of the diary cards and/or questionnaires, either site staff can assist the participant (for activities performed during site visits) or the participant may assign a caregiver to assist him/her with this activity (for activities performed at home or in the LTCF). However, at no time, the site staff or caregiver will evaluate the participant's health status while answering diaries and/or questionnaires or make decisions on behalf of the participant\n\n* Written or witnessed informed consent obtained from the participant prior to performance of any study specific procedure.\n* Participants who are medically stable in the opinion of the investigator at the time of first vaccination. Participants with chronic stable medical conditions with or without specific treatment, such as diabetes, hypertension or cardiac disease, are allowed to participate in this study if considered by the investigator as medically stable.\n\nExclusion Criteria:\n\nMedical conditions\n\n* Any confirmed or suspected immunosuppressive or immunodeficient condition resulting from disease or immunosuppressive/cytotoxic therapy, based on medical history and physical examination (no laboratory testing required).\n* History of any reaction or hypersensitivity likely to be exacerbated by any component of the vaccine.\n* Hypersensitivity to latex.\n* Serious or unstable chronic illness.\n* Any history of dementia or any medical condition that moderately or severely impairs cognition.\n\nNote: If deemed necessary for clinical evaluation, the investigator can use tools such as Mini-Mental State Exam (MMSE), Mini-Cog or Montreal Cognitive Assessment (MoCA) to determine cognition levels of the participant.\n\n* Recurrent or un-controlled neurological disorders or seizures. Participants with medically-controlled active neurological diseases can be enrolled in the study as per investigator assessment, provided that their condition will allow them to comply with the requirements of the protocol.\n* Significant underlying illness that in the opinion of the investigator would be expected to prevent completion of the study.\n* Any medical condition that in the judgment of the investigator would make intramuscular injection unsafe.\n\nPrior/Concomitant therapy\n\n* Use of any investigational or non-registered product (drug, vaccine or medical device) other than the study vaccine during the period beginning 30 days before the first study vaccine administration, or planned use during the study period.\n* Planned or actual administration of a vaccine not foreseen by the study protocol in the period starting 30 days before each dose and ending 30 days after each dose of study vaccine administration, with the exception of inactivated and subunit influenza vaccines which can be administered up to 14 days before or from 14 days after each study vaccination.\n* Previous vaccination with an RSV vaccine.\n* Administration of long-acting immune-modifying drugs or planned administration at any time during the study period.\n* Administration of immunoglobulins and/or any blood products or plasma derivatives during the period starting 90 days before the first study vaccine or planned administration during the study period.\n* Chronic administration (defined as more than 14 consecutive days in total) of immunosuppressants or other immune-modifying drugs during the period starting 90 days prior to the first study vaccine administration or planned administration during the study period. For corticosteroids, this will mean prednisone ≥20 mg/day, or equivalent. Inhaled and topical steroids are allowed.\n\nPrior/Concurrent clinical study experience\n\n• Concurrently participating in another clinical study, at any time during the study period, in which the participant has been or will be exposed to an investigational or a non-investigational vaccine/product (drug or medical device).\n\nOther exclusions\n\n* History of chronic alcohol consumption and/or drug abuse as deemed by the investigator to render the potential participant unable/unlikely to provide accurate safety reports or comply with study procedures.\n* Bedridden participants.\n* Planned move during the study period that will prohibit participating in the trial until study end. This includes:\n\n  * Planned move during the study period to another LTCF that will prohibit participation in the trial until study end.\n  * Planned move from the community to a LTCF that will prohibit participation in the trial until study end.\n* Participation of any study personnel or their immediate dependants, family, or household members.\n* Planned leave or holiday of 4 consecutive weeks or more during the RSV seasons* covered by the study, that would prohibit the reporting of ARI cases and attendance to ARI visit.\n\n  * RSV seasons are from October to April in NH and from March to September in SH.",
+ "registry_ages": {
+  "min": "60 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 69.5,
+  "sd": 6.5,
+  "bands": [],
+  "of": 24972,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)",
+  "of_label": "people in the posted baseline table"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "https://cdn.clinicaltrials.gov/large-docs/96/NCT04886596/Prot_003.pdf",
+  "rules_added": 0,
+  "kind": "protocol"
+ },
+ "rules": [
+  {
+   "quote": "A male or female ≥ 60 YOA at the time of first vaccination, who live in the community (community dwelling participants) or in a long-term care facility (LTCF participants).",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 60,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT04886596",
+   "verified": true,
+   "id": "NCT04886596-r1",
+   "quote_short": "A male or female ≥ 60 YOA at the time of first vaccination",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  }
+ ],
+ "paper": {
+  "kind": "protocol",
+  "label": "the trial's protocol (posted on ClinicalTrials.gov)",
+  "year": null,
+  "source_type": "protocol",
+  "pmcid": null,
+  "doi": null,
+  "title": "Trial protocol posted on ClinicalTrials.gov (Prot_003.pdf)",
+  "licence": null,
+  "open_licence": false,
+  "url": "https://cdn.clinicaltrials.gov/large-docs/96/NCT04886596/Prot_003.pdf",
+  "agent_url": null
+ },
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T05:40:00Z",
+  "patient_data_sent": 0
+ },
+ "indication": {
+  "key": "vaccine",
+  "label": "healthy older adults (RSV vaccine)",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people aged 60 or older who live at home in the community or in a long-term care facility",
+  "quote": "A male or female ≥ 60 YOA at the time of first vaccination, who live in the community (community dwelling participants) or in a long-term care facility (LTCF participants).",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT04886596",
+  "verified": true
+ },
+ "counts": {
+  "enrolled": {
+   "n": 26675,
+   "label": "people enrolled (the registry's enrollment count)"
+  },
+  "analysed": {
+   "n": 24972,
+   "label": "people in the registry's posted baseline table, the group the age figures count"
+  },
+  "note": "Two different counts: the age shares on this card are out of 24,972, not 26,675."
+ },
+ "finished": {
+  "year": 2022,
+  "date": "2022-04-11",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+likeher/site/runtime/
+likeher/site/fonts/
+likeher/site/epmc-saved/
+likeher/pipeline/cache/ctgov/
+likeher/pipeline/cache/papers/
+.env

@@ -1,0 +1,124 @@
+{
+ "nct": "NCT02753283",
+ "acronym": "PROUD",
+ "title": "Preventing Osteoporosis Using Denosumab",
+ "official_title": "Sustaining Skeletal Health in Frail Elderly",
+ "drugs": [
+  "denosumab"
+ ],
+ "comparator": "Women Placebo Group, Men Placebo Group",
+ "condition": "Osteoporosis, Postmenopausal, Osteoporosis, Osteoporotic Fractures",
+ "enrollment": 201,
+ "phase": [
+  "PHASE4"
+ ],
+ "status": "COMPLETED",
+ "completed": "2023-08",
+ "sponsor": "Susan L. Greenspan",
+ "registry_url": "https://clinicaltrials.gov/study/NCT02753283",
+ "eligibility_text": "Inclusion Criteria:\n\nAmbulatory male and female residents with osteoporosis or low bone mass (at risk for fracture) ages 65 and older will be considered if:\n\n* Reside in long-term care institution (nursing home or assisted living facility); and\n* HaveOsteoporosis: (1) by bone density [spine, hip or forearm Bone Mineral Density (BMD) T-score ≤ -2.5]; (2) A previous adult fragility fracture of the spine or hip; or (3) Would be treated based on FRAX® and the National Osteoporosis Foundation (NOF) treatment thresholds of a 10 year risk of ≥ 20% for a major fracture or ≥ 3% for hip fracture suing femoral neck BMD.\n\nExclusion Criteria:\n\n* Institutionalized residents with subacute illnesses who are not expected to survive or who will be discharged in < 2 years.\n* Non-ambulatory residents (those who cannot stand and pivot with assistance in order to transfer to the DXA table).\n* Those currently on therapy (including bisphosphonate, denosumab, or teriparatide) or who have been on a bisphosphonate for > 1year during the previous 2 years because some bisphosphonates are long acting.\n* Those with a history of hypocalcemia or contraindication for treatment. We will screen for these conditions by detailed history, chart review, and baseline laboratory analyses.\n* Those with vitamin D levels < 25ng/mL will be treated with vitamin D 50,000 IU/wk for 8 weeks; they will be enrolled if the follow-up vitamin D level is 25 ng/mL or more (if after 2 rounds of vitamin D repletion their vitamin D level is not at least 25 ng/mL, they will not be eligible to be randomized into the study).\n* Those on dialysis or with stage 5 chronic kidney disease (eGFR<15ml/min) will be excluded at screening.\n* Those requiring tooth extraction or oral surgery will not be enrolled until cleared by a dentist.\n* Patients will be allowed to continue on glucocorticoids and anticonvulsants because their use is common in this population.\n* Those on glucocorticoids and anticonvulsants will be allowed to continue in the study because their use is common in this population.\n* Those on hormone replacement therapy (HRT), raloxifene, or prescribed protective hip pads by their Primary Care Physician (PCP) will be allowed to participate and continue on these therapies.\n* We will suggest that participants stop long-term calcitonin as it has been discontinued in Europe due to cancer concerns.",
+ "registry_ages": {
+  "min": "65 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 81.5,
+  "sd": 8.3,
+  "bands": [],
+  "of": 201,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": false,
+ "hop": {
+  "needed": true,
+  "done": false,
+  "source": null,
+  "rules_added": 0
+ },
+ "rules": [
+  {
+   "quote": "Ambulatory male and female residents with osteoporosis or low bone mass (at risk for fracture) ages 65 and older will be considered if:",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 65,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02753283",
+   "verified": true,
+   "id": "NCT02753283-r1",
+   "quote_short": "ages 65 and older",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Those on dialysis or with stage 5 chronic kidney disease (eGFR<15ml/min) will be excluded at screening.",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "conditions",
+   "op": "has",
+   "value": "dialysis",
+   "unit": null,
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02753283",
+   "verified": true,
+   "id": "NCT02753283-r2",
+   "quote_short": "Those on dialysis",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  },
+  {
+   "quote": "Those on dialysis or with stage 5 chronic kidney disease (eGFR<15ml/min) will be excluded at screening.",
+   "dim": "kidney",
+   "kind": "exclude",
+   "field": "egfr",
+   "op": "<",
+   "value": 15,
+   "unit": "mL/min/1.73m2",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02753283",
+   "verified": true,
+   "id": "NCT02753283-r3",
+   "quote_short": "eGFR<15ml/min",
+   "quote_whole_clause": true,
+   "clause_fix": "whole list item clause (auto)"
+  }
+ ],
+ "paper": null,
+ "papers": [],
+ "age_result": null,
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T10:43:08Z",
+  "patient_data_sent": 0
+ },
+ "group": "older_adults",
+ "group_label": "made for older adults",
+ "older_adults": {
+  "why": "the registry's minimum age is 65",
+  "min_age": 65
+ },
+ "indication": {
+  "key": "osteoporosis",
+  "label": "osteoporosis or low bone mass in nursing home residents",
+  "source": "registry record, read by claude-sonnet-5-5 (cache/inclusion.json)"
+ },
+ "main_inclusion": {
+  "plain": "took only people aged 65 and older who walk with some help and have osteoporosis or low bone mass, putting them at risk of fracture",
+  "quote": "Ambulatory male and female residents with osteoporosis or low bone mass (at risk for fracture) ages 65 and older will be considered if:",
+  "source": "registry",
+  "source_url": "https://clinicaltrials.gov/study/NCT02753283",
+  "verified": true
+ },
+ "finished": {
+  "year": 2023,
+  "date": "2023-08",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}

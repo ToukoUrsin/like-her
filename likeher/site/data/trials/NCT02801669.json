@@ -1,0 +1,179 @@
+{
+ "nct": "NCT02801669",
+ "acronym": "ELDERCARE-AF",
+ "title": "Study of DU-176b Aged 80 Years or Older",
+ "official_title": "A Phase 3, Randomized, Double-blind, Placebo-controlled, Parallel-group, Multicenter Study of DU-176b in Patients With NVAF Aged 80 Years or Older Who Are Ineligible for Available Oral Anticoagulation Therapy",
+ "drugs": [
+  "edoxaban"
+ ],
+ "comparator": "Placebo group",
+ "condition": "Atrial Fibrillation",
+ "enrollment": 984,
+ "phase": [
+  "PHASE3"
+ ],
+ "status": "COMPLETED",
+ "completed": "2019-12-27",
+ "sponsor": "Daiichi Sankyo Co., Ltd.",
+ "registry_url": "https://clinicaltrials.gov/study/NCT02801669",
+ "eligibility_text": "Inclusion Criteria:\n\n* Patients with Nonvalvular Atrial Fibrillation (NVAF) aged 80 years or older who are ineligible for available oral anticoagulation therapy\n\nExclusion Criteria:\n\n* Patients with active bleeding\n* Patients who have poorly controlled hypertension\n* Patients who have liver dysfunction accompanied with disorder of blood coagulation",
+ "registry_ages": {
+  "min": "80 Years",
+  "max": null
+ },
+ "sex": "ALL",
+ "age_baseline": {
+  "mean": 86.6,
+  "sd": 4.24,
+  "bands": [
+   {
+    "label": "<85 years",
+    "n": 354,
+    "of": 984,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "85 to <90 years",
+    "n": 374,
+    "of": 984,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "90 to <95 years",
+    "n": 216,
+    "of": 984,
+    "measure": "Age, Customized"
+   },
+   {
+    "label": "95 years or older",
+    "n": 40,
+    "of": 984,
+    "measure": "Age, Customized"
+   }
+  ],
+  "of": 984,
+  "source": "ClinicalTrials.gov posted baseline characteristics (Total group)"
+ },
+ "abridged": true,
+ "hop": {
+  "needed": true,
+  "done": true,
+  "source": "PMC11056111, PMC9008564, PMC9399878",
+  "rules_added": 0,
+  "kind": "paper"
+ },
+ "rules": [
+  {
+   "quote": "aged 80 years or older",
+   "dim": "age",
+   "kind": "include",
+   "field": "age",
+   "op": ">=",
+   "value": 80,
+   "unit": "years",
+   "source": "registry",
+   "source_url": "https://clinicaltrials.gov/study/NCT02801669",
+   "verified": true,
+   "id": "NCT02801669-r1"
+  }
+ ],
+ "paper": {
+  "kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2022)",
+  "year": 2022,
+  "source_type": "paper",
+  "pmcid": "PMC9008564",
+  "doi": "10.1001/jamacardio.2022.0480",
+  "title": "Effect of 15-mg Edoxaban on Clinical Outcomes in 3 Age Strata in Older Patients With Atrial Fibrillation",
+  "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "open_licence": true,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008564/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC9008564/",
+  "hop_rule": null,
+  "hop_dim": null,
+  "text_sha256": "d9066e6d8a3027bd755199019d7c87d8d2707f68bdccae1ae548302362f64255",
+  "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9008564/fullTextXML"
+ },
+ "papers": [],
+ "age_result": {
+  "quote": "15-mg edoxaban reduced the incidence of stroke or systemic embolism compared with placebo consistently across the 3 age strata",
+  "pmcid": "PMC9008564",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008564/",
+  "title": "Effect of 15-mg Edoxaban on Clinical Outcomes in 3 Age Strata in Older Patients With Atrial Fibrillation",
+  "licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC9008564/",
+  "verified": true,
+  "note": "whole trial was 80+",
+  "kind": "own_trial_data",
+  "paper_kind": "secondary",
+  "label": "a paper from this trial's data (secondary analysis, 2022)",
+  "year": 2022,
+  "europepmc": {
+   "pmcid": "PMC9008564",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9008564/fullTextXML",
+   "verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+   "checked_at": "2026-12-11T14:08:17Z"
+  },
+  "at": {
+   "part": "section",
+   "section_index": 13,
+   "section": "Discussion",
+   "start": 223,
+   "end": 349
+  },
+  "text_sha256": "d9066e6d8a3027bd755199019d7c87d8d2707f68bdccae1ae548302362f64255"
+ },
+ "extracted": {
+  "model": "claude-sonnet-5-5",
+  "at": "2026-12-11T06:07:50Z",
+  "patient_data_sent": 0
+ },
+ "group": "older_adults",
+ "group_label": "made for older adults",
+ "older_adults": {
+  "why": "the registry's minimum age is 80",
+  "min_age": 80
+ },
+ "indication": {
+  "key": "af",
+  "label": "atrial fibrillation, age 80 or older",
+  "source": "hand (inclusion_overrides.json)"
+ },
+ "main_inclusion": {
+  "plain": "took people 80 or older with atrial fibrillation who could not take the usual blood-thinner dose, for at least one listed reason, such as kidney clearance 15 to 30",
+  "quote": "Patients had to be considered ineligible for OACs (warfarin, dabigatran, rivaroxaban, apixaban, or edoxaban) at the recommended therapeutic strength (warfarin) or the approved doses for 1 or more of the following reasons: low creatinine clearance (15-30 mL per minute), history of bleeding from a critical area/organ or gastrointestinal bleeding, low body weight (≤45 kg), continuous use of nonsteroidal anti-inflammatory drugs (NSAIDs), and current use of an antiplatelet drug.",
+  "source": "paper",
+  "pmcid": "PMC9008564",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9008564/",
+  "agent_url": "https://ask-the-source-papers.netlify.app/lh/PMC9008564/",
+  "verified": true,
+  "checks": [
+   {
+    "field": "crcl",
+    "min": 15,
+    "max": 30,
+    "unit": "mL/min",
+    "quote": "low creatinine clearance (15-30 mL per minute)",
+    "says": "one of five reasons that let a person in; any one is enough"
+   }
+  ],
+  "note": "An inclusion reason, not an exclusion: a person whose creatinine clearance is 15 to 30 had one of the reasons this trial took people for.",
+  "europepmc": {
+   "pmcid": "PMC9008564",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9008564/fullTextXML",
+   "verified": true,
+   "how": "found in Europe PMC fullTextXML (tags removed, entities decoded, NFKC, dash/quote variants, whitespace, case)",
+   "checked_at": "2026-12-11T14:08:17Z"
+  }
+ },
+ "finished": {
+  "year": 2019,
+  "date": "2019-12-27",
+  "estimated": false,
+  "future": false,
+  "from": "registry primary completion date",
+  "as_of": "2026-12-11"
+ },
+ "comparator_plain": "placebo"
+}
