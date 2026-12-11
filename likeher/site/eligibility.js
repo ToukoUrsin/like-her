@@ -230,8 +230,15 @@ function checkQualitative(rule, p, base) {
 // man, "her" becomes "him" where it is an object (followed by a stop, a preposition or a verb: "kept her out", "nothing
 // about her is sent", "like her.") and "his" where it is possessive ("her details", "her doctor").
 const OBJ_NEXT = /^(?:\s*(?:$|[.,;:!?)"”’—–]|-\s)|\s+(?:is|was|in|out|to|for|and|or|at|on|with|from|into|if|when|as|by|about|than|the|a|an|any|anything|nothing|yet|first|here|there|now|up|down|off|through|before|after|again|because|but|so|this|that|these|those|who|which|would|could|should|can|will|may|might|did|does|do|has|had|have|were|be|been|enough|studied|takes|took|meets|met|needs)\b)/i;
+// Text that names both words ("her or him", "she or he", "his/her") is about the choice itself: it stays as written.
+const BOTH = /\b(?:she|he|her|him|his|hers)(?:\s+or\s+|\s*\/\s*)(?:she|he|her|him|his|hers)\b/gi;
 export function forPerson(text, patient) {
   if (String(patient?.sex || "").toLowerCase() !== "male") return text;
+  const kept = [];
+  const s = String(text).replace(BOTH, (m) => (kept.push(m), "\u0001" + (kept.length - 1) + "\u0001"));
+  return swapPronouns(s).replace(/\u0001(\d+)\u0001/g, (m, i) => kept[+i]);
+}
+function swapPronouns(text) {
   return String(text).replace(/\bhers\b/g, "his").replace(/\bherself\b/g, "himself").replace(/\bShe\b/g, "He").replace(/\bshe\b/g, "he")
     .replace(/\b([Hh])er\b/g, (m, h, off, s) => (OBJ_NEXT.test(s.slice(off + 3)) ? (h === "H" ? "Him" : "him") : (h === "H" ? "His" : "his")));
 }

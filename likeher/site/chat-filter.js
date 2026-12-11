@@ -1,6 +1,8 @@
 // What may leave the page in a chat message: an allowlist, not a blocklist. Only words from a public vocabulary go out
-// (catalog drug names and generic names, trial names and ids, statistics terms, and plain question words); every other
-// word becomes "[removed]". A catalog drug the message asks about stays; a drug named as one she takes is removed.
+// (catalog drug names and generic names, trial names and ids, statistics terms, plain question words, and common English
+// words from SCOWL's most-common lists, data/common-words.json); every other word becomes "[removed]". Health words,
+// medicine names and numbers are removed unless the visitor taps them on the send card; names and places (words not on
+// the lists, or written with a capital inside a sentence) are always removed. A catalog drug the message asks about stays; a drug named as one she takes is removed.
 // Pure code (no DOM, no network), unit-tested in likeher/test/eligibility.test.mjs.
 
 // Plain words that say what is being asked, never who it is about.
@@ -27,19 +29,30 @@ const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 // Health-condition words the send card may offer (tap to include); like medicine names, removed unless tapped.
 export const CONDITION_WORDS = ("stroke strokes tia mini-stroke bleed bleeding bleeds haemorrhage hemorrhage kidney kidneys renal dialysis liver heart failure " +
   "fibrillation af afib clot clots dvt embolism diabetes dementia alzheimer's alzheimers cancer anaemia anemia fall falls fracture osteoporosis stent bypass angina " +
-  "attack infarction mi hypertension pressure ulcer").split(" ");
+  "attack infarction mi hypertension pressure ulcer " +
+  // Health words that are also common English words: removed unless tapped, like the words above.
+  "addict addicted alcohol alcoholic allergic allergy anxious attacks blind blood bone bones brain breath breathing broken cough cramp cramps deaf depressed " +
+  "depression diagnosis diagnosed disabled disability disease diseases drunk dying dead death ear ears eye eyes faint fainted fallen fell fever headache hip hips " +
+  "hospital clinic hurt hurts ill illness infected infection injured injury knee knees leg legs lung lungs mental nerve nerves nervous numb operation organ pain " +
+  "painful pains poison poisoning pregnancy pregnant pulse rash recovery sick sickness skin smoker smoking sore stomach suicide surgery symptom symptoms throat " +
+  "vein veins virus vomit vomiting weak weakness weight wound memory fat obese overweight joint joints chest colon cure cured").split(" ");
+// Number words count as numbers: removed unless tapped.
+const NUM_WORDS = new Set("one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand dozen half once twice".split(" "));
+// Family words say who the message is about: removed (not offered), like names.
+const FAMILY = new Set("husband wife partner dad father mum mom mother grandma grandpa granny grandmother grandfather nan gran aunt uncle son daughter brother sister neighbour neighbor friend".split(" "));
 const NUM = /^\d+(?:[.,]\d+)?(?:mg|mcg|ml|kg|%)?$/i;
 /** What kind of word was removed: "medicine" and "condition" (offered as tap-to-include chips), "number" (shown; included
  *  only if the visitor taps it), "other" (names, places and every other word: never offered). */
 export function removedKind(word, vocab = {}) {
   const w = String(word || "").toLowerCase();
-  if (NUM.test(w)) return "number";
+  if (NUM.test(w) || NUM_WORDS.has(w)) return "number";
   if ((vocab.medicines || []).includes(w) || (vocab.drugs || []).some((d) => String(d).toLowerCase() === w)) return "medicine";
   if (CONDITION_WORDS.includes(w)) return "condition";
   return "other";
 }
 
 /** vocab: {drugs: [names and aliases], trials: [acronyms], terms?: [extra public terms], medicines?: [generic names],
+ *  common?: [common English words] (data/common-words.json words), names?: [common words that are also names],
  *  include?: [words or numbers the visitor tapped to include]}. Returns {text, removed: [words], removed_kinds: [{word, kind}],
  *  included: [words let out by a tap], kept_drugs: [..]}. Only a medicine name, a condition word or a number can be included. */
 export function filterChat(input, vocab = {}) {
@@ -59,19 +72,30 @@ export function filterChat(input, vocab = {}) {
   const canInclude = (w) => inc.has(w.toLowerCase()) && removedKind(w, vocab) !== "other";
   let out = "", i = 0;
   const intent = new Set(INTENT_WORDS);
-  const plain = (seg) => seg.replace(/[A-Za-z0-9\u00C0-\uFFFF][A-Za-z0-9\u00C0-\uFFFF'’.,-]*/g, (w) => {
+  const common = vocab.common instanceof Set ? vocab.common : new Set(vocab.common || []);
+  const names = vocab.names instanceof Set ? vocab.names : new Set(vocab.names || []);
+  // A common word passes unless it is a health word, a medicine, a number or a family word, or it is written with a
+  // capital where a name would be: inside a sentence, or at its start when SCOWL also lists it as a name ("Rose", "Bill").
+  const isCommon = (core, at) => {
+    const w = core.toLowerCase().replace(/’/g, "'");
+    if (!common.has(w) || removedKind(w, vocab) !== "other" || FAMILY.has(w)) return false;
+    if (/^[A-Z]/.test(core)) { const before = text.slice(0, at).trimEnd(); const start = !before || /[.!?:;"“(]$/.test(before); if (!start || names.has(w)) return false; }
+    return true;
+  };
+  const plain = (seg, base) => seg.replace(/[A-Za-z0-9\u00C0-\uFFFF][A-Za-z0-9\u00C0-\uFFFF'’.,-]*/g, (w, off) => {
     const core = w.replace(/[.,'’-]+$/, ""), tail = w.slice(core.length);
     if (intent.has(core.toLowerCase())) return w;
     if (canInclude(core)) { included.push(core); return w; }
+    if (isCommon(core, base + off)) return w;
     removed.push(core); return "\u0000" + tail;
   });
   for (const [s, e, kind, m] of keep) {
-    out += plain(text.slice(i, s));
+    out += plain(text.slice(i, s), i);
     if (kind === "drug" && TAKES.test(text.slice(Math.max(0, s - 40), s))) { if (canInclude(m)) { included.push(m); out += m; } else { removed.push(m); out += "\u0000"; } }
     else { out += m; if (kind === "drug") keptDrugs.push(m); }
     i = e;
   }
-  out += plain(text.slice(i));
+  out += plain(text.slice(i), i);
   // Runs of removed words (with only spaces or joining punctuation between) become one marker.
   out = out.replace(/\u0000(?:[\s,/&+-]*\u0000)*/g, "[removed]").replace(/[ \t]+/g, " ").trim();
   return { text: out, removed, removed_kinds: removed.map((w) => ({ word: w, kind: removedKind(w, vocab) })), included, kept_drugs: keptDrugs };

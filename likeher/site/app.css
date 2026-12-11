@@ -221,3 +221,17 @@ small.err{display:block;color:var(--no);font-size:.8rem;margin-top:.15rem}input[
 #agent .lh-stream{white-space:pre-wrap}
 #agent .lh-note{font-size:.9rem;color:var(--soft)}
 #agent .lh-wait{color:var(--soft);font-size:.9em}
+/* Cards: the verdict and the deciding quote first; where the rules came from and when, in a closed "Sources" box after */
+details.prov{margin:.7rem 0 0;border-top:1px solid var(--line);padding-top:.45rem;font-size:.84rem;color:var(--soft)}
+details.prov>summary{cursor:pointer;list-style:revert;overflow-wrap:anywhere}
+details.prov .sources{margin-top:.35rem}
+.card,.card *{min-width:0}
+.card{overflow-wrap:anywhere;max-width:100%}
+.card dd,.card dt,.card p,.card li,.card a,.nc li{overflow-wrap:anywhere;word-break:break-word}
+.cards,.cards-wrap,.group{min-width:0;max-width:100%}
+.card .rec{white-space:normal;display:inline}
+.ind-pick{margin:.2rem 0 .8rem;font-size:.92rem;line-height:2}
+.ind-pick .chip{font:inherit;font-size:.88rem;border:1px solid var(--line);background:#fff;border-radius:2rem;padding:.2rem .7rem;margin:0 .2rem .2rem 0;cursor:pointer;overflow-wrap:anywhere;text-align:left}
+.ind-pick .chip[aria-pressed=true]{background:var(--brand);color:#fff;border-color:transparent}
+.ind-pick .fine{display:block;line-height:1.4}
+.short-list{display:block;margin-top:.35rem}

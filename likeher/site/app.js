@@ -1,13 +1,13 @@
 // Like Her: the page. Her details live only in this page's memory (and in the runtime's private sly_data for the agent).
 // Verdicts come from eligibility.js (code), never from a model. Every outbound request is logged and counted.
-import { evaluate, cockcroftGault, VALUE_WORDS, quoteIn, forPerson, entryReasonsMet } from "./eligibility.js";
+import { evaluate, cockcroftGault, VALUE_WORDS, quoteIn, forPerson, entryReasonsMet, ruleWords } from "./eligibility.js";
 import { loadCatalog, loadTrial, findDrug, cleanDrugName } from "./peer-data.js";
 import { readLive, structuredRules } from "./live-rules.js";
 import { readTrialLive, liveState, boundRules, warmBridges, TIMEOUT_MS } from "./live-sources.js";
 import { Consent, CORE, CORE_HOSTS, MODE_LABEL } from "./consent.js";
 import { filterChat } from "./chat-filter.js";
 import { epmcUrl, epmcRelay, epmcPlain, EPMC_HOST } from "./epmc.js";
-import { SEARCH_URL, rankTrials } from "./trial-rank.js";
+import { SEARCH_URL, rankTrials, groupByIndication } from "./trial-rank.js";
 
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -19,6 +19,8 @@ const EPMC_SHOW_SAVED_MS = 5000; // no answer by then: the saved check is shown 
 const EPMC_RELAY_AFTER_MS = 1500; // direct request first; this site's relay is asked when it fails or has not answered by then; // a Europe PMC check not answered by then shows the saved check at once
 const EPMC_GIVE_UP_MS = 60000;
 
+// The "Sources" box on each card stays open across redraws once the visitor opens it.
+document.addEventListener("toggle", (ev) => { const d = ev.target; if (!(d instanceof HTMLElement) || !d.matches?.("details.prov")) return; (App.provOpen ||= new Set())[d.open ? "add" : "delete"](d.dataset.nct); }, true);
 const App = { phase: "idle", summary: null, edited: false, redacted: 0, sentSet: new Set(), tryUses: 0, patient: null, drug: "", trials: [], stage: {}, catalog: [], engine: null, booting: null, turnSly: null, log: [], sent: 0, papersLive: {}, runs: [], run: null, timing: [], epmc: {}, vocab: null };
 const panelName = () => forPerson("Her details", App.patient);
 window.__LH__ = App; // for tests: read-only inspection of the request log and counters
@@ -76,7 +78,7 @@ function patientHits(body) {
 // Vocabulary: catalog drug names and generic names (this page's drugs.json), trial names (vocab.json), statistics terms.
 export function chatDetails(text, include = []) {
   const drugs = (App.catalog || []).flatMap((d) => [d.drug, ...(d.aliases || [])]);
-  const r = filterChat(text, { drugs, trials: App.vocab?.trials || [], terms: App.vocab?.terms || [], medicines: App.medicines || [], include });
+  const r = filterChat(text, { drugs, trials: App.vocab?.trials || [], terms: App.vocab?.terms || [], medicines: App.medicines || [], common: App.common, names: App.commonNames, include });
   return { text: r.text, found: r.removed, kinds: r.removed_kinds, included: r.included, kept: r.kept_drugs };
 }
 window.fetch = async (input, init = {}) => {
@@ -225,9 +227,11 @@ function letInLine(t, ev, stage) {
   if (d && d.quote && ev.verdict !== "N") html += '<blockquote>“' + esc(d.quote) + '”</blockquote><span class="src">' + esc(srcWords(t, d)) + ' · <a href="' + esc(d.source_url) + '" target="_blank" rel="noopener">source</a> · <span class="ck">✓ checked word for word</span>' + (d.source === "paper" ? epmcMark(t, pmcOf(t.rules.find((x) => x.id === d.id)), d.quote) : "") + "</span>";
   else if (ev.verdict === "N") {
     const k = ev.results.find((r) => r.dim === "kidney" && ["crcl", "egfr"].includes(r.id && t.rules.find((x) => x.id === r.id)?.field)) || ev.results.find((r) => r.dim === "kidney") || ev.results[0];
-    html += inclusionLine(t);
+    // The one rule that decides most cards (kidneys, else the first) first; the entry rule after it.
     if (k) html += '<span class="plain">' + esc(k.line) + '</span><span class="src">“' + esc(k.quote) + '” · <a href="' + esc(k.source_url) + '" target="_blank" rel="noopener">' + esc(k.source === "registry" ? "registry" : srcWords(t, k)) + "</a>" + (k.source === "paper" ? epmcMark(t, pmcOf(t.rules.find((x) => x.id === k.id)), k.quote) : "") + "</span>";
+    html += inclusionLine(t);
   }
+  if (t.live && t.shortList) html += '<span class="gap short-list">Registry list looks short (' + t.shortList + " exclusion item" + (t.shortList === 1 ? "" : "s") + "); check the paper: registry entries are often cut short, and the paper may list rules this page could not see.</span>";
   return html;
 }
 
@@ -327,12 +331,14 @@ function epmcMark(t, pmcid, quote) {
   if (!pmcid) return "";
   const q = paperQuotes(t).find((x) => x.pmcid === pmcid && x.quote === quote) || { nct: t.nct, pmcid, quote };
   const s = epmcState(q);
-  if (s.st === "live" || s.st === "kept") return s.found ? ' · <span class="ck epmc">✓ quote found: ' + esc(epmcHow(s)) + "</span>" : ' · <span class="src-saved epmc">not found: ' + esc(epmcHow(s)) + "</span>";
+  // Short on the card (the full line, with times and dates, is in the card's "Sources" box).
+  const how = s.st === "live" ? "live, " + msWords(s.ms) : s.st === "kept" ? "copy of " + (dateWords(s.date) || "the last day") : "";
+  if (s.st === "live" || s.st === "kept") return s.found ? ' · <span class="ck epmc" title="' + esc(epmcHow(s)) + '">✓ in Europe PMC (' + esc(how) + ")</span>" : ' · <span class="src-saved epmc" title="' + esc(epmcHow(s)) + '">not found in Europe PMC (' + esc(how) + ")</span>";
   if (s.st === "asking") return ' · <span class="src-wait epmc">Europe PMC: checking…</span>';
   const sv = epmcSaved(q);
   if (!sv) return "";
   if (sv.none) return ' · <span class="src-saved epmc">' + esc(sv.why) + "</span>";
-  return ' · <span class="src-saved epmc">' + (sv.found ? "✓ quote found" : "not found") + ": Europe PMC's copy as fetched " + esc(dateTime(sv.at) || "when this site was built") + (s.st === "waited" ? " (re-checking live in the background; Europe PMC often takes 10–60 s)" : "") + "</span>";
+  return ' · <span class="src-saved epmc" title="Europe PMC\'s copy as fetched ' + esc(dateTime(sv.at) || "when this site was built") + '">' + (sv.found ? "✓ in" : "not in") + " Europe PMC's copy of " + esc(dateWords(sv.at) || "the build") + (s.st === "waited" ? " (re-checking live)" : "") + "</span>";
 }
 function epmcLine(t) {
   const qs = paperQuotes(t); if (!qs.length) return "";
@@ -378,12 +384,27 @@ function sourcesHtml(t) {
   if (!L) for (const id of [...new Set(t.rules.filter((r) => r.source === "paper").map(pmcOf))]) bits.push('<span class="src-saved">' + esc(id) + ": " + esc(savedRead(t)) + "</span>");
   if (t.rules.some((r) => r.source === "protocol")) bits.push('<span class="src-saved">protocol: saved copy (a PDF on ClinicalTrials.gov, no agent site)</span>');
   const ep = epmcLine(t);
-  return '<p class="sources"><span class="src-h">Rules from:</span> ' + bits.join(' <span aria-hidden="true">+</span> ') + (ep ? '<br><span class="src-h">Paper quotes checked by:</span> ' + ep : "") + "</p>";
+  return '<p class="sources"><span class="src-h">Rules from:</span> ' + bits.join(' <span aria-hidden="true">+</span> ') + (ep ? '<br><span class="epmc-line"><span class="src-h">Paper quotes checked by:</span> ' + ep + "</span>" : "") + "</p>";
+}
+// One short line for the closed "Sources" box: where the rules came from and whether they were read live. The full lines
+// (timings, saved-copy dates, Europe PMC) are inside it, after the verdict and the deciding quote.
+function sourcesShort(t) {
+  const L = liveState(t.nct); const reg = L?.registry; const ps = (L?.papers || []).filter((p) => p.status !== "none");
+  const asking = (!!L && !reg) || ps.some((p) => p.status === "asking");
+  const live = (reg?.status === "live" ? 1 : 0) + ps.filter((p) => p.status === "live").length, all = (L ? 1 : 0) + ps.length;
+  const word = !L ? "saved copies, " + (dateWords(t.extracted?.at) || "") : asking ? "reading live…" : live === all ? "read live" : live ? live + " of " + all + " read live, the rest saved copies" : "saved copies";
+  const qs = paperQuotes(t); const st = qs.map(epmcState); const ok = st.filter((s) => (s.st === "live" || s.st === "kept") && s.found).length;
+  return "Sources: " + word.replace(/, $/, "") + (qs.length ? " · Europe PMC " + (st.some((s) => s.st === "asking") ? "checking" : st.some((s) => s.st === "live" || s.st === "kept") ? ok + " of " + qs.length + " quotes found" : "saved check") : "");
+}
+function provenanceHtml(t) {
+  const s = sourcesHtml(t); if (!s) return "";
+  const open = App.provOpen?.has(t.nct) ? " open" : "";
+  return '<details class="prov" data-nct="' + esc(t.nct) + '"' + open + "><summary>" + esc(sourcesShort(t)) + "</summary>" + s + "</details>";
 }
 // Verdicts held: the chat described someone whose details are not in the panel.
 function heldCard(t) {
-  return '<li class="card v-U" id="c-' + t.nct + '" data-v="H"><div class="card-head"><div><h3>' + esc(cap(t.drugs?.[0] || "")) + '<span class="acr">' + esc(t.acronym || t.nct) + '</span></h3><p class="meta"><a href="' + esc(t.registry_url) + '" target="_blank" rel="noopener">' + esc(t.nct) + '</a></p></div><span class="pill unk">Not checked yet</span></div>' + sourcesHtml(t) +
-    '<p class="plain">The chat described someone. These cards would use the details under ' + esc(panelName()) + ' (' + esc(herSummary().replace(/^\w+ details: /, "")) + '), which may be someone else\'s. Put their details under ' + esc(panelName()) + ' first, or <button type="button" class="linkish" data-release>use the details as they are</button>.</p></li>';
+  return '<li class="card v-U" id="c-' + t.nct + '" data-v="H"><div class="card-head"><div><h3>' + esc(cap(t.drugs?.[0] || "")) + '<span class="acr">' + esc(t.acronym || t.nct) + '</span></h3><p class="meta"><a href="' + esc(t.registry_url) + '" target="_blank" rel="noopener">' + esc(t.nct) + '</a></p></div><span class="pill unk">Not checked yet</span></div>' +
+    '<p class="plain">The chat described someone. These cards would use the details under ' + esc(panelName()) + ' (' + esc(herSummary().replace(/^\w+ details: /, "")) + '), which may be someone else\'s. Put their details under ' + esc(panelName()) + ' first, or <button type="button" class="linkish" data-release>use the details as they are</button>.</p>' + provenanceHtml(t) + '</li>';
 }
 function cardHtml(t) {
   const st = App.stage[t.nct] || { stage: "full" };
@@ -394,8 +415,8 @@ function cardHtml(t) {
   const hop = st.hop ? '<p class="hop">' + st.hop + "</p>" : t.live && t.liveRead ? '<p class="hop">' + esc(t.liveNote) + "</p>" : "";
   return '<li class="card v-' + ev.verdict + '" id="c-' + t.nct + '" data-v="' + ev.verdict + '"><div class="card-head"><div><h3>' + esc(cap(t.drugs?.[0] || "")) + '<span class="acr">' + esc(t.acronym || t.nct) + (vsWords(t) ? " · " + esc(vsWords(t)) : "") + '</span></h3><p class="meta">' +
     (t.enrollment ? fmt(t.enrollment) + " people · " : "") + (finishWords(t) ? esc(finishWords(t)) + " · " : "") + '<a href="' + esc(t.registry_url) + '" target="_blank" rel="noopener">' + esc(t.nct) + "</a>" + (isOlder(t) && t.older_adults?.why ? " · " + esc(t.group_label || "made for older adults") + ": " + esc(t.older_adults.why) : isOtherUse(t) && t.indication?.label ? " · studied in " + esc(t.indication.label) : "") + (App.run && !App.edited && !liveState(t.nct)?.done ? ' · <span class="rec">recorded run · saved copy until its sites answer</span>' : "") + '</p></div><span class="pill ' + cls + '">' + word + "</span></div>" +
-    sourcesHtml(t) + '<dl class="lines"><div class="line"><dt>Let in?</dt><dd>' + letInLine(t, ev, "full") + hop + '</dd></div><div class="line"><dt>' + who("People her age in the trial") + '</dt><dd>' + ageLine(t) + '</dd></div><div class="line"><dt>' + who("What it found for people her age") + '</dt><dd>' + foundLine(t) + "</dd></div></dl>" +
-    notCheckedHtml(t) +
+    '<dl class="lines"><div class="line"><dt>Let in?</dt><dd>' + letInLine(t, ev, "full") + hop + '</dd></div><div class="line"><dt>' + who("People her age in the trial") + '</dt><dd>' + ageLine(t) + '</dd></div><div class="line"><dt>' + who("What it found for people her age") + '</dt><dd>' + foundLine(t) + "</dd></div></dl>" +
+    notCheckedHtml(t) + provenanceHtml(t) +
     (!t.live && t.rules.some((r) => r.source === "paper" && r.verified === true && ruleAgent(t, r)) ? '<div class="card-actions"><button type="button" data-live-paper="' + t.nct + '">Ask its paper\'s chat agent too (uses an AI model)</button></div>' : "") + "</li>";
 }
 const who = (s) => forPerson(s, App.patient);
@@ -518,6 +539,7 @@ async function showDrug(name, { recorded = true } = {}) {
   const d = findDrug(App.catalog, name);
   const token = (App.token = {});
   App.drugEntry = d || null;
+  if (d || App.indGroups?.drug !== name) { App.indGroups = null; renderIndPick(); }
   if (!d) return liveLookup(name, token);
   const ids = [...new Set([...(d.trials || []), ...(d.trials_older || []), ...(d.trials_other || [])])];
   const trials = (await Promise.all(ids.map(loadTrial))).filter(Boolean);
@@ -719,6 +741,19 @@ function liveFinished(st) {
   const d = st?.primaryCompletionDateStruct?.date ? st.primaryCompletionDateStruct : st?.completionDateStruct; if (!d?.date) return null;
   return { year: +d.date.slice(0, 4), date: d.date, estimated: d.type === "ESTIMATED", future: d.date > new Date().toISOString().slice(0, 10) };
 }
+const SHORT_LIST = 5;
+// The illnesses a drug outside the catalog was tested for, as buttons: the cards show one illness's trials at a time.
+function renderIndPick() {
+  const el = $("#ind-pick"); if (!el) return;
+  const g = App.indGroups; const show = !!g && g.groups.length > 1;
+  el.hidden = !show; if (!show) { el.innerHTML = ""; return; }
+  el.innerHTML = "Trials of " + esc(g.drug) + " for: " + g.groups.slice(0, 6).map((x) => '<button type="button" class="chip" data-ind="' + esc(x.label) + '" aria-pressed="' + (x.label === g.picked) + '">' + esc(x.label) + " (" + x.n + ")</button>").join(" ") + '<span class="fine"> Showing the trials of one illness at a time; the first is the illness its largest trials studied.</span>';
+}
+document.addEventListener("click", (ev) => {
+  const b = ev.target.closest?.("[data-ind]"); if (!b || !App.indGroups) return;
+  (App.indPick ||= {})[App.indGroups.drug.toLowerCase()] = b.dataset.ind; App.indGroups.picked = b.dataset.ind;
+  showDrug(App.indGroups.drug);
+});
 // Not in the catalog: ClinicalTrials.gov, live, by drug name only (CORS-open API v2).
 async function liveLookup(name, token) {
   App.drugEntry = null;
@@ -741,7 +776,12 @@ async function liveLookup(name, token) {
     // Extension, long-term safety and follow-up studies re-enrol people from an earlier trial: left out (trial-rank.js).
     // Controlled, randomized trials with posted results first, then size.
     const rk = rankTrials(j.studies || []); App.lookupDropped = rk.dropped;
-    const trials = rk.kept.slice(0, 3).map((x) => x.study).map((s) => { const p = s.protocolSection; return { nct: p.identificationModule.nctId, acronym: p.identificationModule.acronym || shortTitle(p.identificationModule.briefTitle), title: p.identificationModule.briefTitle, drugs: [name], comparator: liveComparator(p, name), finished: liveFinished(p.statusModule), enrollment: p.designModule?.enrollmentInfo?.count, completed: p.statusModule?.completionDateStruct?.date, registry_url: "https://clinicaltrials.gov/study/" + p.identificationModule.nctId, eligibility_text: p.eligibilityModule?.eligibilityCriteria || "", registry: { minimumAge: p.eligibilityModule?.minimumAge, maximumAge: p.eligibilityModule?.maximumAge, sex: p.eligibilityModule?.sex }, rules: [], live: true, age_baseline: null, age_result: null, paper: null }; });
+    // Only the trials of one illness: the drug's main one (its best-ranked trial's), or the one the visitor picks.
+    const groupsInd = groupByIndication(rk.kept, cleanDrugName(name) || name);
+    const pick = groupsInd.find((g) => g.label === App.indPick?.[name.toLowerCase()]) || groupsInd[0];
+    App.indGroups = { drug: name, groups: groupsInd.map((g) => ({ label: g.label, n: g.trials.length })), picked: pick?.label || "" };
+    renderIndPick();
+    const trials = (pick?.trials || []).slice(0, 3).map((x) => x.study).map((s) => { const p = s.protocolSection; return { nct: p.identificationModule.nctId, acronym: p.identificationModule.acronym || shortTitle(p.identificationModule.briefTitle), title: p.identificationModule.briefTitle, drugs: [name], comparator: liveComparator(p, name), finished: liveFinished(p.statusModule), enrollment: p.designModule?.enrollmentInfo?.count, completed: p.statusModule?.completionDateStruct?.date, registry_url: "https://clinicaltrials.gov/study/" + p.identificationModule.nctId, eligibility_text: p.eligibilityModule?.eligibilityCriteria || "", registry: { minimumAge: p.eligibilityModule?.minimumAge, maximumAge: p.eligibilityModule?.maximumAge, sex: p.eligibilityModule?.sex }, rules: [], live: true, age_baseline: null, age_result: null, paper: null }; });
     if (!trials.length) { App.drug = ""; App.phase = "none"; App.noneMsg = "No trials found for “" + name + "”."; App.summary = "Neither our list nor ClinicalTrials.gov has a finished phase 3 trial of “" + name + "”. Check the spelling, or pick a drug below."; $("#run-tag").textContent = "No trials found for “" + name + "”"; renderCards(); return; }
     App.drug = name; App.trials = trials; for (const t of trials) App.stage[t.nct] = { stage: "full" }; renderCards();
     App.summary = "Not in our list. Found " + trials.length + " phase 3 trial" + (trials.length === 1 ? "" : "s") + " on ClinicalTrials.gov" + (rk.dropped.length ? " (left out " + rk.dropped.length + " extension, follow-up or still-recruiting stud" + (rk.dropped.length === 1 ? "y" : "ies") + ")" : "") + "; reading their rules live (only the trial number is sent, never her details)…"; setSummary();
@@ -749,7 +789,10 @@ async function liveLookup(name, token) {
     await Promise.all(trials.map(async (t) => {
       const r = await readLive(t);
       if (App.token !== token) return;
-      t.rules = [...structuredRules(t), ...r.rules]; t.liveRead = r.read; t.liveNote = r.note; t.notChecked = r.notChecked || []; t.partial = r.partial; t.liveCounts = r.counts || null; if (r.model) App.liveModel = r.model; renderCards();
+      t.rules = [...structuredRules(t), ...r.rules]; t.liveRead = r.read; t.liveNote = r.note; t.notChecked = r.notChecked || []; t.partial = r.partial; t.liveCounts = r.counts || null; if (r.model) App.liveModel = r.model;
+      // A registry exclusion list of fewer than SHORT_LIST items is often cut short (the paper lists the rest).
+      const M = r.counts?.exclusions_total ?? exclusionItems(t.eligibility_text).length; t.shortList = M < SHORT_LIST ? M : 0;
+      renderCards();
     }));
     if (App.token !== token) return;
     App.phase = "done"; App.summary = doneSummary(name, { live: true }); renderCards();
@@ -794,6 +837,21 @@ function streamReply(delta) {
   const box = msgsEl(); if (!box) return;
   if (!streamEl) { streamEl = document.createElement("div"); streamEl.className = "ns-msg bot lh-stream"; streamEl.setAttribute("aria-live", "off"); box.append(streamEl); }
   streamEl.textContent += delta; box.scrollTop = box.scrollHeight;
+}
+// One reply, shown once: a bot bubble with the same text as the bubble just before it (a streamed copy left behind, or
+// the same answer rendered twice) is removed.
+function dedupeReplies() {
+  const box = msgsEl(); if (!box) return;
+  const isReply = (e) => e?.matches?.(".ns-msg.bot:not(.ns-turn-status):not(.lh-ask):not(.lh-note)");
+  const norm = (e) => (e.textContent || "").replace(/\s+/g, " ").trim();
+  // Only bubbles next to each other (a turn-status line between them does not count): never two answers of two turns.
+  for (const cur of [...box.children].filter(isReply)) {
+    let prev = cur.previousElementSibling; while (prev?.classList.contains("ns-turn-status")) prev = prev.previousElementSibling;
+    if (!isReply(prev) || !cur.isConnected || !prev.isConnected) continue;
+    const a = norm(prev), b = norm(cur); if (!a || !b) continue;
+    if (a === b) cur.remove(); else if (prev.classList.contains("lh-stream") && b.startsWith(a)) prev.remove();
+  }
+  if (!App.inTurn) for (const s of box.querySelectorAll(".lh-stream")) s.remove();
 }
 // A turn never waits silently: after 8 s on one step the status line says how long and what it is waiting for; after
 // 45 s a message in the chat says the turn is slow and that the page works without it.
@@ -882,7 +940,7 @@ export async function bootAgent() {
             if (ev.type === "turn.completed" || ev.type === "turn.failed") { timing.end_ms = Math.round(performance.now() - timing.t0); streamReply(undefined); }
             yield ev;
           }
-        } finally { App.inTurn = false; App.waitingOn = ""; turnWatch.stop(); streamReply(undefined); if (timing.end_ms === null) timing.end_ms = Math.round(performance.now() - timing.t0); if (App.pendingChat) { keepUnsent(App.pendingChat); App.pendingChat = null; } }
+        } finally { App.inTurn = false; App.waitingOn = ""; turnWatch.stop(); streamReply(undefined); for (const ms of [0, 400, 1500]) setTimeout(dedupeReplies, ms); if (timing.end_ms === null) timing.end_ms = Math.round(performance.now() - timing.t0); if (App.pendingChat) { keepUnsent(App.pendingChat); App.pendingChat = null; } }
       })();
       return new Proxy(s, { get(target, prop) { if (prop === Symbol.asyncIterator) return () => it; const v = target[prop]; return typeof v === "function" ? v.bind(target) : v; } });
     };
@@ -893,7 +951,7 @@ export async function bootAgent() {
       net.getAgentSpec = (name) => {
         const sp = spec0(name); if (!sp || name !== front) return sp;
         const man = App.patient?.sex === "male";
-        return { ...sp, instructions: String(sp.instructions || "").replace(/Her details/g, panelName()) + "\nThe person the visitor asks about is " + (man ? "a man: say he, him and his (never she or her)" : "a woman: say she and her") + ", and call the panel on the page “" + panelName() + "”. This is the only thing you are told from that panel." };
+        return { ...sp, instructions: String(sp.instructions || "").replace(/Her details/g, panelName()) + "\nThe person the visitor asks about is " + (man ? "a man: say he, him and his (never she or her)" : "a woman: say she and her") + ", and call the panel on the page “" + panelName() + "”. Apart from the verdicts the page's tools return, this is the only thing you are told from that panel." };
       };
     } };
     patchPronoun();
@@ -1008,7 +1066,7 @@ function sendCard(original, other) {
         chips.push('<button type="button" class="chip' + (on ? " on" : "") + '" aria-pressed="' + on + '" data-chip="' + esc(k) + '">' + esc(w.word) + " <small>— " + esc(KIND_WORDS[kind]) + (on ? ", included" : ", removed") + "</small></button>");
       }
       const others = [...new Set(r.kinds.filter((x) => x.kind === "other").map((x) => x.word))];
-      d.innerHTML = "<h2>Send this to an AI model?</h2><p>" + esc("Exactly this text goes to " + route + ". Only words from a public list leave this page: drug and trial names, statistics terms and plain question words. Every other word became [removed].") + "</p>" +
+      d.innerHTML = "<h2>Send this to an AI model?</h2><p>" + esc("Exactly this text goes to " + route + ". Only words from public lists leave this page: drug and trial names, statistics terms, plain question words and common English words. Names, places, numbers, health words and medicines became [removed].") + "</p>" +
         (chips.length ? '<p class="send-h">Tap a word to include it' + (r.included.length ? " (included words count as " + esc(whose) + " details sent)" : "") + ":</p><p class=\"chips send-chips\">" + chips.join(" ") + "</p>" : "") +
         (others.length ? '<p class="fine">Always removed (names, places and other words): ' + others.slice(0, 14).map((x) => "“" + esc(x) + "”").join(", ") + (others.length > 14 ? "…" : "") + "</p>" : "") +
         '<p class="send-h">Text to be sent:</p><blockquote class="send-text">' + esc(r.text) + "</blockquote><p class=\"fine\">" + esc("Put " + whose + " details under " + panelName() + " instead: page code uses them there and never sends them.") + '</p><div class="calm-actions"><button type="button" class="primary" data-v="yes">Send this</button><button type="button" data-v="no">Don\'t send</button></div>';
@@ -1083,11 +1141,25 @@ export async function findTrials({ drug }) {
   }
   const states = App.trials.map((t) => liveState(t.nct)).filter(Boolean);
   const readLive = App.trials.some((t) => t.live) ? "Their rules are read from the registry text by a model on this site's server (a partial check)." : states.length ? "Each trial's rules were read live from ClinicalTrials.gov and from its paper's own site (no AI model); a source that did not answer in 6 s shows its saved copy, dated on the card." : "The cards show saved copies of the rules (dated on each card), not a live read.";
-  return { ok: true, drug: App.drug, pronoun: App.patient?.sex === "male" ? "he/him" : "she/her", note: "The page now shows these trials, with a verdict on each card worked out by page code; you do not need to call website_check_eligibility now. " + readLive + consentNote + " Verdicts are computed on the page from the details under the panel named “" + panelName() + "”, which you never see; call it by that name. Trials listed under other_uses studied the drug for a different illness: do not present them as trials for this person's condition." + (App.hold ? " The visitor described someone in the chat, so the page asks them (in the chat) whether to use the details under " + panelName() + " as they are, or to put that person's details there first." : ""),
+  return { ok: true, drug: App.drug, pronoun: App.patient?.sex === "male" ? "he/him" : "she/her", note: "The page now shows these trials, with a verdict on each card worked out by page code; you do not need to call website_check_eligibility now. " + readLive + consentNote + " Each trial's verdict_on_card is the verdict page code computed from the details under the panel named “" + panelName() + "” (which you never see; call it by that name), and deciding_rules are the trial's own words for the rule behind it: report these, quote the rule, and do not guess her details from them. Trials listed under other_uses studied the drug for a different illness: do not present them as trials for this person's condition." + (App.hold ? " The visitor described someone in the chat, so the page asks them (in the chat) whether to use the details under " + panelName() + " as they are, or to put that person's details there first." : ""),
     other_uses: g.other.map((t) => ({ nct: t.nct, name: t.acronym, studied_in: t.indication?.label || "" })),
-    trials: [...g.main, ...g.older].map((t) => { const L = liveState(t.nct); return { nct: t.nct, name: t.acronym, compared_with: t.comparator_plain || t.comparator || "", enrollment: t.enrollment, registry_read_live: L?.registry?.status === "live", paper_sites_read_live: (L?.papers || []).filter((p) => p.status === "live").map((p) => p.host + " (" + p.ms + " ms)"), paper: t.paper ? paperInfo(t).label + " (" + t.paper.pmcid + ")" : null, result_for_75_plus_published: !!t.age_result?.verified, rules_read: !t.live || !!t.liveRead, ...(t.live ? { partial_check_would_need: neededDetails(t).map((s) => forPerson(s, App.patient)) } : {}) }; }) };
+    trials: [...g.main, ...g.older].map((t) => { const L = liveState(t.nct); return { nct: t.nct, name: t.acronym, compared_with: t.comparator_plain || t.comparator || "", enrollment: t.enrollment, registry_read_live: L?.registry?.status === "live", paper_sites_read_live: (L?.papers || []).filter((p) => p.status === "live").map((p) => p.host + " (" + p.ms + " ms)"), paper: t.paper ? paperInfo(t).label + " (" + t.paper.pmcid + ")" : null, result_for_75_plus_published: !!t.age_result?.verified, rules_read: !t.live || !!t.liveRead, ...cardVerdict(t), ...(t.live ? { partial_check_would_need: neededDetails(t).map((s) => forPerson(s, App.patient)) } : {}) }; }) };
 }
 async function showDrugRegistryOnly(drug) { return showDrug(drug); }
+// What the chat's model may know about a card: the verdict label page code put on it and the trial's own words for the
+// rule that decided it (with the rule in plain words). Never her values: the card's own line ("her clearance 27, under
+// 30") is not passed, only the rule ("took no one with creatinine clearance under 30 mL/min").
+function cardVerdict(t) {
+  if (App.hold) return { verdict_on_card: "Not checked yet (the visitor is asked whose details to use)" };
+  const ev = evalTrial(t);
+  const out = { verdict_on_card: VERDICT[ev.verdict][1] };
+  if (t.live && ev.verdict === "U" && t.liveRead) { const c = t.liveCounts || {}; out.partial_check = "Read from the registry text by a model on this site's server; " + (c.exclusions_checkable ?? "some") + " of " + (c.exclusions_total ?? "its") + " exclusion rules could be checked, so this is not a full check." + (t.shortList ? " Its registry exclusion list looks short (" + t.shortList + " items); the paper may list more." : ""); }
+  const rules = ev.deciding.map((d) => ({ d, r: (t.rules || []).find((x) => x.id === d.id) })).filter((x) => x.r && x.d.quote);
+  const seen = new Set();
+  out.deciding_rules = rules.filter(({ d }) => !seen.has(d.quote) && seen.add(d.quote)).slice(0, 3).map(({ d, r }) => ({ rule: "this trial " + ruleWords(r), quote: d.quote, from: srcWords(t, d) }));
+  if (ev.verdict === "N") out.deciding_rules = [];
+  return out;
+}
 
 // The hop: a consent card naming the paper agent's site, then that paper's own agent is asked live about the rule quoted
 // from that same paper. The verdict on the card stays the recorded one while it answers; code checks its quote word for word.
@@ -1142,7 +1214,9 @@ export async function checkEligibility({ drug }) {
   for (const t of App.trials) App.stage[t.nct] = { ...App.stage[t.nct], stage: "full" };
   App.patient = { ...patient };
   App.phase = "done"; App.summary = doneSummary(App.drug, { live: App.trials.some((t) => t.live) }); renderCards();
-  return { done: true, trials_checked: sheetTrials().length, note: "Verdicts are computed on the page from the details under the panel named “" + panelName() + "” and shown under each trial. You never see them; tell the visitor to read the cards." };
+  const g = groups();
+  return { done: true, trials_checked: sheetTrials().length, note: "Verdicts are computed on the page from the details under the panel named “" + panelName() + "”, which you never see. verdict_on_card and deciding_rules are what each card shows.",
+    trials: [...g.main, ...g.older].map((t) => ({ nct: t.nct, name: t.acronym || shortTitle(t.title || t.nct), ...cardVerdict(t) })) };
 }
 
 // The glossary peer is found, not hard-coded: the community list of agentic websites (cognizant-ai-labs/agentic-web,
@@ -1231,6 +1305,7 @@ export async function makeDoctorSheet() {
     if (ev.verdict === "E") q = name + " (" + drug + ") would not have let her in. " + d.line + " Were people like her studied with " + drug + " anywhere else?";
     else if (ev.verdict === "U") q = "For " + name + " we could not tell. " + (d?.line || "") + " Can you check this with her records?";
     else q = name + " (" + drug + ") had no written rule we could find that would have kept her out. Is there anything in her history the trial would have excluded?";
+    if (t.live && t.shortList) q += " Its registry list of exclusion rules looks short (" + t.shortList + " item" + (t.shortList === 1 ? "" : "s") + "): does the trial's paper list more?";
     q = forPerson(q, p);
     const age = t.age_result?.verified ? forPerson("For people her age the paper says: “" + t.age_result.quote + "” (" + t.age_result.pmcid + ")", p) : forPerson("No open paper reports a result for people 75+. What do we know for someone her age?", p);
     rows.push("<h3>" + esc(name) + " · " + esc(cap(drug)) + "</h3><p>" + esc(q) + "</p>" + (d?.quote ? "<blockquote>“" + esc(d.quote) + "”</blockquote><p class=\"fine\">" + esc(d.source_url) + "</p>" : "") + "<p>" + esc(age) + "</p>");
@@ -1389,6 +1464,8 @@ async function loadNumbers() {
   App.vocab = await fetch(new URL("vocab.json", location.href)).then((r) => r.json()).catch(() => null);
   // Generic medicine names (RxNorm ingredients, data/medicine-names.json): offered on the send card as tap-to-include words.
   fetch(new URL("data/medicine-names.json", location.href)).then((r) => r.json()).then((j) => { App.medicines = j.names || []; }).catch(() => {});
+  // Common English words (SCOWL sizes 10-20, data/common-words.json): let out as they are, so a question keeps its meaning.
+  fetch(new URL("data/common-words.json", location.href)).then((r) => r.json()).then((j) => { App.common = new Set(j.words || []); App.commonNames = new Set(j.names || []); }).catch(() => {});
   App.catalog = await loadCatalog();
   $("#drug-list").innerHTML = App.catalog.flatMap((d) => [d.drug, ...(d.aliases || [])]).map((x) => '<option value="' + esc(x) + '">').join("");
   const byCond = {}; for (const d of App.catalog) (byCond[d.condition] ||= []).push(d.drug);

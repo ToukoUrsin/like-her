@@ -62,12 +62,8 @@ async function readRegistry(t, log) {
   return out;
 }
 
-// The paper sites' host serves each bridge page at its lower-case, extension-less path (it answers the .html path
-// with a 301 to it), so the frame asks for that path directly: one round trip less on a cold read.
-export function bridgeUrl(base) {
-  const u = new URL(base.replace(/\/?$/, "/"));
-  return /\.netlify\.app$/.test(u.host) ? u.origin + u.pathname.toLowerCase() + "bridge/action-bridge" : u.href + "bridge/action-bridge.html";
-}
+import { bridgeUrl } from "./bridge-url.js";
+export { bridgeUrl };
 // One connected bridge per paper site for the whole page: a second read of the same site (another drug that cites the
 // paper, Back, a fresh check) reuses the open frame instead of loading it again.
 const bridges = new Map();

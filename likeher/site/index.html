@@ -29,7 +29,7 @@
   <div class="layout">
     <aside class="panel" id="her" aria-labelledby="her-h">
       <h2 id="her-h"><span data-her>Her details</span> <span class="stays">stay on this device</span></h2>
-      <p class="panel-note" data-her>Change anything and the answers update here. Nothing entered here is sent anywhere, to an AI model or to us, unless you email the questions sheet yourself. The chat's AI model is told only which word to use, her or him. In the agent chat only drug and trial names and plain question words are sent; every other word is removed first.</p>
+      <p class="panel-note" data-her>Change anything and the answers update here. Nothing entered here is sent anywhere, to an AI model or to us, unless you email the questions sheet yourself. The chat's AI model is told which word to use, her or him, and for each trial on the page the verdict on its card with the trial's rule behind it, never the details themselves. In the agent chat, names, places, numbers, health words and medicines she takes are removed before anything is sent.</p>
       <p class="kept-note fine" id="kept-note" hidden></p>
       <p class="jump" id="jump" hidden></p>
       <form id="her-form" autocomplete="off">
@@ -70,7 +70,7 @@
       <div class="meter" aria-live="polite">
         <p><b id="sent">0</b> <span data-her>of her details from this panel sent to any AI model</span></p>
         <p class="vs">Chat messages sent to a model: <b id="chat-n">0</b>, each shown to you first <span class="fine" data-since></span></p>
-        <p class="vs">Told to the chat's model from this panel: only the pronoun (<b id="pron">her</b>)</p>
+        <p class="vs">Told to the chat's model from this panel: only the pronoun (<b id="pron">her</b>) and each card's verdict</p>
         <p class="vs">A chatbot would need: <b id="need">…</b></p>
         <p class="vs" id="redacted" hidden>Removed from chat messages before sending: <b>0</b></p>
         <button type="button" class="linkish" id="show-log">See every request this page made (<span id="req-n">0</span>)</button> <span class="fine" data-since></span>
@@ -82,6 +82,7 @@
       <div class="consent" id="consent-card" role="region" aria-labelledby="consent-h" hidden></div>
       <p class="live-strip" id="live-strip" hidden></p>
       <p class="progress" id="progress" role="status"></p>
+      <p class="ind-pick" id="ind-pick" hidden></p>
       <ol class="cards" id="cards"></ol>
       <section class="group" id="older-group" hidden aria-labelledby="older-h"><h3 id="older-h" class="group-h">Trials made for older adults</h3><p class="fine">Smaller trials that set out to study people in their late 70s and 80s with this drug.</p><ol class="cards" id="cards-older"></ol></section>
       <details class="group other" id="other-group" hidden><summary>Other uses of this drug (<span id="other-n">0 trials</span>)</summary><p class="fine">Trials of the same drug for a different illness. Their rules are about other patients, so they are not counted above.</p><ol class="cards" id="cards-other"></ol></details>
@@ -111,7 +112,7 @@
   <section id="how" class="band">
     <h2>How it works</h2>
     <ol class="steps">
-      <li data-her><b>Her details stay here.</b> They live in this page's memory and in the agent runtime's private sly_data, which no model receives. Code on this page, not a model, compares them with each trial's rules. Text typed into the chat goes out only as words from a public list (drug and trial names, statistics terms, plain question words); every other word, numbers included, becomes [removed]. You see the exact text before it is sent, and the counter counts anything of hers that still reaches a model.</li>
+      <li data-her><b>Her details stay here.</b> They live in this page's memory and in the agent runtime's private sly_data, which no model receives. Code on this page, not a model, compares them with each trial's rules. The chat's model gets only each card's verdict and the trial's own words for the rule behind it. Text typed into the chat goes out only as words from public lists (drug and trial names, statistics terms, plain question words and common English words); names, places, numbers, health words and medicines she takes become [removed] unless you tap a medicine, health word or number to include it. You see the exact text before it is sent, and the counter counts anything of hers that still reaches a model.</li>
       <li><b>Each rule is the trial's own sentence, read live once you allow it.</b> Until you choose on the card, the page contacts no other site and shows its saved copies with the date they were read. With your consent it asks, in parallel, ClinicalTrials.gov for the trial's entry and the agentic site of the paper each rule was quoted from (another origin) for its eligibility rules, through the agentic-web action bridge with a fixed read action, no AI model. Both are asked by trial number only. Code finds every quote again, word for word, in what they return; a quote it cannot find is not used. The paper sites and their pinned hashes are ours, so each paper quote is also checked in Europe PMC's own copy of the paper (EMBL-EBI, by PMCID), which we do not control: your browser asks www.ebi.ac.uk directly (this site's relay, which keeps Europe PMC's copy for a day, if that fails or has not answered in 1.5 s), and a check with no answer in 5 s shows Europe PMC's copy as fetched when this site was built, with its date, while the live check goes on in the background (it often takes 10–60 s, sometimes longer; the cards and the strip above them change together when it answers). The page's own code (eligibility.js) then applies the rules to her details.</li>
       <li data-her><b>Results for people her age are quoted, not estimated.</b> If no open paper reports a result for people 75 or older, the card says so.</li>
       <li><b>Other sites are found, not hard-coded.</b> “What does this mean?” reads the community list of agentic websites (after a card) and asks a site listed there that explains trial terms, after a second card naming it. Only the term is sent.</li>

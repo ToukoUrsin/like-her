@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 BASE = sys.argv[1] if len(sys.argv) > 1 else "https://hk-cognizant-agenticweb.fly.dev/lh/"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "/tmp"
 SHOT_PREFIX = os.environ.get("LH_SHOT_PREFIX", "lh-")  # screenshot file names: <prefix>consent-card.png, ...
-STEPS = (sys.argv[3] if len(sys.argv) > 3 else "consent,hero,live,run,speed,oocat,validate,reload,hop,primer,sheet,nokey,filter,chat,panel,phone,freetry").split(",")
+STEPS = (sys.argv[3] if len(sys.argv) > 3 else "consent,hero,live,run,speed,oocat,validate,reload,hop,primer,sheet,nokey,filter,chat,panel,phone,pronoun,freetry").split(",")
 LIVE_LOADS = 3  # fresh page loads for the live core path timings
 CHAT_TEXT = "My husband Pekka is 77, had a small stroke 10 days ago at Meilahti hospital and takes baby aspirin 81mg. Would the dabigatran trial have taken him?"
 FILTER_CASES = [  # [message, must not leave, must leave]
@@ -81,7 +81,7 @@ with sync_playwright() as p:
         cp.wait_for_function("() => /answered live/.test(document.querySelector('#live-strip')?.textContent || '')", timeout=30000); live_s = time.time() - t0
         # The strip and the cards count the same Europe PMC states: checked 6 s after the choice (when saved copies show) and at the end.
         AGREE_JS = """() => { const s = document.querySelector('#live-strip').textContent; const n = (re) => +((s.match(re) || [])[1] || 0);
-            const lines = [...document.querySelectorAll('.card')].map(c => (c.querySelector('.sources')?.innerText || '').split('\\n').pop()).filter(l => /Europe PMC/.test(l));
+            const lines = [...document.querySelectorAll('.card')].map(c => (c.querySelector('.sources .epmc-line')?.textContent || '')).filter(l => /Europe PMC/.test(l));
             const has = (re) => lines.some(l => re.test(l));
             const r = {strip: (s.match(/Europe PMC[^·]*/) || [''])[0], card_lines: lines,
                        strip_live: n(/(\\d+) checked live/), strip_saved: n(/(\\d+) shown from its copy/), strip_asking: n(/(\\d+) being asked/), strip_failed: n(/(\\d+) with no live answer/)};
@@ -92,7 +92,7 @@ with sync_playwright() as p:
         try: cp.wait_for_function("() => !/checking|being asked|re-checking/.test(document.querySelector('#live-strip').textContent)", timeout=75000)
         except Exception: pass
         epmc_s = time.time() - t0
-        per_card = cp.evaluate("() => [...document.querySelectorAll('.card')].map(c => ({id: c.id, v: c.dataset.v, epmc_ticks: c.querySelectorAll('.ck.epmc').length, epmc_other: [...c.querySelectorAll('.epmc:not(.ck)')].map(x => x.textContent), line: (c.querySelector('.sources')?.innerText || '').split('\\n').pop()}))")
+        per_card = cp.evaluate("() => [...document.querySelectorAll('.card')].map(c => ({id: c.id, v: c.dataset.v, epmc_ticks: c.querySelectorAll('.ck.epmc').length, epmc_other: [...c.querySelectorAll('.epmc:not(.ck)')].map(x => x.textContent), line: (c.querySelector('.sources .epmc-line')?.textContent || '')}))")
         cp.locator("#live-strip").screenshot(path=SHOTS + "/" + SHOT_PREFIX + "live-strip.png")
         tick = cp.locator(".card .ck.epmc").first
         if tick.count(): tick.locator("xpath=ancestor::li[contains(@class,'card')]").screenshot(path=SHOTS + "/" + SHOT_PREFIX + "epmc-tick.png")
@@ -170,7 +170,7 @@ with sync_playwright() as p:
         page.click("[data-run='0']"); wait_text(page, "#progress", r"recorded run", 30)
     if "oocat" in STEPS:
         out = []
-        for d in ["sotagliflozin", "mavacamten", "asdfqwer"]:
+        for d in ["sotagliflozin", "mavacamten", "tafamidis", "asdfqwer"]:
             page.fill("#drug", d); page.press("#drug", "Enter")
             card = ""
             try: page.wait_for_selector("dialog.calm", timeout=8000); card = page.inner_text("dialog.calm")[:600]; page.click("dialog.calm [data-v=yes]")
@@ -179,6 +179,10 @@ with sync_playwright() as p:
             o = {"drug": d, "card": card, "progress": page.inner_text("#progress"), "strip": page.inner_text("#live-strip") if page.locator("#live-strip").is_visible() else "(hidden)",
                  "cards": page.eval_on_selector_all(".card", "els => els.map(e => [e.querySelector('.acr')?.textContent, e.dataset.v, (e.querySelector('.answer')?.textContent || '').slice(0, 220)])")}
             o["not_kept_out_cards"] = [c for c in o["cards"] if c[1] == "N"]
+            # One illness at a time (buttons for the others), and registry exclusion lists under 5 items flagged.
+            o["illness_buttons"] = page.eval_on_selector_all("#ind-pick [data-ind]", "els => els.map(e => [e.textContent, e.getAttribute('aria-pressed')])")
+            o["short_list_flags"] = page.eval_on_selector_all(".card", "els => els.map(e => [e.querySelector('.acr')?.textContent, (e.querySelector('.short-list')?.textContent || '').slice(0, 60)]).filter(x => x[1])")
+            o["card_trials"] = page.eval_on_selector_all(".card", "els => els.map(e => e.querySelector('.acr')?.textContent)")
             if d == "sotagliflozin":
                 page.locator(".card").first.scroll_into_view_if_needed(); page.locator(".card").first.screenshot(path=SHOTS + "/" + SHOT_PREFIX + "oocat-partial.png")
                 page.screenshot(path=SHOTS + "/" + SHOT_PREFIX + "oocat-page.png", full_page=False)
@@ -317,6 +321,9 @@ with sync_playwright() as p:
                                 "verdicts_held": page.eval_on_selector_all(".card", "els => els.filter(e => e.dataset.v === 'H').length"), "hero_verdict": page.inner_text("#verdict"),
                                 "asked_drug_on_page": page.evaluate("() => window.__LH__.drug"), "run_tag_after": page.inner_text("#run-tag"),
                                 "turn_timing": page.evaluate("() => window.__LH__.turns || null")}
+        replies = page.eval_on_selector_all("#agent .ns-msg.bot:not(.ns-turn-status):not(.lh-ask):not(.lh-note)", "els => els.map(e => e.innerText.trim())")[1:]
+        res["steps"]["chat"]["replies"] = replies
+        res["steps"]["chat"]["duplicate_replies"] = sum(1 for i in range(1, len(replies)) if replies[i] and replies[i] == replies[i - 1])
         page.set_viewport_size({"width": 1366, "height": 768}); page.screenshot(path=SHOTS + "/" + SHOT_PREFIX + "panel-1366.png")
         # Held verdicts end with the visitor's own choice of a recorded run (and say His details for a man).
         held_text = page.inner_text("#cards")[:600]
@@ -349,6 +356,10 @@ with sync_playwright() as p:
                 time.sleep(0.2)
             o["seconds_send_to_answer"] = round(time.time() - ts, 2); o["seconds_to_first_streamed_text"] = first
             o["turn"] = fp.evaluate("() => (window.__LH__.turns || []).slice(-1)[0] || null")
+            o["replies"] = fp.eval_on_selector_all("#agent .ns-msg.bot:not(.ns-turn-status):not(.lh-ask):not(.lh-note)", "els => els.map(e => e.innerText.trim())")[1:]
+            o["duplicate_replies"] = sum(1 for k in range(1, len(o["replies"])) if o["replies"][k] and o["replies"][k] == o["replies"][k - 1])
+            o["reply_names_verdicts"] = bool(o["replies"]) and bool(re.search(r"kept (her|him|someone)? ?out|not kept out|unclear|let (her|him) in", o["replies"][-1], re.I))
+            o["reply_says_cannot_see"] = bool(o["replies"]) and bool(re.search(r"without seeing|can't (tell|see)|cannot (tell|see)", o["replies"][-1], re.I))
             o["status_after"] = fp.inner_text("#agent-status"); o["stored"] = fp.evaluate("() => localStorage.getItem('lh-free-try')"); o["chat_n_after"] = fp.inner_text("#chat-n")
             o["log_n"] = fp.evaluate("() => window.__LH__.log.length")
             fp.reload(wait_until="domcontentloaded"); time.sleep(4)
@@ -367,7 +378,18 @@ with sync_playwright() as p:
         j = pp.evaluate("() => { const j = document.querySelector('#jump'), f = document.querySelector('#her-form'); return {shown: !!j && !j.hidden, text: j ? j.innerText : '', above_form: !!(j && f && j.getBoundingClientRect().bottom <= f.getBoundingClientRect().top + 1)}; }")
         pp.evaluate("() => { const j = document.querySelector('#jump'); if (j) window.scrollTo(0, j.getBoundingClientRect().top + window.scrollY - 120); }"); time.sleep(0.3)
         pp.screenshot(path=SHOTS + "/" + SHOT_PREFIX + "phone-390.png")
+        # No sideways scrolling at 390 px; on each card the verdict comes before the sources box.
+        j["layout"] = pp.evaluate("() => ({scroll_width: document.documentElement.scrollWidth, client_width: document.documentElement.clientWidth, page_height: document.documentElement.scrollHeight, cards: [...document.querySelectorAll('.card')].map(c => { const a = c.querySelector('.answer'), s = c.querySelector('details.prov'); return {id: c.id, verdict_first: !!a && (!s || !!(a.compareDocumentPosition(s) & Node.DOCUMENT_POSITION_FOLLOWING)), sources_closed: !s || !s.open, height: Math.round(c.getBoundingClientRect().height)}; })})")
+        c0 = pp.locator(".card").first
+        if c0.count(): c0.scroll_into_view_if_needed(); c0.screenshot(path=SHOTS + "/" + SHOT_PREFIX + "phone-390-card.png")
         res["steps"]["phone"] = j; pc_.close()
+    if "pronoun" in STEPS:
+        # Sex = Man: no sentence that names both words is rewritten into nonsense ("him or him"), and the panel says His details.
+        page.select_option("select[name=sex]", "male") if page.locator("select[name=sex]").count() else page.check("input[name=sex][value=male]")
+        time.sleep(0.6); txt = page.evaluate("() => document.body.innerText")
+        bad = sorted(set(m.group(0) for m in re.finditer(r"\b(him or him|he or he|his or his|he/he|him/him|his/his|she or she|her or her)\b", txt, re.I)))
+        res["steps"]["pronoun"] = {"bad": bad, "panel_note": page.inner_text(".panel-note")[:400], "panel_head": page.inner_text("#her-h")}
+        page.select_option("select[name=sex]", "female") if page.locator("select[name=sex]").count() else page.check("input[name=sex][value=female]")
     if "panel" in STEPS:
         # 1366x900: every input in the details panel can be scrolled into view and is not covered by anything.
         page.set_viewport_size({"width": 1366, "height": 900}); page.evaluate("() => document.querySelector('#her-form')?.scrollIntoView({block: 'start'})"); time.sleep(0.5)

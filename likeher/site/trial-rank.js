@@ -3,7 +3,7 @@
 // Drops extension / long-term safety / open-label extension / rollover / continuation / follow-up studies (they re-enrol
 // people from an earlier trial, so their entry rules say nothing about who the drug was tested on), and trials still
 // recruiting. Ranks controlled (placebo or active comparator), randomized, results posted; then enrolment.
-export const SEARCH_FIELDS = "NCTId,BriefTitle,OfficialTitle,Acronym,EnrollmentCount,OverallStatus,Phase,DesignAllocation,HasResults,CompletionDate,PrimaryCompletionDate,ArmGroupType,ArmGroupInterventionName,InterventionName,EligibilityCriteria,MinimumAge,MaximumAge,Sex";
+export const SEARCH_FIELDS = "NCTId,BriefTitle,OfficialTitle,Acronym,Condition,EnrollmentCount,OverallStatus,Phase,DesignAllocation,HasResults,CompletionDate,PrimaryCompletionDate,ArmGroupType,ArmGroupInterventionName,InterventionName,EligibilityCriteria,MinimumAge,MaximumAge,Sex";
 export function SEARCH_URL(drug) {
   return "https://clinicaltrials.gov/api/v2/studies?query.intr=" + encodeURIComponent(drug) +
     "&filter.advanced=" + encodeURIComponent("AREA[Phase]PHASE3") +
@@ -39,4 +39,30 @@ export function rankTrials(studies) {
   for (const t of all) { const w = why_dropped(t); w ? dropped.push({ nct: t.nct, title: t.title, why: w }) : kept.push({ ...t, score: score(t) }); }
   kept.sort((a, b) => b.score - a.score || b.enrollment - a.enrollment);
   return { kept, dropped };
+}
+
+// One drug, several illnesses (tafamidis: amyloid heart disease and amyloid nerve disease). The trials are grouped by
+// what they studied, so a card never mixes another illness's trials in. A group is named by the first listed condition of
+// its best-ranked trial; a trial joins it when its own conditions and title hold more than half of that name's words
+// (generic trial words left out).
+const GENERIC = new Set("a an and or of in on with for the to by vs versus patients subjects participants people study trial phase safety efficacy evaluation effect effects treatment therapy disease disorder adults adult who are have has long term".split(" "));
+export function indicationWords(s) {
+  return [...new Set(String(s || "").toLowerCase().replace(/[()[\],;:/]/g, " ").split(/\s+/).map((w) => w.replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, "")).filter((w) => w && !GENERIC.has(w)))];
+}
+export function conditionsOf(t) { return (t.study?.protocolSection?.conditionsModule?.conditions || []).map(String); }
+function matches(label, t, drug) {
+  const want = indicationWords(label).filter((w) => w !== String(drug || "").toLowerCase());
+  if (!want.length) return false;
+  const have = new Set(indicationWords(conditionsOf(t).join(" ; ") + " " + t.title + " " + t.official_title));
+  return want.filter((w) => have.has(w)).length / want.length > 0.5;
+}
+/** kept (rankTrials().kept, best first) -> [{label, trials: [...]}], the main indication (the best-ranked trial's) first. */
+export function groupByIndication(kept, drug = "") {
+  const groups = [];
+  for (const t of kept || []) {
+    const g = groups.find((x) => matches(x.label, t, drug));
+    if (g) g.trials.push(t);
+    else groups.push({ label: conditionsOf(t)[0] || t.title || t.nct, trials: [t] });
+  }
+  return groups;
 }
