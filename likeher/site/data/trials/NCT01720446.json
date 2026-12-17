@@ -187,6 +187,7 @@
  "papers": [
   {
    "pmcid": "PMC10463803",
+   "doi": "10.1186/s12933-023-01949-7",
    "kind": "secondary",
    "label": "a paper from this trial's data (secondary analysis, 2023)",
    "year": 2023,
@@ -200,6 +201,7 @@
   },
   {
    "pmcid": "PMC6064581",
+   "doi": "10.1007/s13300-018-0458-5",
    "kind": "secondary",
    "label": "a paper from this trial's data (secondary analysis, 2018)",
    "year": 2018,

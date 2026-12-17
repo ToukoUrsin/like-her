@@ -235,3 +235,4 @@ details.prov .sources{margin-top:.35rem}
 .ind-pick .chip[aria-pressed=true]{background:var(--brand);color:#fff;border-color:transparent}
 .ind-pick .fine{display:block;line-height:1.4}
 .short-list{display:block;margin-top:.35rem}
+.retracted{display:block;margin-top:.35rem;color:var(--no);font-weight:600}

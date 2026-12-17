@@ -249,6 +249,7 @@
  "papers": [
   {
    "pmcid": "PMC4889207",
+   "doi": "10.1161/JAHA.116.003432",
    "kind": "secondary",
    "label": "a paper from this trial's data (secondary analysis, 2016)",
    "year": 2016,
@@ -262,6 +263,7 @@
   },
   {
    "pmcid": "PMC7758931",
+   "doi": "10.1186/s12916-020-01870-w",
    "kind": "secondary",
    "label": "a paper from this trial's data (secondary analysis, 2020)",
    "year": 2020,

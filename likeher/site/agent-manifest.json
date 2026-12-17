@@ -34,12 +34,13 @@
   },
   "allowed_peers": [
     "https://ask-the-source-papers.netlify.app",
-    "https://endpoint-primer.pages.dev"
+    "https://endpoint-primer.pages.dev",
+    "https://citeguard-desk.netlify.app"
   ],
   "peer_policy": {
     "mode": "closed",
     "deny_origins": [],
-    "note": "Nothing on another origin is contacted until the visitor chooses on a consent card. The core reads (clinicaltrials.gov: eligibility criteria by trial number; ask-the-source-papers.netlify.app: each paper site's rules by trial number, through its action bridge; www.ebi.ac.uk: Europe PMC's own copy of each paper, to check the quotes) are named on one card with Allow for this visit / Ask me each time / Use saved copies; until then the page shows its saved copies. The community list of agentic websites (raw.githubusercontent.com), the glossary site found in it, a lookup of a drug outside the catalog and every chat message each ask on their own card. No patient detail is ever sent."
+    "note": "Nothing on another origin is contacted until the visitor chooses on a consent card. The core reads (clinicaltrials.gov: eligibility criteria by trial number; ask-the-source-papers.netlify.app: each paper site's rules by trial number, through its action bridge; www.ebi.ac.uk: Europe PMC's own copy of each paper, to check the quotes; citeguard-desk.netlify.app: another team's agent, asked through its action bridge whether each paper was retracted, by DOI only) are named on one card with Allow for this visit / Ask me each time / Use saved copies; until then the page shows its saved copies. The community list of agentic websites (raw.githubusercontent.com), the glossary site found in it, a lookup of a drug outside the catalog and every chat message each ask on their own card. No patient detail is ever sent."
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",

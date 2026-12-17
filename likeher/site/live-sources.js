@@ -12,6 +12,7 @@
 import { ActionBridgeClient } from "./runtime/action-transport.js";
 import { quoteIn } from "./eligibility.js";
 import { Consent } from "./consent.js";
+import { CITEGUARD, RETRACTION_TIMEOUT_MS, mapAudit, doiOf } from "./retraction.js";
 
 export const TIMEOUT_MS = 6000;
 const RULE_ACTION = "get_eligibility_rules"; // the paper sites' deterministic read (falls back to find_passages)
@@ -29,7 +30,7 @@ export function sourcesOf(t) {
   for (const r of t.rules || []) {
     if (r.source !== "paper") continue;
     const id = pmcOf(r); const agent = r.agent_url || [t.paper, ...(t.papers || [])].find((p) => p?.pmcid === id)?.agent_url || "";
-    if (!papers.has(id)) papers.set(id, { pmcid: id, agent: agent, rules: [] });
+    if (!papers.has(id)) papers.set(id, { pmcid: id, agent: agent, doi: doiOf(t, id), rules: [] });
     papers.get(id).rules.push(r);
   }
   return { papers: [...papers.values()], protocol: (t.rules || []).filter((r) => r.source === "protocol") };
@@ -77,7 +78,8 @@ function bridgeFor(bridge, host) {
   return bridges.get(bridge);
 }
 /** Start loading the bridge frames of these trials' paper sites now, in parallel (after consent only). */
-export function warmBridges(trials) {
+export function warmBridges(trials, log) {
+  if (Consent.allowed(CITEGUARD.host) && trials.some((t) => sourcesOf(t).papers.some((p) => p.doi))) citeguard(log).catch(() => {});
   for (const t of trials) for (const src of sourcesOf(t).papers) {
     if (!src.agent) continue; const base = src.agent.replace(/\/?$/, "/");
     if (Consent.allowed(new URL(base).host)) bridgeFor(bridgeUrl(base), new URL(base).host + new URL(base).pathname.replace(/\/$/, "")).catch(() => {});
@@ -127,15 +129,90 @@ async function readPaper(t, src, log) {
   return out;
 }
 
+// The retraction gate (retraction.js): CiteGuard Desk, another team's agent, called through its shared action bridge the
+// way the page calls the glossary peer (app.js explainTerm): its agent-manifest.json names the bridge, the bridge's
+// catalog lists audit_doi, and execute runs it. One connected frame for the whole page. Only a DOI is sent.
+let cgClient = null;
+function citeguard(log) {
+  if (!cgClient) {
+    cgClient = (async () => {
+      const t0 = performance.now(); const murl = CITEGUARD.base + "agent-manifest.json"; let man = {}, ok = false;
+      try { man = await (await fetch(murl)).json(); ok = true; } catch { /* the default bridge path below */ }
+      log?.({ method: "GET", url: murl, why: "CiteGuard Desk's manifest (another team's agent), to find its action bridge", ms: Math.round(performance.now() - t0), ok, noSaved: true });
+      const bridge = new URL(man.actions?.bridge || "./bridge/action-bridge.html", CITEGUARD.base).href;
+      const c = new ActionBridgeClient(bridge, man.brand || CITEGUARD.name);
+      try {
+        await c.connect();
+        const cat = await c.request("catalog");
+        const act = (cat || []).find((a) => a.name === CITEGUARD.action && a.effect === "read");
+        if (!act) throw new Error("its bridge shares no read action " + CITEGUARD.action);
+        const key = (act.inputSchema?.required || Object.keys(act.inputSchema?.properties || {}))[0] || "query";
+        return { c, bridge, key, queue: Promise.resolve() };
+      } catch (e) { c.dispose(); throw e; }
+    })();
+    cgClient.catch(() => { cgClient = null; });
+  }
+  return cgClient;
+}
+// Its bridge runs one action at a time (a second request while one runs gets "Invalid or concurrent action request."),
+// so the page sends its audit_doi requests one after another. Each has RETRACTION_TIMEOUT_MS from the moment it is sent;
+// one still waiting for its turn after QUEUE_LIMIT_MS is not sent (and counts as no answer). The next request goes when
+// the one before has answered, or RETRACTION_TIMEOUT_MS after it timed out.
+const QUEUE_LIMIT_MS = 20000;
+function cgAudit(g, doi, t0) {
+  const prev = g.queue; let release; g.queue = new Promise((r) => (release = r)); // the next request waits for this one
+  return prev.then(async () => {
+    if (performance.now() - t0 > QUEUE_LIMIT_MS) { release(); throw new Error("not sent: still waiting for its turn after " + QUEUE_LIMIT_MS / 1000 + " s"); }
+    const sent = performance.now(); let req;
+    try { req = g.c.request("execute", { name: CITEGUARD.action, args: { [g.key]: doi }, requestId: crypto.randomUUID() }); } catch (e) { release(); throw e; }
+    // The bridge is free again when it answers, or, if it never does, twice the time limit after the request was sent.
+    Promise.race([req.then(() => {}, () => {}), new Promise((r) => setTimeout(r, 2 * RETRACTION_TIMEOUT_MS))]).then(release);
+    const ans = await withTimeout(req, RETRACTION_TIMEOUT_MS);
+    return { ans, ms: performance.now() - sent };
+  });
+}
+// Per DOI per tab: an answer (clean or retracted) is kept in sessionStorage and reused; a missing answer is asked again
+// on the next live check.
+const RKEY = "lh-retraction";
+const retractions = new Map(); // doi -> Promise<check>
+function keptCheck(doi) { try { return JSON.parse(sessionStorage.getItem(RKEY) || "{}")[doi] || null; } catch { return null; } }
+function keepCheck(doi, chk) { try { const all = JSON.parse(sessionStorage.getItem(RKEY) || "{}"); all[doi] = chk; sessionStorage.setItem(RKEY, JSON.stringify(all)); } catch {} }
+/** Ask CiteGuard Desk's audit_doi for one DOI (after consent only). Resolves a check from retraction.js mapAudit. */
+export function checkRetraction(doi, log) {
+  if (!doi) return Promise.resolve({ status: "no-doi", ms: 0 });
+  if (!Consent.allowed(CITEGUARD.host)) return Promise.resolve({ status: "not-asked", ms: 0 });
+  if (retractions.has(doi)) return retractions.get(doi);
+  const kept = keptCheck(doi);
+  if (kept && (kept.status === "clean" || kept.status === "retracted")) { const p = Promise.resolve({ ...kept, cached: true }); retractions.set(doi, p); return p; }
+  const consent = Consent.label(CITEGUARD.host);
+  const p = (async () => {
+    const t0 = performance.now(); let chk, bridge = CITEGUARD.base + "bridge/action-bridge.html";
+    try {
+      const g = await withTimeout(citeguard(log), RETRACTION_TIMEOUT_MS); bridge = g.bridge;
+      const { ans, ms } = await cgAudit(g, doi, t0);
+      chk = mapAudit(ans, { ms }); // ms: from sending the request to its answer
+    } catch (e) { chk = mapAudit(null, { ms: performance.now() - t0, error: e.message }); }
+    chk.doi = doi;
+    log?.({ method: "BRIDGE", url: bridge, why: "CiteGuard Desk (another team's agent) " + CITEGUARD.action + " {query: " + doi + "}: was this paper retracted? Only the DOI is sent; " + (chk.status === "clean" || chk.status === "retracted" ? "it answered " + chk.verdict : chk.status === "malformed" ? "no usable answer (" + (chk.error || "") + "), the rule is used as before" : "no answer (" + (chk.error || "") + "), the rule is used as before"), ms: chk.ms, ok: chk.status === "clean" || chk.status === "retracted", consent, noSaved: true });
+    if (chk.status === "clean" || chk.status === "retracted") keepCheck(doi, chk); else retractions.delete(doi);
+    return chk;
+  })();
+  retractions.set(doi, p);
+  return p;
+}
+
 /** Read every source of a trial live, in parallel. Resolves {registry, papers[], protocol[]}; calls onPart as each answers. */
 export function readTrialLive(t, { log, onPart, fresh = false } = {}) {
   if (!fresh && cache.has(t.nct)) return cache.get(t.nct);
   const s = sourcesOf(t);
-  const res = { nct: t.nct, registry: null, papers: s.papers.map((p) => ({ kind: "paper", pmcid: p.pmcid, host: p.agent ? new URL(p.agent).host : "", status: p.agent ? "asking" : "none", confirmed: [], missing: [] })), protocol: s.protocol, done: false };
+  const res = { nct: t.nct, registry: null, papers: s.papers.map((p) => ({ kind: "paper", pmcid: p.pmcid, host: p.agent ? new URL(p.agent).host : "", status: p.agent ? "asking" : "none", confirmed: [], missing: [] })), protocol: s.protocol, done: false,
+    // per paper (by PMCID): CiteGuard Desk's retraction check of its DOI (retraction.js)
+    retractions: Object.fromEntries(s.papers.map((p) => [p.pmcid, { status: !p.doi ? "no-doi" : Consent.allowed(CITEGUARD.host) ? "asking" : "not-asked", ms: 0, doi: p.doi }])) };
   const p = (async () => {
     const reg = readRegistry(t, log).then((r) => { res.registry = r; onPart?.(res); });
     const paps = s.papers.map((src, i) => src.agent ? readPaper(t, src, log).then((r) => { res.papers[i] = r; onPart?.(res); }) : Promise.resolve());
-    await Promise.all([reg, ...paps]);
+    const rets = s.papers.filter((src) => src.doi).map((src) => checkRetraction(src.doi, log).then((chk) => { res.retractions[src.pmcid] = { ...chk, doi: src.doi }; onPart?.(res); }));
+    await Promise.all([reg, ...paps, ...rets]);
     res.done = true; return res;
   })();
   cache.set(t.nct, p); p.res = res;
@@ -149,12 +226,19 @@ export const liveState = (nct) => cache.get(nct)?.res || null;
 export function boundRules(t, live) {
   if (!live) return (t.rules || []).map((r) => ({ ...r, from: "saved" }));
   const byPaper = new Map(live.papers.map((p) => [p.pmcid, p]));
-  return (t.rules || []).map((r) => {
+  const bound = (r) => {
     let src = null;
     if (r.source === "registry") src = live.registry;
     else if (r.source === "paper") src = byPaper.get(pmcOf(r));
     if (!src || src.status !== "live") return { ...r, from: src && src.status === "asking" ? "pending" : "saved" }; // pending: the saved copy until it answers
     const ok = src.confirmed.includes(r.id);
     return { ...r, from: "live", verified: r.verified === true && ok, live_missing: !ok };
+  };
+  // A paper CiteGuard Desk says was retracted: its rules do not bind (eligibility.js says why, naming the notice).
+  return (t.rules || []).map((r) => {
+    const b = bound(r); const chk = r.source === "paper" ? live.retractions?.[pmcOf(r)] : null;
+    return chk?.status === "retracted" ? { ...b, verified: false, retracted: { by: "CiteGuard Desk, another team's agent", notice: chk.notice || "" } } : b;
   });
 }
+/** CiteGuard Desk's retraction check of the paper a rule was quoted from, if one was asked. */
+export function retractionOf(nct, pmcid) { return cache.get(nct)?.res?.retractions?.[pmcid] || null; }

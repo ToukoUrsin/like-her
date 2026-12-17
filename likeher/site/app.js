@@ -3,7 +3,8 @@
 import { evaluate, cockcroftGault, VALUE_WORDS, quoteIn, forPerson, entryReasonsMet, ruleWords } from "./eligibility.js";
 import { loadCatalog, loadTrial, findDrug, cleanDrugName } from "./peer-data.js";
 import { readLive, structuredRules } from "./live-rules.js";
-import { readTrialLive, liveState, boundRules, warmBridges, TIMEOUT_MS } from "./live-sources.js";
+import { readTrialLive, liveState, boundRules, warmBridges, retractionOf, sourcesOf, TIMEOUT_MS } from "./live-sources.js";
+import { retractionLine, retractionForChat, CITEGUARD } from "./retraction.js";
 import { Consent, CORE, CORE_HOSTS, MODE_LABEL } from "./consent.js";
 import { filterChat } from "./chat-filter.js";
 import { epmcUrl, epmcRelay, epmcPlain, EPMC_HOST } from "./epmc.js";
@@ -87,9 +88,11 @@ window.fetch = async (input, init = {}) => {
   const toModel = MODEL_ROUTE.test(url) || /\/llm-try/.test(url);
   // A free try is used up only by a request that really goes to the free-try route.
   // One sent chat message is one chat turn, however many model steps and tools it takes; a live paper check is its own.
+  // It is counted when the route answers OK: a turn the model refused (rate limit, spending limit) costs nothing.
+  let countOk = null;
   if (/\/llm-try/.test(url) && (init?.method || "GET").toUpperCase() === "POST") {
     const use = App.tryScope === "paper" ? App.paperTry : App.tryTurn;
-    if (use && !use.counted) { use.counted = true; tryUse(use.kind); setTimeout(agentStatus, 0); }
+    if (use && !use.counted) countOk = use;
   }
   // A chat message is counted (and what code removed from it) only when a request with it really goes to a model.
   if (toModel && App.pendingChat && (init?.method || "GET").toUpperCase() === "POST") { const pc = App.pendingChat; App.pendingChat = null; App.chatSent = (App.chatSent || 0) + 1; App.redacted += pc.removed; if (pc.other || pc.removed) App.chatAboutSomeone = true; }
@@ -103,7 +106,9 @@ window.fetch = async (input, init = {}) => {
   if (third && !toModel && !consent) { entry.why = "blocked: no consent for " + host; App.log.push(entry); renderMeter(); throw new TypeError("No consent to contact " + host); }
   for (const h of hits) App.sentSet.add(h);
   App.sent = App.sentSet.size; App.log.push(entry); renderMeter();
-  return rawFetch(input, init);
+  const res = rawFetch(input, init);
+  if (countOk) res.then((r) => { if (r.ok && !countOk.counted) { countOk.counted = true; tryUse(countOk.kind); setTimeout(agentStatus, 0); } }).catch(() => {});
+  return res;
 };
 function logFrame(url, why) { let h = ""; try { h = new URL(url).host; } catch {} App.log.push({ at: new Date().toISOString().slice(11, 19), method: "FRAME", url, bytes: 0, toModel: false, hits: [], why, consent: Consent.label(h) }); renderMeter(); }
 
@@ -216,6 +221,23 @@ function srcWords(t, r) {
   return SRC_WORDS[r.source] || "ClinicalTrials.gov entry";
 }
 const hopped = (r) => r.source === "paper" || r.source === "protocol";
+// CiteGuard Desk's retraction check (retraction.js, live-sources.js): a short mark next to a paper quote, nothing when
+// it was not asked (saved copies), and a line naming each retracted paper and its notice (its rules are not used).
+function retractMark(t, pmcid) {
+  const chk = retractionOf(t.nct, pmcid || ""); const line = retractionLine(chk); if (!line) return "";
+  const cls = chk.status === "clean" ? "ck cg" : chk.status === "asking" ? "src-wait cg" : chk.status === "retracted" ? "gap cg" : "src-saved cg";
+  return ' · <span class="' + cls + '">' + esc(line) + "</span>";
+}
+const noticeLink = (c) => (c.notice ? '<a href="' + esc(c.notice_url || "https://doi.org/" + c.notice) + '" target="_blank" rel="noopener">doi:' + esc(c.notice) + "</a>" : "no notice named");
+function retractedLines(t) {
+  const L = liveState(t.nct); if (!L?.retractions) return "";
+  return Object.entries(L.retractions).filter(([, c]) => c.status === "retracted").map(([pm, c]) => '<span class="gap retracted">' + esc((pm || "One paper") + " (doi:" + (c.doi || "") + ") was retracted, per CiteGuard Desk (another team's agent, OpenAlex + Crossref); retraction notice: ") + noticeLink(c) + ". " + esc("Its rules are not used for this verdict.") + "</span>").join("");
+}
+function retractionsHtml(t) {
+  const L = liveState(t.nct); if (!L?.retractions) return "";
+  const bits = Object.entries(L.retractions).map(([pm, c]) => [pm, c, retractionLine(c)]).filter((x) => x[2]);
+  return bits.map(([pm, c, line]) => '<span class="' + (c.status === "clean" ? "src-live" : c.status === "asking" ? "src-wait" : "src-saved") + '">' + esc((pm || "a paper with no PMCID") + (c.doi ? " (doi:" + c.doi + ")" : "") + ": " + line) + "</span>").join(" · ");
+}
 function letInLine(t, ev, stage) {
   const [cls, word] = VERDICT[ev.verdict];
   const d = ev.deciding[0];
@@ -224,13 +246,14 @@ function letInLine(t, ev, stage) {
   else if (ev.verdict === "U") head = "Unclear. " + (d ? d.line : "");
   else head = "Not kept out by its rules we could check." + (stage === "registry" ? " (registry only so far: its paper's site is still answering)" : "");
   let html = '<span class="answer ' + cls + '">' + esc(head) + "</span>";
-  if (d && d.quote && ev.verdict !== "N") html += '<blockquote>“' + esc(d.quote) + '”</blockquote><span class="src">' + esc(srcWords(t, d)) + ' · <a href="' + esc(d.source_url) + '" target="_blank" rel="noopener">source</a> · <span class="ck">✓ checked word for word</span>' + (d.source === "paper" ? epmcMark(t, pmcOf(t.rules.find((x) => x.id === d.id)), d.quote) : "") + "</span>";
+  if (d && d.quote && ev.verdict !== "N") html += '<blockquote>“' + esc(d.quote) + '”</blockquote><span class="src">' + esc(srcWords(t, d)) + ' · <a href="' + esc(d.source_url) + '" target="_blank" rel="noopener">source</a> · <span class="ck">✓ checked word for word</span>' + (d.source === "paper" ? epmcMark(t, pmcOf(t.rules.find((x) => x.id === d.id)), d.quote) + retractMark(t, pmcOf(t.rules.find((x) => x.id === d.id))) : "") + "</span>";
   else if (ev.verdict === "N") {
     const k = ev.results.find((r) => r.dim === "kidney" && ["crcl", "egfr"].includes(r.id && t.rules.find((x) => x.id === r.id)?.field)) || ev.results.find((r) => r.dim === "kidney") || ev.results[0];
     // The one rule that decides most cards (kidneys, else the first) first; the entry rule after it.
-    if (k) html += '<span class="plain">' + esc(k.line) + '</span><span class="src">“' + esc(k.quote) + '” · <a href="' + esc(k.source_url) + '" target="_blank" rel="noopener">' + esc(k.source === "registry" ? "registry" : srcWords(t, k)) + "</a>" + (k.source === "paper" ? epmcMark(t, pmcOf(t.rules.find((x) => x.id === k.id)), k.quote) : "") + "</span>";
+    if (k) html += '<span class="plain">' + esc(k.line) + '</span><span class="src">“' + esc(k.quote) + '” · <a href="' + esc(k.source_url) + '" target="_blank" rel="noopener">' + esc(k.source === "registry" ? "registry" : srcWords(t, k)) + "</a>" + (k.source === "paper" ? epmcMark(t, pmcOf(t.rules.find((x) => x.id === k.id)), k.quote) + retractMark(t, pmcOf(t.rules.find((x) => x.id === k.id))) : "") + "</span>";
     html += inclusionLine(t);
   }
+  html += retractedLines(t);
   if (t.live && t.shortList) html += '<span class="gap short-list">Registry list looks short (' + t.shortList + " exclusion item" + (t.shortList === 1 ? "" : "s") + "); check the paper: registry entries are often cut short, and the paper may list rules this page could not see.</span>";
   return html;
 }
@@ -384,7 +407,8 @@ function sourcesHtml(t) {
   if (!L) for (const id of [...new Set(t.rules.filter((r) => r.source === "paper").map(pmcOf))]) bits.push('<span class="src-saved">' + esc(id) + ": " + esc(savedRead(t)) + "</span>");
   if (t.rules.some((r) => r.source === "protocol")) bits.push('<span class="src-saved">protocol: saved copy (a PDF on ClinicalTrials.gov, no agent site)</span>');
   const ep = epmcLine(t);
-  return '<p class="sources"><span class="src-h">Rules from:</span> ' + bits.join(' <span aria-hidden="true">+</span> ') + (ep ? '<br><span class="epmc-line"><span class="src-h">Paper quotes checked by:</span> ' + ep + "</span>" : "") + "</p>";
+  const rt = retractionsHtml(t);
+  return '<p class="sources"><span class="src-h">Rules from:</span> ' + bits.join(' <span aria-hidden="true">+</span> ') + (ep ? '<br><span class="epmc-line"><span class="src-h">Paper quotes checked by:</span> ' + ep + "</span>" : "") + (rt ? '<br><span class="cg-line"><span class="src-h">Retraction check (CiteGuard Desk, ' + esc(CITEGUARD.host) + ", another team's agent; only the DOI is sent):</span> " + rt + "</span>" : "") + "</p>";
 }
 // One short line for the closed "Sources" box: where the rules came from and whether they were read live. The full lines
 // (timings, saved-copy dates, Europe PMC) are inside it, after the verdict and the deciding quote.
@@ -394,7 +418,9 @@ function sourcesShort(t) {
   const live = (reg?.status === "live" ? 1 : 0) + ps.filter((p) => p.status === "live").length, all = (L ? 1 : 0) + ps.length;
   const word = !L ? "saved copies, " + (dateWords(t.extracted?.at) || "") : asking ? "reading live…" : live === all ? "read live" : live ? live + " of " + all + " read live, the rest saved copies" : "saved copies";
   const qs = paperQuotes(t); const st = qs.map(epmcState); const ok = st.filter((s) => (s.st === "live" || s.st === "kept") && s.found).length;
-  return "Sources: " + word.replace(/, $/, "") + (qs.length ? " · Europe PMC " + (st.some((s) => s.st === "asking") ? "checking" : st.some((s) => s.st === "live" || s.st === "kept") ? ok + " of " + qs.length + " quotes found" : "saved check") : "");
+  const rs = Object.values(L?.retractions || {}).filter((c) => c.doi && c.status !== "not-asked"); const nr = rs.filter((c) => c.status === "retracted").length;
+  const rw = !rs.length ? "" : " · retraction check " + (rs.some((c) => c.status === "asking") ? "asking" : rs.filter((c) => c.status === "clean").length + " of " + rs.length + " not retracted" + (nr ? ", " + nr + " retracted" : ""));
+  return "Sources: " + word.replace(/, $/, "") + (qs.length ? " · Europe PMC " + (st.some((s) => s.st === "asking") ? "checking" : st.some((s) => s.st === "live" || s.st === "kept") ? ok + " of " + qs.length + " quotes found" : "saved check") : "") + rw;
 }
 function provenanceHtml(t) {
   const s = sourcesHtml(t); if (!s) return "";
@@ -570,7 +596,8 @@ async function showTrials(trials, label, token) {
 function coreContacts(trials) {
   const papers = trials.some((t) => !t.live && (t.rules || []).some((r) => r.source === "paper" && (r.agent_url || paperInfo(t, pmcOf(r)).agent_url)));
   const epmc = trials.some((t) => !t.live && paperQuotes(t).length);
-  return CORE.filter((c) => c.host === "clinicaltrials.gov" || (c.host === "www.ebi.ac.uk" ? epmc : papers));
+  const dois = trials.some((t) => !t.live && sourcesOf(t).papers.some((p) => p.doi));
+  return CORE.filter((c) => c.host === "clinicaltrials.gov" || (c.host === "www.ebi.ac.uk" ? epmc : c.host === CITEGUARD.host ? dois : papers));
 }
 function showConsentCard(trials, label, token, mode) {
   const el = $("#consent-card"); if (!el) return;
@@ -599,7 +626,7 @@ async function goLive(trials, label, token, consentLabel) {
   const redraw = () => { if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; if (App.token === token) renderCards(); }); };
   App.redraw = redraw;
   // Consent given: open the connections and start every paper site's bridge frame and the Europe PMC check at once, in parallel.
-  preconnect(CORE_HOSTS); warmBridges(trials);
+  preconnect(CORE_HOSTS); warmBridges(trials, logBridge);
   const ep = checkEpmc(trials, redraw);
   await Promise.all(trials.map((t) => readTrialLive(t, { log: logBridge, onPart: redraw })));
   if (App.token === token) { App.phase = "done"; App.summary = doneSummary(label); renderCards(); liveNotice(); App.timing.push({ label, ms: Math.round(performance.now() - (App.t0 || 0)) }); }
@@ -668,9 +695,10 @@ async function checkEpmc(trials, redraw) {
 }
 // Every live read is in the request log (CT.gov reads also pass the fetch wrapper; bridge reads are postMessage, logged here).
 function logBridge(x) {
-  if (x.method === "GET") { const e = [...App.log].reverse().find((l) => l.url.startsWith(x.url.replace(/\?.*$/, ""))); if (e) { if (x.consent) e.consent = x.consent; e.why = x.why + " · " + x.ms + " ms" + (x.ok ? "" : " · no answer, saved copy used"); } return; }
+  const miss = x.ok ? "" : x.noSaved ? " · no answer" : " · no answer, saved copy used";
+  if (x.method === "GET") { const e = [...App.log].reverse().find((l) => l.url.startsWith(x.url.replace(/\?.*$/, ""))); if (e) { if (x.consent) e.consent = x.consent; e.why = x.why + " · " + x.ms + " ms" + miss; } return; }
   let h = ""; try { h = new URL(x.url).host; } catch {}
-  App.log.push({ at: new Date().toISOString().slice(11, 19), method: "BRIDGE", url: x.url, bytes: 0, toModel: false, hits: [], why: x.why + " · " + x.ms + " ms" + (x.ok ? "" : " · no answer, saved copy used"), consent: x.consent || Consent.label(h) }); renderMeter();
+  App.log.push({ at: new Date().toISOString().slice(11, 19), method: "BRIDGE", url: x.url, bytes: 0, toModel: false, hits: [], why: x.why + " · " + x.ms + " ms" + miss, consent: x.consent || Consent.label(h) }); renderMeter();
 }
 // The strip above the cards: what the answers on screen come from, for the trials on screen now (never left over).
 function renderStrip() {
@@ -699,7 +727,16 @@ function renderStrip() {
   const qs = ts.flatMap(paperQuotes), eps = qs.map(epmcState), epLive = eps.filter((x) => x.st === "live"), epKept = eps.filter((x) => x.st === "kept");
   const ep = epmcStripWords(qs, eps);
   el.innerHTML = '<span class="dotlive" aria-hidden="true"></span><b>' + (asking ? "Reading the rules live…" : allLive + " of " + ts.length + " trials answered live") + "</b> · ClinicalTrials.gov " + live(reg).length + "/" + ts.length + " (median " + med(reg) + ")" +
-    (paps.length ? " · paper sites " + live(paps).length + "/" + paps.length + " (median " + med(paps) + ")" : "") + ep + " · no AI model used · asked by trial and paper number only" + (App.liveConsent ? " · " + esc(App.liveConsent) : "");
+    (paps.length ? " · paper sites " + live(paps).length + "/" + paps.length + " (median " + med(paps) + ")" : "") + ep + cgStripWords(states) + " · no AI model used · asked by trial and paper number only" + (App.liveConsent ? " · " + esc(App.liveConsent) : "");
+}
+// The strip's retraction words: one check per paper DOI (several trials can cite one paper), by CiteGuard Desk.
+function cgStripWords(states) {
+  const by = new Map(); for (const s of states) for (const c of Object.values(s.retractions || {})) if (c.doi && c.status !== "not-asked") by.set(c.doi, c);
+  if (!by.size) return "";
+  const cs = [...by.values()], n = (k) => cs.filter((c) => c.status === k).length;
+  if (n("asking")) return " · CiteGuard Desk (another team's agent): checking " + cs.length + " paper" + (cs.length === 1 ? "" : "s") + " for retraction…";
+  const miss = n("no-answer") + n("malformed");
+  return " · CiteGuard Desk (another team's agent): " + n("clean") + " of " + cs.length + " paper" + (cs.length === 1 ? "" : "s") + " not retracted" + (n("retracted") ? ", " + n("retracted") + " retracted (rules not used)" : "") + (miss ? ", " + miss + " not answered" : "");
 }
 // The strip's Europe PMC words, from the same per-quote states the cards show, so the two always agree: how many quotes
 // were checked live just now, how many show Europe PMC's copy as fetched earlier (while the live check goes on in the
@@ -1121,7 +1158,7 @@ export async function findTrials({ drug }) {
   // a 20 s timeout after which the cards show their saved copies (the card above the trials still offers the live check).
   let consentNote = "";
   if (App.inTurn && agentOpen() && inCatalog && !Consent.mode()) {
-    const v = await chatAsk({ title: "Check these trials live?", body: "The answers come from saved copies until you choose. To check them live, this page asks clinicaltrials.gov, the paper agent sites (ask-the-source-papers.netlify.app) and Europe PMC (www.ebi.ac.uk), by trial and paper number only. Nothing about her is sent.",
+    const v = await chatAsk({ title: "Check these trials live?", body: "The answers come from saved copies until you choose. To check them live, this page asks clinicaltrials.gov, the paper agent sites (ask-the-source-papers.netlify.app) and Europe PMC (www.ebi.ac.uk), by trial and paper number only, and citeguard-desk.netlify.app (another team's agent) whether each paper was retracted, by its DOI only. Nothing about her is sent.",
       buttons: [["visit", "Allow for this visit", true], ["saved", "Use saved copies"]], timeoutMs: 20000, timeoutText: "No answer in 20 s, so the trials show their saved copies. You can still check them live on the card above the trials." });
     if (v === "visit") Consent.setMode("visit"); else if (v === "saved") Consent.setMode("saved");
     consentNote = v === "visit" ? "" : v === "saved" ? " The visitor chose saved copies, so the rules come from copies read earlier (dated on each card), not live." : " The visitor did not answer the live-check question in the chat within 20 s, so the cards show saved copies (dated on each card); the card above the trials still offers a live check.";
@@ -1156,8 +1193,16 @@ function cardVerdict(t) {
   if (t.live && ev.verdict === "U" && t.liveRead) { const c = t.liveCounts || {}; out.partial_check = "Read from the registry text by a model on this site's server; " + (c.exclusions_checkable ?? "some") + " of " + (c.exclusions_total ?? "its") + " exclusion rules could be checked, so this is not a full check." + (t.shortList ? " Its registry exclusion list looks short (" + t.shortList + " items); the paper may list more." : ""); }
   const rules = ev.deciding.map((d) => ({ d, r: (t.rules || []).find((x) => x.id === d.id) })).filter((x) => x.r && x.d.quote);
   const seen = new Set();
-  out.deciding_rules = rules.filter(({ d }) => !seen.has(d.quote) && seen.add(d.quote)).slice(0, 3).map(({ d, r }) => ({ rule: "this trial " + ruleWords(r), quote: d.quote, from: srcWords(t, d) }));
+  // A rule from a paper carries CiteGuard Desk's retraction check of that paper ({by, verdict, ms}), when one was asked.
+  out.deciding_rules = rules.filter(({ d }) => !seen.has(d.quote) && seen.add(d.quote)).slice(0, 3).map(({ d, r }) => {
+    const o = { rule: "this trial " + ruleWords(r), quote: d.quote, from: srcWords(t, d) };
+    const rc = r.source === "paper" ? retractionForChat(retractionOf(t.nct, pmcOf(r))) : null; if (rc) o.retraction_check = rc;
+    if (d.retracted) o.not_used_because = "its paper was retracted (per CiteGuard Desk, another team's agent)";
+    return o;
+  });
   if (ev.verdict === "N") out.deciding_rules = [];
+  const gone = Object.entries(liveState(t.nct)?.retractions || {}).filter(([, c]) => c.status === "retracted");
+  if (gone.length) out.retracted_papers = gone.map(([pm, c]) => ({ paper: pm, doi: c.doi, notice: c.notice ? "doi:" + c.notice : "", by: c.by, rules_used: false }));
   return out;
 }
 
@@ -1200,9 +1245,12 @@ export async function openTrialPaper({ nct }) {
   const confirmed = paperRules.filter((r) => pmcOf(r) === pmcid && quoteIn(r.quote, reply)).map((r) => r.quote);
   const ok = quoteIn(rule.quote, reply);
   App.papersLive[nct] = { reply: reply.slice(0, 1200), confirmed: ok, quotes: confirmed, ms, agent: agentUrl, rule: rule.id };
-  App.stage[t.nct] = { stage: "full", hop: "Asked the agent of " + esc(info.label) + ", " + esc(pmcid) + ", at <b>" + esc(shown) + "</b>, live, in " + (ms / 1000).toFixed(1) + " s. " + (/^Error:/.test(reply) ? "It did not answer (" + esc(reply.slice(7, 160)) + "); nothing changes: the rule shown was read from that paper ahead of time and checked against its text." : ok ? "Its answer contains the rule word for word: “" + esc(rule.quote) + "”." : "Its answer did not repeat the rule word for word, so nothing changes: the rule shown was read from that paper ahead of time and checked against its text.") };
+  const rline = retractionLine(retractionOf(nct, pmcid));
+  App.stage[t.nct] = { stage: "full", hop: (rline ? esc(rline) + ". " : "") + "Asked the agent of " + esc(info.label) + ", " + esc(pmcid) + ", at <b>" + esc(shown) + "</b>, live, in " + (ms / 1000).toFixed(1) + " s. " + (/^Error:/.test(reply) ? "It did not answer (" + esc(reply.slice(7, 160)) + "); nothing changes: the rule shown was read from that paper ahead of time and checked against its text." : ok ? "Its answer contains the rule word for word: “" + esc(rule.quote) + "”." : "Its answer did not repeat the rule word for word, so nothing changes: the rule shown was read from that paper ahead of time and checked against its text.") };
   renderCards();
-  return { ok: true, nct, paper: pmcid, paper_is: info.label, asked_about: what, live_answer_confirms_rule: ok, quotes_confirmed: confirmed.length, seconds: +(ms / 1000).toFixed(1) };
+  // CiteGuard Desk's retraction check of this paper (asked with the live check, by DOI only), when one was asked.
+  const rc = retractionForChat(retractionOf(nct, pmcid));
+  return { ok: true, nct, paper: pmcid, paper_is: info.label, asked_about: what, live_answer_confirms_rule: ok, quotes_confirmed: confirmed.length, seconds: +(ms / 1000).toFixed(1), ...(rc ? { retraction_check: rc } : {}) };
 }
 
 // The runtime's consent card shows 140 characters: cut on a word, with an ellipsis, never mid-word.

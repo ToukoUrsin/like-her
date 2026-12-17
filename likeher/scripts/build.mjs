@@ -17,6 +17,18 @@ fs.cpSync(path.join(ROOT, "vendor/agentify-website/runtime"), path.join(SITE, "r
   ]) { if (!s.includes(a)) throw new Error("runtime patch anchor missing: " + a.slice(0, 60)); s = s.replace(a, b); }
   fs.writeFileSync(ui, s);
 }
+// Like Her's copy, second change: a spending limit (HTTP 429 insufficient_quota) is not retried as a rate limit and is
+// named as what it is.
+{
+  const llm = path.join(SITE, "runtime/llm.js"); let s = fs.readFileSync(llm, "utf8");
+  for (const [a, b] of [
+    ["        if (resp.ok || ![429, 502, 503, 504].includes(resp.status) || attempt >= 3) break;\n",
+     "        if (resp.ok || ![429, 502, 503, 504].includes(resp.status) || attempt >= 3) break;\n        // Like Her: a spending limit is not a rate limit; waiting does not help, so it is not retried.\n        if (resp.status === 429 && /insufficient_quota|spend_limit/.test(await resp.clone().text().catch(() => \"\"))) break;\n"],
+    ["      if (!resp.ok && resp.status === 429) {\n        await resp.text().catch(() => \"\");\n",
+     "      if (!resp.ok && resp.status === 429) {\n        const t429 = await resp.text().catch(() => \"\");\n        if (/insufficient_quota|spend_limit/.test(t429)) throw new Error(this.publisherFunded ? \"The site's free model is off for now: its spending limit is reached, so this turn was not counted. The trial cards and live checks need no model. To chat, add your own key in ⚙ AI model settings.\" : \"Your model provider says this key has no quota left (HTTP 429).\");\n"],
+  ]) { if (!s.includes(a)) throw new Error("runtime patch anchor missing: " + a.slice(0, 60)); s = s.replace(a, b); }
+  fs.writeFileSync(llm, s);
+}
 fs.rmSync(path.join(SITE, "fonts"), { recursive: true, force: true });
 fs.cpSync(path.join(ROOT, "site/fonts"), path.join(SITE, "fonts"), { recursive: true });
 execFileSync(process.execPath, [path.join(ROOT, "likeher/scripts/vocab.mjs")], { stdio: "inherit" });

@@ -259,7 +259,7 @@ for nct, acr in cat["trials"].items():
             if r["agent_url"] and r.get("in_agent_text") is None:
                 at = agent_text(pm)
                 if at is not None: r["in_agent_text"] = norm(r["quote"]) in at
-            papers.setdefault(pm, {"pmcid": pm, "kind": pkind(pm), "label": r["source_label"], "year": pp["year"], "title": pp["title"], "licence": pp["licence"] or None,
+            papers.setdefault(pm, {"pmcid": pm, "doi": pp["doi"], "kind": pkind(pm), "label": r["source_label"], "year": pp["year"], "title": pp["title"], "licence": pp["licence"] or None,
                                    "open_licence": pp["open"], "url": "https://pmc.ncbi.nlm.nih.gov/articles/%s/" % pm, "agent_url": r["agent_url"]})
         elif r["source"] == "protocol": r["source_label"] = plabel("protocol", None)
     if paper_field and paper_field.get("pmcid"):

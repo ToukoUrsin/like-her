@@ -1,0 +1,398 @@
+{
+ "base": "http://127.0.0.1:8765/",
+ "at": "2026-12-17T22:32:29Z",
+ "consent_card": "Check these answers live?\n\nThe answers below come from saved copies, read 11 Dec 2026. To check them live, this page would contact:\n\nclinicaltrials.gov — read each trial's eligibility criteria by trial number\nask-the-source-papers.netlify.app — ask each paper's agent site for its rules by trial number\nwww.ebi.ac.uk — check each quote against the publisher-independent copy (Europe PMC), by paper number\nciteguard-desk.netlify.app — another team's agent: checks each paper was not retracted, by its DOI (only the DOI is sent)\n\nNothing about her is sent: only trial and paper numbers. Each contact is listed under “See every request”.\n\nAllow for this visit\nAsk me each time\nUse saved copies",
+ "citeguard_before_choice": [],
+ "live_done_s": 5.24,
+ "drug": "the four newer blood thinners",
+ "retractions": {
+  "NCT00412984": {
+   "PMC7726979": {
+    "status": "clean",
+    "verdict": "VERIFIED_CLEAN",
+    "doi": "10.1161/jaha.120.017155",
+    "ms": 835,
+    "notice": "",
+    "error": ""
+   }
+  },
+  "NCT00403767": {
+   "PMC4265383": {
+    "status": "clean",
+    "verdict": "VERIFIED_CLEAN",
+    "doi": "10.1093/eurheartj/ehu305",
+    "ms": 616,
+    "notice": "",
+    "error": ""
+   },
+   "PMC4580720": {
+    "status": "clean",
+    "verdict": "VERIFIED_CLEAN",
+    "doi": "10.1007/s40265-015-0452-4",
+    "ms": 825,
+    "notice": "",
+    "error": ""
+   }
+  },
+  "NCT00262600": {},
+  "NCT00781391": {
+   "PMC4889207": {
+    "status": "clean",
+    "verdict": "VERIFIED_CLEAN",
+    "doi": "10.1161/jaha.116.003432",
+    "ms": 655,
+    "notice": "",
+    "error": ""
+   },
+   "PMC7758931": {
+    "status": "clean",
+    "verdict": "VERIFIED_CLEAN",
+    "doi": "10.1186/s12916-020-01870-w",
+    "ms": 950,
+    "notice": "",
+    "error": ""
+   }
+  },
+  "NCT02801669": {}
+ },
+ "card_marks": [
+  [
+   "c-NCT00412984",
+   [
+    "Not retracted: checked by CiteGuard Desk, another team's agent (OpenAlex + Crossref), 835 ms"
+   ]
+  ],
+  [
+   "c-NCT00403767",
+   [
+    "Not retracted: checked by CiteGuard Desk, another team's agent (OpenAlex + Crossref), 616 ms"
+   ]
+  ],
+  [
+   "c-NCT00262600",
+   []
+  ],
+  [
+   "c-NCT00781391",
+   [
+    "Not retracted: checked by CiteGuard Desk, another team's agent (OpenAlex + Crossref), 655 ms"
+   ]
+  ],
+  [
+   "c-NCT02801669",
+   []
+  ]
+ ],
+ "card_sources": [
+  [
+   "c-NCT00412984",
+   "Retraction check (CiteGuard Desk, citeguard-desk.netlify.app, another team's agent; only the DOI is sent): PMC7726979 (doi:10.1161/jaha.120.017155): Not retracted: checked by CiteGuard Desk, another team's agent (OpenAlex + Crossref), 835 ms",
+   "Sources: read live · Europe PMC saved check · retraction check 1 of 1 not retracted"
+  ],
+  [
+   "c-NCT00403767",
+   "Retraction check (CiteGuard Desk, citeguard-desk.netlify.app, another team's agent; only the DOI is sent): PMC4265383 (doi:10.1093/eurheartj/ehu305): Not retracted: checked by CiteGuard Desk, another team's agent (OpenAlex + Crossref), 616 ms · PMC4580720 (doi:10.1007/s40265-015-0452-4): Not retracted: checked by CiteGuard Desk, another team's agent (OpenAlex + Crossref), 825 ms",
+   "Sources: read live · Europe PMC saved check · retraction check 2 of 2 not retracted"
+  ],
+  [
+   "c-NCT00262600",
+   "",
+   "Sources: read live"
+  ],
+  [
+   "c-NCT00781391",
+   "Retraction check (CiteGuard Desk, citeguard-desk.netlify.app, another team's agent; only the DOI is sent): PMC4889207 (doi:10.1161/jaha.116.003432): Not retracted: checked by CiteGuard Desk, another team's agent (OpenAlex + Crossref), 655 ms · PMC7758931 (doi:10.1186/s12916-020-01870-w): Not retracted: checked by CiteGuard Desk, another team's agent (OpenAlex + Crossref), 950 ms",
+   "Sources: read live · Europe PMC saved check · retraction check 2 of 2 not retracted"
+  ],
+  [
+   "c-NCT02801669",
+   "",
+   "Sources: read live · Europe PMC saved check"
+  ]
+ ],
+ "strip": "5 of 5 trials answered live · ClinicalTrials.gov 5/5 (median 144 ms) · paper sites 5/5 (median 2.6 s) · Europe PMC: 20 paper quotes: 20 shown from its copy as fetched 11 Dec 2026, re-checking live in the background (Europe PMC often takes 10–60 s) · CiteGuard Desk (another team's agent): 5 of 5 papers not retracted · no AI model used · asked by trial and paper number only · allowed for this visit (your choice)",
+ "log_citeguard": [
+  {
+   "at": "22:32:38",
+   "m": "GET",
+   "url": "https://citeguard-desk.netlify.app/agent-manifest.json",
+   "why": "CiteGuard Desk's manifest (another team's agent), to find its action bridge · 212 ms",
+   "consent": "allowed for this visit (your choice)"
+  },
+  {
+   "at": "22:32:40",
+   "m": "BRIDGE",
+   "url": "https://citeguard-desk.netlify.app/bridge/action-bridge.html",
+   "why": "CiteGuard Desk (another team's agent) audit_doi {query: 10.1161/jaha.120.017155}: was this paper retracted? Only the DOI is sent; it answered VERIFIED_CLEAN · 835 ms",
+   "consent": "allowed for this visit (your choice)"
+  },
+  {
+   "at": "22:32:41",
+   "m": "BRIDGE",
+   "url": "https://citeguard-desk.netlify.app/bridge/action-bridge.html",
+   "why": "CiteGuard Desk (another team's agent) audit_doi {query: 10.1093/eurheartj/ehu305}: was this paper retracted? Only the DOI is sent; it answered VERIFIED_CLEAN · 616 ms",
+   "consent": "allowed for this visit (your choice)"
+  },
+  {
+   "at": "22:32:42",
+   "m": "BRIDGE",
+   "url": "https://citeguard-desk.netlify.app/bridge/action-bridge.html",
+   "why": "CiteGuard Desk (another team's agent) audit_doi {query: 10.1007/s40265-015-0452-4}: was this paper retracted? Only the DOI is sent; it answered VERIFIED_CLEAN · 825 ms",
+   "consent": "allowed for this visit (your choice)"
+  },
+  {
+   "at": "22:32:42",
+   "m": "BRIDGE",
+   "url": "https://citeguard-desk.netlify.app/bridge/action-bridge.html",
+   "why": "CiteGuard Desk (another team's agent) audit_doi {query: 10.1161/jaha.116.003432}: was this paper retracted? Only the DOI is sent; it answered VERIFIED_CLEAN · 655 ms",
+   "consent": "allowed for this visit (your choice)"
+  },
+  {
+   "at": "22:32:43",
+   "m": "BRIDGE",
+   "url": "https://citeguard-desk.netlify.app/bridge/action-bridge.html",
+   "why": "CiteGuard Desk (another team's agent) audit_doi {query: 10.1186/s12916-020-01870-w}: was this paper retracted? Only the DOI is sent; it answered VERIFIED_CLEAN · 950 ms",
+   "consent": "allowed for this visit (your choice)"
+  }
+ ],
+ "network_citeguard": [
+  {
+   "t": 9.18,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/agent-manifest.json",
+   "post": ""
+  },
+  {
+   "t": 9.39,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/bridge/action-bridge.html",
+   "post": ""
+  },
+  {
+   "t": 9.66,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/runtime/action-bridge.js",
+   "post": ""
+  },
+  {
+   "t": 9.66,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/.netlify/scripts/hud?variant=public",
+   "post": ""
+  },
+  {
+   "t": 9.75,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/runtime/action-transport.js",
+   "post": ""
+  },
+  {
+   "t": 9.92,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/runtime/actions.js",
+   "post": ""
+  },
+  {
+   "t": 9.92,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/runtime/form-actions.js",
+   "post": ""
+  },
+  {
+   "t": 9.92,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/runtime/discovered-actions.js",
+   "post": ""
+  },
+  {
+   "t": 10.09,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/runtime/web-crypto.js",
+   "post": ""
+  },
+  {
+   "t": 10.09,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/runtime/trusted-types.js",
+   "post": ""
+  },
+  {
+   "t": 10.18,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/bridge/agent-manifest.json",
+   "post": ""
+  },
+  {
+   "t": 10.27,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/bridge/bridge-actions.js",
+   "post": ""
+  },
+  {
+   "t": 10.36,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/js/openalex-client.js",
+   "post": ""
+  },
+  {
+   "t": 10.36,
+   "method": "GET",
+   "url": "https://citeguard-desk.netlify.app/js/verifier.js",
+   "post": ""
+  },
+  {
+   "t": 11.0,
+   "method": "GET",
+   "url": "https://api.crossref.org/works/10.1161%2Fjaha.120.017155?mailto=citeguard%40worldwideagenticweb.org",
+   "post": ""
+  },
+  {
+   "t": 11.6,
+   "method": "GET",
+   "url": "https://api.crossref.org/works/10.1093%2Feurheartj%2Fehu305?mailto=citeguard%40worldwideagenticweb.org",
+   "post": ""
+  },
+  {
+   "t": 12.15,
+   "method": "GET",
+   "url": "https://api.crossref.org/works/10.1007%2Fs40265-015-0452-4?mailto=citeguard%40worldwideagenticweb.org",
+   "post": ""
+  },
+  {
+   "t": 13.07,
+   "method": "GET",
+   "url": "https://api.crossref.org/works/10.1161%2Fjaha.116.003432?mailto=citeguard%40worldwideagenticweb.org",
+   "post": ""
+  },
+  {
+   "t": 13.71,
+   "method": "GET",
+   "url": "https://api.crossref.org/works/10.1186%2Fs12916-020-01870-w?mailto=citeguard%40worldwideagenticweb.org",
+   "post": ""
+  },
+  {
+   "t": 14.02,
+   "method": "GET",
+   "url": "https://api.openalex.org/works?filter=openalex%3AW4211201645%2Cis_retracted%3Atrue&select=id,doi,title,publication_year,cited_by_count&per-page=45&mailto=citeguard%40worldwideagenticweb.org",
+   "post": ""
+  }
+ ],
+ "chat_view": [
+  {
+   "nct": "NCT00412984",
+   "verdict": "Not kept out",
+   "deciding_rules": [],
+   "retracted_papers": []
+  },
+  {
+   "nct": "NCT00403767",
+   "verdict": "Kept out",
+   "deciding_rules": [
+    {
+     "rule": "this trial took no one under 30",
+     "quote": "severe renal insufficiency (creatinine clearance <30 mL/min)",
+     "from": "A paper from this trial's data (secondary analysis, 2014), PMC4265383",
+     "retraction_check": {
+      "by": "CiteGuard Desk (citeguard-desk.netlify.app), another team's agent, from OpenAlex + Crossref",
+      "verdict": "VERIFIED_CLEAN",
+      "ms": 616
+     }
+    }
+   ],
+   "retracted_papers": []
+  },
+  {
+   "nct": "NCT00262600",
+   "verdict": "Kept out",
+   "deciding_rules": [
+    {
+     "rule": "this trial took no one 30 or under",
+     "quote": "Severe renal impairment (estimated creatinine clearance <=30 mL/min)",
+     "from": "ClinicalTrials.gov entry"
+    }
+   ],
+   "retracted_papers": []
+  },
+  {
+   "nct": "NCT00781391",
+   "verdict": "Kept out",
+   "deciding_rules": [
+    {
+     "rule": "this trial took no one under 30",
+     "quote": "an estimated creatinine clearance (CrCl) <30 mL/min",
+     "from": "A paper from this trial's data (secondary analysis, 2016), PMC4889207",
+     "retraction_check": {
+      "by": "CiteGuard Desk (citeguard-desk.netlify.app), another team's agent, from OpenAlex + Crossref",
+      "verdict": "VERIFIED_CLEAN",
+      "ms": 655
+     }
+    }
+   ],
+   "retracted_papers": []
+  },
+  {
+   "nct": "NCT02801669",
+   "verdict": "Not kept out",
+   "deciding_rules": [],
+   "retracted_papers": []
+  }
+ ],
+ "direct": {
+  "results": [
+   {
+    "doi": "10.1161/JAHA.120.017155",
+    "status": "clean",
+    "verdict": "VERIFIED_CLEAN",
+    "notice": "",
+    "ms": 648,
+    "error": ""
+   },
+   {
+    "doi": "10.1056/NEJMoa1603827",
+    "status": "clean",
+    "verdict": "VERIFIED_CLEAN",
+    "notice": "",
+    "ms": 630,
+    "error": ""
+   },
+   {
+    "doi": "10.1093/eurheartj/ehu305",
+    "status": "clean",
+    "verdict": "VERIFIED_CLEAN",
+    "notice": "",
+    "ms": 618,
+    "error": ""
+   },
+   {
+    "doi": "10.1016/S0140-6736(97)11096-0",
+    "status": "retracted",
+    "verdict": "RETRACTED",
+    "notice": "10.1016/s0140-6736(10)60175-4",
+    "ms": 556,
+    "error": ""
+   }
+  ],
+  "log": [
+   "GET https://citeguard-desk.netlify.app/agent-manifest.json · CiteGuard Desk's manifest (another team's agent), to find its action bridge · 208 ms",
+   "BRIDGE https://citeguard-desk.netlify.app/bridge/action-bridge.html · CiteGuard Desk (another team's agent) audit_doi {query: 10.1161/jaha.120.017155}: was this paper retracted? Only the DOI is sent; it answered VERIFIED_CLEAN · 648 ms",
+   "BRIDGE https://citeguard-desk.netlify.app/bridge/action-bridge.html · CiteGuard Desk (another team's agent) audit_doi {query: 10.1056/nejmoa1603827}: was this paper retracted? Only the DOI is sent; it answered VERIFIED_CLEAN · 630 ms",
+   "BRIDGE https://citeguard-desk.netlify.app/bridge/action-bridge.html · CiteGuard Desk (another team's agent) audit_doi {query: 10.1093/eurheartj/ehu305}: was this paper retracted? Only the DOI is sent; it answered VERIFIED_CLEAN · 618 ms",
+   "BRIDGE https://citeguard-desk.netlify.app/bridge/action-bridge.html · CiteGuard Desk (another team's agent) audit_doi {query: 10.1016/s0140-6736(97)11096-0}: was this paper retracted? Only the DOI is sent; it answered RETRACTED · 556 ms"
+  ],
+  "control_binding": {
+   "before": "E",
+   "after": "U",
+   "line": "The paper this rule was quoted from was retracted (per CiteGuard Desk, another team's agent; retraction notice doi:10.1016/s0140-6736(10)60175-4), so this rule is not used."
+  }
+ },
+ "console_errors": [
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)"
+ ]
+}

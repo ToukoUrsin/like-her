@@ -281,6 +281,7 @@
  "papers": [
   {
    "pmcid": "PMC4265383",
+   "doi": "10.1093/eurheartj/ehu305",
    "kind": "secondary",
    "label": "a paper from this trial's data (secondary analysis, 2014)",
    "year": 2014,
@@ -294,6 +295,7 @@
   },
   {
    "pmcid": "PMC4580720",
+   "doi": "10.1007/s40265-015-0452-4",
    "kind": "review",
    "label": "a review of the four trials (Drugs, 2015), not a ROCKET AF paper",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4580720/",

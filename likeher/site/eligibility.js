@@ -269,6 +269,12 @@ export function checkRule(rule, patient) {
 // so a rule that would keep her out gives Unclear instead; N and U stay as they are.
 function checkRuleRaw(rule, patient) {
   const p = patient || {};
+  // A rule from a paper that a retraction check (live-sources.js boundRules, CiteGuard Desk) says was retracted: not used.
+  if (rule.retracted) {
+    const x = typeof rule.retracted === "object" ? rule.retracted : {};
+    return { id: rule.id, dim: rule.dim, quote: rule.quote || "", source: rule.source || "", source_url: rule.source_url || "", kind: rule.kind, verdict: "U", retracted: true,
+      line: "The paper this rule was quoted from was retracted (per " + (x.by || "a retraction check") + (x.notice ? "; retraction notice doi:" + x.notice : "") + "), so this rule is not used." };
+  }
   const w = rule.when && typeof rule.when === "object" ? rule.when : null;
   if (w && w.field === "sex") {
     const want = String(w.value || "").toLowerCase(), who = SEX_WORDS[want] || want;
