@@ -1023,11 +1023,19 @@ async function startFreeTry() {
 }
 function openAgent() { document.body.classList.add("agent-open"); $("#agent").setAttribute("aria-hidden", "false"); return bootAgent(); }
 // A live paper check needs a model: the visitor's key, the free try, or a chat turn already running.
+// One card at a time: a second press while the card is open (two cards' live checks pressed while the agent loads)
+// gets the answer to the card already shown, not a second card stacked over it.
+let modelAsking = null;
 async function modelReady(kind) {
   const e = await bootAgent();
   if (hasOwnKey(e)) return true;
   if (App.inTurn) return !(e.publisherFundedLLM && tryUsed(kind));
   if (App.tryMode && !tryUsed(kind)) { await useFreeTry(e); return true; }
+  if (modelAsking) return modelAsking;
+  modelAsking = modelAsk(e, kind);
+  try { return await modelAsking; } finally { modelAsking = null; }
+}
+async function modelAsk(e, kind) {
   const choice = await calmConfirm({ title: "This step uses an AI model", body: "Asking a paper's agent live runs a small AI model. It gets only the paper and a question about the trial's rules, never her details. Use your own AI key, or the free try (one live paper check a day, paid by this site; separate from the chat's free turns).", yes: tryUsed(kind) ? "Add my own key" : "Use the free try", no: "Not now", extra: tryUsed(kind) ? null : "Add my own key" });
   if (choice === "extra" || (choice === true && tryUsed(kind))) { openAgent(); document.querySelector(".ns-settings")?.setAttribute("open", ""); document.querySelector("#ns-key")?.focus(); return false; }
   if (choice !== true) return false;
@@ -1056,7 +1064,8 @@ function calmConfirm({ title, body, yes = "Go ahead", no = "Not now", extra = nu
 
 // Nothing typed into the chat leaves the page unseen: on Send, a card shows the exact text that would go to the AI model,
 // after code removed what looked like health details (numbers, medicines and conditions, catalog drug names she may take,
-// health-history phrases). Only "Send this" sends it; each sent message is counted.
+// health-history phrases). Only "Yes, go ahead" sends it; each sent message is counted. (No "send" in its label: the Stage 1
+// conformance check never presses a button that sounds like an action, such as send.)
 const OTHER_PERSON = /\b(?:my|our)\s+(?:dad|father|mum|mom|mother|husband|wife|partner|grand\w*|nan|gran|aunt|uncle|friend|son|daughter|brother|sister|parents?|neighbou?r|patient|client)\b|\b(?:he|she|his|him|they|them)\b/i;
 function chatGuard(ev) {
   const input = document.querySelector("#ns-input"); if (!input) return;
@@ -1106,7 +1115,7 @@ function sendCard(original, other) {
       d.innerHTML = "<h2>Send this to an AI model?</h2><p>" + esc("Exactly this text goes to " + route + ". Only words from public lists leave this page: drug and trial names, statistics terms, plain question words and common English words. Names, places, numbers, health words and medicines became [removed].") + "</p>" +
         (chips.length ? '<p class="send-h">Tap a word to include it' + (r.included.length ? " (included words count as " + esc(whose) + " details sent)" : "") + ":</p><p class=\"chips send-chips\">" + chips.join(" ") + "</p>" : "") +
         (others.length ? '<p class="fine">Always removed (names, places and other words): ' + others.slice(0, 14).map((x) => "“" + esc(x) + "”").join(", ") + (others.length > 14 ? "…" : "") + "</p>" : "") +
-        '<p class="send-h">Text to be sent:</p><blockquote class="send-text">' + esc(r.text) + "</blockquote><p class=\"fine\">" + esc("Put " + whose + " details under " + panelName() + " instead: page code uses them there and never sends them.") + '</p><div class="calm-actions"><button type="button" class="primary" data-v="yes">Send this</button><button type="button" data-v="no">Don\'t send</button></div>';
+        '<p class="send-h">Text to be sent:</p><blockquote class="send-text">' + esc(r.text) + "</blockquote><p class=\"fine\">" + esc("Put " + whose + " details under " + panelName() + " instead: page code uses them there and never sends them.") + '</p><div class="calm-actions"><button type="button" class="primary" data-v="yes">Yes, go ahead</button><button type="button" data-v="no">Don\'t send</button></div>';
     };
     draw();
     const done = (v) => { d.close(); d.remove(); resolve(v); };

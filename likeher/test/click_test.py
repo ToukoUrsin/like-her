@@ -293,7 +293,7 @@ with sync_playwright() as p:
         t0 = time.time()
         page.fill("#ns-input", CHAT_TEXT)
         page.press("#ns-input", "Enter")
-        # Nothing leaves before the send card: it shows the exact text, and only "Send this" sends it.
+        # Nothing leaves before the send card: it shows the exact text, and only "Yes, go ahead" sends it.
         page.wait_for_selector("dialog.calm", timeout=10000)
         send_card = page.inner_text("dialog.calm")
         chips = page.eval_on_selector_all("dialog.calm [data-chip]", "els => els.map(e => e.getAttribute('data-chip'))")
